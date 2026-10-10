@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="page-heading"><div><h1>{{ title }}</h1><p>Zum Beispiel Wasser, Strom, Spenden, Mitgliedsbeiträge oder Veranstaltungen.</p></div></div>
+{% include 'bank/nav.html' %}
+<section class="panel bank-panel"><h2>Vorhandene Kategorien</h2><ul>{% for category in categories %}<li>{{ category.name }}{% if category.is_transfer %} · eigener Kontoübertrag{% endif %}</li>{% empty %}<li>Noch keine Kategorien angelegt.</li>{% endfor %}</ul><h2>Kategorie anlegen</h2><form method="post" class="bank-form">{% csrf_token %}{{ form.as_p }}<button class="button primary">Kategorie anlegen</button></form></section>
+{% endblock %}

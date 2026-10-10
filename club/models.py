@@ -173,6 +173,100 @@ class FinanceSettings(models.Model):
         from .encryption import encrypt_finance
         self.encrypted_iban = encrypt_finance(value)
 
+class BankAccount(Scoped):
+    name = models.CharField('Kontobezeichnung', max_length=100)
+    encrypted_iban = models.BinaryField(default=bytes)
+    currency = models.CharField('Währung', max_length=3, default='EUR')
+    csv_profile = models.JSONField(default=dict, blank=True)
+    def __str__(self): return self.name
+    @property
+    def iban(self):
+        from .encryption import decrypt_finance
+        return decrypt_finance(self.encrypted_iban)
+    @iban.setter
+    def iban(self, value):
+        from .encryption import encrypt_finance
+        self.encrypted_iban = encrypt_finance(value)
+    @property
+    def masked_iban(self): return self.iban[:2] + ' •••• ' + self.iban[-4:]
+
+class BankImport(Scoped):
+    account = models.ForeignKey(BankAccount, on_delete=models.PROTECT, related_name='imports')
+    file_hash = models.CharField(max_length=64)
+    encrypted_source = models.BinaryField()
+    encrypted_data = models.BinaryField()
+    format = models.CharField(max_length=30)
+    state = models.CharField(max_length=12, default='draft', choices=[('draft', 'Vorschau'), ('imported', 'Importiert')])
+    imported_at = models.DateTimeField(null=True)
+    imported_count = models.PositiveIntegerField(default=0)
+    skipped_count = models.PositiveIntegerField(default=0)
+    created_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['account', 'file_hash'], name='unique_bank_import_file')]
+        ordering = ['-created_at']
+
+class BankCategory(Scoped):
+    name = models.CharField('Kategorie', max_length=100)
+    is_transfer = models.BooleanField('Eigener Kontoübertrag', default=False)
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['club', 'name'], name='unique_bank_category')]
+        ordering = ['name']
+    def __str__(self): return self.name
+
+class BankRule(Scoped):
+    account = models.ForeignKey(BankAccount, on_delete=models.PROTECT, related_name='rules')
+    category = models.ForeignKey(BankCategory, on_delete=models.PROTECT)
+    encrypted_conditions = models.BinaryField()
+    active = models.BooleanField(default=True)
+    created_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    class Meta: ordering = ['created_at']
+    @property
+    def conditions(self):
+        import json
+        from .encryption import decrypt_finance
+        return json.loads(decrypt_finance(self.encrypted_conditions))
+    @property
+    def description(self):
+        data = self.conditions
+        parts = ['Abbuchung' if data.get('direction') == 'debit' else 'Gutschrift']
+        if data.get('iban'): parts.append('IBAN …' + data['iban'][-4:])
+        if data.get('creditor_id'): parts.append('Gläubiger-ID ' + data['creditor_id'])
+        if data.get('contains'): parts.append('Text: ' + data['contains'])
+        return ' · '.join(parts)
+
+class BankTransaction(Scoped):
+    account = models.ForeignKey(BankAccount, on_delete=models.PROTECT, related_name='transactions')
+    source = models.ForeignKey(BankImport, on_delete=models.PROTECT, related_name='transactions')
+    source_row = models.PositiveIntegerField()
+    booked_on = models.DateField()
+    valued_on = models.DateField(null=True)
+    amount = models.DecimalField(max_digits=14, decimal_places=2)
+    currency = models.CharField(max_length=3)
+    encrypted_details = models.BinaryField()
+    fingerprint = models.CharField(max_length=64, db_index=True)
+    class Meta:
+        ordering = ['-booked_on', '-created_at', 'pk']
+        constraints = [models.UniqueConstraint(fields=['source', 'source_row'], name='unique_bank_source_row')]
+    @property
+    def details(self):
+        import json
+        from .encryption import decrypt_finance
+        return json.loads(decrypt_finance(self.encrypted_details))
+
+class BankAllocation(Scoped):
+    transaction = models.ForeignKey(BankTransaction, on_delete=models.CASCADE, related_name='allocations')
+    category = models.ForeignKey(BankCategory, on_delete=models.PROTECT)
+    amount = models.DecimalField(max_digits=14, decimal_places=2)
+
+class BankYear(Scoped):
+    account = models.ForeignKey(BankAccount, on_delete=models.PROTECT, related_name='years')
+    year = models.PositiveIntegerField()
+    opening_balance = models.DecimalField('Anfangsbestand', max_digits=14, decimal_places=2)
+    closing_balance = models.DecimalField('Endbestand laut Kontoauszug', max_digits=14, decimal_places=2)
+    encrypted_note = models.BinaryField(default=bytes)
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['account', 'year'], name='unique_bank_account_year')]
+
 class SepaMandate(Scoped):
     SEQUENCES = [('RCUR', gettext_lazy('Wiederkehrend (RCUR)')), ('FRST', gettext_lazy('Erstlastschrift (FRST)')), ('OOFF', gettext_lazy('Einmalig (OOFF)')), ('FNAL', gettext_lazy('Letzte Lastschrift (FNAL)'))]
     member = models.OneToOneField(Member, on_delete=models.PROTECT, verbose_name=gettext_lazy('Mitglied'), related_name='sepa_mandate')

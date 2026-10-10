@@ -3,6 +3,7 @@ from club.language import change_language
 from django.contrib.auth import views as auth_views
 from club import views
 from club import finance_views
+from club import bank_views
 from club.installation import installation
 
 urlpatterns = [
@@ -33,6 +34,16 @@ urlpatterns = [
     path('mitglieder/vorlage/', views.import_template, name='import_template'),
     path('geburtstage/', views.birthdays, name='birthdays'),
     path('beitraege/vorlage/', finance_views.finance_settings, name='finance_settings'),
+    path('bank/', bank_views.bank_home, name='bank_home'),
+    path('bank/konto/neu/', bank_views.bank_account_create, name='bank_account_create'),
+    path('bank/kategorien/', bank_views.bank_categories, name='bank_categories'),
+    path('bank/konto/<uuid:pk>/', bank_views.bank_account, name='bank_account'),
+    path('bank/konto/<uuid:pk>/import/', bank_views.bank_upload, name='bank_upload'),
+    path('bank/konto/<uuid:pk>/jahr/<int:year>/', bank_views.bank_year, name='bank_year'),
+    path('bank/import/<uuid:pk>/', bank_views.bank_import, name='bank_import'),
+    path('bank/import/<uuid:pk>/original/', bank_views.bank_source_download, name='bank_source_download'),
+    path('bank/buchung/<uuid:pk>/', bank_views.bank_transaction, name='bank_transaction'),
+    path('bank/regel/<uuid:pk>/umschalten/', bank_views.bank_rule_toggle, name='bank_rule_toggle'),
     path('beitraege/mandate/', finance_views.mandates, name='mandates'),
     path('beitraege/mandate/neu/', finance_views.mandate_edit, name='mandate_create'),
     path('beitraege/mandate/<uuid:pk>/', finance_views.mandate_edit, name='mandate_edit'),

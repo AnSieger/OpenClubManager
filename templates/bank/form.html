@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="page-heading"><div><h1>{{ title }}</h1>{% if intro %}<p>{{ intro }}</p>{% endif %}</div></div>
+{% include 'bank/nav.html' %}
+<section class="panel bank-panel"><form method="post" enctype="multipart/form-data" class="bank-form">{% csrf_token %}{{ form.as_p }}<button class="button primary">{% if account %}Vorschau vorbereiten{% else %}Konto anlegen{% endif %}</button></form></section>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="page-heading"><div><h1>{{ title }}</h1><p>{{ account.name }} · {{ entry.booked_on|date:'d.m.Y' }} · {{ entry.amount }} {{ entry.currency }}</p></div></div>
+{% include 'bank/nav.html' %}
+<section class="panel bank-panel"><h2>{{ details.name|default:'Unbekannter Zahlungspartner' }}</h2><p>{{ details.memo|linebreaksbr }}</p><p>{{ details.text }}</p><dl class="bank-details"><dt>IBAN Zahlungspartner</dt><dd>{{ details.iban|default:'Nicht vorhanden' }}</dd><dt>Gläubiger-ID</dt><dd>{{ details.creditor_id|default:'Nicht vorhanden' }}</dd><dt>Wertstellung</dt><dd>{{ entry.valued_on|date:'d.m.Y'|default:'Nicht vorhanden' }}</dd><dt>Bankkategorie</dt><dd>{{ details.bank_category|default:'Nicht vorhanden' }}</dd></dl><a class="text-link" href="{% url 'bank_source_download' entry.source_id %}">Original-Bankexport</a></section>
+<section class="panel bank-panel"><h2>Kategorie und Teilbeträge</h2><p>Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss {{ entry.amount }} {{ entry.currency }} ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern.</p>
+{% if suggestion %}<p class="message info">{{ suggestion.reason }}{% if suggestion.category %} Vorschlag: {{ suggestion.category.name }}.{% endif %}</p>{% endif %}
+{% if error %}<p class="message error" role="alert">{{ error }}</p>{% endif %}<form method="post" class="bank-form">{% csrf_token %}{{ formset.management_form }}{{ formset.non_form_errors }}{% for form in formset %}<fieldset><legend>Zuordnung {{ forloop.counter }}</legend>{{ form.as_p }}</fieldset>{% endfor %}{{ rule_form.as_p }}<button class="button primary">Zuordnung speichern</button></form><p><a href="{% url 'bank_categories' %}">Neue Kategorie anlegen</a></p></section>
+{% endblock %}

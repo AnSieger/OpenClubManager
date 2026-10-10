@@ -7,7 +7,7 @@ from django.db import connection
 from django.db.migrations.executor import MigrationExecutor
 from django.core.validators import validate_email
 from django.core.exceptions import ValidationError
-from club.models import Access, Audit, TwoFactor, FinanceSettings, SepaMandate, ContributionInvoice, SepaBatch, InvoiceEmail
+from club.models import Access, Audit, TwoFactor, FinanceSettings, SepaMandate, ContributionInvoice, SepaBatch, InvoiceEmail, BankAccount, BankImport, BankTransaction, BankRule, BankYear
 from club.encryption import decrypt_finance
 from club.security import cipher
 
@@ -57,11 +57,13 @@ class Command(BaseCommand):
                 for secret in TwoFactor.objects.values_list('secret', flat=True).iterator(chunk_size=100):
                     if secret: cipher().decrypt(bytes(secret))
                 for model, field in ((FinanceSettings, 'encrypted_iban'), (SepaMandate, 'encrypted_iban'),
-                    (ContributionInvoice, 'encrypted_snapshot'), (SepaBatch, 'encrypted_xml'), (InvoiceEmail, 'encrypted_payload')):
+                    (ContributionInvoice, 'encrypted_snapshot'), (SepaBatch, 'encrypted_xml'), (InvoiceEmail, 'encrypted_payload'),
+                    (BankAccount, 'encrypted_iban'), (BankImport, 'encrypted_source'), (BankImport, 'encrypted_data'),
+                    (BankTransaction, 'encrypted_details'), (BankRule, 'encrypted_conditions'), (BankYear, 'encrypted_note')):
                     for value in model.objects.values_list(field, flat=True).iterator(chunk_size=100):
                         if value:
                             decoded = decrypt_finance(value)
-                            if model in (ContributionInvoice, InvoiceEmail): json.loads(decoded)
+                            if model in (ContributionInvoice, InvoiceEmail, BankTransaction, BankRule) or (model == BankImport and field == 'encrypted_data'): json.loads(decoded)
             except Exception:
                 problems.append('Verschlüsselte Daten sind mit diesem Installationsschlüssel nicht vollständig lesbar.')
         if problems: raise CommandError('\n'.join(problems))

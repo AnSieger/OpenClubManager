@@ -14,6 +14,7 @@ Alle Rechte gelten ausschließlich innerhalb des aktuell ausgewählten Vereins. 
 | Dienstpläne | verwalten | verwalten | sichtbare Termine lesen | verwalten | sichtbare Termine lesen | sichtbare Termine lesen |
 | Beiträge/Kasse | verwalten | verwalten | verwalten | kein Zugriff | kein Zugriff | kein Zugriff |
 | Briefvorlagen, Beitragsschreiben, SEPA-Mandate/Exporte | verwalten | verwalten | verwalten | kein Zugriff | kein Zugriff | kein Zugriff |
+| Bankkonten, Originalexporte, Kategorien, Buchungen, Zuordnungsregeln und Jahresabgleich | verwalten | verwalten | verwalten | kein Zugriff | kein Zugriff | kein Zugriff |
 | Mitgliederimport | ja | ja | nein | ja | nein | nein |
 | Einladungen | alle Rollen | Mitglied/Gruppenleitung | nein | nein | nein | nein |
 | Zugangsrollen ändern | ja | nein | nein | nein | nein | nein |

@@ -14,6 +14,11 @@ from club.models import Club, Access, TwoFactor, FinanceSettings, Member, FeeTyp
 from club.security import cipher
 from club.encryption import encrypt_finance
 from club.invoices import create_invoice
+from club.models import BankAccount, BankCategory, BankImport, BankRule, BankYear
+from club.bank_import import parse_camt
+from club.banking import encrypt_data, confirm_import, allocate
+from club.test_banking import camt, detail
+from decimal import Decimal
 
 assert os.environ['DJANGO_DEBUG'] == '0'
 assert not get_user_model().objects.exists(), 'Verification requires an empty disposable database.'
@@ -35,5 +40,17 @@ invoice = create_invoice(settings, payment, 'transfer')
 InvoiceEmail.objects.create(club=club, invoice=invoice, created_by=user, state='sent',
     encrypted_payload=encrypt_finance(json.dumps({'to':'recipient@fixture.invalid', 'from':'fixture@production-qa.test',
         'subject':'Synthetic contribution', 'body':'Synthetic message', 'language':'en'})))
+# Exercise the complete encrypted bank ledger in the backup/restore check.
+account = BankAccount(club=club, name='Synthetic bank account')
+account.iban = 'DE89370400440532013000'; account.save()
+raw = camt(details=detail())
+data, kind = parse_camt(raw, account)
+source = BankImport.objects.create(club=club, account=account, format=kind, file_hash=__import__('hashlib').sha256(raw).hexdigest(),
+    encrypted_source=encrypt_finance(base64.b64encode(raw).decode()), encrypted_data=encrypt_data(data), created_by=user)
+confirm_import(source, {})
+category = BankCategory.objects.create(club=club, name='Synthetic power')
+allocate(source.transactions.get(), [(category, Decimal('-120.00'))])
+BankRule.objects.create(club=club, account=account, category=category, encrypted_conditions=encrypt_data({'iban':'DE12500105170648489890','direction':'debit'}), created_by=user)
+BankYear.objects.create(club=club, account=account, year=2026, opening_balance=1000, closing_balance=880, encrypted_note=encrypt_finance('Synthetic statement'))
 # Output is captured privately by the verification process, never printed to the terminal.
 print(json.dumps({'password': password, 'otp_secret': secret}))
