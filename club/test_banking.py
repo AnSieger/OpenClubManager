@@ -84,6 +84,26 @@ class BankingTests(TestCase):
         self.assertEqual(rows[0]['bank_category'], 'Energie')
         self.assertEqual(len(mapped), 13)
 
+    def test_csv_short_year_booking_and_value_dates_in_mapping_preview(self):
+        raw = CSV.replace(b'02.01.2026;03.01.2026', b'30.09.26;01.10.26')
+        self.assertEqual(self.upload(raw).status_code, 302)
+        source = BankImport.objects.get()
+        mapping = suggest_mapping(read_csv(raw)['headers'])
+        self.assertEqual(self.client.post(reverse('bank_import', args=[source.pk]),
+            {**mapping, 'action': 'mapping', 'decimal': ','}).status_code, 302)
+        source.refresh_from_db()
+        row = import_data(source)['transactions'][0]
+        self.assertEqual(row['booked_on'], '2026-09-30')
+        self.assertEqual(row['valued_on'], '2026-10-01')
+        self.assertContains(self.client.get(reverse('bank_import', args=[source.pk])), '2026-09-30')
+        for short, expected in [('07.10.26', '2026-10-07'), ('29.02.24', '2024-02-29'),
+                                ('31.12.68', '2068-12-31'), ('01.01.69', '1969-01-01')]:
+            data = read_csv(CSV.replace(b'02.01.2026', short.encode()))
+            self.assertEqual(parse_csv(data, suggest_mapping(data['headers']), self.account)[0]['booked_on'], expected)
+        for invalid in ('31.02.26', '29.02.25'):
+            data = read_csv(CSV.replace(b'02.01.2026', invalid.encode()))
+            with self.assertRaises(ValidationError): parse_csv(data, suggest_mapping(data['headers']), self.account)
+
     def test_csv_encoding_decimal_and_separate_credit_debit(self):
         raw = 'sep=;\nBuchungsdatum;Soll;Haben;Beschreibung\n02.01.2026;1.234,56;;Überweisung\n03.01.2026;;25,00;Spende\n'.encode('cp1252')
         data = read_csv(raw)
@@ -308,3 +328,73 @@ class BankingTests(TestCase):
         self.assertEqual(self.client.post(reverse('bank_categories'), {'name': 'Kontoübertrag', 'is_transfer': 'on'}).status_code, 302)
         self.assertTrue(BankCategory.objects.get(name='Kontoübertrag').is_transfer)
         self.assertContains(self.client.post(reverse('bank_categories'), {'name': 'Strom'}), 'existiert bereits')
+
+    def test_inline_dropdown_returns_color_and_keeps_exact_amount(self):
+        entry = self.imported_entry()
+        self.category.color = 'green'; self.category.save()
+        url = reverse('bank_quick_allocate', args=[self.account.pk])
+        result = self.client.post(url, {'transactions': [str(entry.pk)], 'category': str(self.category.pk), 'mode': 'quick'}, HTTP_X_REQUESTED_WITH='XMLHttpRequest')
+        self.assertEqual(result.status_code, 200)
+        self.assertEqual(result.json()['category']['color'], 'green')
+        self.assertEqual(entry.allocations.get().amount, entry.amount)
+        self.assertEqual(entry.allocations.get().category, self.category)
+        self.client.post(url, {'transactions': [str(entry.pk)], 'category': str(self.water.pk), 'mode': 'quick'})
+        self.assertEqual(entry.allocations.get().category, self.water)
+        page = self.client.get(reverse('bank_account', args=[self.account.pk]))
+        self.assertContains(page, 'bank-quick-select')
+        self.assertContains(page, 'bank-row-selection')
+        self.assertContains(page, 'bank-tag--blue')
+
+    def test_bulk_default_skips_existing_and_explicit_replace_replaces_splits(self):
+        first = self.imported_entry()
+        source = self.source(); confirm_import(source, {'0': 'keep'})
+        second = source.transactions.get()
+        allocate(first, [(self.category, Decimal('-80')), (self.water, Decimal('-40'))])
+        url = reverse('bank_quick_allocate', args=[self.account.pk])
+        data = {'transactions': [str(first.pk), str(second.pk)], 'category': str(self.water.pk), 'year': '2026', 'page': '2', 'unassigned': '1'}
+        response = self.client.post(url, data)
+        self.assertEqual(response.status_code, 302)
+        self.assertIn('year=2026', response['Location'])
+        self.assertIn('page=2', response['Location'])
+        self.assertEqual(first.allocations.count(), 2)
+        self.assertEqual(second.allocations.get().category, self.water)
+        response = self.client.post(url, {**data, 'replace_existing': 'on', 'category': str(self.category.pk)})
+        self.assertEqual(response.status_code, 302)
+        for entry in (first, second):
+            self.assertEqual(entry.allocations.count(), 1)
+            self.assertEqual(entry.allocations.get().amount, entry.amount)
+            self.assertEqual(entry.allocations.get().category, self.category)
+
+    def test_quick_rejects_split_foreign_entries_categories_and_empty_selection_atomically(self):
+        entry = self.imported_entry()
+        allocate(entry, [(self.category, Decimal('-80')), (self.water, Decimal('-40'))])
+        row = import_data(entry.source)['transactions'][0]
+        source = self.source(rows=[row], account=self.foreign); confirm_import(source, {})
+        foreign_entry = source.transactions.get()
+        url = reverse('bank_quick_allocate', args=[self.account.pk])
+        invalid = [
+            {'transactions': [str(entry.pk)], 'category': str(self.water.pk), 'mode': 'quick'},
+            {'transactions': [str(entry.pk), str(foreign_entry.pk)], 'category': str(self.water.pk), 'replace_existing': 'on'},
+            {'transactions': [str(entry.pk)], 'category': str(self.foreign_category.pk), 'replace_existing': 'on'},
+            {'transactions': [], 'category': str(self.water.pk)},
+        ]
+        for data in invalid:
+            self.assertEqual(self.client.post(url, data, HTTP_X_REQUESTED_WITH='XMLHttpRequest').status_code, 400)
+            self.assertEqual(entry.allocations.count(), 2)
+            self.assertFalse(foreign_entry.allocations.exists())
+        self.assertEqual(self.client.post(reverse('bank_quick_allocate', args=[self.foreign.pk]), invalid[0]).status_code, 404)
+        self.assertEqual(self.client.get(url).status_code, 405)
+        csrf = Client(enforce_csrf_checks=True); csrf.force_login(self.users['treasurer'])
+        self.assertEqual(csrf.post(url, invalid[0]).status_code, 403)
+        self.client.force_login(self.users['member'])
+        self.assertEqual(self.client.post(url, invalid[0]).status_code, 404)
+
+    def test_category_color_can_be_edited_only_in_own_club_and_must_be_palette(self):
+        url = reverse('bank_category_edit', args=[self.category.pk])
+        self.assertEqual(self.client.post(url, {'name': 'Strom', 'color': 'purple'}).status_code, 302)
+        self.category.refresh_from_db(); self.assertEqual(self.category.color, 'purple')
+        self.assertContains(self.client.get(reverse('bank_categories')), 'bank-tag--purple')
+        self.assertEqual(self.client.post(url, {'name': 'Strom', 'color': 'bad-color'}).status_code, 200)
+        self.category.refresh_from_db(); self.assertEqual(self.category.color, 'purple')
+        self.assertEqual(self.client.post(reverse('bank_category_edit', args=[self.foreign_category.pk]), {'name': 'Fremd', 'color': 'red'}).status_code, 404)
+        self.assertContains(self.client.post(url, {'name': 'Wasser', 'color': 'red'}), 'existiert bereits')

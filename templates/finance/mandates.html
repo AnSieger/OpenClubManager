@@ -1,8 +1,8 @@
-{% extends 'base.html' %}{% load i18n %}
+{% extends 'base.html' %}{% load club_tags %}{% load i18n %}
 {% block content %}
 <a class="text-link back-link" href="{% url 'listing' 'beitraege' %}">{% translate 'Zur Vereinskasse' %}</a>
 <div class="page-heading"><div><h1>{% translate 'SEPA-Mandate' %}</h1><p>{% translate 'Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort.' %}</p></div><a class="button primary" href="{% url 'mandate_create' %}">{% translate 'Mandat anlegen' %}</a></div>
-<section class="panel"><div class="table-scroll"><table><thead><tr><th>{% translate 'Mitglied' %}</th><th>{% translate 'Konto' %}</th><th>{% translate 'Mandat' %}</th><th>{% translate 'Lastschriftart' %}</th><th>{% translate 'Status' %}</th><th><span class="sr-only">{% translate 'Aktionen' %}</span></th></tr></thead><tbody>
+<section class="panel"><div class="table-scroll"><table><thead><tr>{% sort_header 'member' '' %}{% sort_header 'account' '' %}{% sort_header 'reference' '' %}{% sort_header 'sequence' '' %}{% sort_header 'active' '' %}<th><span class="sr-only">{% translate 'Aktionen' %}</span></th></tr></thead><tbody>
 {% for mandate in mandates %}<tr><td><strong>{{ mandate.member }}</strong><small>{{ mandate.debtor_name }}</small></td><td>{{ mandate.masked_iban }}</td><td>{{ mandate.reference }}<small>{{ mandate.signed_on|date:'d.m.Y' }}</small></td><td>{{ mandate.get_sequence_display }}</td><td><span class="badge {% if mandate.active %}green{% else %}neutral{% endif %}">{% if mandate.active %}{% translate 'Aktiv' %}{% else %}{% translate 'Inaktiv' %}{% endif %}</span></td><td><a class="text-link" href="{% url 'mandate_edit' mandate.pk %}">{% translate 'Bearbeiten' %}</a></td></tr>{% empty %}<tr><td colspan="6"><div class="empty-state compact"><h2>{% translate 'Noch keine Mandate' %}</h2><p>{% translate 'Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen.' %}</p></div></td></tr>{% endfor %}
 </tbody></table></div></section>
 {% endblock %}

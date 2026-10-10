@@ -1,0 +1,7 @@
+{% load i18n %}
+<form method="get" class="sort-controls">
+  {% for key, value in parameters %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+  <label class="sort-field"><span>{% translate 'Sortieren nach' %}</span><select name="{{ prefix }}sort"><option value="">{% translate 'Standard' %}</option>{% for key, label in columns %}<option value="{{ key }}" {% if key == selected %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+  <label class="sort-field sort-direction"><span>{% translate 'Reihenfolge' %}</span><select name="{{ prefix }}direction"><option value="asc" {% if direction == 'asc' %}selected{% endif %}>{% translate 'Aufsteigend' %}</option><option value="desc" {% if direction == 'desc' %}selected{% endif %}>{% translate 'Absteigend' %}</option></select></label>
+  <button class="button secondary sort-apply">{% translate 'Sortieren' %}</button>
+</form>

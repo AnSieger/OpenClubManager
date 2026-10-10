@@ -1,6 +1,6 @@
 <nav class="finance-nav" aria-label="Bankverwaltung">
   <a class="button quiet" href="{% url 'listing' 'beitraege' %}">Beiträge & Kasse</a>
-  <a class="button quiet" href="{% url 'bank_home' %}">Bankumsätze</a>
-  <a class="button quiet" href="{% url 'bank_categories' %}">Kategorien</a>
-  {% if account %}<a class="button quiet" href="{% url 'bank_account' account.pk %}">{{ account.name }}</a>{% endif %}
+  <a class="button quiet" href="{% url 'bank_home' %}" {% if request.resolver_match.url_name == 'bank_home' %}aria-current="page"{% endif %}>Bankumsätze</a>
+  <a class="button quiet" href="{% url 'bank_categories' %}" {% if request.resolver_match.url_name == 'bank_categories' or request.resolver_match.url_name == 'bank_category_edit' %}aria-current="page"{% endif %}>Kategorien</a>
+  {% if account %}<a class="button quiet" href="{% url 'bank_account' account.pk %}" {% if request.resolver_match.url_name == 'bank_account' %}aria-current="page"{% endif %}>{{ account.name }}</a>{% endif %}
 </nav>

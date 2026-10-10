@@ -206,7 +206,10 @@ class BankImport(Scoped):
         ordering = ['-created_at']
 
 class BankCategory(Scoped):
+    COLORS = [('blue', 'Blau'), ('green', 'Grün'), ('teal', 'Türkis'), ('purple', 'Violett'),
+              ('pink', 'Pink'), ('orange', 'Orange'), ('red', 'Rot'), ('gray', 'Grau')]
     name = models.CharField('Kategorie', max_length=100)
+    color = models.CharField('Farbe', max_length=10, choices=COLORS, default='blue')
     is_transfer = models.BooleanField('Eigener Kontoübertrag', default=False)
     class Meta:
         constraints = [models.UniqueConstraint(fields=['club', 'name'], name='unique_bank_category')]

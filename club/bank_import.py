@@ -60,10 +60,11 @@ def money(value, decimal=','):
 
 def date(value, optional=False):
     if not value.strip() and optional: return None
-    for pattern in ('%d.%m.%Y', '%Y-%m-%d', '%d/%m/%Y'):
+    # %y uses a fixed window: 00–68 -> 2000–2068, 69–99 -> 1969–1999.
+    for pattern in ('%d.%m.%Y', '%Y-%m-%d', '%d/%m/%Y', '%d.%m.%y'):
         try: return datetime.strptime(value.strip(), pattern).date().isoformat()
         except ValueError: pass
-    raise ValidationError('Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, JJJJ-MM-TT und TT/MM/JJJJ.')
+    raise ValidationError('Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ.')
 
 
 def read_csv(raw):

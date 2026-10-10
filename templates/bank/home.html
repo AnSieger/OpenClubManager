@@ -1,11 +1,11 @@
-{% extends 'base.html' %}
+{% extends 'base.html' %}{% load club_tags %}{% load club_tags %}
 {% block content %}
 <div class="page-heading"><div><h1>{{ title }}</h1><p>Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen.</p></div><a class="button primary" href="{% url 'bank_account_create' %}">Vereinskonto anlegen</a></div>
 {% include 'bank/nav.html' %}
-<section class="panel bank-panel"><h2>Vereinskonten</h2>
+<section class="panel bank-panel"><h2>Vereinskonten</h2>{% sort_controls 'account_' %}
 {% for account in accounts %}<div class="batch-entry"><div class="batch-heading"><div><strong>{{ account.name }}</strong><small>{{ account.masked_iban }} · {{ account.currency }}</small></div><a class="button secondary" href="{% url 'bank_account' account.pk %}">Buchungen öffnen</a></div></div>
 {% empty %}<p>Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen.</p>{% endfor %}</section>
-<section class="panel bank-panel"><h2>Letzte Importe</h2><div class="table-scroll"><table><thead><tr><th>Konto</th><th>Format</th><th>Datum</th><th>Status</th><th>Buchungen</th><th>Aktion</th></tr></thead><tbody>
+<section class="panel bank-panel"><h2>Letzte Importe</h2><div class="table-scroll"><table><thead><tr>{% sort_header 'account' 'import_' %}{% sort_header 'format' 'import_' %}{% sort_header 'date' 'import_' %}{% sort_header 'state' 'import_' %}{% sort_header 'count' 'import_' %}<th>Aktion</th></tr></thead><tbody>
 {% for source in imports %}<tr><td>{{ source.account.name }}</td><td>{{ source.format }}</td><td>{{ source.created_at|date:'d.m.Y H:i' }}</td><td>{{ source.get_state_display }}</td><td>{{ source.imported_count }}</td><td><a href="{% url 'bank_import' source.pk %}">Öffnen</a></td></tr>{% empty %}<tr><td colspan="6">Noch keine Bankexporte hinterlegt.</td></tr>{% endfor %}
 </tbody></table></div></section>
 {% endblock %}

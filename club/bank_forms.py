@@ -1,6 +1,6 @@
 from django import forms
 from django.core.exceptions import ValidationError
-from .models import BankAccount, BankCategory, BankYear
+from .models import BankAccount, BankCategory, BankYear, BankTransaction
 from .bank_import import MAX_BYTES, FIELDS, suggest_mapping, iban
 from .sepa import validate_iban
 
@@ -47,7 +47,25 @@ class BankMappingForm(forms.Form):
 class BankCategoryForm(forms.ModelForm):
     class Meta:
         model = BankCategory
-        fields = ['name', 'is_transfer']
+        fields = ['name', 'color', 'is_transfer']
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['color'].required = False
+    def clean_color(self): return self.cleaned_data.get('color') or self.instance.color or 'blue'
+
+
+class BankQuickAllocationForm(forms.Form):
+    category = forms.ModelChoiceField(label='Kategorie', queryset=BankCategory.objects.none())
+    transactions = forms.ModelMultipleChoiceField(queryset=BankTransaction.objects.none())
+    replace_existing = forms.BooleanField(label='Vorhandene Zuordnungen ersetzen (auch Teilbeträge)', required=False)
+    def __init__(self, *args, account, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['category'].queryset = BankCategory.objects.filter(club=account.club)
+        self.fields['transactions'].queryset = BankTransaction.objects.filter(club=account.club, account=account)
+    def clean_transactions(self):
+        entries = self.cleaned_data['transactions']
+        if entries.count() > 500: raise ValidationError('Bitte höchstens 500 Buchungen gleichzeitig auswählen.')
+        return entries
 
 
 class BankAllocationForm(forms.Form):

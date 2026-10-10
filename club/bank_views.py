@@ -1,3 +1,5 @@
+from .sorting import render_sorted as render
+from .sorting import sort_rows, BANK_COLUMNS
 import base64
 import hashlib
 import json
@@ -6,14 +8,16 @@ from django.contrib import messages
 from django.core.exceptions import ValidationError
 from django.core.paginator import Paginator
 from django.db import transaction
-from django.http import Http404
+from django.http import Http404, JsonResponse
 from django.forms import formset_factory
-from django.shortcuts import get_object_or_404, redirect, render
+from django.shortcuts import get_object_or_404, redirect
+from django.urls import reverse
+from urllib.parse import urlencode
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 from .finance_views import finance_required, download
 from .models import Club, BankAccount, BankImport, BankCategory, BankTransaction, BankRule, BankYear
-from .bank_forms import BankAccountForm, BankUploadForm, BankMappingForm, BankCategoryForm, BankAllocationForm, BankRuleForm, BankYearForm
+from .bank_forms import BankAccountForm, BankUploadForm, BankMappingForm, BankCategoryForm, BankAllocationForm, BankRuleForm, BankYearForm, BankQuickAllocationForm
 from .bank_import import read_csv, parse_csv, parse_camt, FIELDS, MAX_BYTES
 from .banking import encrypt_data, import_data, preview_rows, confirm_import, allocate, rule_suggestion, year_summary
 from .encryption import encrypt_finance, decrypt_finance
@@ -27,7 +31,7 @@ def lock_club(request): Club.objects.select_for_update().get(pk=request.club.pk)
 def bank_home(request):
     return render(request, 'bank/home.html', {'title': 'Bankumsätze & Jahresabgleich', 'active': 'finance',
         'accounts': BankAccount.objects.filter(club=request.club),
-        'imports': BankImport.objects.filter(club=request.club).select_related('account')[:20]})
+        'imports': BankImport.objects.filter(club=request.club).select_related('account')})
 
 
 @finance_required
@@ -60,10 +64,53 @@ def bank_account(request, pk):
             if not 1900 <= year <= 9999: raise ValueError
         except ValueError: raise Http404
         entries = entries.filter(booked_on__year=year)
+    entries = sort_rows(request, entries, BANK_COLUMNS)
+    page = Paginator(entries, 50).get_page(request.GET.get('page'))
+    for entry in page:
+        parts = list(entry.allocations.all())
+        entry.current_category_id = parts[0].category_id if len(parts) == 1 else None
+        entry.is_split = len(parts) > 1
     return render(request, 'bank/account.html', {'title': account.name, 'active': 'finance', 'account': account,
-        'page': Paginator(entries, 50).get_page(request.GET.get('page')), 'year': year,
+        'page': page, 'year': year, 'categories': BankCategory.objects.filter(club=request.club),
         'current_year': timezone.localdate().year, 'unassigned': request.GET.get('unassigned') == '1',
         'rules': account.rules.filter(club=request.club).select_related('category')})
+
+
+@finance_required
+@require_POST
+def bank_quick_allocate(request, pk):
+    account = get_object_or_404(BankAccount, club=request.club, pk=pk)
+    asynchronous = request.headers.get('X-Requested-With') == 'XMLHttpRequest'
+    form = BankQuickAllocationForm(request.POST, account=account)
+    error, changed, skipped = None, 0, 0
+    if form.is_valid():
+        try:
+            with transaction.atomic():
+                lock_club(request)
+                entries = list(form.cleaned_data['transactions'].select_for_update().prefetch_related('allocations'))
+                quick = request.POST.get('mode') == 'quick'
+                if quick and (len(entries) != 1 or entries[0].allocations.count() > 1):
+                    raise ValidationError('Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten.')
+                category = form.cleaned_data['category']
+                for entry in entries:
+                    if not quick and entry.allocations.exists() and not form.cleaned_data['replace_existing']:
+                        skipped += 1
+                        continue
+                    allocate(entry, [(category, entry.amount)])
+                    audit(request, 'Bankbuchung schnell zugeordnet', entry)
+                    changed += 1
+            text = f'{changed} Buchungen zugeordnet.' + (f' {skipped} bereits zugeordnete Buchungen unverändert.' if skipped else '')
+            if asynchronous:
+                return JsonResponse({'message': text, 'category': {'id': str(category.pk), 'name': category.name, 'color': category.color}})
+            messages.success(request, text)
+        except ValidationError as exc: error = exc.messages[0]
+    else: error = ' '.join(str(message) for errors in form.errors.values() for message in errors)
+    if error:
+        if asynchronous: return JsonResponse({'error': error}, status=400)
+        messages.error(request, error)
+    # Preserve only known list parameters; never redirect to a user-provided URL.
+    query = {key: request.POST[key] for key in ('year', 'page', 'unassigned', 'sort', 'direction') if request.POST.get(key)}
+    return redirect(reverse('bank_account', args=[account.pk]) + ('?' + urlencode(query) if query else ''))
 
 
 @finance_required
@@ -135,7 +182,7 @@ def bank_import(request, pk):
         except ValidationError as exc: error = exc.messages[0]
     return render(request, 'bank/import.html', {'title': 'Bankimport prüfen', 'active': 'finance', 'source': source,
         'account': source.account, 'form': form, 'sample': data.get('rows', [])[:3], 'headers': data.get('headers', []),
-        'rows': rows[:200], 'count': len(rows), 'duplicates': [row for row in rows if row['duplicate']],
+        'rows': rows, 'count': len(rows), 'duplicates': [row for row in rows if row['duplicate']],
         'balances': data.get('balances', []), 'error': error,
         'revision': hashlib.sha256(bytes(source.encrypted_data)).hexdigest()})
 
@@ -149,20 +196,21 @@ def bank_source_download(request, pk):
 
 
 @finance_required
-def bank_categories(request):
-    form = BankCategoryForm(request.POST if request.method == 'POST' else None)
+def bank_categories(request, pk=None):
+    obj = get_object_or_404(BankCategory, club=request.club, pk=pk) if pk else None
+    form = BankCategoryForm(request.POST if request.method == 'POST' else None, instance=obj)
     if form.is_bound and form.is_valid():
         with transaction.atomic():
             lock_club(request)
-            if BankCategory.objects.filter(club=request.club, name=form.cleaned_data['name']).exists():
+            if BankCategory.objects.filter(club=request.club, name=form.cleaned_data['name']).exclude(pk=obj.pk if obj else None).exists():
                 form.add_error('name', 'Diese Kategorie existiert bereits.')
             else:
                 category = form.save(commit=False)
                 category.club = request.club
                 category.save()
-                audit(request, 'Bankkategorie angelegt', category)
+                audit(request, 'Bankkategorie geändert' if obj else 'Bankkategorie angelegt', category)
                 return redirect('bank_categories')
-    return render(request, 'bank/categories.html', {'title': 'Bankkategorien', 'active': 'finance', 'form': form, 'categories': BankCategory.objects.filter(club=request.club)})
+    return render(request, 'bank/categories.html', {'title': 'Bankkategorien', 'active': 'finance', 'form': form, 'editing': obj, 'categories': BankCategory.objects.filter(club=request.club)})
 
 
 @finance_required

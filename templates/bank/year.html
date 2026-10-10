@@ -1,4 +1,4 @@
-{% extends 'base.html' %}
+{% extends 'base.html' %}{% load club_tags %}
 {% block content %}
 <div class="page-heading"><div><h1>{{ title }}</h1><p>{{ account.name }} · {{ account.currency }} · nach Buchungsdatum</p></div></div>
 {% include 'bank/nav.html' %}
@@ -6,6 +6,6 @@
 {% if summary.first %}<p>Importierte Buchungstage: {{ summary.first.booked_on|date:'d.m.Y' }} bis {{ summary.last.booked_on|date:'d.m.Y' }}.</p>{% endif %}<p>Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden.</p>
 {% if balance %}<p>Anfangsbestand: {{ balance.opening_balance }} {{ account.currency }} · Errechneter Endbestand: {{ summary.expected }} {{ account.currency }} · Endbestand laut Kontoauszug: {{ balance.closing_balance }} {{ account.currency }}</p><p class="message {% if summary.difference == 0 %}success{% else %}error{% endif %}">Differenz: {{ summary.difference }} {{ account.currency }}</p>{% else %}<p>Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand.</p>{% endif %}
 <a class="button secondary" href="{% url 'bank_account' account.pk %}?year={{ year }}&unassigned=1">Offene Zuordnungen prüfen</a></section>
-<section class="panel bank-panel"><h2>Summen nach Kategorie</h2><div class="table-scroll"><table><thead><tr><th>Kategorie</th><th>Saldo</th></tr></thead><tbody>{% for category in summary.categories %}<tr><td>{{ category.category__name }}{% if category.category__is_transfer %}<small>Eigener Kontoübertrag – gesondert auswerten</small>{% endif %}</td><td>{{ category.total }} {{ account.currency }}</td></tr>{% empty %}<tr><td colspan="2">Noch keine Zuordnungen vorhanden.</td></tr>{% endfor %}</tbody></table></div></section>
+<section class="panel bank-panel"><h2>Summen nach Kategorie</h2><div class="table-scroll"><table><thead><tr>{% sort_header 'category' 'summary_' %}{% sort_header 'total' 'summary_' %}</tr></thead><tbody>{% for category in summary.categories %}<tr><td>{{ category.category__name }}{% if category.category__is_transfer %}<small>Eigener Kontoübertrag – gesondert auswerten</small>{% endif %}</td><td>{{ category.total }} {{ account.currency }}</td></tr>{% empty %}<tr><td colspan="2">Noch keine Zuordnungen vorhanden.</td></tr>{% endfor %}</tbody></table></div></section>
 <section class="panel bank-panel"><h2>Bestände laut Kontoauszug</h2><form method="post" class="bank-form">{% csrf_token %}{{ form.as_p }}<button class="button primary">Bestände speichern und abgleichen</button></form></section>
 {% endblock %}

@@ -163,3 +163,5 @@ zum Quellkatalog passt. Neue Python-Texte mit `gettext`/`gettext_lazy`, Template
 mit `translate`/`blocktranslate` markieren; Pluralformen mit `ngettext` bzw. `count`.
 Die [Django-Dokumentation zu Übersetzungen](https://docs.djangoproject.com/en/5.2/topics/i18n/translation/)
 beschreibt das verwendete Katalog- und Sprachpräferenzverfahren.
+
+In Listen sortiert ein Klick auf eine Spaltenüberschrift aufsteigend, ein weiterer Klick absteigend. Der Pfeil zeigt die aktive Richtung. Filter bleiben erhalten; die Sortierung gilt vor der Seiteneinteilung für alle passenden Einträge. Bei Kartenlisten steht eine Auswahl „Sortieren nach“ bereit. Auswahl- und Aktionsspalten werden nicht sortiert.

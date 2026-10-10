@@ -1,3 +1,4 @@
+from .sorting import render_sorted as render
 from django.utils.translation import gettext_lazy, gettext_noop, get_language
 from decimal import Decimal
 from functools import wraps
@@ -5,7 +6,7 @@ from django.contrib import messages
 from django.core.exceptions import ValidationError
 from django.db import transaction
 from django.http import Http404, HttpResponse
-from django.shortcuts import get_object_or_404, redirect, render
+from django.shortcuts import get_object_or_404, redirect
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 from .views import club_required
@@ -64,7 +65,7 @@ def finance_settings(request):
 
 @finance_required
 def mandates(request):
-    return render(request,'finance/mandates.html',{'title':'SEPA-Mandate','active':'finance','mandates':SepaMandate.objects.filter(club=request.club).select_related('member')[:1000]})
+    return render(request,'finance/mandates.html',{'title':'SEPA-Mandate','active':'finance','mandates':SepaMandate.objects.filter(club=request.club).select_related('member')})
 
 
 @finance_required
@@ -178,8 +179,8 @@ def invoice_email_retry(request,pk):
 @finance_required
 def invoice_archive(request):
     return render(request,'finance/archive.html',{'title':gettext_lazy('Schreiben & SEPA-Exporte'),'active':'finance',
-        'invoices':ContributionInvoice.objects.filter(club=request.club).select_related('payment__member','email_delivery').order_by('-created_at')[:100],
-        'batches':SepaBatch.objects.filter(club=request.club)[:100]})
+        'invoices':ContributionInvoice.objects.filter(club=request.club).select_related('payment__member','email_delivery').order_by('-created_at'),
+        'batches':SepaBatch.objects.filter(club=request.club)})
 
 
 @finance_required

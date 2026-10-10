@@ -1,3 +1,5 @@
+from .sorting import render_sorted as render
+from .sorting import sort_rows, RESOURCE_COLUMNS, person
 from django.utils.translation import gettext_lazy, gettext_noop, ngettext
 import hashlib
 import base64
@@ -24,7 +26,7 @@ from django.core.exceptions import ValidationError
 from django.db import transaction, IntegrityError
 from django.db.models import Q, Sum, Exists, OuterRef
 from django.http import Http404, HttpResponse, JsonResponse
-from django.shortcuts import get_object_or_404, redirect, render
+from django.shortcuts import get_object_or_404, redirect
 from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_POST
@@ -164,7 +166,7 @@ def dashboard(request):
                 except ValueError: next_date = today.replace(year=today.year + 1, month=2, day=28)
             birthdays.append({'member': member, 'date': next_date, 'age': next_date.year - member.birthday.year})
         birthdays.sort(key=lambda b: b['date'])
-    return render(request, 'club/dashboard.html', {'active': 'dashboard', 'today': today, 'member_count': members.exclude(status='left').count() if request.role in MANAGERS else own_members(request).count(), 'new_members': members.filter(joined__gte=today - timedelta(days=30)).count() if request.role in MANAGERS else None, 'event_count': events.count(), 'task_count': tasks.count(), 'open_amount': payments.filter(paid_on=None).aggregate(total=Sum('amount'))['total'] or Decimal(0), 'paid_amount': payments.exclude(paid_on=None).aggregate(total=Sum('amount'))['total'] or Decimal(0), 'events': events[:4], 'tasks': tasks[:5], 'news': audience(request, News.objects.filter(club=request.club))[:3], 'birthdays': birthdays[:4], 'own_members': own_members(request)})
+    return render(request, 'club/dashboard.html', {'active': 'dashboard', 'today': today, 'member_count': members.exclude(status='left').count() if request.role in MANAGERS else own_members(request).count(), 'new_members': members.filter(joined__gte=today - timedelta(days=30)).count() if request.role in MANAGERS else None, 'event_count': events.count(), 'task_count': tasks.count(), 'open_amount': payments.filter(paid_on=None).aggregate(total=Sum('amount'))['total'] or Decimal(0), 'paid_amount': payments.exclude(paid_on=None).aggregate(total=Sum('amount'))['total'] or Decimal(0), 'next_event': events.first(), 'events': events, 'tasks': tasks, 'news': audience(request, News.objects.filter(club=request.club)), 'birthdays': birthdays, 'own_members': own_members(request)})
 
 ACTIVE = {'mitglieder': 'members', 'familien': 'family', 'gruppen': 'groups', 'termine': 'events', 'news': 'news', 'aufgaben': 'tasks', 'dienste': 'shifts', 'protokolle': 'minutes', 'beitraege': 'finance', 'beitragsarten': 'finance'}
 
@@ -181,11 +183,20 @@ def listing(request, key):
     status = request.GET.get('status', '')
     if key in ('mitglieder', 'aufgaben', 'protokolle') and status: qs = qs.filter(status=status)
     if key == 'beitraege' and status in ('open', 'paid'): qs = qs.filter(paid_on__isnull=status == 'open')
-    if not qs.ordered: qs = qs.order_by('name', 'pk')
+    if key == 'mitglieder': qs = qs.prefetch_related('groups')
+    elif key == 'familien': qs = qs.prefetch_related('members', 'guardians')
+    elif key == 'gruppen': qs = qs.prefetch_related('members')
+    if key == 'news': qs = qs.select_related('author')
+    elif key == 'aufgaben': qs = qs.select_related('assignee')
+    elif key == 'dienste': qs = qs.select_related('assignee', 'event')
+    elif key == 'protokolle': qs = qs.select_related('author')
+    elif key == 'beitraege': qs = qs.select_related('member', 'fee_type')
+    if not qs.ordered: qs = qs.order_by('name')
+    qs = sort_rows(request, qs, RESOURCE_COLUMNS[key])
     from django.core.paginator import Paginator
     page = Paginator(qs, 30).get_page(request.GET.get('page'))
     choices = dict(RESOURCES[key][0]._meta.get_field('status').choices) if key in ('mitglieder', 'aufgaben', 'protokolle') else ({'open': gettext_lazy('Offen'), 'paid': gettext_lazy('Bezahlt')} if key == 'beitraege' else {})
-    return render(request, 'club/list.html', {'active': ACTIVE[key], 'key': key, 'title': RESOURCES[key][1], 'singular': RESOURCES[key][2], 'page': page, 'query': query, 'status': status, 'status_choices': choices, 'writable': can_write(request, key), 'total': qs.count()})
+    return render(request, 'club/list.html', {'active': ACTIVE[key], 'key': key, 'title': RESOURCES[key][1], 'singular': RESOURCES[key][2], 'page': page, 'query': query, 'status': status, 'status_choices': choices, 'writable': can_write(request, key), 'total': page.paginator.count})
 
 @club_required
 def detail(request, key, pk):
@@ -201,7 +212,7 @@ def detail(request, key, pk):
         context['response_members'] = [{'member': m, 'response': RSVP.objects.filter(event=obj, member=m).first()} for m in own_members(request)]
         context['response_counts'] = {s: obj.responses.filter(status=s).count() for s in ('yes', 'maybe', 'no')}
         if request.role in MANAGERS: context['responses'] = obj.responses.select_related('member')
-    if key == 'mitglieder': context['history'] = Audit.objects.filter(club=request.club, object_type='Member', object_id=str(obj.pk))[:20]
+    if key == 'mitglieder': context['history'] = Audit.objects.filter(club=request.club, object_type='Member', object_id=str(obj.pk)).select_related('actor')
     if key == 'familien': context['family_members'] = obj.members.all()
     if key == 'protokolle': context['minute_tasks'] = Task.objects.filter(club=request.club, minutes=obj) if request.role in MANAGERS else Task.objects.filter(club=request.club, minutes=obj, assignee=request.user)
     return render(request, 'club/detail.html', context)
@@ -316,10 +327,11 @@ def club_logo(request, pk):
 
 
 def settings_context(request, form, **extra):
+    accesses = sort_rows(request, Access.objects.filter(club=request.club).select_related('user'), {'person': (gettext_lazy('Person'), lambda o: person(o.user)), 'email': (gettext_lazy('E-Mail'), 'user__email'), 'role': (gettext_lazy('Rolle'), lambda o: str(o.get_role_display()))}, 'access_')
     return {'title': gettext_lazy('Verein & Zugänge'), 'active': 'settings', 'form': form,
         'logo_form': ClubLogoForm(), 'invites': Invite.objects.filter(club=request.club, used_at=None, revoked=False, expires__gt=timezone.now()),
-        'accesses': Access.objects.filter(club=request.club).select_related('user'), 'roles': Access.ROLES,
-        'audit_entries': Audit.objects.filter(club=request.club).select_related('actor')[:50], **extra}
+        'accesses': accesses, 'roles': Access.ROLES,
+        'audit_entries': Audit.objects.filter(club=request.club).select_related('actor'), **extra}
 
 
 @club_required
@@ -519,6 +531,7 @@ def export_response(request, key, title, headers, rows, format):
 @club_required
 def birthdays(request):
     year, entries = annual_birthdays(request)
+    entries = sort_rows(request, entries, {'member': (gettext_lazy('Mitglied'), lambda o: (o['member'].last_name, o['member'].first_name)), 'number': (gettext_lazy('Mitgliedsnummer'), lambda o: o['member'].number), 'date': (gettext_lazy('Geburtstag'), lambda o: o['date']), 'age': (gettext_lazy('Alter'), lambda o: o['age']), 'milestone': (gettext_lazy('Jubiläum'), lambda o: o['age'] if o['milestone'] else None)})
     return render(request, 'club/birthdays.html', {'title': gettext_lazy('Geburtstage'), 'active': 'birthdays', 'year': year, 'entries': entries, 'milestone': request.GET.get('milestone') == '1'})
 
 @club_required
