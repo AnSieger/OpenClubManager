@@ -171,6 +171,28 @@ class SecurityTests(TestCase):
         self.assertContains(response, 'Zu viele Anmeldeversuche')
         self.assertNotIn('_auth_user_id', self.client.session)
 
+    def test_failed_login_retains_escaped_inputs_without_persisting_them(self):
+        from html.parser import HTMLParser
+        class Inputs(HTMLParser):
+            def __init__(self): super().__init__(); self.values = {}
+            def handle_starttag(self, tag, attrs):
+                attrs = dict(attrs)
+                if tag == 'input' and attrs.get('name') in ('email', 'password', 'otp'):
+                    self.values[attrs['name']] = attrs.get('value', '')
+        entered = {'email': 'Admin@EXAMPLE.org', 'password': 'wrong\" autofocus onfocus=\"alert(1)<>&', 'otp': '123456'}
+        for attempt in range(6):
+            response = self.client.post('/anmelden/', entered)
+            parser = Inputs(); parser.feed(response.content.decode())
+            self.assertEqual(parser.values, entered)
+            self.assertNotContains(response, 'onfocus="alert(1)')
+            self.assertIn('no-store', response['Cache-Control'])
+            self.assertNotIn('_auth_user_id', self.client.session)
+            self.assertNotIn(entered['password'], str(dict(self.client.session)))
+        self.assertContains(response, 'Zu viele Anmeldeversuche')
+        parser = Inputs(); parser.feed(self.client.get('/anmelden/').content.decode())
+        self.assertEqual(parser.values, {'email': '', 'password': '', 'otp': ''})
+        self.assertFalse(Audit.objects.filter(action__contains=entered['password']).exists())
+
     def test_security_headers_xss_escaping_and_no_private_caching(self):
         self.as_role('admin')
         self.news.title = '<script>alert(1)</script>'; self.news.save()

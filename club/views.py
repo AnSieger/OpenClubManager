@@ -68,6 +68,9 @@ def health(request):
 def signin(request):
     if request.user.is_authenticated: return redirect('dashboard')
     error = ''
+    # Keep failed input only in this response, never in the session or audit log.
+    entered = {field: request.POST.get(field, '')[:limit] if request.method == 'POST' else ''
+        for field, limit in (('email', 254), ('password', 128), ('otp', 6))}
     if request.method == 'POST':
         email = request.POST.get('email', '').strip().lower()[:254]
         blocked_account = throttle('login-email', email)
@@ -85,7 +88,7 @@ def signin(request):
                 return redirect('dashboard')
             audit(request, gettext_noop('Anmeldung fehlgeschlagen'))
             error = gettext_lazy('Anmeldung fehlgeschlagen. Prüfe E-Mail, Passwort und gegebenenfalls deinen Authenticator-Code.')
-    return render(request, 'auth/login.html', {'error': error})
+    return render(request, 'auth/login.html', {'error': error, 'entered': entered})
 
 @login_required
 @require_POST
