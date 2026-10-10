@@ -1,0 +1,20 @@
+# Private local installation for real data. Never publish these ports on the LAN.
+services:
+  app:
+    environment: &desktop_environment
+      DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1
+      CSRF_TRUSTED_ORIGINS: https://localhost:${DESKTOP_HTTPS_PORT:-8443}
+  mailer:
+    environment: *desktop_environment
+    # Enable explicitly after configuring and testing SMTP.
+    scale: 0
+  proxy:
+    environment:
+      DESKTOP_HTTPS_PORT: ${DESKTOP_HTTPS_PORT:-8443}
+    volumes: !override
+      - ./Caddyfile.desktop:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    ports: !override
+      - '127.0.0.1:${DESKTOP_HTTP_PORT:-8091}:80'
+      - '127.0.0.1:${DESKTOP_HTTPS_PORT:-8443}:443'

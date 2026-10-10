@@ -5,7 +5,7 @@ from django.contrib.auth.password_validation import validate_password
 from django.core.exceptions import ValidationError
 from django.db import transaction
 from django.core.validators import validate_email
-from club.models import Club, Access, Audit
+from club.models import Club, Access, Audit, InstallationSetup
 
 class Command(BaseCommand):
     help = 'Einmalig den ersten Vereins- und Administrationszugang interaktiv anlegen.'
@@ -27,8 +27,16 @@ class Command(BaseCommand):
         try: validate_password(password, user)
         except ValidationError as exc: raise CommandError(' '.join(exc.messages)) from exc
         with transaction.atomic():
+            InstallationSetup.objects.get_or_create(pk=1, defaults={'email': email, 'club_name': options['club'], 'name': options['name']})
+            setup = InstallationSetup.objects.select_for_update().get(pk=1)
+            if User.objects.exists() or Club.objects.exists() or setup.completed_at:
+                raise CommandError('Bootstrap ist nur auf einer leeren Installation möglich.')
             user.set_password(password); user.save()
             club = Club.objects.create(name=options['club'])
             Access.objects.create(club=club, user=user, role='admin')
             Audit.objects.create(club=club, actor=user, action='Installation eingerichtet')
+            from django.utils import timezone
+            setup.completed_at = timezone.now()
+            setup.token_hash = ''
+            setup.save(update_fields=['completed_at', 'token_hash'])
         self.stdout.write(self.style.SUCCESS('Zugang angelegt. Jetzt anmelden und Zwei-Faktor-Anmeldung einrichten.'))

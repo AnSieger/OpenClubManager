@@ -11,6 +11,8 @@ staticfiles
 backups
 .test-artifacts
 secrets
+.ocm
+release-assets
 .DS_Store
 club/schemas/*.xsd
 club/schemas/*.download

@@ -1,6 +1,6 @@
 # Betrieb
 
-Der vollständige Ablauf steht in [Produktionsbetrieb und Abnahme](PRODUCTION.md). Für Produktion ausschließlich `scripts/production.py` mit `.env.production` verwenden. Das Werkzeug verwendet ein eigenes Docker-Projekt und keine Demo-Volumes; es liest die Konfiguration ohne Shell-Ausführung und gibt keine Geheimnisse aus.
+Der geführte Ablauf steht in [Installation und einfache Betriebsbefehle](INSTALLATION.md), die vollständige Abnahme in [Produktionsbetrieb und Abnahme](PRODUCTION.md). Für Produktion `./ocm` oder `scripts/production.py` mit `.env.production` verwenden. Beide verwenden ein eigenes Docker-Projekt und keine Demo-Volumes; sie lesen die Konfiguration ohne Shell-Ausführung und geben keine Konfigurationsgeheimnisse aus. Einmalige Browser-Einrichtungslinks werden bewusst im Terminal angezeigt.
 
 ## Regelmäßige Befehle
 

@@ -3,8 +3,10 @@ from club.language import change_language
 from django.contrib.auth import views as auth_views
 from club import views
 from club import finance_views
+from club.installation import installation
 
 urlpatterns = [
+    path('einrichten/', installation, name='installation'),
     path('sprache/', change_language, name='set_language'),
     path('', views.dashboard, name='dashboard'),
     path('healthz/', views.health, name='health'),

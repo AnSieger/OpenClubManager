@@ -12,6 +12,16 @@ class Club(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     def __str__(self): return self.name
 
+class InstallationSetup(models.Model):
+    """One locked row serializes first-run setup and token rotation."""
+    id = models.PositiveSmallIntegerField(primary_key=True, default=1, editable=False)
+    token_hash = models.CharField(max_length=64, blank=True)
+    email = models.EmailField(max_length=150)
+    club_name = models.CharField(max_length=160)
+    name = models.CharField(max_length=80)
+    expires = models.DateTimeField(null=True)
+    completed_at = models.DateTimeField(null=True)
+
 class ClubLogo(models.Model):
     club = models.OneToOneField(Club, primary_key=True, on_delete=models.CASCADE, related_name='logo')
     image = models.BinaryField()

@@ -47,6 +47,29 @@ Dies ist eine erste funktionsfähige Version, keine vollständige Funktionskopie
 
 Benötigt werden Docker mit Compose **2.24.4 oder neuer**, Python 3 für die Betriebswerkzeuge, `age` für verschlüsselte Backups, eine Domain und ein Server mit erreichbar freigegebenen Ports 80/443. DNS muss auf den Server zeigen. Für ein internes Netz kann ein eigener TLS-Reverse-Proxy verwendet werden; die Anwendung muss auch dort per HTTPS erreichbar sein.
 
+### Einfache Einrichtung
+
+Im heruntergeladenen und entpackten Release oder im Projektverzeichnis:
+
+```bash
+sh install.sh
+```
+
+Der deutschsprachige Assistent prüft Voraussetzungen, fragt Domain, Verein, Administrationszugang und SMTP ab und erzeugt `.env.production` mit eigenen zufälligen Schlüsseln. Die lokale `.env` bleibt unverändert. Er startet die Dienste, prüft öffentliches HTTPS, erstellt ein verschlüsseltes Backup und bietet auf Linux die Aktivierung täglicher Backups an. Passwort und Zwei-Faktor-Anmeldung richtest du über einen einmaligen, eine Stunde gültigen Link im Browser ein. Bei einer Unterbrechung denselben Befehl erneut ausführen; bestehende Schlüssel werden weiterverwendet.
+
+```bash
+./ocm status
+./ocm backup
+./ocm setup-link  # Nur wenn der erste Einrichtungslink abgelaufen ist.
+./ocm --help
+```
+
+Veröffentlichte Release-Pakete enthalten den festen Image-Digest und benötigen keinen Build auf dem Server. Ein Quellcode-Checkout baut die Anwendung einmalig selbst. Die Veröffentlichung dieser Pakete erfolgt über den neuen Release-Workflow; solange noch kein Release veröffentlicht wurde, das Projektverzeichnis verwenden.
+
+**[Schritt-für-Schritt-Anleitung: Installation, Backups, Updates und Wiederherstellung](docs/INSTALLATION.md)**. Dort stehen auch die Schritte für SMTP-Test, Wiederherstellungsschlüssel und Abschlussprüfung nach der Browser-Einrichtung.
+
+### Manuelle Einrichtung
+
 ```bash
 python3 scripts/generate_env.py --domain DEINE.VEREINSDOMAIN --output .env.production
 # In .env.production die SMTP-Einstellungen ergänzen.

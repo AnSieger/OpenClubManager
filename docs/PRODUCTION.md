@@ -4,6 +4,8 @@ Die technische Vorbereitung ist implementiert. Der vollständige lokale Prüfabl
 
 ## 1. Eine getrennte Produktionsinstallation einrichten
 
+Für die geführte Einrichtung `sh install.sh` verwenden; siehe [INSTALLATION.md](INSTALLATION.md). Der Assistent verwendet dieselben Produktionsprüfungen. Die folgenden Schritte beschreiben weiterhin die manuelle Einrichtung. Die abschließende Abnahme einschließlich MFA, echtem SMTP-Empfang und Wiederherstellungsprüfung ist bei beiden Wegen erforderlich.
+
 Benötigt werden Docker Compose ab 2.24.4, Python 3 auf dem Host und `age`/`age-keygen` für Backups. Die App selbst verwendet Python 3.12 im Container. Auf Linux beispielsweise `age` über die Paketverwaltung installieren. Der ausführende Betriebsbenutzer muss Zugriff auf Docker haben; dieser Zugriff entspricht weitreichenden Serverrechten. `.env.production` und Backups gehören diesem Benutzer und sind für andere Benutzer gesperrt. Der Host und die Datenträger benötigen eigene Absicherung und Verschlüsselung.
 
 Im gewünschten Release-Verzeichnis:

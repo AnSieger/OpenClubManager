@@ -2550,3 +2550,23 @@ msgstr "Enable dark mode"
 #: templates/includes/theme_toggle.html:3
 msgid "Dunkelmodus"
 msgstr "Dark mode"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Set up your club"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Your account is ready. Enable two-factor authentication now."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Choose your password. Next, secure your account with an authenticator app."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Set up account"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "This setup link is valid for one hour and can be used once."

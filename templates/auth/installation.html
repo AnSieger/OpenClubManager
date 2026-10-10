@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% load i18n %}
+{% block content %}
+<section class="auth-card">
+  <div class="eyebrow">{% translate 'DEIN VEREIN' %}</div>
+  <h1>{% translate 'Verein einrichten' %}</h1>
+  <p><strong>{{ setup.club_name }}</strong><br>{{ setup.name }} · {{ setup.email }}</p>
+  <p>{% translate 'Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App.' %}</p>
+  <form method="post" class="record-form">
+    {% csrf_token %}{{ form.non_field_errors }}
+    {% for field in form %}<div class="field">{{ field.label_tag }}{{ field }}{{ field.errors }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}</div>{% endfor %}
+    <button class="button primary full-width">{% translate 'Zugang einrichten' %}</button>
+  </form>
+  <p class="auth-note">{% translate 'Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden.' %}</p>
+</section>
+{% endblock %}

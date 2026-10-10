@@ -24,6 +24,25 @@ KEYS = {'CLUB_DOMAIN', 'DJANGO_SECRET_KEY', 'POSTGRES_PASSWORD', 'EMAIL_HOST', '
 class OperationError(Exception): pass
 
 
+def decode_quoted_env(value):
+    """Decode Compose double quotes without accepting variable expansion."""
+    result = []
+    escapes = {'\\': '\\', '"': '"', '$': '$', 'n': '\n', 'r': '\r', 't': '\t'}
+    index = 0
+    while index < len(value):
+        char = value[index]
+        if char == '$' or char == '"':
+            raise OperationError('Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt.')
+        if char == '\\':
+            index += 1
+            if index == len(value) or value[index] not in escapes:
+                raise OperationError('Ungültige Escape-Sequenz in der Produktionsdatei.')
+            char = escapes[value[index]]
+        result.append(char)
+        index += 1
+    return ''.join(result)
+
+
 def parse_env(text):
     values = {}
     for line in text.splitlines():
@@ -33,9 +52,10 @@ def parse_env(text):
         key, value = key.strip(), value.strip()
         if not separator or key not in KEYS or key in values:
             raise OperationError('Konfiguration enthält unbekannte, doppelte oder ungültige Einträge.')
-        quoted = len(value) >= 2 and value[0] == value[-1] and value[0] == "'"
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in ('"', "'"): value = value[1:-1]
-        if ('$' in value and not quoted) or '\x00' in value or '\r' in value or '\n' in value:
+        quoted = len(value) >= 2 and value[0] == value[-1] and value[0] in ('"', "'")
+        if quoted:
+            value = value[1:-1].replace("\\'", "'") if value[0] == "'" else decode_quoted_env(value[1:-1])
+        if ('$' in value and not quoted) or any(ord(char) < 32 for char in value):
             raise OperationError('Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt.')
         values[key] = value
     domain = values.get('CLUB_DOMAIN', '').lower()
@@ -169,6 +189,20 @@ class Stack:
             images[service] = image
         return images
 
+    def image_references(self, images):
+        """Registry digests allow recovery on a replacement host of the same architecture."""
+        references = {}
+        for service, image in images.items():
+            result = subprocess.run(['docker', 'image', 'inspect', '--format', '{{json .RepoDigests}}', image], capture_output=True)
+            try:
+                digests = json.loads(result.stdout)
+                reference = digests[0] if digests else image
+                if result.returncode or not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9./:_-]*@sha256:[a-f0-9]{64}|sha256:[a-f0-9]{64}', reference): raise ValueError
+            except (ValueError, TypeError, IndexError):
+                raise OperationError('Release-Image-Verweise konnten nicht bestimmt werden.')
+            references[service] = reference
+        return references
+
     def verify_runtime_secrets(self):
         code = b"import os,hashlib,json; print(json.dumps({key:hashlib.sha256(os.environ[key].encode()).hexdigest() for key in ('DJANGO_SECRET_KEY','POSTGRES_PASSWORD')}))"
         try: actual = json.loads(self.run('exec', '-T', 'app', 'python', input=code))
@@ -202,7 +236,8 @@ def backup(stack, directory, recipient):
         if result.returncode: raise OperationError('Verschlüsselung der Installationskonfiguration fehlgeschlagen.')
         for name in ('database.dump.age', 'config.env.age'): (destination / name).chmod(0o600)
         manifest = {'format': 1, 'created_at': datetime.now(timezone.utc).isoformat(), 'project': stack.project,
-            'images': images, 'files': {name: sha256(destination / name) for name in ('database.dump.age', 'config.env.age')}}
+            'images': images, 'image_references': stack.image_references(images),
+            'files': {name: sha256(destination / name) for name in ('database.dump.age', 'config.env.age')}}
         write_json(destination / 'manifest.json', manifest)
         print('Verschlüsseltes Backup vollständig: ' + str(destination))
         return destination
@@ -219,6 +254,9 @@ def load_manifest(directory):
         expected = {'database.dump.age', 'config.env.age'}
         if manifest['format'] != 1 or set(manifest['files']) != expected or set(manifest['images']) != {'app', 'db'}: raise ValueError
         if any(not re.fullmatch(r'sha256:[a-f0-9]{64}', value) for value in manifest['images'].values()): raise ValueError
+        if 'image_references' in manifest:
+            references = manifest['image_references']
+            if set(references) != {'app', 'db'} or any(not isinstance(value, str) or not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9./:_-]*@sha256:[a-f0-9]{64}|sha256:[a-f0-9]{64}', value) for value in references.values()): raise ValueError
         for name, digest in manifest['files'].items():
             path = directory / name
             if path.is_symlink() or not path.is_file() or sha256(path) != digest: raise ValueError
@@ -226,9 +264,24 @@ def load_manifest(directory):
     except (KeyError, ValueError, OSError, TypeError): raise OperationError('Backup ist unvollständig oder seine Prüfsummen stimmen nicht.')
 
 
+def ensure_backup_images(manifest):
+    for service, image in manifest['images'].items():
+        result = subprocess.run(['docker', 'image', 'inspect', '--format', '{{.Id}}', image], capture_output=True)
+        if result.returncode:
+            reference = manifest.get('image_references', {}).get(service, image)
+            if reference.startswith('sha256:'):
+                raise OperationError('Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit docker load importieren.')
+            result = subprocess.run(['docker', 'pull', reference], capture_output=True)
+            if result.returncode: raise OperationError('Ein Backup-Image konnte nicht heruntergeladen werden.')
+            result = subprocess.run(['docker', 'image', 'inspect', '--format', '{{.Id}}', reference], capture_output=True)
+        if result.returncode or result.stdout.decode().strip() != image:
+            raise OperationError('Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden.')
+
+
 def restore_check(directory, identity, report):
     if not shutil.which('age'): raise OperationError('age ist auf dem Host erforderlich.')
     manifest = load_manifest(directory)
+    ensure_backup_images(manifest)
     identity_info = identity.lstat()
     if not stat.S_ISREG(identity_info.st_mode) or identity_info.st_mode & 0o077:
         raise OperationError('Privaten age-Schlüssel mit Rechten 600 bereitstellen.')
@@ -292,11 +345,12 @@ def check_https(domain):
     except Exception: raise OperationError('Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen.')
 
 
-def health(stack, directory, maximum_hours):
+def health(stack, directory, maximum_hours, *, mailer_paused=False):
     raw = stack.run('ps', '--format', 'json').decode().strip()
     try:
         containers = json.loads(raw) if raw.startswith('[') else [json.loads(line) for line in raw.splitlines()]
-        if len(containers) != 4 or {row['Service'] for row in containers} != {'app', 'db', 'mailer', 'proxy'}: raise ValueError
+        expected = {'app', 'db', 'proxy'} if mailer_paused else {'app', 'db', 'mailer', 'proxy'}
+        if len(containers) != len(expected) or {row['Service'] for row in containers} != expected: raise ValueError
         if any(row['State'] != 'running' or row.get('Health') != 'healthy' for row in containers): raise ValueError
     except (KeyError, TypeError, ValueError): raise OperationError('Mindestens ein Produktionscontainer fehlt oder ist nicht gesund.')
     candidates = sorted(directory.glob('*/manifest.json'), key=lambda path: path.stat().st_mtime, reverse=True)
