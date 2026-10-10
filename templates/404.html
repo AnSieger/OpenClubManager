@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% load i18n %}{% block content %}<section class="panel detail-panel"><h1>{% translate 'Eintrag nicht verfügbar.' %}</h1><p>{% translate 'Diese Seite existiert nicht oder du hast keinen Zugriff darauf.' %}</p><a class="button primary" href="{% url 'dashboard' %}">{% translate 'Zur Übersicht' %}</a></section>{% endblock %}

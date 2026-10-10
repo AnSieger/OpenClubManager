@@ -1,0 +1,17 @@
+# Used only by verify_production.py. TLS is local and all ports bind to loopback.
+services:
+  app:
+    healthcheck:
+      interval: 2s
+      start_period: 10s
+  db:
+    healthcheck:
+      interval: 2s
+  proxy:
+    healthcheck:
+      interval: 2s
+    volumes: !override
+      - ./tests/Caddyfile.verification:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    ports: !override ['127.0.0.1::80', '127.0.0.1::443']

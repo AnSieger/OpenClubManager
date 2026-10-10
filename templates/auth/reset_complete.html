@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% load i18n %}{% block content %}<section class="auth-card"><h1>{% translate 'Passwort gespeichert.' %}</h1><p>{% translate 'Du kannst dich jetzt mit deinem neuen Passwort anmelden.' %}</p><a class="button primary" href="{% url 'login' %}">{% translate 'Anmelden' %}</a></section>{% endblock %}

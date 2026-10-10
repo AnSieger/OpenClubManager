@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+!.env.production.example
+ops/reports/
+*.sqlite3
+staticfiles/
+.DS_Store
+backups/
+.coverage
+.test-artifacts/
+secrets/
+club/schemas/*.xsd
+club/schemas/*.download

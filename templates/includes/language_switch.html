@@ -1,0 +1,11 @@
+{% load i18n %}{% get_current_language as LANGUAGE_CODE %}
+<form class="language-switch" method="post" action="{% url 'set_language' %}" aria-label="{% translate 'Sprache wählen' %}">
+  {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}">
+  <span class="language-select">
+    <select name="language" aria-label="{% translate 'Sprache wählen' %}">
+      <option value="de" lang="de"{% if LANGUAGE_CODE == 'de' %} selected{% endif %}>Deutsch</option>
+      <option value="en" lang="en"{% if LANGUAGE_CODE == 'en' %} selected{% endif %}>English</option>
+    </select>
+  </span>
+  <noscript><button class="button quiet" type="submit">{% translate 'Speichern' %}</button></noscript>
+</form>

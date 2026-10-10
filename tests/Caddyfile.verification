@@ -1,0 +1,15 @@
+{
+    servers {
+        strict_sni_host on
+    }
+}
+
+{$CLUB_DOMAIN} {
+    tls internal
+    request_body {
+        max_size 3MB
+    }
+    reverse_proxy app:8000 {
+        header_up X-Forwarded-Proto {scheme}
+    }
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily OpenClubManager security data maintenance
+
+[Timer]
+OnCalendar=*-*-* 04:00:00 Europe/Berlin
+Persistent=true
+
+[Install]
+WantedBy=timers.target

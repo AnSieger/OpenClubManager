@@ -1,0 +1,17 @@
+.git
+.venv
+.env
+.env.*
+ops/reports
+tests
+*.sqlite3
+__pycache__
+*.pyc
+staticfiles
+backups
+.test-artifacts
+secrets
+.DS_Store
+club/schemas/*.xsd
+club/schemas/*.download
+SEPA-XML-Generator-main.zip

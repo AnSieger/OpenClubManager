@@ -1,0 +1,28 @@
+{% load i18n static %}<!doctype html>
+{% get_current_language as language %}
+<html lang="{{ language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{{ title }} · OpenClubManager</title>
+  <link rel="icon" href="{% static 'icons/logo.svg' %}" type="image/svg+xml">
+  <script src="{% static 'theme.js' %}"></script>
+  <link rel="stylesheet" href="{% static 'app.css' %}">
+  <link rel="stylesheet" href="{% static 'themes.css' %}">
+</head>
+<body>
+  <div class="auth-shell">
+    <main class="auth-main">
+      <section class="auth-card">
+        <a class="brand" href="/">OpenClubManager</a>
+        <p class="eyebrow">{{ status }}</p>
+        <h1>{{ title }}</h1>
+        <p>{% if retry %}{% translate 'Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden.' %}{% else %}{% translate 'Öffne die Übersicht oder lade die vorherige Seite erneut.' %}{% endif %}</p>
+        <a class="button primary" href="/">{% translate 'Zur Übersicht' %}</a>
+        {% if request_id %}<p class="form-note">{% translate 'Referenz' %}: {{ request_id }}</p>{% endif %}
+      </section>
+    </main>
+  </div>
+</body>
+</html>

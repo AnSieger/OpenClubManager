@@ -1,0 +1,1 @@
+<span class="club-emblem {% if has_logo %}has-logo{% endif %}">{% if has_logo %}<img src="{% url 'club_logo' club.pk %}" alt="" width="36" height="36">{% else %}{{ club.name|slice:':1' }}{% endif %}</span>

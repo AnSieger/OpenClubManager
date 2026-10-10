@@ -1,0 +1,17 @@
+.club-emblem.has-logo{background:#fff;border:1px solid var(--line);padding:4px;flex-shrink:0}
+.club-emblem img{width:100%;height:100%;object-fit:contain;display:block}
+.club-choice>span.club-emblem{flex:0 0 36px}
+.club-choice>span:last-of-type{flex:1;min-width:0}
+.club-choice strong{overflow-wrap:anywhere}
+.topbar-club-logo{width:28px;height:28px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:7px;padding:3px;flex-shrink:0}
+.logo-settings{display:flex;align-items:flex-start;gap:24px}
+.logo-preview .club-emblem{width:88px;height:88px;border-radius:18px;font-size:2rem}
+.logo-preview .club-emblem.has-logo{padding:10px}
+.logo-controls{flex:1;min-width:0}
+.logo-controls .record-form{max-width:620px}
+.logo-controls input[type=file]{max-width:100%;width:100%}
+.logo-controls .form-note{margin-bottom:20px}
+.logo-remove{margin-top:12px}
+.letter-brand{display:flex;align-items:center;gap:14px}
+.letter-brand img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:8px;padding:4px}
+@media(max-width:760px){.logo-settings{flex-direction:column;gap:18px}.logo-controls{width:100%}.topbar-club-logo{display:none}.club-choice>span:last-of-type{flex-basis:calc(100% - 48px)}}

@@ -1,0 +1,13 @@
+[Unit]
+Description=OpenClubManager container, backup and HTTPS monitoring
+After=docker.service network-online.target
+
+[Service]
+Type=oneshot
+User=openclubmanager
+WorkingDirectory=/opt/OpenClubManager
+EnvironmentFile=/etc/openclubmanager/operations.env
+ExecStart=/usr/bin/python3 scripts/production.py monitor --alert-to ${ALERT_EMAIL}
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true

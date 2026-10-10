@@ -1,0 +1,6 @@
+{% load i18n %}{% blocktranslate %}Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.
+
+Öffne diesen Link innerhalb einer Stunde:{% endblocktranslate %}
+{{ protocol }}://{{ domain }}{% url 'password_reset_confirm' uidb64=uid token=token %}
+
+{% translate 'Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun.' %}

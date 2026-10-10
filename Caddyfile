@@ -1,0 +1,16 @@
+{
+    servers {
+        strict_sni_host on
+    }
+}
+
+{$CLUB_DOMAIN} {
+    request_body {
+        # Application file limits remain 2 MiB; allow multipart envelope overhead.
+        max_size 3MB
+    }
+    encode zstd gzip
+    reverse_proxy app:8000 {
+        header_up X-Forwarded-Proto {scheme}
+    }
+}

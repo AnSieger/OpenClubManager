@@ -1,0 +1,116 @@
+name: openclubmanager
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: openclubmanager
+      POSTGRES_USER: openclubmanager_bootstrap
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256 --auth-local=trust
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Generate POSTGRES_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./scripts/postgres-init.sql:/docker-entrypoint-initdb.d/10-openclubmanager.sql:ro
+    networks: [backend]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U openclubmanager -d openclubmanager']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+  app:
+    build: .
+    image: ${OCM_APP_IMAGE:-openclubmanager-app:latest}
+    environment: &app_environment
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Generate DJANGO_SECRET_KEY in .env}
+      DJANGO_DEBUG: '0'
+      DJANGO_ALLOWED_HOSTS: ${CLUB_DOMAIN:?Set CLUB_DOMAIN in .env},localhost,127.0.0.1
+      CSRF_TRUSTED_ORIGINS: https://${CLUB_DOMAIN}
+      TRUST_PROXY: '1'
+      POSTGRES_HOST: db
+      POSTGRES_DB: openclubmanager
+      POSTGRES_USER: openclubmanager
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      REQUIRE_PRIVILEGED_MFA: '1'
+      EMAIL_HOST: ${EMAIL_HOST:-localhost}
+      EMAIL_PORT: ${EMAIL_PORT:-587}
+      EMAIL_HOST_USER: ${EMAIL_HOST_USER:-}
+      EMAIL_HOST_PASSWORD: ${EMAIL_HOST_PASSWORD:-}
+      EMAIL_USE_TLS: ${EMAIL_USE_TLS:-1}
+      EMAIL_USE_SSL: ${EMAIL_USE_SSL:-0}
+      EMAIL_TIMEOUT: '15'
+      DEFAULT_FROM_EMAIL: ${DEFAULT_FROM_EMAIL:-noreply@localhost}
+    depends_on:
+      db: {condition: service_healthy}
+    networks: [backend, frontend]
+    read_only: true
+    tmpfs: ['/tmp:size=64M,mode=1777', '/app/staticfiles:uid=10001,gid=10001,size=64M']
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 100
+    mem_limit: 512m
+    healthcheck:
+      test: [CMD, python, -c, 'import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/healthz/", timeout=5)']
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+  mailer:
+    image: ${OCM_APP_IMAGE:-openclubmanager-app:latest}
+    environment: *app_environment
+    command: [python, manage.py, send_invoice_emails, --watch]
+    depends_on:
+      app: {condition: service_healthy}
+    networks: [backend, frontend]
+    read_only: true
+    tmpfs: ['/tmp:size=64M,mode=1777']
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 100
+    mem_limit: 512m
+    healthcheck:
+      test: [CMD, python, -c, 'import time,pathlib; p=pathlib.Path("/tmp/ocm-mail-heartbeat"); assert p.exists() and time.time()-p.stat().st_mtime < 90']
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+  proxy:
+    image: caddy:2-alpine
+    environment:
+      CLUB_DOMAIN: ${CLUB_DOMAIN}
+    ports: ['80:80', '443:443', '443:443/udp']
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [frontend]
+    depends_on:
+      app: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, 'http://127.0.0.1:2019/config/']
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+networks:
+  backend: {internal: true}
+  frontend:
+volumes:
+  postgres_data:
+  caddy_data:
+  caddy_config:

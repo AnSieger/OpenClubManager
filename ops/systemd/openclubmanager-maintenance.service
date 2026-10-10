@@ -1,0 +1,11 @@
+[Unit]
+Description=OpenClubManager security data maintenance
+After=docker.service
+
+[Service]
+Type=oneshot
+User=openclubmanager
+WorkingDirectory=/opt/OpenClubManager
+ExecStart=/usr/bin/python3 scripts/production.py compose exec -T app python manage.py prune_security_data
+UMask=0077
+NoNewPrivileges=true

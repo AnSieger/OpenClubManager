@@ -1,0 +1,55 @@
+from django.urls import path
+from club.language import change_language
+from django.contrib.auth import views as auth_views
+from club import views
+from club import finance_views
+
+urlpatterns = [
+    path('sprache/', change_language, name='set_language'),
+    path('', views.dashboard, name='dashboard'),
+    path('healthz/', views.health, name='health'),
+    path('anmelden/', views.signin, name='login'),
+    path('abmelden/', views.signout, name='logout'),
+    path('beitreten/', views.signup, name='signup'),
+    path('passwort/', views.password_reset, name='password_reset'),
+    path('passwort/gesendet/', auth_views.PasswordResetDoneView.as_view(template_name='auth/reset_done.html'), name='password_reset_done'),
+    path('passwort/neu/<uidb64>/<token>/', auth_views.PasswordResetConfirmView.as_view(template_name='auth/reset_confirm.html'), name='password_reset_confirm'),
+    path('passwort/erledigt/', auth_views.PasswordResetCompleteView.as_view(template_name='auth/reset_complete.html'), name='password_reset_complete'),
+    path('konto/', views.account, name='account'),
+    path('konto/qr/', views.mfa_qr, name='mfa_qr'),
+    path('verein-wechseln/', views.clubs, name='clubs'),
+    path('verein-wechseln/<uuid:pk>/logo/', views.club_logo, name='club_logo'),
+    path('einstellungen/', views.settings_view, name='settings'),
+    path('einstellungen/logo/', views.logo_update, name='logo_update'),
+    path('einladungen/<uuid:pk>/widerrufen/', views.revoke_invite, name='revoke_invite'),
+    path('zugang/<int:pk>/rolle/', views.access_role, name='access_role'),
+    path('zugang/<int:pk>/beenden/', views.revoke_access, name='revoke_access'),
+    path('mein-mitglied/<uuid:pk>/', views.member_profile, name='member_profile'),
+    path('termine/<uuid:pk>/rueckmeldung/', views.rsvp, name='rsvp'),
+    path('aufgaben/<uuid:pk>/status/', views.task_status, name='task_status'),
+    path('mitglieder/import/', views.import_members, name='import_members'),
+    path('mitglieder/vorlage/', views.import_template, name='import_template'),
+    path('geburtstage/', views.birthdays, name='birthdays'),
+    path('beitraege/vorlage/', finance_views.finance_settings, name='finance_settings'),
+    path('beitraege/mandate/', finance_views.mandates, name='mandates'),
+    path('beitraege/mandate/neu/', finance_views.mandate_edit, name='mandate_create'),
+    path('beitraege/mandate/<uuid:pk>/', finance_views.mandate_edit, name='mandate_edit'),
+    path('beitraege/rechnung/', finance_views.invoice_generate, name='invoice_generate'),
+    path('beitraege/e-mail/', finance_views.invoice_email, name='invoice_email'),
+    path('beitraege/e-mail/<uuid:pk>/erneut/', finance_views.invoice_email_retry, name='invoice_email_retry'),
+    path('beitraege/sepa/', finance_views.sepa_generate, name='sepa_generate'),
+    path('beitraege/archiv/', finance_views.invoice_archive, name='invoice_archive'),
+    path('beitraege/schreiben/<uuid:pk>/', finance_views.invoice_download, name='invoice_download'),
+    path('beitraege/exportdatei/<uuid:pk>/', finance_views.batch_download, name='batch_download'),
+    path('beitraege/exportdatei/<uuid:pk>/verwerfen/', finance_views.batch_cancel, name='batch_cancel'),
+    path('<str:key>/export/<str:format>/', views.export, name='export'),
+    path('<str:key>/neu/', views.edit, name='create'),
+    path('<str:key>/<uuid:pk>/bearbeiten/', views.edit, name='edit'),
+    path('<str:key>/<uuid:pk>/loeschen/', views.delete, name='delete'),
+    path('<str:key>/<uuid:pk>/', views.detail, name='detail'),
+    path('<str:key>/', views.listing, name='listing'),
+]
+
+handler500 = 'club.errors.server_error'
+handler404 = 'club.errors.not_found'
+handler403 = 'club.errors.forbidden'

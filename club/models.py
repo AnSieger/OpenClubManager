@@ -1,0 +1,256 @@
+from django.utils.translation import gettext_lazy
+import uuid
+from django.conf import settings
+from django.db import models
+from django.db.models import Q
+from django.utils import timezone
+
+class Club(models.Model):
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    name = models.CharField(gettext_lazy('Vereinsname'), max_length=160)
+    city = models.CharField(gettext_lazy('Ort'), max_length=100, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    def __str__(self): return self.name
+
+class ClubLogo(models.Model):
+    club = models.OneToOneField(Club, primary_key=True, on_delete=models.CASCADE, related_name='logo')
+    image = models.BinaryField()
+    updated_at = models.DateTimeField(auto_now=True)
+
+class Access(models.Model):
+    ROLES = [('admin', gettext_lazy('Administration')), ('board', gettext_lazy('Vorstand')), ('treasurer', gettext_lazy('Kassenwart/in')), ('secretary', gettext_lazy('Schriftführer/in')), ('trainer', gettext_lazy('Gruppenleitung')), ('member', gettext_lazy('Mitglied'))]
+    club = models.ForeignKey(Club, on_delete=models.CASCADE)
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    role = models.CharField(gettext_lazy('Rolle'), max_length=20, choices=ROLES, default='member')
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['club', 'user'], name='unique_club_access')]
+
+class Scoped(models.Model):
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    club = models.ForeignKey(Club, on_delete=models.CASCADE)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+    class Meta: abstract = True
+
+class Family(Scoped):
+    name = models.CharField(gettext_lazy('Familienname'), max_length=120)
+    guardians = models.ManyToManyField(settings.AUTH_USER_MODEL, blank=True, related_name='guardian_families')
+    def __str__(self): return self.name
+
+class Member(Scoped):
+    first_name = models.CharField(gettext_lazy('Vorname'), max_length=80)
+    last_name = models.CharField(gettext_lazy('Nachname'), max_length=80)
+    email = models.EmailField(gettext_lazy('E-Mail'), blank=True)
+    phone = models.CharField(gettext_lazy('Telefon'), max_length=40, blank=True)
+    address = models.CharField(gettext_lazy('Adresse'), max_length=240, blank=True)
+    birthday = models.DateField(gettext_lazy('Geburtsdatum'), null=True, blank=True)
+    joined = models.DateField(gettext_lazy('Eintrittsdatum'), default=timezone.localdate)
+    number = models.CharField(gettext_lazy('Mitgliedsnummer'), max_length=30)
+    status = models.CharField(gettext_lazy('Status'), max_length=20, choices=[('active', gettext_lazy('Aktiv')), ('passive', gettext_lazy('Passiv')), ('left', gettext_lazy('Ausgetreten'))], default='active')
+    family = models.ForeignKey(Family, on_delete=models.SET_NULL, null=True, blank=True, related_name='members')
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True, related_name='member_profiles')
+    class Meta:
+        ordering = ['last_name', 'first_name']
+        constraints = [models.UniqueConstraint(fields=['club', 'number'], name='unique_member_number'), models.UniqueConstraint(fields=['club', 'user'], condition=Q(user__isnull=False), name='unique_member_user')]
+    def __str__(self): return f'{self.first_name} {self.last_name}'
+    @property
+    def initials(self): return (self.first_name[:1] + self.last_name[:1]).upper()
+
+class Group(Scoped):
+    name = models.CharField(gettext_lazy('Gruppenname'), max_length=120)
+    description = models.TextField(gettext_lazy('Beschreibung'), blank=True, max_length=2000)
+    members = models.ManyToManyField(Member, blank=True, related_name='groups')
+    leader = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True)
+    def __str__(self): return self.name
+
+class Audience(Scoped):
+    audience_role = models.CharField(gettext_lazy('Zielgruppe'), max_length=20, choices=[('', gettext_lazy('Alle Mitglieder'))] + Access.ROLES, blank=True)
+    group = models.ForeignKey(Group, on_delete=models.SET_NULL, null=True, blank=True)
+    class Meta: abstract = True
+
+class Event(Audience):
+    title = models.CharField(gettext_lazy('Titel'), max_length=160)
+    description = models.TextField(gettext_lazy('Beschreibung'), blank=True, max_length=5000)
+    starts = models.DateTimeField(gettext_lazy('Beginn'))
+    ends = models.DateTimeField(gettext_lazy('Ende'))
+    location = models.CharField(gettext_lazy('Ort'), max_length=180, blank=True)
+    category = models.CharField(gettext_lazy('Kategorie'), max_length=20, choices=[('meeting', gettext_lazy('Versammlung')), ('training', gettext_lazy('Training')), ('celebration', gettext_lazy('Veranstaltung')), ('other', gettext_lazy('Sonstiges'))], default='other')
+    class Meta: ordering = ['starts']
+    def __str__(self): return self.title
+
+class RSVP(models.Model):
+    event = models.ForeignKey(Event, on_delete=models.CASCADE, related_name='responses')
+    member = models.ForeignKey(Member, on_delete=models.CASCADE)
+    status = models.CharField(max_length=10, choices=[('yes', gettext_lazy('Zusagen')), ('maybe', gettext_lazy('Vielleicht')), ('no', gettext_lazy('Absagen'))])
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['event', 'member'], name='unique_rsvp')]
+
+class News(Audience):
+    title = models.CharField(gettext_lazy('Titel'), max_length=160)
+    body = models.TextField(gettext_lazy('Nachricht'), max_length=10000)
+    author = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    class Meta: ordering = ['-created_at']
+    def __str__(self): return self.title
+
+class Task(Scoped):
+    title = models.CharField(gettext_lazy('Aufgabe'), max_length=160)
+    description = models.TextField(gettext_lazy('Beschreibung'), blank=True, max_length=5000)
+    due = models.DateField(gettext_lazy('Fällig am'))
+    assignee = models.ForeignKey(settings.AUTH_USER_MODEL, verbose_name=gettext_lazy('Verantwortlich'), on_delete=models.SET_NULL, null=True, blank=True)
+    status = models.CharField(gettext_lazy('Status'), max_length=20, choices=[('open', gettext_lazy('Offen')), ('progress', gettext_lazy('In Arbeit')), ('done', gettext_lazy('Erledigt'))], default='open')
+    priority = models.CharField(gettext_lazy('Priorität'), max_length=10, choices=[('normal', gettext_lazy('Normal')), ('high', gettext_lazy('Hoch'))], default='normal')
+    minutes = models.ForeignKey('Minutes', on_delete=models.SET_NULL, null=True, blank=True, verbose_name=gettext_lazy('Aus Protokoll'))
+    class Meta: ordering = ['due']
+    def __str__(self): return self.title
+
+class Shift(Scoped):
+    title = models.CharField(gettext_lazy('Dienst'), max_length=160)
+    event = models.ForeignKey(Event, on_delete=models.CASCADE, verbose_name=gettext_lazy('Veranstaltung'))
+    starts = models.DateTimeField(gettext_lazy('Beginn'))
+    ends = models.DateTimeField(gettext_lazy('Ende'))
+    assignee = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True, verbose_name=gettext_lazy('Zuständig'))
+    class Meta: ordering = ['starts']
+    def __str__(self): return self.title
+
+class Minutes(Scoped):
+    title = models.CharField(gettext_lazy('Titel'), max_length=160)
+    date = models.DateField(gettext_lazy('Datum'), default=timezone.localdate)
+    body = models.TextField(gettext_lazy('Protokoll'), max_length=30000)
+    status = models.CharField(gettext_lazy('Status'), max_length=20, choices=[('draft', gettext_lazy('Entwurf')), ('approved', gettext_lazy('Freigegeben')), ('archived', gettext_lazy('Archiviert'))], default='draft')
+    author = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    class Meta: ordering = ['-date']
+    def __str__(self): return self.title
+
+class FeeType(Scoped):
+    name = models.CharField(gettext_lazy('Beitragsart'), max_length=100)
+    amount = models.DecimalField(gettext_lazy('Jahresbeitrag (€)'), max_digits=10, decimal_places=2)
+    def __str__(self): return f'{self.name} · {self.amount} €'
+
+class Payment(Scoped):
+    member = models.ForeignKey(Member, on_delete=models.PROTECT, verbose_name=gettext_lazy('Mitglied'))
+    fee_type = models.ForeignKey(FeeType, on_delete=models.PROTECT, verbose_name=gettext_lazy('Beitragsart'))
+    amount = models.DecimalField(gettext_lazy('Betrag (€)'), max_digits=10, decimal_places=2)
+    year = models.PositiveIntegerField(gettext_lazy('Beitragsjahr'), default=2026)
+    due = models.DateField(gettext_lazy('Fällig am'), default=timezone.localdate)
+    paid_on = models.DateField(gettext_lazy('Bezahlt am'), null=True, blank=True)
+    prenotified_on = models.DateField(gettext_lazy('Vorabinformation versandt am'), null=True, blank=True)
+    sepa_batch = models.ForeignKey('SepaBatch', on_delete=models.PROTECT, null=True, blank=True, related_name='payments')
+    class Meta: ordering = ['-year', 'due']
+    def __str__(self): return f'{self.member} · {self.year}'
+
+class FinanceSettings(models.Model):
+    club = models.OneToOneField(Club, on_delete=models.CASCADE, primary_key=True)
+    creditor_name = models.CharField(gettext_lazy('Kontoinhaber / Gläubiger'), max_length=70, blank=True)
+    street = models.CharField(gettext_lazy('Straße'), max_length=70, blank=True)
+    house_number = models.CharField(gettext_lazy('Hausnummer'), max_length=16, blank=True)
+    postcode = models.CharField(gettext_lazy('Postleitzahl'), max_length=16, blank=True)
+    town = models.CharField(gettext_lazy('Ort'), max_length=35, blank=True)
+    country = models.CharField(gettext_lazy('Ländercode'), max_length=2, default='DE')
+    encrypted_iban = models.BinaryField(default=bytes)
+    bic = models.CharField(gettext_lazy('BIC (optional im EWR)'), max_length=11, blank=True)
+    creditor_id = models.CharField(gettext_lazy('Gläubiger-ID'), max_length=35, blank=True)
+    invoice_prefix = models.CharField(gettext_lazy('Nummernpräfix'), max_length=10, default='OCM')
+    next_invoice_number = models.PositiveIntegerField(default=1)
+    letter_subject = models.CharField(gettext_lazy('Betreff der Vorlage'), max_length=200, default='Mitgliedsbeitrag {jahr}')
+    letter_body = models.TextField(gettext_lazy('Briefvorlage'), max_length=6000, default='Guten Tag {mitglied},\n\nhiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n\nBeitragsart: {beitragsart}\nMitgliedsnummer: {mitgliedsnummer}\nFälligkeit: {faelligkeit}\n\nVielen Dank für deine Unterstützung unseres Vereins.')
+    letter_footer = models.TextField(gettext_lazy('Gruß und Absender'), max_length=1000, default='Mit freundlichen Grüßen\nDer Vorstand')
+    @property
+    def iban(self):
+        from .encryption import decrypt_finance
+        return decrypt_finance(self.encrypted_iban)
+    @iban.setter
+    def iban(self, value):
+        from .encryption import encrypt_finance
+        self.encrypted_iban = encrypt_finance(value)
+
+class SepaMandate(Scoped):
+    SEQUENCES = [('RCUR', gettext_lazy('Wiederkehrend (RCUR)')), ('FRST', gettext_lazy('Erstlastschrift (FRST)')), ('OOFF', gettext_lazy('Einmalig (OOFF)')), ('FNAL', gettext_lazy('Letzte Lastschrift (FNAL)'))]
+    member = models.OneToOneField(Member, on_delete=models.PROTECT, verbose_name=gettext_lazy('Mitglied'), related_name='sepa_mandate')
+    debtor_name = models.CharField(gettext_lazy('Kontoinhaber'), max_length=70)
+    encrypted_iban = models.BinaryField(default=bytes)
+    bic = models.CharField(gettext_lazy('BIC (optional im EWR)'), max_length=11, blank=True)
+    reference = models.CharField(gettext_lazy('Mandatsreferenz'), max_length=35)
+    signed_on = models.DateField(gettext_lazy('Unterschrieben am'))
+    sequence = models.CharField(gettext_lazy('Lastschriftart'), choices=SEQUENCES, default='RCUR', max_length=4)
+    street = models.CharField(gettext_lazy('Straße des Kontoinhabers'), max_length=70, blank=True)
+    house_number = models.CharField(gettext_lazy('Hausnummer'), max_length=16, blank=True)
+    postcode = models.CharField(gettext_lazy('Postleitzahl'), max_length=16, blank=True)
+    town = models.CharField(gettext_lazy('Ort des Kontoinhabers'), max_length=35)
+    country = models.CharField(gettext_lazy('Ländercode'), max_length=2, default='DE')
+    notice_days = models.PositiveSmallIntegerField(gettext_lazy('Vereinbarte Vorabfrist (Kalendertage)'), default=14)
+    last_presented_on = models.DateField(gettext_lazy('Letzte Einreichung bei der Bank'), null=True, blank=True)
+    active = models.BooleanField(gettext_lazy('Mandat liegt vor und ist aktiv'), default=True)
+    terminal_batch = models.ForeignKey('SepaBatch', on_delete=models.PROTECT, null=True, blank=True, related_name='terminal_mandates')
+    class Meta:
+        ordering = ['member__last_name', 'member__first_name']
+        constraints = [models.UniqueConstraint(fields=['club', 'reference'], name='unique_club_mandate_reference')]
+    def __str__(self): return f'{self.member} · {self.reference}'
+    @property
+    def iban(self):
+        from .encryption import decrypt_finance
+        return decrypt_finance(self.encrypted_iban)
+    @iban.setter
+    def iban(self, value):
+        from .encryption import encrypt_finance
+        self.encrypted_iban = encrypt_finance(value)
+    @property
+    def masked_iban(self): return self.iban[:2] + ' •••• ' + self.iban[-4:]
+
+class ContributionInvoice(Scoped):
+    payment = models.OneToOneField(Payment, on_delete=models.PROTECT, related_name='invoice')
+    number = models.CharField(max_length=35)
+    issued_on = models.DateField(default=timezone.localdate)
+    encrypted_snapshot = models.BinaryField()
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['club', 'number'], name='unique_club_invoice_number')]
+
+class InvoiceEmail(Scoped):
+    STATES = [('queued', gettext_lazy('Vorgemerkt')), ('sending', gettext_lazy('Versand läuft')),
+              ('sent', gettext_lazy('Vom Mailserver angenommen')), ('failed', gettext_lazy('Nicht versandt')),
+              ('uncertain', gettext_lazy('Versandstatus unklar'))]
+    invoice = models.OneToOneField(ContributionInvoice, on_delete=models.PROTECT, related_name='email_delivery')
+    encrypted_payload = models.BinaryField()
+    state = models.CharField(max_length=12, choices=STATES, default='queued', db_index=True)
+    created_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    started_at = models.DateTimeField(null=True, blank=True)
+    sent_at = models.DateTimeField(null=True, blank=True)
+    attempts = models.PositiveIntegerField(default=0)
+    class Meta: ordering = ['-created_at']
+
+class SepaBatch(Scoped):
+    message_id = models.CharField(max_length=35, unique=True)
+    count = models.PositiveIntegerField()
+    total = models.DecimalField(max_digits=16, decimal_places=2)
+    encrypted_xml = models.BinaryField()
+    cancelled_at = models.DateTimeField(null=True, blank=True)
+    created_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    class Meta: ordering = ['-created_at']
+
+class Invite(Scoped):
+    token_hash = models.CharField(max_length=64, unique=True)
+    email = models.EmailField(gettext_lazy('E-Mail'), max_length=150)
+    role = models.CharField(max_length=20, choices=Access.ROLES, default='member')
+    member = models.ForeignKey(Member, on_delete=models.CASCADE, null=True, blank=True)
+    expires = models.DateTimeField()
+    used_at = models.DateTimeField(null=True, blank=True)
+    revoked = models.BooleanField(default=False)
+
+class Audit(models.Model):
+    club = models.ForeignKey(Club, on_delete=models.CASCADE, null=True)
+    actor = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    action = models.CharField(max_length=100)
+    object_type = models.CharField(max_length=40, blank=True)
+    object_id = models.CharField(max_length=64, blank=True)
+    occurred = models.DateTimeField(auto_now_add=True)
+    class Meta: ordering = ['-occurred']
+
+class Throttle(models.Model):
+    key = models.CharField(max_length=64, unique=True)
+    count = models.PositiveIntegerField(default=0)
+    window = models.DateTimeField(default=timezone.now)
+
+class TwoFactor(models.Model):
+    user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    secret = models.BinaryField()
+    enabled = models.BooleanField(default=False)
+    last_step = models.BigIntegerField(default=-1)

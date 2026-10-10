@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% load i18n %}{% block content %}<section class="panel detail-panel"><h1>{% translate 'Bitte erneut versuchen.' %}</h1><p>{% translate 'Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals.' %}</p><a class="button primary" href="{% url 'dashboard' %}">{% translate 'Zur Übersicht' %}</a></section>{% endblock %}

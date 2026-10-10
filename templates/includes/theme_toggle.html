@@ -1,0 +1,6 @@
+{% load i18n %}
+{% load static %}
+<button class="icon-button theme-toggle" type="button" data-theme-toggle data-label-light="{% translate 'Hellmodus aktivieren' %}" data-label-dark="{% translate 'Dunkelmodus aktivieren' %}" aria-label="{% translate 'Dunkelmodus' %}" aria-pressed="false" title="{% translate 'Dunkelmodus aktivieren' %}" hidden>
+  <svg class="icon theme-moon" aria-hidden="true"><use href="{% static 'icons/sprite.svg' %}#moon"/></svg>
+  <svg class="icon theme-sun" aria-hidden="true"><use href="{% static 'icons/sprite.svg' %}#sun"/></svg>
+</button>

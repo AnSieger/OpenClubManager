@@ -1,0 +1,18 @@
+# Only for localhost development. Never use this override for a public installation.
+services:
+  db:
+    environment:
+      POSTGRES_USER: openclubmanager
+      OCM_DEV_DATABASE: '1'
+  app:
+    environment: &local_environment
+      DJANGO_DEBUG: '1'
+      DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1
+      CSRF_TRUSTED_ORIGINS: http://localhost:${LOCAL_PORT:-8080},http://127.0.0.1:${LOCAL_PORT:-8080}
+      REQUIRE_PRIVILEGED_MFA: '0'
+  mailer:
+    environment: *local_environment
+  proxy:
+    environment:
+      CLUB_DOMAIN: http://localhost
+    ports: !override ['127.0.0.1:${LOCAL_PORT:-8080}:80']

@@ -1,0 +1,45 @@
+name: Tests and dependency security
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '17 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: python scripts/fetch_sepa_schema.py
+      - run: sudo apt-get update && sudo apt-get install -y gettext
+      - run: python manage.py compilemessages -l en --ignore=.venv
+        env:
+          DJANGO_DEBUG: '1'
+      - run: git diff --exit-code -- locale
+      - run: python manage.py test club
+        env:
+          DJANGO_DEBUG: '1'
+      - run: python -m unittest discover -s tests -p 'test_*.py'
+      - run: python manage.py makemigrations --check --dry-run
+        env:
+          DJANGO_DEBUG: '1'
+      - run: pip-audit -r requirements.txt --no-deps --disable-pip
+      - run: docker build -t openclubmanager:test .
+  production-verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: sudo apt-get update && sudo apt-get install -y age
+      - run: python scripts/verify_production.py
