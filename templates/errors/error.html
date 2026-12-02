@@ -6,16 +6,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>{{ title }} · OpenClubManager</title>
-  <link rel="icon" href="{% static 'icons/logo.svg' %}" type="image/svg+xml">
+  <link rel="icon" href="{% static 'icons/flechtband-64.png' %}" sizes="64x64" type="image/png">
   <script src="{% static 'theme.js' %}"></script>
   <link rel="stylesheet" href="{% static 'app.css' %}">
   <link rel="stylesheet" href="{% static 'themes.css' %}">
+  <link rel="stylesheet" href="{% static 'branding.css' %}">
 </head>
 <body>
   <div class="auth-shell">
     <main class="auth-main">
       <section class="auth-card">
-        <a class="brand" href="/">OpenClubManager</a>
+        <a class="brand" href="/"><img src="{% static 'icons/flechtband-192.png' %}" alt="" width="34" height="34">OpenClubManager</a>
         <p class="eyebrow">{{ status }}</p>
         <h1>{{ title }}</h1>
         <p>{% if retry %}{% translate 'Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden.' %}{% else %}{% translate 'Öffne die Übersicht oder lade die vorherige Seite erneut.' %}{% endif %}</p>

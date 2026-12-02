@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#5388ff"/><stop offset="1" stop-color="#2552df"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="18" fill="url(#a)"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M22 41a14 14 0 1 1 20 0"/><path d="M22 41v6m20-6v6M21 47h22"/></g><circle cx="32" cy="25" r="5" fill="#fff"/><path d="M25 38a7 7 0 0 1 14 0" fill="#fff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="115 126 1024 1024">
+  <title>OpenClubManager</title>
+  <path fill="#fff" fill-rule="evenodd"
+        d="M508 200H763L851 286V950Q851 1032 756 1075H499Q402 1026 402 950V354Q402 262 508 200Z
+           M545 317H711V953H545Z"/>
+  <path fill="#e47700" fill-rule="evenodd"
+        d="M310 440H944C1013 440 1068 494 1068 563V722C1068 791 1013 845 944 845H310
+           C241 845 186 791 186 722V563C186 494 241 440 310 440Z
+           M310 567H945V719H310Z"/>
+  <!-- The white loop passes over the orange at opposite crossings. -->
+  <path fill="#fff" d="M402 437H545V570H402Z M711 716H851V848H711Z"/>
+</svg>
