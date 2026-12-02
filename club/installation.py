@@ -5,6 +5,7 @@ import time
 from datetime import timedelta
 
 from django import forms
+from django.utils.translation import gettext_noop
 from django.contrib import messages
 from django.contrib.auth import get_user_model, login
 from django.contrib.auth.password_validation import validate_password
@@ -93,7 +94,7 @@ def installation(request):
             user.save()
             club = Club.objects.create(name=setup.club_name)
             Access.objects.create(club=club, user=user, role='admin')
-            Audit.objects.create(club=club, actor=user, action='Installation eingerichtet')
+            Audit.objects.create(club=club, actor=user, action=gettext_noop('Installation eingerichtet'))
             setup.completed_at = timezone.now()
             setup.token_hash = ''
             setup.save(update_fields=['completed_at', 'token_hash'])

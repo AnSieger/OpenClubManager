@@ -1,6 +1,6 @@
-{% load i18n static %}<!doctype html>
-{% get_current_language as language %}
-<html lang="{{ language }}">
+{% load i18n static club_language %}<!doctype html>
+{% active_locale as language %}
+<html lang="{{ language }}" dir="{{ language|text_direction }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">

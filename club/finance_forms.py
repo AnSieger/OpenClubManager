@@ -28,6 +28,11 @@ class FinanceSettingsForm(forms.ModelForm):
         model = FinanceSettings
         fields = ['creditor_name','street','house_number','postcode','town','country','iban','bic','creditor_id','invoice_prefix','letter_subject','letter_body','letter_footer']
         widgets = {'letter_body':forms.Textarea(attrs={'rows':10}), 'letter_footer':forms.Textarea(attrs={'rows':3})}
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        for name in ('letter_subject', 'letter_body', 'letter_footer'):
+            self.initial[name] = self.instance.letter_template(name)
+
     def clean_iban(self):
         value = self.cleaned_data['iban']
         return validate_iban(value) if value else self.instance.iban
@@ -48,6 +53,10 @@ class FinanceSettingsForm(forms.ModelForm):
     def clean_letter_footer(self): return validate_template(self.cleaned_data['letter_footer'])
     def save(self, commit=True):
         obj = super().save(commit=False)
+        for name in ('letter_subject', 'letter_body', 'letter_footer'):
+            default = obj._meta.get_field(name).get_default()
+            if self.cleaned_data[name] == str(gettext_lazy(default)):
+                setattr(obj, name, default)
         obj.iban = self.cleaned_data['iban']
         if commit: obj.save()
         return obj

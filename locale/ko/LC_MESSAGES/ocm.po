@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "값을 입력하세요."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "제어 문자를 제외하고 한 줄로 입력하세요."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "불효율 konfiguration 입력"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "설치, 백업 또는 업데이트가 이미 진행 중입니다."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 이상이 필요합니다."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Compose를 사용하여 Docker 설치: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age를 설치합니다. Debian 또는 Ubuntu에서 %(command)s를 실행하십시오."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s 사라진다. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose를 찾을 수 없습니다. Compose 2.24.4 이상을 설치하세요."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 이상이 필요합니다."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker에 연결할 수 없습니다. Docker를 시작하고 사용자 권한을 확인하세요."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "설치가 없거나 불가능합니다. %(install_command)s 실행"
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "매일 백업을 위한 디렉토리 (모든 백업 드라이브도 지원됩니다)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "백업용 public age key를 이미 보유하고 있습니까?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "공공 키 (age1 ...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "public age key가 유효하지 않습니다."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "설정을 마치면 복구 키를 별도의 장치에 보관하세요."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "복구 키트를 저장할 디렉터리(기존 파일 유지)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "기존 복구 키의 파일 권한이 안전하지 않습니다. 변경된 파일은 없습니다."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "기존 복구 키를 다시 사용합니다."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "복구 키를 생성하지 못했습니다."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "공공 키를 읽을 수 없었다."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager 복구\n"
+"\n"
+"이 디렉터리 전체를 별도 장치에 복사해 안전하게 보관하세요.\n"
+"그런 다음 운영 서버에서 개인 키를 삭제하세요.\n"
+"백업을 복호화하려면 %(key_file)s 파일이 필요합니다.\n"
+"\n"
+"백업 디렉터리도 누락 없이 별도 장치에 복사하세요.\n"
+"프로젝트 디렉터리에서 %(check_command)s 명령을 실행하세요.\n"
+"서버를 잃은 경우 새로 설치한 환경에서 %(restore_command)s 명령을 실행하세요.\n"
+"자세한 내용은 %(install_doc)s 및 %(production_doc)s 문서를 참조하세요.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"복구 키트: %(folder)s\n"
+"백업 암호화 수신자 공개 키: %(recipient)s\n"
+"지금 복구 키트를 별도로 보관하세요. 개인 키는 운영 환경 설정에 저장되지 않습니다."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "클럽 도메인 (그리고 %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP 서버 출력 이메일"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP 포트"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "귀하의 공급자는 가정 TLS (일반적으로 포트 465)를 사용합니까?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP 사용자 이름 (허용된 리레일을 위해 빈 남겨주세요)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP 암호"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "이메일 주소"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s 자세한 내용을 확인하고 다시 시도하십시오."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "메타데이터를 실행하지 않는다."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s 를 가진 핀드리드 리디션 이미지가 필요합니다."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "도메인은 DNS에서 아직 해결되지 않습니다.이 서버에 DNS 기록을 입력하고 다시 시도하십시오."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "포트 %(port)s은 이미 사용 중입니다. 설치 전에 기존 웹 서버를 확인하십시오."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "여유 공간이 1 GiB 미만입니다. 이미지와 데이터를 위한 공간을 확보하십시오."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "클럽 이름"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "당신의 첫 번째 이름"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "관리"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "관리자 이메일 주소"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "유효한 이메일 주소와 짧은 이름을 입력합니다."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "설정이 이미 완료되어 새 설정 링크가 생성되지 않습니다."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"1시간 이내에 이 단일 사용 링크를 열어보십시오:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"암호를 선택하고 두 요소 인증을 허용하십시오. %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "설정 상태를 읽을 수 없었다."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "마법사는 인터랙티브 터미널이 필요합니다. %(command)s 직접 실행합니다."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager를 설정합니다.\n"
+"이 서버를 지향하는 도메인이 필요하며 인터넷에서 접근 할 수 있는 포트 80 및 443이 필요합니다."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "기존 생산 설정을 다시 사용합니다."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "이 설치의 생산 구성이 부족합니다. 백업에서 복구합니다. 새 키가 생성되지 않습니다."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker volumes를 검사할 수 없습니다."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "생산 데이터는 이미 존재하지만, 구성이 부족합니다. %(restore_command)s를 새 서버에서 실행합니다."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "기존 설치는 다른 이미지를 사용합니다. 버전을 변경하려면 %(update_command)s를 사용하십시오."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "출시 이미지 및 시작 서비스 다운로드 ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "소스에서 설치 : 응용 프로그램을 구축하고 서비스를 시작 ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "공공 HTTPS 액세스 확인 ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "처음 암호화 된 백업을 만들었습니다: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "03:15 시에 자동적인 매일 백업을 계획하십시오 (sudo 필요합니까?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "자동 백업이 아직 예약되지 않았습니다. Linux에서는 %(schedule_command)s를 실행하십시오. 다른 시스템에서는 작업 스케줄러에 %(backup_command)s를 예약하십시오."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"이 설치가 이미 설치되어 있습니다: %(scheme)s%(domain)s\n"
+"%(check_command)s를 실행하여 확인합니다."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "작업 일정에 대한 불효한 경로."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "자동 예약에는 systemd가 포함된 Linux가 필요합니다. 이 시스템의 작업 스케줄러에 %(backup_command)s를 추가하십시오."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "서비스 계정은 Systemd와 함께 사용할 수 없습니다."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "또 다른 OpenClubManager 백업 서비스가 이미 설치되어 있습니다. 기존 일정을 확인합니다."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "백업 타이머를 설치할 수 없었다."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd를 다시 로드할 수 없습니다."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "백업 타이머를 사용할 수 없었습니다."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "매일 백업이 활성화됩니다. 또한 별도의 저장소를 완전한 백업 디렉토리를 복사합니다."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "이 버전 이미지 이미 구성되어 있습니다. %(check_command)s를 실행하여 설치를 확인합니다."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "업데이트 전에 백업 및 복구 테스트를 확인합니다 ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "별도 저장 장치 또는 마운트한 저장 장치에 있는 복구용 개인 키의 경로"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "릴리스 이미지를 다운로드 할 수 없었습니다. 실행 설치가 유지되었습니다."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "업데이트가 시작된 후 실패했습니다. 백업: %(snapshot)s. 이전 구성: %(config)s. 데이터베이스 migration가 이미 실행되었을 수 있습니다. %(restore_command)s를 사용하여 새 설치로 복구합니다."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "완료 업데이트.HTTPS, 다중 요소 인증 및 데이터가 확인되었습니다."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "복구 키는 권한이 600으로 설정된 일반 파일이어야 합니다."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "백업 설정을 해독 할 수 없었습니다."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "백업 구성은 너무 커서"
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "불효율 백업 구성"
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "데이터베이스 이미지 옵션"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "이메일 작업자는 이미 활성화되어 있습니다."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "이전 백업은 이미 보낸 경우에도 계좌를 꼬리로 목록할 수 있습니다. 먼저 계좌를 SMTP 배달 기록과 비교하십시오. %(doc)s 참조."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "당신은 줄을 확인하고 지금 이메일 작업자를 활성화하고 싶습니까?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "이메일 작업자 사용 가능"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "복구는 구성이 없는 새로운 설치 디렉토리가 필요합니다. 기존 설치가 유지됩니다."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "생산량은 이미 존재합니다. 새 서버에서 복구합니다."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "복구 대상 데이터베이스가 비어 있지 않습니다."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "데이터베이스 전체를 복구하지 못했습니다."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "백업 수신자를 결정할 수 없었다."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "복구 완료.이 서버에 DNS를 포인트합니다. 이메일 작업자는 중단됩니다. SMTP 배달 기록과 줄을 비교하고 %(mailer_command)s, %(check_command)s, 및 %(schedule_command)s를 실행합니다."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "복구에 실패했습니다. 복구 대상은 중지되었으며 백업은 보존되었습니다. 새 서버에서 다시 시도하세요."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager를 설치하고 운영합니다."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "가이드 설치를 시작하거나 중단 된 설치를 재개하십시오."
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "%(digest)s로 촬영된 출판물 이미지"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "서비스, HTTPS 및 백업을 확인"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "모든 생산 준비 체크를 실행"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "초기 설치가 완료되기 전에 만료된 설정 링크를 교체하십시오."
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "암호화된 백업을 만들기"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux에서 매일 백업 타이머를 사용하십시오."
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "복구 및 배달 확인 후 이메일 작업자를 재개"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "테스트 이메일을 자신의 인코딩 상자로 보내십시오"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Backup 및 복구 테스트 후 릴리스 이미지 설치"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "새로운 서버에서 복구"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "고립된 자원을 사용하여 백업을 테스트합니다."
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP 서버는 테스트 이메일을 받아 들였습니다."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "이메일 작업자는 복구 후 중단됩니다. 배달 확인 후 %(mailer_command)s를 실행합니다."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "이메일 배달을 확인하고 이메일 노동자가 생산 준비 검사를 완료 할 수 있도록 합니다."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "서비스, HTTPS 및 백업은 건강합니다 : %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "매일 백업 타이머가 구성되어 있습니다."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "매일 백업 타이머는 아직 구성되지 않았습니다."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "생산 준비 검사는 불완전합니다. 위의 메시지를 확인합니다."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "작업 취소, 도구가 사용할 수 없거나 파일이 액세스 할 수 없습니다. 상태 및 구성 확인. 중단된 설치를 재개하려면 %(install_command)s를 사용합니다."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "변형 확장 및 무효 인용 마크는 허용되지 않습니다."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "생산 구성에서 불효한 탈출 순서."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "구성에는 알려지지 않은, 복제 또는 불효한 입력이 포함됩니다."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "변형 확장 및 제어 문자는 생산 설정을 통해 허용되지 않습니다."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "프로토콜, 포트 또는 경로 없이 유효한 도메인을 입력합니다."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "데모 또는 예제 도메인 대신 실제 생산 도메인을 입력합니다."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "임상 설치 키가 필요합니다 %(script)s를 사용합니다."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP 호스트가 구성되지 않습니다."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "SMTP 포트를 사용하지 않습니다."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "정확히 하나의 SMTP 암호화 모드: STARTTLS 또는 SSL를 사용합니다."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP에 대한 유효한 전송 주소를 입력합니다."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP 사용자 이름과 암호는 함께 설정되어야합니다."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "불효한 컨테이너 이미지 참조."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "생산 구성은 600 권한이있는 현재 사용자의 소유의 정기적인 파일이어야합니다."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "생산 구성 파일은 너무 크다."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "생산 구성이 부족하거나 읽을 수 없습니다. %(config)s을 별도로 만들고 채우십시오."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "백업 또는 보고서 디렉토리가 현재 사용자의 소유권이 있어야하며 700 권한이 있어야 합니다."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "%(project)s 양식에서 전용 생산 프로젝트 이름을 사용하십시오."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker 작업 %(command)s 실패했습니다.세부 정보를 확인합니다."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "불효율 Docker Compose 설정을"
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "예상치 못한 생산 서비스"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Debug 모드 또는 필수 다중 요소 인증은 안전하지 않게 구성됩니다."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker는 다른 설치 키로 구성되어 있습니다."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS 및 도메인 설정은 일치하지 않습니다."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "응용 프로그램 절연, 데이터베이스 절연 또는 컨테이너 허가는 불안하다."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "이메일 작업자는 불안정하거나 구성이 일치하지 않습니다."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "생산 데이터베이스는 데모 또는 응용 프로그램 역할을 사용하여 시작해서는 안됩니다."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL은 네트워크 인증을 위해 SCRAM을 필요로 합니다."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "생산량은 외부 demo 볼륨을 사용해서는 안됩니다."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "응용 프로그램 및 데이터베이스가 백업을 만들기 위해 실행되어야합니다."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "컨테이너 이미지를 확인할 수 없었다."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "릴리스 이미지 참조를 식별할 수 없었습니다."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "설치의 구성을 확인할 수 없었습니다."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "실행 컨테이너와 생산 구성은 다른 키를 사용합니다. 사용 가능한 백업은 만들 수 없습니다."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "호스트에 age가 설치되어 있어야 합니다."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "public age recipient key를 제공하십시오."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "암호화된 데이터베이스 백업이 실패했습니다."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "설치 설정을 암호화 할 수 없습니다."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "암호화 된 백업 완료: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "백업은 불완전하거나 체크 금액이 일치하지 않습니다."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "로컬 구축 백업 이미지가 실종됩니다. %(command)s를 사용하여 저장된 이미지를 가져오십시오."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "백업 이미지를 다운로드 할 수 없습니다."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "백업 이미지와 동일한 서버 아키텍처와 저장된 이미지를 사용합니다."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "권한 600를 가진 개인 age 키를 제공하십시오."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "백업 설정은 너무 크다."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "백업 설정을 해독할 수 없었습니다."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "복구 테스트 실패: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "임시 테스트 프로젝트는 이미 사용 중입니다."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "회복 목표는 텅 비지 않습니다."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "데이터베이스 복구 또는 해독이 실패했습니다."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "복구, 이주, 다중 요소 인증 및 해독은 고립 테스트 프로젝트에서 통과되었다."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "외부 HTTPS, 인증서 또는 건강 검사가 실패했습니다."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "최소한 하나의 생산 컨테이너가 없거나 건강하지 않습니다."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "완전한 암호화 된 백업은 발견되지 않았습니다."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "불효율 백업 타임 스탠프"
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "최신 완전한 백업은 너무 오래되거나 타임 스탠드는 불효합니다."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "불효한 알림받는 사람 이메일 주소"
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager : 생산 건강 검사가 실패"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "컨테이너, 백업 또는 HTTPS 검사 실패. 현지 생산 기록을 검토합니다. 이 메시지는 회원 데이터나 인증서를 포함하지 않습니다."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP를 통해 경고를 보낼 수 없었습니다.지구 로그를 확인합니다."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager를 위한 생산 작업."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "생산 구성 확인: 전용 볼륨, 데버그 모드 끄고, 다중 요소 인증을 사용하고 TLS를 가진 SMTP."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "허용된 Compose 작업: %(commands)s. 볼륨은 자동으로 삭제되지 않습니다."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "이 설치 키를 사용하여 성공적인 복구 테스트는 지난 7 일 이내에 필요합니다."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS, 계정, 백업 및 복구 확인을 위해 통과된 생산 검사. 또한 SMTP 배달을 확인하고 외부 보안 검토를 얻으십시오."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "컨테이너, 백업 및 HTTPS는 건강합니다."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "작업 도구는 사용할 수 없거나 파일에 액세스 할 수 없습니다."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "사용 : "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "위치의 논쟁"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "선택적 인 논쟁"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "옵션"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "사무실"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "이 도움말 메시지와 출구를 표시"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "주제 %(argument_name)s : %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "인식되지 않은 논쟁 : %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "다음 항목이 필요합니다 : %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "한 가지 논의가 기대된다"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "옵션 : %(option)s 일치 할 수 있습니다 %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "첨부된 설명 %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "무효 %(type)s 가치: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "무효 선택: %(value)r (%(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "알려지지 않은 파저 %(parser_name)r (선택 : %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s : 오류 : %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "예"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "아니요"

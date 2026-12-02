@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "ഒരു മൂല്യം നൽകുക."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "കൺട്രോൾ ക്യാരക്ടറുകൾ ഇല്ലാത്ത ഒരു വരി മാത്രം നൽകുക."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "അസാധുവായ കോൺഫിഗറേഷൻ എൻട്രി."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "ഒരു ഇൻസ്റ്റാളേഷൻ, ബാക്കപ്പ് അല്ലെങ്കിൽ അപ്‌ഡേറ്റ് നിലവിൽ നടന്നുകൊണ്ടിരിക്കുകയാണ്."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 അല്ലെങ്കിൽ അതിനു ശേഷമുള്ള പതിപ്പ് ആവശ്യമാണ്."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Compose ഉപയോഗിച്ച് Docker ഇൻസ്റ്റാൾ ചെയ്യുക: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age ഇൻസ്റ്റാൾ ചെയ്യുക. Debian അല്ലെങ്കിൽ Ubuntu-ൽ, %(command)s റൺ ചെയ്യുക."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s കാണുന്നില്ല. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose ലഭ്യമല്ല. Compose 2.24.4 അല്ലെങ്കിൽ അതിനു ശേഷമുള്ള പതിപ്പ് ഇൻസ്റ്റാൾ ചെയ്യുക."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 അല്ലെങ്കിൽ അതിനു ശേഷമുള്ള പതിപ്പ് ആവശ്യമാണ്."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker-ലേക്ക് എത്തിച്ചേരാൻ സാധിക്കുന്നില്ല. Docker സ്റ്റാർട്ട് ചെയ്യുകയും ഉപയോക്താവിന്റെ permissions പരിശോധിക്കുകയും ചെയ്യുക."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "സെറ്റപ്പ് കാണുന്നില്ല അല്ലെങ്കിൽ അസാധുവാണ്. %(install_command)s റൺ ചെയ്യുക."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "ദൈനംദിന ബാക്കപ്പുകൾക്കായുള്ള ഡയറക്ടറി (മൗണ്ട് ചെയ്ത ഒരു ബാക്കപ്പ് ഡ്രൈവ് ഉപയോഗിക്കുന്നതും അനുവദനീയമാണ്)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "ബാക്കപ്പുകൾക്കായി നിങ്ങളുടെ പക്കൽ നിലവിൽ ഒരു പബ്ലിക് age കീ ഉണ്ടോ?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "പൊതു താക്കോൽ (age1 ... )"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "പബ്ലിക് age കീ അസാധുവാണ്."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "സെറ്റപ്പ് പൂർത്തിയായ ശേഷം, recovery key മറ്റൊരു ഉപകരണത്തിൽ സൂക്ഷിക്കുക."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Recovery kit സൂക്ഷിക്കേണ്ട ഡയറക്ടറി (നിലവിലുള്ള ഫയലുകൾ മാറ്റം വരുത്താതെ നിലനിൽക്കും)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "നിലവിലുള്ള recovery key-ക്ക് സുരക്ഷിതമായ permissions ഇല്ല. ഫയലുകളിൽ മാറ്റങ്ങൾ വരുത്തിയിട്ടില്ല."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "നിലവിലുള്ള recovery key തന്നെ വീണ്ടും ഉപയോഗിക്കുന്നു."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Recovery key നിർമ്മിക്കാൻ സാധിച്ചില്ല."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Public key വായിക്കാൻ സാധിച്ചില്ല."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager റിക്കവറി\n"
+"\n"
+"ഈ ഡയറക്ടറി മുഴുവനായി ഒരു പ്രത്യേക ഉപകരണത്തിലേക്ക് കോപ്പി ചെയ്ത് സുരക്ഷിതമായി സൂക്ഷിക്കുക.\n"
+"ശേഷം പ്രൊഡക്ഷൻ സെർവറിൽ നിന്ന് പ്രൈവറ്റ് കീ നീക്കം ചെയ്യുക.\n"
+"നിങ്ങളുടെ ബാക്കപ്പുകൾ ഡീക്രിപ്റ്റ് ചെയ്യാൻ നിങ്ങൾക്ക് %(key_file)s ആവശ്യമാണ്.\n"
+"\n"
+"കൂടാതെ പൂർണ്ണമായ ബാക്കപ്പ് ഡയറക്ടറികൾ ഒരു പ്രത്യേക ഉപകരണത്തിലേക്ക് കോപ്പി ചെയ്യുക.\n"
+"പ്രോജക്റ്റ് ഡയറക്ടറിയിൽ നിന്ന്, %(check_command)s റൺ ചെയ്യുക\n"
+"സെർവർ നഷ്ടപ്പെട്ടാൽ, പുതിയ ഇൻസ്റ്റാളേഷനിൽ ഇത് റൺ ചെയ്യുക: %(restore_command)s\n"
+"%(install_doc)s, %(production_doc)s എന്നിവ കാണുക.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"റിക്കവറി കിറ്റ്: %(folder)s\n"
+"പബ്ലിക് ബാക്കപ്പ് റെസിപിയന്റ്: %(recipient)s\n"
+"ഇത് ഇപ്പോൾ പ്രത്യേകം സേവ് ചെയ്യുക. പ്രൈവറ്റ് കീ പ്രൊഡക്ഷൻ കോൺഫിഗറേഷനിൽ സൂക്ഷിച്ചിട്ടില്ല."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "ക്ലബ് ഡൊമെയ്ൻ (%(scheme)s ഒഴിവാക്കുക)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "പുറത്തേക്ക് ഇമെയിൽ അയക്കുന്നതിനുള്ള SMTP server"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP പോർട്ട്"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "നിങ്ങളുടെ പ്രൊവൈഡർ implicit TLS ഉപയോഗിക്കുന്നുണ്ടോ (സാധാരണയായി port 465-ൽ)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP username (അതോറൈസ്ഡ് റിലേയ്ക്ക് വേണ്ടി ഇത് ഒഴിച്ചിടുക)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP പാസ്‌വേഡ്"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "അയക്കുന്ന ഇമെയിൽ വിലാസം"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s വിവരങ്ങൾ പരിശോധിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "അസാധുവായ release metadata."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s ഉള്ള ഒരു pinned release image ആവശ്യമാണ്."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "ഡൊമെയ്ൻ ഇതുവരെ DNS-ൽ ലഭ്യമായിട്ടില്ല. അതിന്റെ DNS റെക്കോർഡുകൾ ഈ സെർവറിലേക്ക് തിരിച്ചുവിട്ട ശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s നിലവിൽ ഉപയോഗിച്ചുകൊണ്ടിരിക്കുകയാണ്. ഇൻസ്റ്റാളേഷന് മുൻപ് നിലവിലുള്ള web server പരിശോധിക്കുക."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "1 GiB-ൽ താഴെ മാത്രം ഒഴിവ് സ്ഥലമുണ്ട്. ഇമേജുകൾക്കും ഡാറ്റയ്ക്കുമായി സ്ഥലം ഒരുക്കുക."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "ക്ലബ്ബ് പേര്"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "നിങ്ങളുടെ പേര്"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "കാര്യനിർവഹണം"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "അഡ്മിനിസ്ട്രേറ്ററുടെ ഇമെയിൽ വിലാസം"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "സാധുവായ ഒരു ഇമെയിൽ വിലാസവും കുറച്ചുകൂടി ചെറിയ പേരുകളും നൽകുക."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "സെറ്റപ്പ് ഇതിനകം പൂർത്തിയായിക്കഴിഞ്ഞു. പുതിയ സെറ്റപ്പ് ലിങ്ക് നിർമ്മിക്കില്ല."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"ഈ ഒറ്റത്തവണ മാത്രം ഉപയോഗിക്കാവുന്ന ലിങ്ക് ഒരു മണിക്കൂറിനുള്ളിൽ തുറക്കുക:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"നിങ്ങളുടെ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുകയും Two-factor authentication പ്രവർത്തനസജ്ജമാക്കുകയും ചെയ്യുക. അതിനുശേഷം %(check_command)s റൺ ചെയ്യുക."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "സെറ്റപ്പ് സ്റ്റാറ്റസ് വായിക്കാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "വിസാർഡിന് (Wizard) ഒരു ഇന്ററാക്ടീവ് ടെർമിനൽ ആവശ്യമാണ്. %(command)s നേരിട്ട് റൺ ചെയ്യുക."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager സെറ്റപ്പ് ചെയ്യുക\n"
+"ഈ സെർവറിലേക്ക് പോയിന്റ് ചെയ്യുന്ന ഒരു ഡൊമൈനും, ഇന്റർനെറ്റിൽ നിന്ന് ലഭ്യമാകുന്ന 80, 443 പോർട്ടുകളും ആവശ്യമാണ്."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "നിലവിലുള്ള പ്രൊഡക്ഷൻ കോൺഫിഗറേഷൻ വീണ്ടും ഉപയോഗിക്കുന്നു."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "ഈ ഇൻസ്റ്റാളേഷന്റെ പ്രൊഡക്ഷൻ കോൺഫിഗറേഷൻ കാണാനില്ല. ഒരു ബാക്കപ്പിൽ നിന്ന് അത് പുനഃസ്ഥാപിക്കുക. പുതിയ കീകൾ ഒന്നും തന്നെ നിർമ്മിച്ചില്ല."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker വോള്യങ്ങൾ പരിശോധിക്കാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Production data നിലവിലുണ്ട്, എന്നാൽ അതിന്റെ configuration കാണാനില്ല. ഒരു പുതിയ server-ൽ %(restore_command)s പ്രവർത്തിപ്പിക്കുക."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "നിലവിലുള്ള installation മറ്റൊരു image ആണ് ഉപയോഗിക്കുന്നത്. version മാറ്റാൻ %(update_command)s ഉപയോഗിക്കുക."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Release images ഡൗൺലോഡ് ചെയ്യുന്നു, services ആരംഭിക്കുന്നു …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Source-ൽ നിന്ന് ഇൻസ്റ്റാൾ ചെയ്യുന്നു: application ബിൽഡ് ചെയ്യുന്നു, services ആരംഭിക്കുന്നു …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Public HTTPS access പരിശോധിക്കുന്നു …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "ആദ്യത്തെ encrypted backup നിർമ്മിച്ചു: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "03:15-ൽ ഒരു ഓട്ടോമാറ്റിക് ഡെയ്‌ലി ബാക്കപ്പ് ഷെഡ്യൂൾ ചെയ്യണോ (sudo ആവശ്യമാണ്)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "ഓട്ടോമാറ്റിക് ബാക്കപ്പുകൾ ഇതുവരെ ഷെഡ്യൂൾ ചെയ്തിട്ടില്ല. Linux-ൽ, %(schedule_command)s റൺ ചെയ്യുക. മറ്റ് സിസ്റ്റങ്ങളിൽ, ടാസ്ക് ഷെഡ്യൂളറിൽ %(backup_command)s ഷെഡ്യൂൾ ചെയ്യുക."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"ഈ ഇൻസ്റ്റാളേഷൻ ഇതിനകം സജ്ജീകരിച്ചിട്ടുണ്ട്: %(scheme)s%(domain)s\n"
+"ഇത് പരിശോധിക്കാൻ %(check_command)s റൺ ചെയ്യുക."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "ടാസ്ക് ഷെഡ്യൂളറിനായുള്ള പാത്ത് (path) തെറ്റാണ്."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "ഓട്ടോമാറ്റിക് ഷെഡ്യൂളിംഗിന് systemd ഉള്ള Linux ആവശ്യമാണ്. ഈ സിസ്റ്റത്തിന്റെ ടാസ്ക് ഷെഡ്യൂളറിൽ %(backup_command)s ചേർക്കുക."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "സർവീസ് അക്കൗണ്ട് systemd உடன் ഉപയോഗിക്കാൻ കഴിയില്ല."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "മറ്റൊരു OpenClubManager ബാക്കപ്പ് സർവീസ് ഇതിനകം ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്. നിലവിലുള്ള ഷെഡ്യൂൾ പരിശോധിക്കുക. ഇത് ഓവർറൈറ്റ് ചെയ്യപ്പെടില്ല."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "ബാക്കപ്പ് ടൈമർ ഇൻസ്റ്റാൾ ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd റീലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "ബാക്കപ്പ് ടൈമർ പ്രവർത്തനസജ്ജമാക്കാൻ സാധിച്ചില്ല."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "ദൈനംദിന ബാക്കപ്പുകൾ പ്രവർത്തനസജ്ജമാണ്. പൂർണ്ണമായ ബാക്കപ്പ് ഡയറക്ടറികൾ പ്രത്യേക സ്റ്റോറേജ് ലൊക്കേഷനുകളിലേക്ക് കോപ്പി ചെയ്യുകയും ചെയ്യുക."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "ഈ റിലീസ് ഇമേജ് ഇതിനകം കോൺഫിഗർ ചെയ്തിട്ടുണ്ട്. ഇൻസ്റ്റാളേഷൻ പരിശോധിക്കാൻ %(check_command)s റൺ ചെയ്യുക."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "അപ്‌ഡേറ്റിന് മുമ്പ് ബാക്കപ്പ് പരിശോധിക്കുന്നു, റിക്കവറി ടെസ്റ്റ് ചെയ്യുന്നു..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "പ്രത്യേകമായതോ അല്ലെങ്കിൽ മൗണ്ട് ചെയ്തതോ ആയ സ്റ്റോറേജിലെ പ്രൈവറ്റ് റിക്കവറി കീയുടെ പാത്ത്"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "റിലീസ് ഇമേജ് ഡൗൺലോഡ് ചെയ്യാൻ സാധിച്ചില്ല. നിലവിലുള്ള ഇൻസ്റ്റാളേഷൻ സംരക്ഷിക്കപ്പെട്ടു."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "അപ്‌ഡേറ്റ് ആരംഭിച്ചതിന് ശേഷം പരാജയപ്പെട്ടു. ബാക്കപ്പ്: %(snapshot)s. മുൻപത്തെ കോൺഫിഗറേഷൻ: %(config)s. ഡാറ്റാബേസ് മൈഗ്രേഷനുകൾ ഇതിനകം നടന്നേക്കാം. %(restore_command)s ഉപയോഗിച്ച് പുതിയൊരു ഇൻസ്റ്റാളേഷനിലേക്ക് റിക്കവർ ചെയ്യുക."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "അപ്‌ഡേറ്റ് പൂർത്തിയായി. HTTPS, മൾട്ടി-ഫാക്ടർ ഓതന്റിക്കേഷൻ, ഡാറ്റ എന്നിവ പരിശോധിച്ചു."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "റിക്കവറി കീ 600 പെർമിഷനുകളുള്ള ഒരു റെഗുലർ ഫയൽ ആയിരിക്കണം."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "ബാക്കപ്പ് കോൺഫിഗറേഷൻ ഡീക്രിപ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "ബാക്കപ്പ് കോൺഫിഗറേഷൻ വളരെ വലുതാണ്."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "അസാധുവായ ബാക്കപ്പ് കോൺഫിഗറേഷൻ."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "അസാധുവായ ഡാറ്റാബേസ് ഇമേജ്."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "ഇമെയിൽ വർക്കർ ഇതിനകം പ്രവർത്തനസജ്ജമാണ്."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "പഴയ ബാക്കപ്പുകളിൽ ഇൻവോയ്‌സുകൾ അയച്ചു കഴിഞ്ഞതാണെങ്കിൽ പോലും അവ ക്യൂവിൽ (queued) ആണെന്ന് കാണിച്ചേക്കാം. ക്യൂവും SMTP ഡെലിവറി റെക്കോർഡുകളും തമ്മിൽ ആദ്യം താരതമ്യം ചെയ്യുക. %(doc)s കാണുക."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "നിങ്ങൾ ക്യൂ പരിശോധിച്ചുവോ? ഇപ്പോൾ ഇമെയിൽ വർക്കർ പ്രവർത്തനസജ്ജമാക്കണോ?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "ഇമെയിൽ വർക്കർ പ്രവർത്തനസജ്ജമാക്കി."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "റിക്കവറിക്ക് കോൺഫിഗറേഷൻ ഇല്ലാത്ത പുതിയ ഇൻസ്റ്റലേഷൻ ഡയറക്ടറി ആവശ്യമാണ്. നിലവിലുള്ള ഇൻസ്റ്റലേഷനുകൾ സംരക്ഷിക്കപ്പെടും."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "പ്രൊഡക്ഷൻ വോള്യം നിലവിലുണ്ട്. പുതിയ ഒരു സെർവറിൽ റിക്കവർ ചെയ്യുക."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "റിക്കവറി ടാർഗെറ്റ് ഡാറ്റാബേസ് കാലിയല്ല."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "മുഴുവൻ ഡാറ്റാബേസും റീസ്റ്റോർ ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "ബാക്കപ്പ് സ്വീകർത്താവിനെ കണ്ടെത്താൻ കഴിഞ്ഞില്ല."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "റിക്കവറി പൂർത്തിയായി. DNS ഈ സെർവറിലേക്ക് തിരിച്ചുവിടുക. ഇമെയിൽ വർക്കർ നിർത്തിവെച്ചിരിക്കുകയാണ്. ക്യൂ SMTP ഡെലിവറി റെക്കോർഡുകളുമായി താരതമ്യം ചെയ്യുക, തുടർന്ന് %(mailer_command)s, %(check_command)s, %(schedule_command)s എന്നിവ പ്രവർത്തിപ്പിക്കുക."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "റിക്കവറി പരാജയപ്പെട്ടു. ടാർഗെറ്റ് നിർത്തലാക്കുകയും ബാക്കപ്പ് സംരക്ഷിക്കുകയും ചെയ്തു. വീണ്ടും ശ്രമിക്കാൻ പുതിയൊരു സെർവർ ഉപയോഗിക്കുക."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager ഇൻസ്റ്റാൾ ചെയ്യുക, പ്രവർത്തിപ്പിക്കുക."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "ഗൈഡഡ് സെറ്റപ്പ് ആരംഭിക്കുക അല്ലെങ്കിൽ തടസ്സപ്പെട്ട ഇൻസ്റ്റാളേഷൻ പുനരാരംഭിക്കുക"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "%(digest)s ഉപയോഗിച്ച് പിൻ ചെയ്ത പബ്ലിഷ് ചെയ്ത റിലീസ് ഇമേജ്"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "സേവനങ്ങൾ, HTTPS, ബാക്കപ്പുകൾ എന്നിവ പരിശോധിക്കുക"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "എല്ലാ പ്രൊഡക്ഷൻ റെഡിനസ് ചെക്കുകളും പ്രവർത്തിപ്പിക്കുക"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "ആദ്യ സെറ്റപ്പ് പൂർത്തിയാകുന്നതിന് മുമ്പ് കാലാവധി കഴിഞ്ഞ സെറ്റപ്പ് ലിങ്ക് മാറ്റുക"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "ഒരു എൻക്രിപ്റ്റഡ് ബാക്കപ്പ് നിർമ്മിക്കുക"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux-ൽ ഡെയ്‌ലി ബാക്കപ്പ് ടൈമർ പ്രവർത്തനക്ഷമമാക്കുക"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "റിക്കവറിയും ഡെലിവറി പരിശോധനയും പൂർത്തിയാക്കിയ ശേഷം ഇമെയിൽ വർക്കർ പുനരാരംഭിക്കുക"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "നിങ്ങളുടെ സ്വന്തം ഇൻബോക്സിലേക്ക് ഒരു ടെസ്റ്റ് ഇമെയിൽ അയക്കുക"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "ബാക്കപ്പ് എടുക്കുന്നതിനും റിക്കവറി പരിശോധിച്ചതിനുശേഷവും ഒരു റിലീസ് ഇമേജ് ഇൻസ്റ്റാൾ ചെയ്യുക"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "പുതിയ സെർവറിൽ റിക്കവർ ചെയ്യുക"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "ഐസൊലേറ്റഡ് റിസോഴ്സുകൾ ഉപയോഗിച്ച് ഒരു ബാക്കപ്പ് പരിശോധിക്കുക"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP സെർവർ ടെസ്റ്റ് ഇമെയിൽ സ്വീകരിച്ചു. നിങ്ങളുടെ ഇൻബോക്സ് പരിശോധിക്കുക."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "റിക്കവറിക്ക് ശേഷം ഇമെയിൽ വർക്കർ നിർത്തിയിട്ടിരിക്കുകയാണ്. ഡെലിവറികൾ പരിശോധിച്ച ശേഷം %(mailer_command)s റൺ ചെയ്യുക."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "ഇമെയിൽ ഡെലിവറികൾ പരിശോധിക്കുകയും പ്രൊഡക്ഷൻ റെഡിനസ് ചെക്ക് പൂർത്തിയാക്കുന്നതിനായി ഇമെയിൽ വർക്കർ പ്രവർത്തനസജ്ജമാക്കുകയും ചെയ്യുക."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Services, HTTPS, ബേക്കപ്പുകൾ എന്നിവ സുരക്ഷിതമാണ്: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "ഡെയ്‌ലി ബേക്കപ്പ് ടൈമർ കോൺഫിഗർ ചെയ്തിട്ടുണ്ട്."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "ഡെയ്‌ലി ബേക്കപ്പ് ടൈമർ ഇതുവരെ കോൺഫിഗർ ചെയ്തിട്ടില്ല."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "പ്രൊഡക്ഷൻ റെഡിനസ് ചെക്കുകൾ അപൂർണ്ണമാണ്. മുകളിലുള്ള സന്ദേശങ്ങൾ പരിശോധിക്കുക."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "ഓപ്പറേഷൻ റദ്ദാക്കി, ടൂൾ ലഭ്യമല്ല, അല്ലെങ്കിൽ ഫയൽ ലഭ്യമാകുന്നില്ല. സ്റ്റാറ്റസും കോൺഫിഗറേഷനും പരിശോധിക്കുക. തടസ്സപ്പെട്ട ഇൻസ്റ്റാളേഷൻ പുനരാരംഭിക്കാൻ %(install_command)s ഉപയോഗിക്കുക."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Variable expansion-ഉം അസാധുവായ quotation marks-ഉം അനുവദനീയമല്ല."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "പ്രൊഡക്ഷൻ കോൺഫിഗറേഷനിൽ അസാധുവായ escape sequence കണ്ടെത്തി."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "കോൺഫിഗറേഷനിൽ അജ്ഞാതമായതോ, ആവർത്തിച്ചതോ, അല്ലെങ്കിൽ അസാധുവായതോ ആയ എൻട്രികൾ അടങ്ങിയിരിക്കുന്നു."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "പ്രൊഡക്ഷൻ കോൺഫിഗറേഷനിൽ Variable expansion-ഉം control characters-ഉം അനുവദനീയമല്ല."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "പ്രോട്ടോക്കോൾ, പോർട്ട്, അല്ലെങ്കിൽ പാത്ത് ഇല്ലാത്ത ഒരു സാധുവായ ഡൊമെയ്ൻ നൽകുക."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "ഡെമോ അല്ലെങ്കിൽ ഉദാഹരണ ഡൊമെയ്‌നുകൾക്ക് പകരം നിങ്ങളുടെ യഥാർത്ഥ പ്രൊഡക്ഷൻ ഡൊമെയ്ൻ നൽകുക."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "റാൻഡം ഇൻസ്റ്റാളേഷൻ കീകൾ ആവശ്യമാണ്. %(script)s ഉപയോഗിക്കുക."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP ഹോസ്റ്റ് കോൺഫിഗർ ചെയ്തിട്ടില്ല."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "അസാധുവായ SMTP port."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "കൃത്യം ഒരു SMTP encryption mode മാത്രം പ്രവർത്തനക്ഷമമാക്കുക: STARTTLS അല്ലെങ്കിൽ SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP-ക്കായി ഒരു സാധുവായ സെൻഡർ അഡ്രസ് നൽകുക."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP username-ഉം password-ഉം ഒരുമിച്ച് സെറ്റ് ചെയ്യേണ്ടതുണ്ട്."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "അസാധുവായ container image reference."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "production configuration ഒരു സാധാരണ ഫയലായിരിക്കണം, കൂടാതെ നിലവിലെ ഉപയോക്താവിന്റെ ഉടമസ്ഥതയിലുള്ളതും 600 permissions ഉള്ളതുമായിരിക്കണം."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "production configuration ഫയൽ വളരെ വലുതാണ്."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "production configuration കാണാനില്ല അല്ലെങ്കിൽ വായിക്കാൻ കഴിയില്ല. %(config)s പ്രത്യേകം നിർമ്മിക്കുകയും പൂരിപ്പിക്കുകയും ചെയ്യുക."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "backup അല്ലെങ്കിൽ report directory നിലവിലെ ഉപയോക്താവിന്റെ ഉടമസ്ഥതയിലുള്ളതും 700 permissions ഉള്ളതുമായിരിക്കണം."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "%(project)s എന്ന രൂപത്തിൽ ഒരു പ്രത്യേക production project name ഉപയോഗിക്കുക."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker ഓപ്പറേഷൻ %(command)s പരാജയപ്പെട്ടു. കൂടുതൽ വിവരങ്ങൾക്ക് സെർവർ പരിശോധിക്കുക. കോൺഫിഗറേഷൻ മൂല്യങ്ങൾ പ്രിന്റ് ചെയ്യില്ല."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "അസാധുവായ Docker Compose configuration."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "പ്രതീക്ഷിക്കാത്ത production services."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Debug mode അല്ലെങ്കിൽ നിർബന്ധിത മൾട്ടി-ഫാക്ടർ ഓതന്റിക്കേഷൻ (multi-factor authentication) സുരക്ഷിതമല്ലാത്ത രീതിയിൽ കോൺഫിഗർ ചെയ്തിരിക്കുന്നു."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker വ്യത്യസ്ത ഇൻസ്റ്റാളേഷൻ കീകൾ ഉപയോഗിച്ചാണ് കോൺഫിഗർ ചെയ്തിരിക്കുന്നത്."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS, ഡൊമെയ്ൻ (domain) ക്രമീകരണങ്ങൾ തമ്മിൽ യോജിക്കുന്നില്ല."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Application isolation, database isolation, അല്ലെങ്കിൽ container permissions സുരക്ഷിതമല്ല."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Email worker സുരക്ഷിതമല്ല അല്ലെങ്കിൽ അതിന്റെ കോൺഫിഗറേഷൻ യോജിക്കുന്നില്ല."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Production database, demo അല്ലെങ്കിൽ application role ഉപയോഗിച്ച് initialize ചെയ്യാൻ പാടില്ല."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "Network authentication-നായി PostgreSQL നിർബന്ധമായും SCRAM ഉപയോഗിക്കണം."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Production volumes ഉപയോഗിക്കുമ്പോൾ പുറത്തുള്ള demo volumes ഉപയോഗിക്കാൻ പാടില്ല."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "ബാക്കപ്പ് (backup) ക്രിയേറ്റ് ചെയ്യുന്നതിനായി application-ഉം database-ഉം പ്രവർത്തിနေണം."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Container image തിരിച്ചറിയാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "റിലീസ് ഇമേജ് റഫറൻസുകൾ തിരിച്ചറിയാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "നിലവിലുള്ള ഇൻസ്റ്റാളേഷന്റെ കോൺഫിഗറേഷൻ പരിശോധിക്കാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "നിലവിലുള്ള കണ്ടെയ്‌നറും പ്രൊഡക്ഷൻ കോൺഫിഗറേഷനും വ്യത്യസ്ത കീകൾ ഉപയോഗിക്കുന്നു. ഉപയോഗയോഗ്യമായ ഒരു ബാക്കപ്പ് നിർമ്മിക്കാൻ കഴിയില്ല."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "ഹോസ്റ്റിൽ age ഇൻസ്റ്റാൾ ചെയ്തിരിക്കണം."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "ഒരു പബ്ലിക് age റിസീപ്യന്റ് കീ നൽകുക."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "എൻക്രിപ്റ്റ് ചെയ്ത ഡാറ്റാബേസ് ബാക്കപ്പ് പരാജയപ്പെട്ടു."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "ഇൻസ്റ്റാളേഷൻ കോൺഫിഗറേഷൻ എൻക്രിപ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "എൻക്രിപ്റ്റ് ചെയ്ത ബാക്കപ്പ് പൂർത്തിയായി: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "ബാക്കപ്പ് അപൂർണ്ണമാണ് അല്ലെങ്കിൽ അതിന്റെ ചെക്ക്സമ്മുകൾ (checksums) പൊരുത്തപ്പെടുന്നില്ല."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "ലോക്കലായി ബിൽഡ് ചെയ്ത ഒരു ബാക്കപ്പ് ഇമേജ് കാണാനില്ല. %(command)s ഉപയോഗിച്ച് സേവ് ചെയ്ത ഇമേജുകൾ ഇംപോർട്ട് ചെയ്യുക."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "ബാക്കപ്പ് ഇമേജ് ഡൗൺലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "ബാക്കപ്പ് ഇമേജ് പൊരുത്തപ്പെടുന്നില്ല. ഒരേ സെർവർ ആർക്കിടെക്ചറും സേവ് ചെയ്ത ഇമേജുകളും ഉപയോഗിക്കുക."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "600 പെർമിഷനുകളുള്ള ഒരു പ്രൈവറ്റ് age കീ നൽകുക."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "ബാക്കപ്പ് ചെയ്ത കോൺഫിഗറേഷൻ വളരെ വലുതാണ്."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "ബാക്കപ്പ് ചെയ്ത കോൺഫിഗറേഷൻ ഡീക്രിപ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "റിക്കവറി ടെസ്റ്റ് പരാജയപ്പെട്ടു: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "താൽക്കാലിക ടെസ്റ്റ് പ്രോജക്റ്റ് നിലവിൽ ഉപയോഗിച്ചുകൊണ്ടിരിക്കുകയാണ്."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "റിക്കവറി ടാർഗെറ്റ് കാലിയല്ല."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "ഡാറ്റാബേസ് റിക്കവറി അല്ലെങ്കിൽ ഡീക്രിപ്ഷൻ പരാജയപ്പെട്ടു."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "ഐസൊലേറ്റഡ് ടെസ്റ്റ് പ്രോജക്റ്റിൽ റിക്കവറി, മൈഗ്രേഷൻസ്, മൾട്ടി-ഫാക്ടർ ഓതന്റിക്കേഷൻ, ഡീക്രിപ്ഷൻ എന്നിവ വിജയകരമായി പൂർത്തിയായി."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "എക്സ്റ്റേണൽ HTTPS, സർട്ടിഫിക്കറ്റ് അല്ലെങ്കിൽ ഹെൽത്ത് ചെക്ക് പരാജയപ്പെട്ടു."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "കുറഞ്ഞത് ഒരു പ്രൊഡക്ഷൻ കണ്ടെയ്നർ എങ്കിലും കാണാനില്ല അല്ലെങ്കിൽ അൺഹെൽത്തിയാണ്."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "പൂർണ്ണമായ എൻക്രിപ്റ്റഡ് ബാക്കപ്പ് ഒന്നും കണ്ടെത്തിയില്ല."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "ബാക്കപ്പ് ടൈംസ്റ്റാമ്പ് തെറ്റാണ്."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "ഏറ്റവും പുതിയ പൂർണ്ണമായ ബാക്കപ്പ് വളരെ പഴയതാണ് അല്ലെങ്കിൽ അതിന്റെ ടൈംസ്റ്റാമ്പ് തെറ്റാണ്."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "അലേർട്ട് സ്വീകരിക്കേണ്ട ഇമെയിൽ വിലാസം തെറ്റാണ്."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: പ്രൊഡക്ഷൻ ഹെൽത്ത് ചെക്ക് പരാജയപ്പെട്ടു"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "ഒരു കണ്ടെയ്നർ, ബാക്കപ്പ്, അല്ലെങ്കിൽ HTTPS ചെക്ക് പരാജയപ്പെട്ടു. ലോക്കൽ പ്രൊഡക്ഷൻ ലോഗുകൾ പരിശോധിക്കുക. ഈ സന്ദേശത്തിൽ മെമ്പർഷിപ്പ് ഡാറ്റയോ ക്രെഡൻഷ്യലുകളോ അടങ്ങിയിട്ടില്ല."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP വഴി അലേർട്ട് അയക്കാൻ കഴിഞ്ഞില്ല. ലോക്കൽ ലോഗുകൾ പരിശോധിക്കുക."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager-ന്റെ പ്രൊഡക്ഷൻ പ്രവർത്തനങ്ങൾ."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "പ്രൊഡക്ഷൻ കോൺഫിഗറേഷൻ പരിശോധിച്ചു: ഡെഡിക്കേറ്റഡ് വോള്യങ്ങൾ, ഡിബഗ് മോഡ് ഓഫ്, മൾട്ടി-ഫാക്ടർ ഓതന്റിക്കേഷൻ ഓൺ, കൂടാതെ TLS ഉള്ള SMTP. സേവനങ്ങൾ ഒന്നും ആരംഭിച്ചില്ല."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "അനുവദനീയമായ Compose ആക്ഷനുകൾ: %(commands)s. വോള്യങ്ങൾ ഓട്ടോമാറ്റിക്കായി ഡിലീറ്റ് ചെയ്യില്ല."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "ഈ ഇൻസ്റ്റാളേഷൻ കീ ഉപയോഗിച്ചുള്ള വിജയകരമായ ഒരു റിക്കവറി ടെസ്റ്റ് കഴിഞ്ഞ ഏഴ് ദിവസത്തിനുള്ളിൽ നിർബന്ധമായും ചെയ്തിരിക്കണം."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS, അക്കൗണ്ടുകൾ, ബാക്കപ്പുകൾ, റിക്കവറി വെരിഫിക്കേഷൻ എന്നിവയ്ക്കായുള്ള പ്രൊഡക്ഷൻ പരിശോധനകൾ വിജയിച്ചു. കൂടാതെ SMTP ഡെലിവറിയും പരിശോധിക്കുകയും ഒരു എക്സ്റ്റേണൽ സെക്യൂരിറ്റി റിവ്യൂ നേടുകയും ചെയ്യുക."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "കണ്ടെയ്നറുകൾ (Containers), ബാക്കപ്പുകൾ, HTTPS എന്നിവ സുരക്ഷിതമാണ്."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "ഓപ്പറേഷൻസ് ടൂൾ ലഭ്യമല്ല അല്ലെങ്കിൽ ഒരു ഫയൽ ആക്സസ് ചെയ്യാൻ സാധിച്ചില്ല."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "ഉപയോഗിക്കേണ്ട രീതി: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "പൊസിഷണൽ ആർഗ്യുമെന്റുകൾ (positional arguments)"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "ഓപ്ഷണൽ ആർഗ്യുമെന്റുകൾ (optional arguments)"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "ഓപ്ഷനുകൾ (options)"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "സബ്കമാൻഡുകൾ (subcommands)"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "ഈ സഹായ സന്ദേശം കാണിക്കുകയും പുറത്തുകടക്കുകയും ചെയ്യുക"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "ആർഗ്യുമെന്റ് %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "തിരിച്ചറിയാത്ത ആർഗ്യുമെന്റുകൾ: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "താഴെ പറയുന്ന ആർഗ്യുമെന്റുകൾ ആവശ്യമാണ്: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "ഒരു ആർഗ്യുമെന്റ് പ്രതീക്ഷിച്ചു"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "അവ്യക്തമായ ഓപ്ഷൻ: %(option)s എന്നത് %(matches)s ആയിരിക്കാം"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "അവഗണിക്കപ്പെട്ട എക്സ്പ്ലിസിറ്റ് ആർഗ്യുമെന്റ് %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "അസാധുവായ %(type)s വാല്യൂ: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "അസാധുവായ ചോയിസ്: %(value)r (ഇതിൽ നിന്നും തിരഞ്ഞെടുക്കുക: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "അറിയപ്പെടാത്ത പാർസർ %(parser_name)r (തിരഞ്ഞെടുക്കാനുള്ളവ: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: പിശക്: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "അതെ"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "ഇല്ല"

@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Yleiskatsaus"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Jäsenet"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Perheet"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Ryhmät"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Tapahtumat"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Yhdistyksen uutiset"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Tehtävät"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Vuorolistat"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Kokouspöytäkirjat"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Jäsenmaksut ja talous"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Syntymäpäivät"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Käyttöoikeus ei ole käytettävissä"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Sivua ei löydy"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Väliaikaisesti käytettävissä"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Vain luetellut paikanhaltijat {curly braces} ovat sallittuja. ei muotoilu, ominaisuudet tai koodi."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "Ibanin klubi"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Jätä tyhjäksi säilyttääksesi tallennetun IBAN-numeron."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Kirjoita kaksi kirjainta ISO-maakoodi, esimerkiksi DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Käytä 1–10 kirjainta, numeroita tai hyfentejä."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "Tilinhaltijan IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Vaaditaan uudelle mandaatille. Jätä tyhjäksi säilyttääksesi tallennetun IBAN-numeron."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Lyhyempi ilmoitusajanjakso on sovittu tilinhaltijan kanssa"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Ota tämä käyttöön vain, jos on olemassa voimassa oleva valtuutus. Säilytä allekirjoitettu valtuutus erillään."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Kirjoita tosiasiallinen pankkisiirron päivämäärä, mukaan lukien hylätty tai palautettuja kokoelmia.Lataa XML ei lasketa esityksen muodossa."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Kirjoita kaksi kirjainta ISO-maakoodi."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Valtakirjan päivämäärä ei voi olla tulevaisuudessa."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Syötä päivämäärä, jolloin maksu lähetetään pankille, välillä määräpäivän ja tämän päivän välillä."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Varmista lyhyemmän ilmoitusajan sopimus."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Tämä valtuutus on jo käytössä kirjeissä tai tietojen vientissä. Sen muutokset edellyttävät erillisen valtuutuksen muutosprosessin ja niitä ei voida tehdä tässä."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Valitse jäsenmaksut"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Valitse enintään 500 jäsenmaksua."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Maksutapa kirjeessä"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Tilisiirto"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA:n suoramainen maksutilaus / ennakkoilmoitus"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "Sähköposti aihe"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Lyhyt sähköpostiviesti"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Aiheessa ei saa olla linja-aukoja."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Valitse enintään 100 jäsenmaksua per sähköpostiryhmä."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Olemassa oleva velkojan tunnus ei voi korvata. Velkojan muuttaminen vaatii uudet valtuudet."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Taloudellinen mallin päivitys"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Pankkitiedot ja mallikirje tallennettu."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Pankki ja kirjallinen mallia"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA-maksuehto päivitetty"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA-maksuehto tallennettu"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA-maksuehto tallennettu"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Muokkaa SEPA-maksuehtoa"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Luo SEPA-maksuehdo"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "Valittu jäsenmaksulla on jo olemassa kirje, jossa on eri maksutapa. Valitse alkuperäinen maksutapa."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Esikatselu"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Jäsenmaksun kirjeitä on luotu"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Luo lasku"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Jäsenmaksusi"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Hei,\n"
+"\n"
+"liitteenä on jäsenmaksuasi koskeva kirje. Kiitos, että tuet seuraamme.\n"
+"\n"
+"Ystävällisin terveisin\n"
+"Hallitus"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Jäsenmaksut eivät voi olla sähköpostitse."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Valitulle jäsenmaksulle on jo olemassa sähköpostin lähetys. Tarkista sen tila kirjearkistosta."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Varmista, että lähetät tiedoston määritellyille vastaanottajille."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Jäsenmaksutiedotteet on asettu. Tarkista niiden tila kirjearkistosta."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Laskut sähköpostitse"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Tätä toimitusta ei voi uudelleen luovuttaa."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Vahvista sähköpostin lähettäminen uudelleen. Jos toimituksen tila on epäselvä, vastaanottaja saattaa saada saman viestin kahdesti."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "Jäsenmaksun sähköposti on odotettavissa uudelleen"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Toimitus on jälleen kerran kielletty."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Kirjeet ja SEPA-tuotanto"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Jäsenmaksun kirje ladattu"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML -tuotanto"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Luo SEPA XML -tiedosto"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML ladataan uudelleen"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Varmista, ettei tiedosto ole lähetetty tai että pankki on hylännyt sen kokonaan."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "SEPA-tiedon vienti poistettu sovelluksesta"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Tiedot poistetaan sovelluksessa. Tämä ei peruuta mitään pankkitilintä. Jäsenmaksut voidaan poistaa uudelleen."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Perhe"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Vartijoita"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Ryhmänvetäjä"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Ryhmä"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "rooli"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Ryhmän jäsenet"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "Päivä, jolloin SEPA-ennakkoilmoitus todella lähetettiin. PDF-tiedoston luominen ei lähetä ilmoitusta."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Lukittu olemassa olevan jäsenmaksulomakkeen tai SEPA-vientin vuoksi."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Loppu on oltava alkunsa jälkeen."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Synnytykset eivät voi olla tulevaisuudessa."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Määrä ei voi olla negatiivinen."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Syötä kelvollinen jäsenmaksun vuosi."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Lähettämispäivää ei voi olla tulevaisuudessa."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Virheellinen jäsen."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Etunimi"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Sukunimi"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Salasana"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Vähintään 12 merkkiä. Käytä tätä sovellusta varten ainutlaatuista salasanaa."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Vahvista salasana"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Salasanat eivät täsmää."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Jäsen"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Klubi logo"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG tai WebP, jopa 2 MB ja 4 miljoonaa pikseliä."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Vaadittava sähköpostiosoite puuttuu."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "Jäsenmaksun sähköposti on odotettavissa"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "Jäsenmaksun sähköposti hyväksytty postipalvelimessa"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Jäsenmaksun sähköpostin lähettäminen epävarmaa"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "Jäsenmaksun sähköpostia ei lähetetty"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Jäsenmaksun kirjeissä on oltava positiivinen summa."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Jäsenmaksu ja jäsen kuuluvat samaan kerhoon."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)sPostin osoite puuttuu."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Lisää ensin kirjeasetuksiin tilinhaltija, lähettäjän osoite ja seuran IBAN."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Lopputulos on liian pitkä. lyhennä tekstiä tai toistuvat paikanhaltijat."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA-valtuutus puuttuu."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Ei aktiivista valtuutusta."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Luotonantajan tunnus on puuttuva."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Logo ei saa olla suurempi kuin 2 MB."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Logo ei saa olla enintään 4 miljoonaa pikseliä ja 8192 pikseliää sivulta."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Käytä pysyvää kuvaa klubin logoina."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Lataa voimassa oleva PNG, JPEG tai WebP-tiedosto. SVG ja muut tiedostomuodot eivät ole sallittuja."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Klubi nimi"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Kaupungin / sijainti"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Hallinta"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Hallitus"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Rahastonhoitaja"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Sihteeri"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Perhenimi"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "Sähköposti"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Puhelin"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Osoite"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Syntymäaika"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Liittymispäivä"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Jäsennumero"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Tila"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Voimassa"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Passiivinen"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Eronnut seurasta"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Ryhmän nimi"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "kuvaus"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "Yleisö"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Kaikki jäsenet"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "otsikko"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Aloita"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Loppu"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Luokka"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "kokous"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Harjoittelu"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "Tapahtuma"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Muut"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "hyväksyminen"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Ehkä"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Hylkää"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Uutiset artikkelit"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Tehtävä"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Eräpäivä"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "jaettu"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Avoin"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "edistymisessä"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Valmis"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Tärkeys"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "Normaali"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "Korkea"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Kokouspöytäkirjasta"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Talkoovuoro"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "jaettu"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Päivämäärä"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Kokouspöytäkirja"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "suunnitelma"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Hyväksytty"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Arkkitehdit"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Jäsenmaksutyyppi"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Vuosimaksu (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Määrä (€ )"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Jäsenmaksun vuosi"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Maksettu"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Ennakkoilmoitus lähetetään"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Tilinhaltija / luotonantaja"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Katu"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Talon numero"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Postin koodi"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Maakoodi"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (valinnainen ETA:n sisällä)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Luotonantajan tunnistus"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Määrä Prefix"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Template aihe"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Kirje Template"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Sulje ja lähettä"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Toistuva veloitus (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Ensimmäinen veloitus (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Kertaveloitus (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Viimeinen veloitus (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Tilinhaltija"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Valtuutuksen viite"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "allekirjoitettu"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Suoraveloituksen tyyppi"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Tilinhaltijan kadu"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Tilinhaltijan kaupunki"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Sopimus ilmoitusajankohtana (kalenteripäivät)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Viimeinen ilmoitus pankille"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Valtuutus on olemassa ja aktiivinen."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Jonossa"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "Lähettäminen"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Hyväksytään postin palvelimella"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Ei lähetetty"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Tarjous epävarma"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "Tapahtuma"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Jäsenmaksu"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Maksutyyppejä"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Sisällytä voimassa oleva IBAN."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "IBAN-koko tai SEPA-maakoodi on voimassa."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Tämän IBANin kansallisen tilin osan on oltava vain numeroita."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN-tunnus on kuitenkin voimassa."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC:llä on 8 tai 11 merkkiä ISO 9362 -muodossa."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Kirjoita voimassa oleva luotonantajan tunnus."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Saksan luotonantajan tunniste on 18 merkkiä."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Luotonantajan tunnistuskeikkumaksut ovat voimassa."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Viittaukset vaativat 1–35 sallittua SEPA-merkintä (ei liioittelua)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Viittaukset eivät voi johtaa tai seurata tiloja tai kaareja, tai sisältävät //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "SEPA-teksti sisältää virheellisiä merkkejä tai ylittää %(maximum)s merkin rajan. Tarkista nimet, osoitteet ja maksutiedot."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Luotonantajan osoite vaatii kaupunkikoodin ja ISO-maakoodin."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Tämä vientiprofiili edellyttää BIC:tä luotonantajan tilille."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Jäsenmaksun valitti kahdesti."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Jäsenmaksu tai sen liittyvä tieto kuuluu toiselle kerholle."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Jäsenmaksu on jo maksettu."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Jäsenmaksun tiedot on jo ladattu. Lataa olemassa oleva tiedosto uudelleen."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr "Suoran maksun määrä on oltava välillä 0,01 € ja 999,999,999.99."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Eräpäivän on oltava tuleva TARGET-järjestelmän pankkipäivä."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": SEPA-suoraveloitusvaltakirja puuttuu."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Maksuohje kuuluu toiselle kerholle."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Valtuutus on epäaktiivinen tai peruutettu."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Tämä kertaluonteinen/lopullinen ohje on jo tuotu ulos."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Tilinhaltijan osoite vaatii kaupunkikoodin ja ISO-maakoodin."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Tämä vientiprofiili vaatii BIC:n tälle tilille."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Valtuutuksen päivämäärä on tulevaisuudessa."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Viimeinen pankkien toimittamispäivä on voimassa."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Valtuutusta ei ole käytetty vähintään 36 kuukauden ajan."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Kokouksen järjestys on vaadittava."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "Ilmoitusajan on oltava 1–14 kalenteripäivää."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Ennakkoilmoituksen lähetyspäivä puuttuu tai vaadittu ilmoitusaika ei täyty."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Yksittäinen/lopullinen valtuutus voi sisältää vain yhden maksun per vienti."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Valitse vähintään yksi avoin jäsenmaksu."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Enintään 500 jäsenmaksua per vienti."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA-validointi ei ole käytössä tai on virheellinen. Ota yhteyttä palvelun ylläpitäjään."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Tiedosto ei noudata DK-validointischemaa. Tarkista velkojan ja mandaatin tiedot."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Epäluonteinen"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s tietue"
+msgstr[1] "%(counter)s tietuetta"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Liian monta kirjautumisyritystä. Kokeile uudelleen 15 minuutin kuluttua."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Kirjaudu sisään"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Kirjautuminen epäonnistui"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Kirjautuminen epäonnistui. Tarkista sähköpostisi ja salasana."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Kirjaudu ulos"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Paljon yrityksiä, yritä uudelleen myöhemmin."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Tämä kutsu on vanhentunut tai sitä on jo käytetty."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Tälle sähköpostiosoitteelle on jo olemassa tili. Kirjaudu sisään ensin ja avaa sitten uudelleen kutsu."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Tälle sähköpostiosoitteelle on jo olemassa tili. Kirjaudu sisään ensin."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Kutsu hyväksytty"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Tervetuloa! Käyttöoikeutesi on asetettu."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Maksettu"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Päivitetään"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Luotu"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s tallennettu."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Editointi %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Luo yhteensä %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Poistetut jäsenmaksut eivät voi olla poistettavissa. Jos mahdollista, poista tiedot ensin sovelluksessa."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Jäsenet lähtevät"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Poistettu"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Tallenna."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Tämä tieto on edelleen käytössä jäsenmaksujen yhteydessä eikä sitä voida poistaa."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Kirjaa jäsenyyden päättyminen"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Arkistoi"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Poista tietue"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Tapahtuman vastaus"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Vastaus on tallennettu."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Päivitetyn tehtävän tilanne"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Yhteystiedot päivitetään"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Yhteystiedot tallennettu."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Yhteystiedot"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Klubit luodaan"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Kirjoita klubin nimi. Voit luoda enintään kolme klubia päivässä."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Omat seurasi"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Seura: jäsenet ja pääsy"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Seuran logo poistettu"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Seuran logo poistettu."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Klubi logo muuttuu"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Seuran logo tallennettu."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Kutsu luotu"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Kutsu peruutettu"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Viimeinen järjestelmänvalvoja on säilytettävä pääsy."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Käyttöoikeus päivitetty"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Rooli tallennettu."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Seuran pääsy peruutettu"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Klubin käyttöoikeus on päättynyt. Henkilökohtainen tili ja klubidata on säilytetty."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Poista seuran käyttöoikeus"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Kokeile vielä kerran, ja yritä 15 minuutissa."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Salasana muutettu"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Salasana muutettu. Muut istunnot on mitätöity."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Virheellinen salasana tai kaksivaiheinen tunnistautuminen on jo käytössä."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Kahden faktorin autentikointi on käytössä"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "Kaksivaiheinen tunnistautuminen on nyt käytössä."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Koodi on voimassa, yritä uudelleen."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Klubin roolisi edellyttää kahden faktorin autentikaatiota."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "Kaksivaiheinen tunnistautuminen on poistettu käytöstä"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Virheellinen salasana tai koodi."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Oma tili"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "syntymäpäivä"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "Ikä"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Syntymäpäivä tasavuotena"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Kyllä"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Syntymäpäivä %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "vienti "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Ei ole käytettävissä olevia rekisteröityjä."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Varmista ensin tiedoston kelpoisuus nykyiselle kerholle."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Tiedot ovat muuttuneet. Tarkista tiedosto uudelleen."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "tuonnin"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "Tuotiin %(count)s jäsen."
+msgstr[1] "Tuotiin %(count)s jäsentä."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Tuonti peruutettiin. Tietoja ei tuotu. Tarkista jäsennumerot ja muut tiedot uudelleen."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Valitse XLSX tiedosto, joka ei ole suurempi kuin 2 MB."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Pakkaamaton tiedosto on liian suuri."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Voit tuoda jopa 1000 jäsentä kerralla."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Ensimmäinen nimi, viimeinen nimi ja jäsennumero sarakkeita tarvitaan."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Enintään 1000 jäsentä tuonnissa."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Rivi %(line)s: jäsennumero esiintyy useammin kuin kerran."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Rivi %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Tiedosto ei sisällä jäseniä."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Tiedostoa ei voi lukea. Käytä voimassa olevaa XLSX-tiedostoa."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Tuontijäsenet"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Kokeile siis uudelleen."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "Pyyntöä ei pystytty vahvistamaan turvallisesti. Lataa sivun uudelleen ja yritä uudelleen."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Takaisin yleiskatsaus"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Rekisteri ei ole saatavilla."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Tätä sivua ei ole olemassa tai sinulla ei ole siihen pääsyä."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Hakemus ei ole tällä hetkellä saatavilla."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Kokeile uudelleen myöhemmin."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Tervetuloa klubiin"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Mukava nähdä sinua."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Kirjaudu OpenClubManageriin."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "Sähköpostiosoite"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Tunnistautumissovelluksen koodi"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Kirjaudu sisään"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Unohditko salasanasi?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Tarvitsetko pääsyn? Pyydä klubin hallinnolta henkilökohtainen kutsu."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Lähetämme sinulle palautuslinkin, jos tälle sähköpostiosoitteelle on olemassa tili."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Pyyntö linkki"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Palaa kirjautumissivulle"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Salasana tallennettu."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Voit nyt kirjautua sisään uudella salasanallasi."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Uusi salasana"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Tallenna salasana"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Tämä linkki on voimassa tai päättyy."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Pyydä uutta linkkiä"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Tarkista sisäänkirjautuminen."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Jos tälle sähköpostiosoitteelle on olemassa tili, saat palautuslinkin. Tarkista myös roskapostikansiosi."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"OpenClubManager-tilisi salasanan vaihtamista on pyydetty.\n"
+"\n"
+"Avaa tämä linkki tunnin kuluessa:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Jos et ole pyytänyt uutta salasanaa, et tarvitse tehdä mitään."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Nollaa OpenClubManager-salasanasi"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "SINUN YKSITYISKOHTAINEN KÄYTTÖOΙΚUUS"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Tervetuloa yhdistykseen."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Käytä kutsusi asettaaksesi pääsyn."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Hyväksy kutsu"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Onko sinulla jo tili?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Kirjaudu sisään ensin"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "ja avaa sitten uudelleen kutsulinkin."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Siirry sisältöön"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Päänavigointi"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Lähellä menu"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "Sinun klubisi"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Sinun tietosi, sinun tietosi"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Avoin lähdekoodi · Itsenäinen"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Kirjaudu ulos"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Avoin menu"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "saavuttaa enemmän yhdessä."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Avoin lähdekoodi. laitteistosi. käsissäsi."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Klubin roolisi edellyttää kahden faktorin autentikaatiota. Aseta se päästäksesi klubin tietoihin."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Kahden faktorin autentikointi"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Ei vielä sallittu"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Lisäkoodi, jonka saat sovelluksestasi, suojaa pääsyäsi."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Kirjautumisesi on suojattu toisella tekijällä."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Poista kaksivaiheinen tunnistautuminen käytöstä"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Nykyinen salasana"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Poista käytöstä"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "QR-koodi autentikoinnin asetuksiin"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Skannaa koodi autentikaatiosovelluksella. Säilytä asetustunnus turvallisessa paikassa."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Aseta avain"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "Kopioitu"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Kokeile kopioida"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Kopioi"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Kuusinumeroinen koodi"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Vahvista aktivointi"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Ota tunnistussovellus käyttöön"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Vaihda salasana"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Salasanan muuttaminen mitätöi kaikki muut istunnot."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Jäsenet ja perhe"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Edit yhteystiedot"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "Pieniä hetkiä, jotka liittyvät meihin"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Vuosittainen tarkastus %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "Vuosi"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Filter syntymäpäivä"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Kaikki syntymäpäivä"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Syntymäpäivät tasavuosina"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Näytä"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Merkkipäivä"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Ikä %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Täyttää %(value0)s vuotta"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s syntymäpäivät"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Ei syntymäpäivää rekisteröity"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Lisää syntymäpäivämäärät jäsenen hallinnossa."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Yksi tili, kaikki klubit."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Valitse klubi"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Avaa"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Et ole vielä liittynyt mihinkään kerhoon. Hyväksy kutsu tai luo oma kerho."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Luo uusi klubi"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Luo klubi"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "Tervetuloa"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Hei ja %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Onneksi olette täällä.Täällä on sinun klubisi silmäyksellä."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Lisää jäsen"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Minun jäsenyyteni"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s uutta"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "Viimeisten 30 päivän aikana"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Osan klubista yhdessä"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Tulevat tapahtumat"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Seuraava tapahtuma: %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Huone jaettuja kokemuksia"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Avoimet tehtävät"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Kaikki tärkeä yhdessä paikassa"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Maksamattomat jäsenmaksut"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Maksu odotetaan"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Yhdessä"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Sinun ryhmäsi"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Tule mukaan, tule mukaan"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Kaikki tapahtumat"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Ei tapahtumia vielä"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Seuraava yhteinen hetki alkaa täältä."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Luo tapahtuma"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Tehtävät yhdellä silmäyksellä"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Kaikki tehtävät"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Merkitse %(value0)s tehdyksi"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Korkea prioriteetti"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Kaikki tehty"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Seuraavat tehtävät näkyvät täällä."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Uutiset klubistasi"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Kaikki uutiset"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Pysy yhteydessä täällä"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Uutisia ja tietoja klubillesi."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Julkaise uutisia"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Tulevat syntymäpäivä"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Syntymäpäivät näkyvät täällä, kun ne on tallennettu."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Klubin rahoitus"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Tallennetaan vastaanotetut maksut"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Hallinnoi jäsenmaksuja"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Perhe ja minä"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Yhteystiedot hallinta"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Jäsen on merkitty jätettyä. olemassa olevat tiedot säilytetään."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Kokouksen pöytäkirjat siirretään arkistoon."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Tämä merkintä poistetaan pysyvästi. Liittyvät tiedot voidaan myös poistaa."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Peruuta"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Viimeisin päivitys: %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Muokkaa"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Vastaukset"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s osallistuminen"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s Ehkä"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s hylkäsi kutsun"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Tilisi on liitettävä jäsenyyden vastaamiseen."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Muuta tilaa"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Tallenna"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Perheenjäsenet"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Kokouspöytäkirjan tehtävät"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Luo tehtävä"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Näihin minuutteihin ei ole vielä mitään tehtävää."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Historian muutos"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Takaisin jäsenille"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Tuoda olemassa olevat jäsenluettelot turvallisesti."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Lataa Excel-malli"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s jäsenet vahvistettu"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Dataa ei ole vielä tuotu. Tarkista esikatselu ja vahvista tuonti."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Nimi"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "Numero"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Tuonti %(value0)s jäsentä"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Valitse Excel-tiedosto"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Käytä mallia tai XLSX-tiedostoa sarakkeiden kanssa"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "ja"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "Käytä YYY-MM-DD päivämäärät. Ei yli 1000 jäsentä ja 2 MB tiedostoa kohden."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Jäsenluettelo (.xlsx )"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Vahvista tiedosto"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Jos virheitä ilmenee, koko tuonti peruutetaan. Voit sitten kutsua ihmisiä osioon \"Seura ja käyttöoikeudet\"."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "Klubisi on järjestetty"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " ”%(value0)s”"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Tuo"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Luo yhteensä %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Rahoitusjohtaminen"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA-maksuehdot"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Kirjeet ja vienti"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "etsiminen %(value0)s …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Etsi %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Suodatin tilanne"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Kaikki tilat"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Haku"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Nollaa"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s jäsen"
+msgstr[1] "%(counter)s jäsentä"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "valinta"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Päivä & aika"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Aikaa slot"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Kirjoittanut"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Määrä"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Vuosimaksu"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Toiminta"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Valitse jäsenmaksu %(value0)s:lle %(value1)s:lle"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA tuonti"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "avoin %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Sivu %(current)s yhteensä %(pages)s sivusta · %(counter)s tietue"
+msgstr[1] "Sivu %(current)s yhteensä %(pages)s sivusta · %(counter)s tietuetta"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Edellinen"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Seuraava"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Ei vastaavia rekisteröityjä"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Aloita täällä"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Kokeile eri hakua tai nollaa suodattimet."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Kun tallenteet on luotu, löydät ne täältä."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Tämä henkilö menettää välittömästi pääsyn %(value0)s. Heidän henkilökohtainen tili, pääsy muihin kerhoihin ja olemassa oleva kerhon tieto säilyvät. Uuden kutsun tarvitaan pääsyn palauttamiseksi."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Sinun klubisi"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Hallitse klubia"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Tunnistetun symbolin klubisi - navigoinnissa, klubien valinnassa ja PDF-eksporteissa."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Uudet jäsenmaksulomakkeet käyttävät nykyistä logoa. Aiemmin luodut lomakkeet säilyttävät alkuperäisen ulkoasun."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Tallenna logo"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Poista logo"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Kutsu valmis"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Tämä linkki on vain nyt näkyvissä. se on voimassa seitsemän päivää ja sitä voidaan käyttää kerran. jakaa se vain kutsutun henkilön kanssa."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Kutsu-linkki"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "QR-koodi henkilökohtaiseen kutsulle"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Anna käyttöoikeus"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Uusia tilejä voidaan luoda vain henkilökohtaisen kutsun kautta."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Luo kutsu-linkki"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Odotettavat kutsut"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s • kunnes %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Peruuta valtuutus"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Ei odottavia kutsuja."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Seuran pääsy"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "Henkilö"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Käyttöoikeus"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Rulki %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Poista käyttöoikeus"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Tapahtumaloki"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Viimeiset 50 toimintoa. Sisältö, salasanat ja kutsulinkit eivät ole tallennettu tähän."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Ei aktiivisuutta vielä."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Kokeile uudelleen myöhemmin. pyyntösi ei voinut käsitellä juuri nyt."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Avaa katsaus tai lataa edellinen sivu uudelleen."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "viittaus"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Takaisin klubin rahoitukseen"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Viimeiset 100 laskua ja raporttia. Lataa tallennetut tiedostot uudelleen."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Jäsenmaksukirjeet"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Luotu"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "asiakirja"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "Sähköposti toimitus"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "Lataa PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Lisää uudelleen lähetysjonoon"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP:n hyväksyminen ei vahvista vastaanottoa. Jos tila on epäselvä, tarkista ensin sähköpostilaatikko tai sähköpostipalvelin. Vastaanottaja, viesti ja PDF-tiedosto pysyvät muuttumattomina."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Lähetä uudelleen; kaksinkertaiset sähköpostit ovat mahdollisia, jos tilanne on epävarma."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Ei ole vielä luotu kirjeitä."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA vienti"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "Suoraveloituksia %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Poistettu sovelluksesta"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "Lataa XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Peruuta vienti sovelluksessa"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Tämä ei peru suoraveloitusta pankissa. Älä koskaan lähetä pankkiin uudelleen tiedostoa, jonka olet jo toimittanut."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Asiakirja ei ole toimitettu tai se on pankin täysimääräisesti hylätty."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "SEPA-rahoitusta ei ole vielä luotu."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA Suora velka · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "YKSITYLLISET jäsenmaksulomakkeet"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Validaa, lataa ja lähetä sitten pankkitilisi kautta."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Yksi henkilökohtainen sähköpostiosoite per jäsenmaksulla, jossa on liitetty oma PDF-tiedosto."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Yksi maksu per jäsenyys, yhdessä PDF-tiedostossa."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Pankki ja mallit"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Muoto: pain.008.001.08 · Euro · CORE · rakenteiset osoitteet. Vahvista lähetyspäivät ja muodon hyväksyminen pankkisi kanssa. Ennakkotiedot on jo lähetettävä. Export ei kerää rahaa eikä kirjaa maksua."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Tarkista sähköpostiosoitteet, aihe ja viesti ennen lähettämistä. Kukin sähköposti sisältää vain kyseisen jäsenen kirjeen. Aiemmin luotuja lähetyksiä ei luoda uudelleen."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Pohjaan lisätään jäsenen tiedot. Aiemmin luotujen kirjeiden numero ja sisältö säilyvät. PDF-tiedoston luominen ei lähetä ennakkoilmoitusta."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Valitse kaikki"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Tyhjennä valinta"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Tarkista vastaanottajat"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Olen tarkistanut vastaanottajat ja haluan lähettää nämä sähköpostit PDF-lisäosien kanssa."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Vahvista poisto"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Näytä ennakko"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "Lataa SEPA XML -tiedosto"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "Kirjaudu sähköpostitse lähettämiseen"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Luo kirjeet PDF-muodossa"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Valmis vientiin"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Suoraveloitukset"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "kokonaismäärä"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Velkoja"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "Tilinpäätös"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Veloituspäivä"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Suora maksaminen"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Tiedosto on validoitu DK-schemaa vastaan. Tämä ei vahvista pankin erityisiä sääntöjä tai todellista tilin käytettävyyttä."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "Kirjeenvaihtoehto · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · eräpäivä %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Ennakkoilmoitus: %(value0)s kerätään %(value1)s tililtä %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Luotonantajan tunnus: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Valtuutuksen viite: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Siirrä sivulle %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Maksutiedot: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Palaa mandaatteihin"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "SEPA CORE -suoramaksun todelliset tiedot, jotka on hyväksytty."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Tallenna valtuutus"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Pankki- ja keräilytunnukset suojattuun paikkaan."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Luo maksuohje"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Ei aktiivinen"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Ei vielä määräyksiä"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Kirjaa allekirjoitettu valtakirja, jotta jäsenmaksut voidaan periä suoraveloituksella."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Yksi lähettäjä, yksi malli. henkilökohtaiset kirjeet klubillesi."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Pankkitiedot käytetään jäsenmaksulaskujen ja SEPA-raporttien lähettämiseen."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "Klubin IBAN on tallennettu."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Template paikanhaltijat"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Vain teksti ja nämä paikanhaltijat sallitaan. olemassa olevat kirjaimet säilyttävät alkuperäisen mallinsa."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Tallenna malli"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Valitse kieli"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Valonmuoto mahdollistaa"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Pimeä muoti mahdollistaa"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Pimeä muoti"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Aseta oma klubi"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Tilisi on valmis. Ota kaksivaiheinen tunnistautuminen käyttöön nyt."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Valitse salasana. Seuraavaksi varmenna tili autentikointisovelluksella."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Aseta tili"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Tämä asennuslinkki on voimassa tunnin ajan ja sitä voidaan käyttää kerran."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Kirjaudu pääsyavaimella"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Pääsyavaimet"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Pääsyavaimella voit kirjautua ilman salasanaa. Jos käytät YubiKey-avainta, valitse selaimessa ”Turva-avain” ja noudata ohjeita."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Ota käyttöön toinen pääsyavain tai tunnistussovellus ennen tämän pääsyavaimen poistamista."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Poista ”%(name)s”"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Vahvista poisto"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Hallitaksesi pääsyavaimia kirjaudu ulos ja kirjaudu uudelleen sisään pääsyavaimella. Avaa sitten ”Oma tili” viiden minuutin kuluessa."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Passkeyin nimi"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "E.g. YubiKey avausringissäni"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Lisää salasana"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Tämä selain ei voi käyttää passkeys-tunnisteita tässä sivussa. Avaa HTTPS-osoite selaimessa, joka tukee passkeys-tunnisteita."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Vahvista pääsyavain selaimen ohjeiden mukaan."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Pääsyavainta ei vahvistettu. Voit yrittää uudelleen."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Tämä avain on jo rekisteröity tilillesi."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Tämä laite ei tue pyydettyä avainta. Kokeile FIDO2-turvalaitetta, jossa on PIN-koodi tai biometrinen tunnistus."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Jotkut asiat menivät väärin.Lataa sivun uudelleen ja yritä uudelleen."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Ota JavaScript käyttöön selaimessasi, jotta voit käyttää passkeys-tunnistautumista."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Roolisi edellyttää kaksivaiheista tunnistautumista. Ota käyttöön pääsyavain tai tunnistussovellus, jotta pääset seuran tietoihin."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Autentikointisovellus"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Voit kirjautua sisään käyttämällä salasanaasi ja koodia sovelluksestasi."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Poista tunnistussovellus käytöstä"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Valitse salasana. Suojaa tilisi seuraavassa vaiheessa pääsyavaimella tai tunnistussovelluksella."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Nykyinen salasana on väärä."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Käyttäjätunnuksen ja salasanan avulla kirjautuminen"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Salasana lisätty"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Salasana tallennettu."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Salasana poistettu."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Varmennuskoodi on virheellinen. Käytä uutta koodia."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Kirjaudu uudelleen pääsyavaimella, jotta voit hallita turva-avaimiasi."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Olet jo allekirjoitettu."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Kirjoita nimi, jonka koko on jopa 80 merkkiä."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Salasana tallennettu. Kirjaudu sisään käyttämällä uutta salasanaasi."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Salasana poistettu"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Salasana poistettu. Ole hyvä ja kirjaudu uudelleen."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Tässä osoitteessa ei voi kirjautua pääsyavaimella."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Kirjautuminen pääsyavaimella epäonnistui. Aloita alusta."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Pääsyavaimen käyttöönotto epäonnistui. Yritä uudelleen."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Ota ensin käyttöön toinen pääsyavain tai tunnistussovellus."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Kirjaudu uudelleen pääsyavaimella, jotta voit ottaa tunnistussovelluksen käyttöön."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Vahvista kirjautumisesi"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Syötä nykyinen kuuden numeron koodi, jonka olet saanut autentikointisovelluksestasi."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Käytä eri tiliä"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Kirjaudu tälle tilille pääsyavaimella."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Kirjautumisyrityksesi on vanhentunut. Anna sähköpostiosoitteesi ja salasana uudelleen."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "Klubitilin IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Kirjoita kolmen kirjaimen valuuttakodin, kuten EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Pankki-eksportit (CSV tai CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Enintään 5 MB ja 10 000 liiketoimintaa. Suositeltu muoto: CAMT V8 XML varauksille."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Tiedoston on oltava 5 MB tai pienempi."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "10 - erillinen"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Tilaus: 1 234 56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Ajankohta: 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Ei tarjolla"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Kartta määrä sarakkeella tai sekä maksu- ja luottoluettelot."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Jokainen CSV-kolumnista voidaan kaaperoida vain yhteen kenttään."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Vaihda olemassa olevat tehtävät, mukaan lukien jakautuneet määrät"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Valitse jopa 500 liiketoimintaa kerralla."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Osasumma etumerkkeineen"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Tallenna sääntönä tulevia tapahtumia varten"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Lisätekstinä vastaava (vaihtoehtoinen)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Esimerkiksi, syötä \"sähkö\", jos sama toimittaja laskuttaa myös vettä. Ohjeen mukaan sinun on vahvistettava tämä kategoria."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "pankkitilanteet tai tasapainon todisteet"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Tiliotteella näkyvä tili"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Kirjauspäivä"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Arvo päivämäärä"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Erillinen luottoluokka"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Erillinen laskutuskolumn"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Valuutta"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Vastapuoli"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "Puolue IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Maksun viite"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Transaktio kuvaus"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Pankki viittaus"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Maksun yksilöivä viite (EndToEndId)"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Pankki luokkaa"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Tarkista kymmenenkertainen erillis ja sarakkeiden kartta."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Virheellinen summa."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Määrä on liian suuri."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Tuetut muodot ovat DD.MM.YYY, DD.MM-YY, YYY-MM-DD ja DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Tämä CSV-tunnus koodaus ei ole tuettu."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Tallenna CSV tai CAMT XML -tiedosto."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV: n on oltava pääluokka, jonka kolumnit eivät ole enintään 80."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV-johdot ovat eri sarakkeiden määrät."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "CSV-piste on liian pitkä."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Voit tuoda jopa 10 000 liiketoimintaa kerralla."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV-tiedosto on tyhjä tai vailla."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV:ssä ei ole liiketoimia."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Tilin ilmoitus ei vastaa valitsemasi klubin tiliä."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Valtio ei vastaa klubin tiliä."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Velka ja luottotulot on oltava positiivisia. vain yksi osapuoli voi olla määrä."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV-sarja %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Vaarallinen tai epävarma XML. DTD:t ja ulkoiset yksiköt ovat kiellettyjä."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Valitse CAMT.053 V2 tai V8 XML-eksportti varaamien liiketoimintojen osalta."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "Summa puuttuu CAMT-tiedostosta."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT-ilmoitus sisältää toisen valuutan."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT-tiedoston summat on annettava ilman etumerkkiä."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMT-maksu tai luottoluokitusindikaattori on puutteellinen tai epäselvä."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT-tiedosto ei sisällä pankkitilanteita."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT-tiedosto sisältää toisen tilin. tuodaan jokainen klubi tili erikseen."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT-tiedosto sisältää varaamattomia liiketoimia. vienti vain varaamattomat liiketoimet."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "CAMT-paketti puuttuu yksittäisistä määristä. Käytä kohteitettyä vientiä."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "CAMT-linjan kohde käyttää eri valuutta."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "CAMT-linjan kohde on negatiivinen määrä."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMT-maksu tai luottoluokitus on voimassa."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT-linjan kohteet eivät lisää varaamasta summasta."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT-tiedosto ei sisällä varautuneita liiketoimia."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "pankkitoiminnot · Vuosittainen pankkitilin täsmäytys"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Tämä klubin tili on jo olemassa."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Luodaan klubin tili"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Lisää klubin tiliä"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Muokkaa jakautuvia liiketoimia tapahtumatietojen sivulla."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Pankkitoiminta luokitellaan nopean määrityksen avulla"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Kauppojen luokitus: %(count)s"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Käytettävissä olevat tehtävät pidetään: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Tiedosto on tyhjä tai liian suuri."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "pankkien tuonti ennakkoilmoitus luotu"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Tämä tiedosto on jo ladattu. voit tarkistaa sen olemassa olevan tuonnin."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Pankin vienti"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Valitse CAMT V8 XML-eksportin varaamien liiketoimintojen saatavuuden mukaan. Voit myös tuoda CSV-CAMT V2/V8 ja CSV-MT940 karttaamalla niiden sarakkeita."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Tämä tiedosto on jo tuotu."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Pankkitiedon tuonti – kenttien kartoitus vahvistettu"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Varmista, että haluat tuoda tiedot, jotka on tarkastettu."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Vahvista CSV-sarakkeiden kartoitus ensin."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Esikatselu on muuttunut. Tarkista se uudelleen ja vahvista."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "pankkitoiminnot tuodaan"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Tuodut liiketoimet: %(count)s. Mahdolliset kopioinnit: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Tarkastelu pankkien tuonnista"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Alkuperäinen pankkitalous latautui"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Tämä kategoria on jo olemassa."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Pankki muuttuu"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Luotu pankkikokous"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Pankkityypit"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Sääntö vaatii täsmälleen yhden luokan ja vastapuolten IBAN tai luotonantajan ID."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Sääntöjen lisäkirja on näkyvä tässä tapahtumassa."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Pankkitoiminta luokiteltu ja säännöt luotu"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Pankkijärjestelyjen luokitus"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Kohdistus tallennettu."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Luokitellaan pankkitilanteita"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Pankkitapahtumien luokittelusääntö käytössä"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Pankkitapahtumien luokittelusääntö poistettu käytöstä"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Vuosittainen pankkien sovitteluvaihto on"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Vuosittainen pankkitilin täsmäytys · %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Säännös vastaa IBAN- tai luotonantajan tunnistetta, liiketoimintasuuntaa ja kaikkia määriteltyjä kuvauksia."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Useat säännöt ehdottavat eri luokkiin.Valitse kategoria manuaalisesti."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Valitse, tuodaanko tai poista jokainen mahdollinen kopio."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Valitse vähintään yksi kategoria."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Luokka kuuluu toiseen klubiin."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Jakautuvien määrien on lisättävä täsmällinen pankkitapahtuman määrä."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Jakautuvien määrien on oltava saman merkkinä kuin pankkitilanteessa ja ne eivät voi olla nolla."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Jäsenmaksun hinta {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Hyvä {mitglied},\n"
+"\n"
+"pyydämme sinua maksamaan vuoden {jahr} jäsenmaksun, jonka suuruus on {betrag}.\n"
+"\n"
+"Maksun tyyppi: {beitragsart}\n"
+"Jäsennumero: {mitgliedsnummer}\n"
+"Eräpäivä: {faelligkeit}\n"
+"\n"
+"Kiitos, että tuet seuraamme."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Hyvää katsoa,\n"
+"Hallituksen"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Tilin nimi"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Sininen"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Vihreä"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Tea"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Purppu"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Pink"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "oranssi"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Punainen"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Graa"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "väri"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Oma tilin välinen siirto"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Veloitus"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Hyvitys"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Kirjoitettu: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Alkusaldo"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Lopputuloksena lausunnon"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Sisältö"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Maksajan/maksuviittauksen tiedot"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Määritelmä"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Yhdistys"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Tapahtuma"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "muotoilu"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Transaktiot"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "mallia"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "voimassa, kunnes"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "tasapaino"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Huomautus"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Vuosittainen pankkitilin täsmäytys · %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Vain määrättyjen liiketoimintojen"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Suodatin"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Yhteenveto %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Valitut liiketoimet"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Valitse yksi kategoria..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Kaikki valitut valitaan"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s valittu"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Säästää tehtäviä..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Kohdistusta ei voitu tallentaa."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Tallennusta ei voitu vahvistaa. Lataa uudelleen ja tarkista kohde."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Valitse kaikki tapahtumat tällä sivulla"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Valitse tapahtuma, joka on päivitetty %(booked_on)s %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Tuntematon vastakkainasettelu"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Kaupan luokka päivitetään %(booked_on)s %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Jaettu tilitapahtuma"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Lisätietoja / Split"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Ei tapahtumia vastaa tätä valintaa."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Sivut %(number)s %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Määräysvaatimukset"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Säännöt ehdottavat luokituksia. olemassa olevat tehtävät säilytetään."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· luotu %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Ota käyttöön"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Kun luokitellaan tapahtuma, voit tallentaa sään, jota voidaan käyttää tuleviin tapahtumiin."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Rahoitusjohtaminen"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Luokat hyödyllisyydelle, lahjoituksille ja muille klubipalveluille."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Sinun luokituksesi"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Värit auttavat sinua tunnistamaan tehtäviä yhdellä silmäyksellä."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Tulot ja menot"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Luo ensimmäinen luokka"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Esimerkiksi, lisää \"Sähkö\" tai \"Jäsenmaksut\"."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Edit kategoriat"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Uusi kategoria"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Päivitä nimi, väri ja tarkoitus."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Kuvausnimi tekee liiketoimen luokittelusta helpompaa."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Tallenna muutokset"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Luo kategoria"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Valmista ennakkoilmoitus"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Luo tili"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Tuonti pankkitilanteita, luokitella liiketoimet ja sovittaa tasapainot."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Seuran pankkitilit"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Avoimet liiketoimet"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Luo ensin klubin tili IBAN-tilin avulla, jonka jälkeen voit ladata pankkituloja."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Viimeaikainen tuonti"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Pankkien vientiä ei ole vielä nostettu."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Lataa alkuperäinen tiedosto"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Tuonti täydellinen"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Tuodut liiketoimet: %(imported_count)s. Mahdolliset kopioinnit: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Näytä liiketoimet"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. Kartta CSV-kolumni"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Tarkista ehdotetut sarakkeet ja kymmenenkertainen eristäjä. kadonneet valuutat ovat virheellisiä %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Kolumn kartta ja alkuperäinen ennakko"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Tarkista ja tallenna sarakemuotoilu"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Tarkastele liiketoimia"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Löydetyt tapahtumat: %(count)s. Esikatselu näyttää ensimmäiset 200 tapahtumaa. Kaikki vahvistetut tapahtumat tuodaan automaattisesti."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Tilanne CAMT-ilmoituksesta"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Loppusaldo"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Tällaiset tasapainot soveltuvat yksittäiseen raporttiin.Lue vuosittaiset tasapainot erikseen vuosittaisessa sovittelussa."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "mahdollinen duplikati"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Transaktio näkyy tiedostossa useita kertoja"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Vakuutus: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "mahdollisten duplikateiden ratkaiseminen"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Nämä merkinnät muistuttavat jo tuoduista tapahtumista. Ne voivat myös olla aitoja toistuvia maksuja."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Kohde %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Valitse toimenpide"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "On jo olemassa — ohita"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Erillinen liiketoimi - tuonti"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Olen tarkistanut tilin, määrät ja ennakkoarvio ja haluan tuoda nämä liiketoimet."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Tuontioperaatioita"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Pankkitilin hallinta"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "pankkitoiminnot"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Luokat"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "Puolue IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Arvo päivämäärä"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Alkuperäinen pankki"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Luokka ja jakaantunut määrä"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Voit jakaa maksun eri kategorioihin. Kokonaissumma on %(amount)s %(currency)s. Lisääksesi uuden jaon, täytä lisärivi ja tallenna."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Ehdotuksen mukaan: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Lähde: %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Tallenna kohdistus"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Luo uusi kategoria"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · kirjauspäivän mukaan"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Tuontitapahtumat"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Saapuvat maksut tilisiirrot mukaan lukien"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Lähtevät maksut tilisiirrot mukaan lukien"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Epäluokatut liiketoimet"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Tuontitilojen varauspäivämäärät: %(booked_on)s - %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Sovittelu tarkistaa, ovatko luvut samaa mieltä. Tarkista täydellisyys, tukevat asiakirjoja, muita tiliä ja pieniä rahaa erikseen."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Avoin taso: %(opening_balance)s %(currency)s · Laskettu sulkeva taso: %(expected)s %(currency)s · Sulkeva tason ilmoitus: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Ero: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Kirjoita avoin ja suljettu tasapaino sovittaa tili."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Tarkastele määrättömät liiketoimet"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Yhteensä luokasta"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Oma tilin välinen siirto – tarkastelu erikseen"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Ei ole vielä luokiteltu mitään liiketoimia."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Tilanne pankkitilanteessa"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Tallenna ja vertaile saldoja"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Järjestelmän asetukset"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "lajitellaan"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Oletus"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Järjestys"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Nouseva"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Laskeva"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Lajittele"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Jäsenmaksun muistutus numero %(number)s · Päivämäärä: %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Jäsenmaksun määrä"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Eräpäivä %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit ennakkoilmoitus: Keräämme %(amount)s %(date)s tililtä %(iban)s, jota ylläpitää %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Siirrä %(amount)s %(date)s seuraaviin:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Jäsenmaksun muistutus. Veroa ei eritelty."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Jäsenmaksut"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Sivut %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "vienti %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Kutsu"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Salasana"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "pankkien tuonti"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Vuosittainen pankkitilin täsmäytys"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Monivaiheisen tunnistautumisen palautus palveluntarjoajan toimesta"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Asennus on valmis"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Esimerkki luodut tiedot"

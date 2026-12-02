@@ -1,0 +1,31 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "و\"مقارنة %(name)s\" قد انتهكت."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "تأكد من أن هذا القيمة هو عدد متعدد من حجم الخطوة %(limit_value)s، بدءا من %(offset)s, على سبيل المثال %(offset)s, %(valid_value1)s, %(valid_value2)s, وما إلى ذلك."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "تأكد من أن هذا القيمة هو عدد متعدد من حجم الخطوة %(limit_value)s."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "هذا كلمة المرور قصيرة جدًا. يجب أن تحتوي على ما لا يقل عن %d حرف."
+msgstr[1] "هذا كلمة المرور قصيرة جدًا. يجب أن تحتوي على ما لا يقل عن %d حرف."
+msgstr[2] "هذا كلمة المرور قصيرة جدًا. يجب أن تحتوي على ما لا يقل عن %d حرف."
+msgstr[3] "هذا كلمة المرور قصيرة جدًا. يجب أن تحتوي على ما لا يقل عن %d حرف."
+msgstr[4] "هذا كلمة المرور قصيرة جدًا. يجب أن تحتوي على ما لا يقل عن %d حرف."
+msgstr[5] "هذا كلمة المرور قصيرة جدًا. يجب أن تحتوي على ما لا يقل عن %d حرف."

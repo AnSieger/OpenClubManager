@@ -1,8 +1,8 @@
-{% load i18n %}
+{% load i18n club_language %}
 {% load static club_tags %}
 <!doctype html>
-{% get_current_language as LANGUAGE_CODE %}
-<html lang="{{ LANGUAGE_CODE }}">
+{% active_locale as language %}
+<html lang="{{ language }}" dir="{{ language|text_direction }}">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fb"><meta name="color-scheme" content="light">

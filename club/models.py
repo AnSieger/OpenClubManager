@@ -1,9 +1,9 @@
-from django.utils.translation import gettext_lazy
+from django.utils.translation import gettext, gettext_lazy, gettext_noop
 import uuid
 from django.conf import settings
 from django.db import models
 from django.db.models import Q
-from django.utils import timezone
+from django.utils import formats, timezone
 
 class Club(models.Model):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
@@ -134,7 +134,7 @@ class Minutes(Scoped):
 class FeeType(Scoped):
     name = models.CharField(gettext_lazy('Beitragsart'), max_length=100)
     amount = models.DecimalField(gettext_lazy('Jahresbeitrag (€)'), max_digits=10, decimal_places=2)
-    def __str__(self): return f'{self.name} · {self.amount} €'
+    def __str__(self): return f'{self.name} · {formats.number_format(self.amount, decimal_pos=2)} €'
 
 class Payment(Scoped):
     member = models.ForeignKey(Member, on_delete=models.PROTECT, verbose_name=gettext_lazy('Mitglied'))
@@ -161,9 +161,14 @@ class FinanceSettings(models.Model):
     creditor_id = models.CharField(gettext_lazy('Gläubiger-ID'), max_length=35, blank=True)
     invoice_prefix = models.CharField(gettext_lazy('Nummernpräfix'), max_length=10, default='OCM')
     next_invoice_number = models.PositiveIntegerField(default=1)
-    letter_subject = models.CharField(gettext_lazy('Betreff der Vorlage'), max_length=200, default='Mitgliedsbeitrag {jahr}')
-    letter_body = models.TextField(gettext_lazy('Briefvorlage'), max_length=6000, default='Guten Tag {mitglied},\n\nhiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n\nBeitragsart: {beitragsart}\nMitgliedsnummer: {mitgliedsnummer}\nFälligkeit: {faelligkeit}\n\nVielen Dank für deine Unterstützung unseres Vereins.')
-    letter_footer = models.TextField(gettext_lazy('Gruß und Absender'), max_length=1000, default='Mit freundlichen Grüßen\nDer Vorstand')
+    letter_subject = models.CharField(gettext_lazy('Betreff der Vorlage'), max_length=200, default=gettext_noop('Mitgliedsbeitrag {jahr}'))
+    letter_body = models.TextField(gettext_lazy('Briefvorlage'), max_length=6000, default=gettext_noop('Guten Tag {mitglied},\n\nhiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n\nBeitragsart: {beitragsart}\nMitgliedsnummer: {mitgliedsnummer}\nFälligkeit: {faelligkeit}\n\nVielen Dank für deine Unterstützung unseres Vereins.'))
+    letter_footer = models.TextField(gettext_lazy('Gruß und Absender'), max_length=1000, default=gettext_noop('Mit freundlichen Grüßen\nDer Vorstand'))
+    def letter_template(self, name):
+        value = getattr(self, name)
+        default = self._meta.get_field(name).get_default()
+        return gettext(default) if value == default else value
+
     @property
     def iban(self):
         from .encryption import decrypt_finance
@@ -174,9 +179,9 @@ class FinanceSettings(models.Model):
         self.encrypted_iban = encrypt_finance(value)
 
 class BankAccount(Scoped):
-    name = models.CharField('Kontobezeichnung', max_length=100)
+    name = models.CharField(gettext_lazy('Kontobezeichnung'), max_length=100)
     encrypted_iban = models.BinaryField(default=bytes)
-    currency = models.CharField('Währung', max_length=3, default='EUR')
+    currency = models.CharField(gettext_lazy('Währung'), max_length=3, default='EUR')
     csv_profile = models.JSONField(default=dict, blank=True)
     def __str__(self): return self.name
     @property
@@ -196,7 +201,7 @@ class BankImport(Scoped):
     encrypted_source = models.BinaryField()
     encrypted_data = models.BinaryField()
     format = models.CharField(max_length=30)
-    state = models.CharField(max_length=12, default='draft', choices=[('draft', 'Vorschau'), ('imported', 'Importiert')])
+    state = models.CharField(max_length=12, default='draft', choices=[('draft', gettext_lazy('Vorschau')), ('imported', gettext_lazy('Importiert'))])
     imported_at = models.DateTimeField(null=True)
     imported_count = models.PositiveIntegerField(default=0)
     skipped_count = models.PositiveIntegerField(default=0)
@@ -206,11 +211,11 @@ class BankImport(Scoped):
         ordering = ['-created_at']
 
 class BankCategory(Scoped):
-    COLORS = [('blue', 'Blau'), ('green', 'Grün'), ('teal', 'Türkis'), ('purple', 'Violett'),
-              ('pink', 'Pink'), ('orange', 'Orange'), ('red', 'Rot'), ('gray', 'Grau')]
-    name = models.CharField('Kategorie', max_length=100)
-    color = models.CharField('Farbe', max_length=10, choices=COLORS, default='blue')
-    is_transfer = models.BooleanField('Eigener Kontoübertrag', default=False)
+    COLORS = [('blue', gettext_lazy('Blau')), ('green', gettext_lazy('Grün')), ('teal', gettext_lazy('Türkis')), ('purple', gettext_lazy('Violett')),
+              ('pink', gettext_lazy('Pink')), ('orange', gettext_lazy('Orange')), ('red', gettext_lazy('Rot')), ('gray', gettext_lazy('Grau'))]
+    name = models.CharField(gettext_lazy('Kategorie'), max_length=100)
+    color = models.CharField(gettext_lazy('Farbe'), max_length=10, choices=COLORS, default='blue')
+    is_transfer = models.BooleanField(gettext_lazy('Eigener Kontoübertrag'), default=False)
     class Meta:
         constraints = [models.UniqueConstraint(fields=['club', 'name'], name='unique_bank_category')]
         ordering = ['name']
@@ -231,10 +236,10 @@ class BankRule(Scoped):
     @property
     def description(self):
         data = self.conditions
-        parts = ['Abbuchung' if data.get('direction') == 'debit' else 'Gutschrift']
+        parts = [gettext('Abbuchung') if data.get('direction') == 'debit' else gettext('Gutschrift')]
         if data.get('iban'): parts.append('IBAN …' + data['iban'][-4:])
-        if data.get('creditor_id'): parts.append('Gläubiger-ID ' + data['creditor_id'])
-        if data.get('contains'): parts.append('Text: ' + data['contains'])
+        if data.get('creditor_id'): parts.append(gettext('Gläubiger-ID: %(value0)s') % {'value0': data['creditor_id']})
+        if data.get('contains'): parts.append(gettext('Text: %(text)s') % {'text': data['contains']})
         return ' · '.join(parts)
 
 class BankTransaction(Scoped):
@@ -264,8 +269,8 @@ class BankAllocation(Scoped):
 class BankYear(Scoped):
     account = models.ForeignKey(BankAccount, on_delete=models.PROTECT, related_name='years')
     year = models.PositiveIntegerField()
-    opening_balance = models.DecimalField('Anfangsbestand', max_digits=14, decimal_places=2)
-    closing_balance = models.DecimalField('Endbestand laut Kontoauszug', max_digits=14, decimal_places=2)
+    opening_balance = models.DecimalField(gettext_lazy('Anfangsbestand'), max_digits=14, decimal_places=2)
+    closing_balance = models.DecimalField(gettext_lazy('Endbestand laut Kontoauszug'), max_digits=14, decimal_places=2)
     encrypted_note = models.BinaryField(default=bytes)
     class Meta:
         constraints = [models.UniqueConstraint(fields=['account', 'year'], name='unique_bank_account_year')]
@@ -351,6 +356,31 @@ class Audit(models.Model):
     occurred = models.DateTimeField(auto_now_add=True)
     class Meta: ordering = ['-occurred']
 
+    @property
+    def action_label(self):
+        if self.action in ('Export xlsx', 'Export pdf'):
+            return gettext('Export %(format)s') % {'format': self.action.split()[-1].upper()}
+        return gettext(self.action)
+
+    @property
+    def object_label(self):
+        from .permissions import RESOURCES
+        for model, _plural, singular, _readers, _writers in RESOURCES.values():
+            if model.__name__ == self.object_type:
+                return singular
+        labels = {
+            'Club': gettext_noop('Verein'), 'ClubLogo': gettext_noop('Vereinslogo'),
+            'User': gettext_noop('Konto'), 'Access': gettext_noop('Vereinszugänge'),
+            'Invite': gettext_noop('Einladung'), 'Passkey': gettext_noop('Passkey'),
+            'BankAccount': gettext_noop('Konto'), 'BankImport': gettext_noop('Bankimport'),
+            'BankCategory': gettext_noop('Bankkategorie'), 'BankRule': gettext_noop('Zuordnungsregeln'),
+            'BankTransaction': gettext_noop('Bankumsätze'), 'BankYear': gettext_noop('Jahresabgleich'),
+            'ContributionInvoice': gettext_noop('Beitragsschreiben'), 'InvoiceEmail': gettext_noop('E-Mail-Versand'),
+            'SepaMandate': gettext_noop('Mandat'), 'SepaBatch': gettext_noop('SEPA-XML'),
+        }
+        return gettext(labels.get(self.object_type, self.object_type)) if self.object_type else ''
+
+
 class Throttle(models.Model):
     key = models.CharField(max_length=64, unique=True)
     count = models.PositiveIntegerField(default=0)
@@ -361,3 +391,28 @@ class TwoFactor(models.Model):
     secret = models.BinaryField()
     enabled = models.BooleanField(default=False)
     last_step = models.BigIntegerField(default=-1)
+
+
+class PasskeyUserHandle(models.Model):
+    user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, primary_key=True)
+    handle = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)
+
+
+class Passkey(models.Model):
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='passkeys')
+    name = models.CharField(max_length=80)
+    credential_id = models.BinaryField(max_length=1023, unique=True)
+    credential_data = models.BinaryField()
+    sign_count = models.PositiveBigIntegerField(default=0)
+    backup_eligible = models.BooleanField(default=False)
+    created_at = models.DateTimeField(auto_now_add=True)
+    last_used_at = models.DateTimeField(null=True, blank=True)
+
+
+class PasskeyChallenge(models.Model):
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, null=True)
+    name = models.CharField(max_length=80, blank=True)
+    origin = models.CharField(max_length=300)
+    state = models.JSONField()
+    expires_at = models.DateTimeField(db_index=True)

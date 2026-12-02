@@ -1,0 +1,490 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: gu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "સમયક્ષેત્ર %(current_timezone)sમાં %(datetime)s કયો સમય દર્શાવે છે તે નક્કી થઈ શક્યું નથી. તે સમય બે વાર આવતો હોઈ શકે અથવા તે અસ્તિત્વમાં ન હોય."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(date_field_label)sના %(lookup_type)s માટે %(field_label)s અનન્ય હોવું જોઈએ."
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "આ %(field_label)s ધરાવતું %(model_name)s પહેલેથી છે."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "આ %(field_labels)s ધરાવતું %(model_name)s પહેલેથી છે."
+
+msgid "Change"
+msgstr "બદલો"
+
+msgid "Clear"
+msgstr "દૂર કરો"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "“%(name)s”ની શરત પૂરી થતી નથી."
+
+msgid "Currently"
+msgstr "હાલમાં"
+
+msgid "Email"
+msgstr "ઇમેઇલ"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "દશાંશ ચિહ્ન પછી વધુમાં વધુ %(max)s અંક હોવો જોઈએ."
+msgstr[1] "દશાંશ ચિહ્ન પછી વધુમાં વધુ %(max)s અંક હોવા જોઈએ."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "દશાંશ ચિહ્ન પહેલાં વધુમાં વધુ %(max)s અંક હોવો જોઈએ."
+msgstr[1] "દશાંશ ચિહ્ન પહેલાં વધુમાં વધુ %(max)s અંક હોવા જોઈએ."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "કુલ વધુમાં વધુ %(max)s અંક હોવો જોઈએ."
+msgstr[1] "કુલ વધુમાં વધુ %(max)s અંક હોવા જોઈએ."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "ફાઇલના નામમાં વધુમાં વધુ %(max)d અક્ષર હોવો જોઈએ. હાલ તેમાં %(length)d અક્ષર છે."
+msgstr[1] "ફાઇલના નામમાં વધુમાં વધુ %(max)d અક્ષર હોવા જોઈએ. હાલ તેમાં %(length)d અક્ષર છે."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "આ મૂલ્યમાં ઓછામાં ઓછો %(limit_value)d અક્ષર હોવો જોઈએ. હાલ તેમાં %(show_value)d અક્ષર છે."
+msgstr[1] "આ મૂલ્યમાં ઓછામાં ઓછા %(limit_value)d અક્ષર હોવા જોઈએ. હાલ તેમાં %(show_value)d અક્ષર છે."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "આ મૂલ્યમાં વધુમાં વધુ %(limit_value)d અક્ષર હોવો જોઈએ. હાલ તેમાં %(show_value)d અક્ષર છે."
+msgstr[1] "આ મૂલ્યમાં વધુમાં વધુ %(limit_value)d અક્ષર હોવા જોઈએ. હાલ તેમાં %(show_value)d અક્ષર છે."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "મૂલ્ય %(offset)sથી શરૂ કરીને %(limit_value)sના પગલે મળતું હોવું જોઈએ, જેમ કે %(offset)s, %(valid_value1)s, %(valid_value2)s વગેરે."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "મૂલ્ય %(limit_value)sનો ગુણાંક હોવું જોઈએ."
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "મૂલ્ય %(limit_value)s અથવા તેનાથી વધુ હોવું જોઈએ."
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "મૂલ્ય %(limit_value)s અથવા તેનાથી ઓછું હોવું જોઈએ."
+
+msgid "Enter a list of values."
+msgstr "મૂલ્યોની યાદી દાખલ કરો."
+
+msgid "Enter a number."
+msgstr "સંખ્યા દાખલ કરો."
+
+msgid "Enter a valid date."
+msgstr "માન્ય તારીખ દાખલ કરો."
+
+msgid "Enter a valid date/time."
+msgstr "માન્ય તારીખ અને સમય દાખલ કરો."
+
+msgid "Enter a valid email address."
+msgstr "માન્ય ઇમેઇલ સરનામું દાખલ કરો."
+
+msgid "Enter a valid integer."
+msgstr "માન્ય પૂર્ણાંક દાખલ કરો."
+
+msgid "Enter a valid time."
+msgstr "માન્ય સમય દાખલ કરો."
+
+msgid "Enter a valid value."
+msgstr "માન્ય મૂલ્ય દાખલ કરો."
+
+msgid "Enter a whole number."
+msgstr "પૂર્ણાંક દાખલ કરો."
+
+msgid "Enter new password"
+msgstr "નવો પાસવર્ડ દાખલ કરો"
+
+msgid "Enter the same password as before, for verification."
+msgstr "ચકાસણી માટે અગાઉ દાખલ કરેલો જ પાસવર્ડ ફરી દાખલ કરો."
+
+msgid "New password"
+msgstr "નવો પાસવર્ડ"
+
+msgid "New password confirmation"
+msgstr "નવા પાસવર્ડની પુષ્ટિ કરો"
+
+msgid "No"
+msgstr "ના"
+
+msgid "No file was submitted."
+msgstr "કોઈ ફાઇલ મોકલવામાં આવી નથી."
+
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "કોઈ ફાઇલ મોકલવામાં આવી નથી. ફૉર્મનું એન્કોડિંગ તપાસો."
+
+msgid "Null characters are not allowed."
+msgstr "NUL અક્ષર વાપરી શકાતો નથી."
+
+msgid "Old password"
+msgstr "જૂનો પાસવર્ડ"
+
+msgid "Password"
+msgstr "પાસવર્ડ"
+
+msgid "Password change"
+msgstr "પાસવર્ડ બદલો"
+
+msgid "Password change successful"
+msgstr "પાસવર્ડ સફળતાપૂર્વક બદલ્યો"
+
+msgid "Password confirmation"
+msgstr "પાસવર્ડની પુષ્ટિ કરો"
+
+msgid "Password reset"
+msgstr "પાસવર્ડ ફરી સેટ કરો"
+
+msgid "Password reset complete"
+msgstr "પાસવર્ડ ફરી સેટ થયો"
+
+msgid "Password reset sent"
+msgstr "પાસવર્ડ ફરી સેટ કરવા સંદેશ મોકલ્યો"
+
+msgid "Password reset unsuccessful"
+msgstr "પાસવર્ડ ફરી સેટ ન થઈ શક્યો"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "કાં તો ફાઇલ મોકલો અથવા હાલની ફાઇલ દૂર કરવાનું બૉક્સ પસંદ કરો. બંને એકસાથે ન કરો."
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "માન્ય વિકલ્પ પસંદ કરો. %(value)s ઉપલબ્ધ વિકલ્પોમાં નથી."
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "માન્ય વિકલ્પ પસંદ કરો. આ વિકલ્પ ઉપલબ્ધ નથી."
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "પાસવર્ડ %(verbose_name)s સાથે ખૂબ મળતો આવે છે."
+
+msgid "The submitted file is empty."
+msgstr "મોકલેલી ફાઇલ ખાલી છે."
+
+msgid "The two password fields didn’t match."
+msgstr "બંને પાસવર્ડ સરખા નથી."
+
+msgid "This field cannot be blank."
+msgstr "આ ક્ષેત્ર ખાલી રાખી શકાતું નથી."
+
+msgid "This field cannot be null."
+msgstr "આ ક્ષેત્ર માટે મૂલ્ય જરૂરી છે."
+
+msgid "This field is required."
+msgstr "આ ક્ષેત્ર ભરવું જરૂરી છે."
+
+msgid "This password is entirely numeric."
+msgstr "આ પાસવર્ડમાં માત્ર અંકો છે."
+
+msgid "This password is too common."
+msgstr "આ પાસવર્ડ ખૂબ સામાન્ય છે."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "આ પાસવર્ડ ખૂબ ટૂંકો છે. તેમાં ઓછામાં ઓછો %d અક્ષર હોવો જોઈએ."
+msgstr[1] "આ પાસવર્ડ ખૂબ ટૂંકો છે. તેમાં ઓછામાં ઓછા %d અક્ષર હોવા જોઈએ."
+
+msgid "Unknown"
+msgstr "અજ્ઞાત"
+
+msgid "Upload a valid image. The file you uploaded was either not an image or a corrupted image."
+msgstr "માન્ય ચિત્ર અપલોડ કરો. અપલોડ કરેલી ફાઇલ ચિત્ર નથી અથવા ક્ષતિગ્રસ્ત છે."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "%(value)r માન્ય વિકલ્પ નથી."
+
+msgid "Yes"
+msgstr "હા"
+
+msgid "Your old password was entered incorrectly. Please enter it again."
+msgstr "તમે દાખલ કરેલો જૂનો પાસવર્ડ ખોટો છે. ફરી દાખલ કરો."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "તમારો પાસવર્ડ સામાન્ય રીતે વપરાતો પાસવર્ડ ન હોવો જોઈએ."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "તમારા પાસવર્ડમાં માત્ર અંકો ન હોવા જોઈએ."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "તમારો પાસવર્ડ તમારી અન્ય વ્યક્તિગત વિગતો સાથે ખૂબ મળતો ન હોવો જોઈએ."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "તમારા પાસવર્ડમાં ઓછામાં ઓછો %(min_length)d અક્ષર હોવો જોઈએ."
+msgstr[1] "તમારા પાસવર્ડમાં ઓછામાં ઓછા %(min_length)d અક્ષર હોવા જોઈએ."
+
+msgid "and"
+msgstr "અને"
+
+msgid "email address"
+msgstr "ઇમેઇલ સરનામું"
+
+msgid "first name"
+msgstr "નામ"
+
+msgid "last name"
+msgstr "અટક"
+
+msgid "midnight"
+msgstr "મધરાત"
+
+msgid "noon"
+msgstr "બપોર"
+
+msgid "username"
+msgstr "વપરાશકર્તાનું નામ"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” માન્ય મૂલ્ય નથી."
+
+msgid "Monday"
+msgstr "સોમવાર"
+
+msgid "Mon"
+msgstr "સોમ"
+
+msgid "Tuesday"
+msgstr "મંગળવાર"
+
+msgid "Tue"
+msgstr "મંગળ"
+
+msgid "Wednesday"
+msgstr "બુધવાર"
+
+msgid "Wed"
+msgstr "બુધ"
+
+msgid "Thursday"
+msgstr "ગુરુવાર"
+
+msgid "Thu"
+msgstr "ગુરુ"
+
+msgid "Friday"
+msgstr "શુક્રવાર"
+
+msgid "Fri"
+msgstr "શુક્ર"
+
+msgid "Saturday"
+msgstr "શનિવાર"
+
+msgid "Sat"
+msgstr "શનિ"
+
+msgid "Sunday"
+msgstr "રવિવાર"
+
+msgid "Sun"
+msgstr "રવિ"
+
+msgid "January"
+msgstr "જાન્યુઆરી"
+
+msgid "jan"
+msgstr "જાન્યુ"
+
+msgctxt "alt. month"
+msgid "January"
+msgstr "જાન્યુઆરી"
+
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "જાન્યુ"
+
+msgid "February"
+msgstr "ફેબ્રુઆરી"
+
+msgid "feb"
+msgstr "ફેબ્રુ"
+
+msgctxt "alt. month"
+msgid "February"
+msgstr "ફેબ્રુઆરી"
+
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "ફેબ્રુ"
+
+msgid "March"
+msgstr "માર્ચ"
+
+msgid "mar"
+msgstr "માર્ચ"
+
+msgctxt "alt. month"
+msgid "March"
+msgstr "માર્ચ"
+
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "માર્ચ"
+
+msgid "April"
+msgstr "એપ્રિલ"
+
+msgid "apr"
+msgstr "એપ્રિલ"
+
+msgctxt "alt. month"
+msgid "April"
+msgstr "એપ્રિલ"
+
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "એપ્રિલ"
+
+msgid "May"
+msgstr "મે"
+
+msgid "may"
+msgstr "મે"
+
+msgctxt "alt. month"
+msgid "May"
+msgstr "મે"
+
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "મે"
+
+msgid "June"
+msgstr "જૂન"
+
+msgid "jun"
+msgstr "જૂન"
+
+msgctxt "alt. month"
+msgid "June"
+msgstr "જૂન"
+
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "જૂન"
+
+msgid "July"
+msgstr "જુલાઈ"
+
+msgid "jul"
+msgstr "જુલાઈ"
+
+msgctxt "alt. month"
+msgid "July"
+msgstr "જુલાઈ"
+
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "જુલાઈ"
+
+msgid "August"
+msgstr "ઑગસ્ટ"
+
+msgid "aug"
+msgstr "ઑગસ્ટ"
+
+msgctxt "alt. month"
+msgid "August"
+msgstr "ઑગસ્ટ"
+
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "ઑગસ્ટ"
+
+msgid "September"
+msgstr "સપ્ટેમ્બર"
+
+msgid "sep"
+msgstr "સપ્ટે"
+
+msgctxt "alt. month"
+msgid "September"
+msgstr "સપ્ટેમ્બર"
+
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "સપ્ટે"
+
+msgid "October"
+msgstr "ઑક્ટોબર"
+
+msgid "oct"
+msgstr "ઑક્ટો"
+
+msgctxt "alt. month"
+msgid "October"
+msgstr "ઑક્ટોબર"
+
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "ઑક્ટો"
+
+msgid "November"
+msgstr "નવેમ્બર"
+
+msgid "nov"
+msgstr "નવે"
+
+msgctxt "alt. month"
+msgid "November"
+msgstr "નવેમ્બર"
+
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "નવે"
+
+msgid "December"
+msgstr "ડિસેમ્બર"
+
+msgid "dec"
+msgstr "ડિસે"
+
+msgctxt "alt. month"
+msgid "December"
+msgstr "ડિસેમ્બર"
+
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "ડિસે"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "a.m."
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "p.m."
+msgstr "PM"

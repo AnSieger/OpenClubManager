@@ -1,0 +1,107 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "Imeshindikana kutambua %(datetime)s katika ukanda wa saa wa %(current_timezone)s. Huenda muda huo una maana zaidi ya moja au haupo."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "Thamani ya %(field_label)s lazima iwe ya kipekee kwa %(date_field_label)s %(lookup_type)s."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "Tayari kuna %(model_name)s yenye %(field_labels)s hizi."
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "Sharti “%(name)s” halijatimizwa."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "Hakikisha idadi ya tarakimu baada ya kitenganishi cha desimali haizidi %(max)s."
+msgstr[1] "Uhakika kwamba hakuna zaidi ya maeneo ya %(max)s ya kumi."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "Hakikisha idadi ya tarakimu kabla ya kitenganishi cha desimali haizidi %(max)s."
+msgstr[1] "Uhakika kwamba hakuna zaidi ya %(max)s sifa kabla ya nusu ya kumi."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "Hakikisha jumla ya tarakimu haizidi %(max)s."
+msgstr[1] "Uhakika kwamba hakuna zaidi ya %(max)s sifa kwa jumla."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "Jina la faili linapaswa kuwa na vibambo visivyozidi %(max)d. Kwa sasa lina %(length)d."
+msgstr[1] "Uhakika jina hili la fil ni kwa kiasi kikubwa %(max)d karatasi (na ina %(length)d)."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Thamani hii inapaswa kuwa na angalau vibambo %(limit_value)d. Kwa sasa ina %(show_value)d."
+msgstr[1] "Uhakika kwamba thamani hii ina angalau %(limit_value)d karatasi (ya %(show_value)d)."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Thamani hii inapaswa kuwa na vibambo visivyozidi %(limit_value)d. Kwa sasa ina %(show_value)d."
+msgstr[1] "Uhakika kwamba thamani hii ina zaidi ya %(limit_value)d karatasi (ya %(show_value)d)."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "Kuanzia %(offset)s, ongeza %(limit_value)s katika kila hatua ili kupata thamani zinazokubalika, kama vile %(offset)s, %(valid_value1)s, %(valid_value2)s na kuendelea."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "Hakikisha thamani hii inagawanyika kwa %(limit_value)s bila baki."
+
+msgid "Null characters are not allowed."
+msgstr "Herufi batili za NUL haziruhusiwi."
+
+msgid "Password reset sent"
+msgstr "Maelekezo ya kuweka nenosiri upya yametumwa"
+
+msgid "The two password fields didn’t match."
+msgstr "Manenosiri mawili uliyoweka hayalingani."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "Nenosiri hili ni fupi sana. Lazima liwe na angalau vibambo %d."
+msgstr[1] "Barua pepe hii ni ya shida. inapaswa kuwa na angalau %d karatasi."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "Thamani %(value)r si chaguo halali."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "Nenosiri lako haliwezi kuwa mojawapo ya manenosiri yanayotumiwa sana."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "Nenosiri lako haliwezi kuwa na tarakimu pekee."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "Nenosiri lako halipaswi kufanana sana na taarifa zako binafsi."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "Nenosiri lako lazima liwe na angalau vibambo %(min_length)d."
+msgstr[1] "Barua pepe yako lazima iwe na angalau %(min_length)d karatasi."
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” si thamani halali."

@@ -1,0 +1,3805 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "概览"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "会员"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "家庭"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "小组"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "活动"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "俱乐部动态"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "任务"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "值班安排"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "会议记录"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "会费与财务"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "生日"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "访问权限不可用"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "页面没有找到"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "暂时不可用"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "只允许使用列出的{花括号}占位符。不可使用格式、属性或代码。"
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "俱乐部IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "如果要保留已保存的IBAN，请留空。"
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "输入两个字母的ISO国家代码,例如 DE。"
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "使用1～10个字母、数字或字母。"
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "账户持有人的 IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "适用于新的授权。 请留空以保留已保存的IBAN。"
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "与账户持有者达成更短通知期"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "仅在存在有效授权时启用此功能。请将已签署的授权文件单独保存。"
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "请输入实际向银行提交的日期，包括被拒绝或退回的扣款。仅下载 XML 文件不算提交。"
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "输入两字母的ISO国家代码。"
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "授权日期不能是未来的日期。"
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "输入一个在授权日期和今天之间的银行提交日期。"
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "确认采用更短的通知期限。"
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "此授权已在信函或导出中使用。更改其身份需要单独的授权更改流程，并且不能在此处进行。"
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "选择会员费"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "最多选择 500 个会员费。"
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "信中支付方式"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "银行转账"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA 直接存款 / 提前通知"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "电子邮件主题"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "短信短信"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "该主题不应包含线路断裂。"
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "每一次邮件批量最多选择 100 个会员费。"
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "已经使用的债权人标识不能被覆盖。更改债权人需要新的授权。"
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "金融模板更新"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "已保存银行信息和模板。"
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "银行详细信息和信件模板"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA 授权已更新"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA 授权已记录"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA 授权已保存"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "编辑 SEPA 授权"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "创建 SEPA 授权"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "已选择的会员费已经有一个带有不同支付方式的通知。请选择原始的支付方式。"
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "预览"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "会员费信函已生成"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "生成发票"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "您的会员费"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"您好！\n"
+"\n"
+"随信附上您的会费通知。感谢您对本俱乐部的支持。\n"
+"\n"
+"此致\n"
+"理事会"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "已缴清的会费不能再发送缴费通知邮件。"
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "已经存在一个与已选择的会员费相关的电子邮件通知。请在通知存档中查看其状态。"
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "确认已发送给列出的收件人。"
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "会员费的电子邮件已排队处理。请在信件存档中查看其状态。"
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "电子邮件发票"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "此交付不能再被推迟。"
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "再次确认发送。如果送达状态不确定，则可能发送重复邮件。"
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "会员费电子邮件已排队"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "交付又被推翻了。"
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "信件和SEPA出口"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "会员费信函已下载"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML 出口"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "生成 SEPA XML 文件"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML 重新下载"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "请确认文件尚未提交，或已被银行整份拒绝。"
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "已在应用中撤销 SEPA 导出记录"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "已在应用中撤销导出记录。这不会取消任何银行指令。可以重新导出这些会费。"
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "家庭"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "守护者"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "组长"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "组"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "角色"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "组成员"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "实际发送 SEPA 扣款预通知的日期。生成 PDF 不会发送通知。"
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "由于已存在的会员费通知或 SEPA 导出而锁定。"
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "结局必须在开始后。"
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "未來的出生日期也不能。"
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "这个数字不能是负面的。"
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "输入一个有效的会员费年度。"
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "发送日期不能在未来。"
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "残疾人。"
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "名"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "姓"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "密码"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "至少 12 个字符。 为此应用程序使用唯一的密码。"
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "确认密码"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "密码不匹配。"
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "会员"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "俱乐部LOGO"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG、JPEG 或 WebP,高达 2 MB 和 4 百万 像素。"
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: 已缺少有效的电子邮件地址。"
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "会员费电子邮件已排队"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "会员费电子邮件已通过邮件服务器接收"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "会员费电子邮件发送不确定"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "会员费电子邮件未发送"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "会费通知中的金额必须大于零。"
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "会员费和会员必须属于同一个俱乐部。"
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s邮政地址不见了。"
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "首先,将帐户持有者、发送地址和俱乐部IBAN添加到字母设置中。"
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "完成的信是太长的,短短文本或重复的位置持有者。"
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s：缺少SEPA指令。"
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s：没有有效的授权。"
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "信用证人缺席。"
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "标志不应大于2MB。"
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "标志必须每侧不超过400万像素和8192像素。"
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "使用一个固定图像作为俱乐部标志。"
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "加载有效的 PNG、JPEG 或 WebP 文件,不允许 SVG 和其他文件格式。"
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "俱乐部名称"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "城市 / 地点"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "管理"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "理事会"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "财务主管"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "秘书"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "家庭名称"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "电子邮件"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "电话"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "地址"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "出生日期"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "入会日期"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "会员编号"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "状态"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "有效"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "被动"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "已退会"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "组名称"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "描述"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "观众"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "所有成员"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "标题"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "开始"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "结局"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "类别"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "會議"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "训练"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "事件"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "其他"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "接受"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "也许"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "拒绝"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "新闻文章"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "任务"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "付款到期日"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "被分配到"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "待处理"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "进展"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "已完成"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "优先级"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "正常"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "高"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "会议时间"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "志愿服务班次"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "被分配到"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "日期"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "会议记录"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "草案"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "已批准"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "档案"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "费用类型"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "年度费用（欧元）"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "金额(€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "会员费年度"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "支付日期"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "提前通知发送"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "会计持有者/信托人"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "街道"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "房屋号码"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "邮政代码"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "国家代码"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC(在欧盟内可选)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "信用者身份"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "预定号"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "模板主题"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "字典模板"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "关闭和发送"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "重复(RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "第一集(FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "单一排行(OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "最终收藏(FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "账户持有人"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "授权编号"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "签名"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "收藏序列"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "会计师街道"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "会计师的城市"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "协议通知期限(日历日期)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "最后提交给银行"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "存在且有效。"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "已加入队列"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "发送"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "通过邮件服务器接受"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "未发送"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "交付不确定"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "事件"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "会员费"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "费用类型"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "输入有效的IBAN。"
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "无效的 IBAN 长度或 SEPA 国家代码。"
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "该 IBAN 的国家账户部分必须仅包含数字。"
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN 校验和无效。"
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "一个BIC有8或11个字符在ISO 9362格式。"
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "输入有效的债权人身份证。"
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "德国债权人身份证有18个字符。"
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "信用者身份证是无效的。"
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "参考需要 1 至 35 个允许的 SEPA 字符(没有字符)。"
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "参考不能有引导或追踪空间或滑板,或包含 //。"
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "一个 SEPA 文本包含无效字符或超过 %(maximum)s 检查姓名、地址和支付信息。"
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "信用地址需要一个城市和ISO国家代码。"
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "此出口资料需要对债权人账户的BIC。"
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr "：会员费已选择两次。"
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "一份会员费或其相关记录属于另一个俱乐部。"
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr "：会员费已支付。"
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr "会费已导出。请重新下载现有文件。"
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr "直接存款金额必须在0.01 至999,999,999 欧元之间。"
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr "：到期日必须是未来的 TARGET 工作日。"
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr "不存在 SEPA 规定的要求。"
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "该授权属于另一个俱乐部。"
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "授权已失效或被撤销。"
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "此一次性/最终指令已导出。"
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "帐户持有者的地址需要一个城市和ISO国家代码。"
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "此出口资料需要BIC来获得此账户。"
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "授权日期为未来。"
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "最后的银行提交日期是无效的。"
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "授权未使用超过 36 个月。"
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "收藏序列是无效的。"
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "通知期限必须为1至14个日历日。"
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "未填写预通知的发送日期，或未满足提前通知的期限要求。"
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "仅限一次性/最终授权只能包含每批次出口中的一张会员费。"
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "至少选择一个未支付的会员费。"
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "每一次导出不超过 500 份会员费。"
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA 验证模式缺失或无效。请联系服务器管理员。"
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "文件不符合 DK 验证模式。请检查债权人和授权信息。"
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "未分配"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s 条记录"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "尝试次数过多。 请在 15 分钟后再次尝试。"
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "登录"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "登录失败"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "登录失败。请检查您的电子邮件和密码。"
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "退出登录"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "多试,再试后再试。"
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "此次邀请已失效、过期或已被使用。"
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "已经存在一个与此电子邮件关联的账户。请先登录，然后重新打开邀请。"
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "已经存在一个与此电子邮件相关的账户。 请先登录。"
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "邀请已接受"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "欢迎！您的访问权限已设置。"
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "已支付"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "更新"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "创建"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s 已保存。"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "编辑 %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "创建 %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "导出的会员费不能被删除。如果适用，请先在应用程序中删除导出。"
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "成员离开"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "删除"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "保存。"
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "此记录仍然用于会员费，无法删除。"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "纪录出发"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "归档"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "删除记录"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "事件回应"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "您的回复已保存。"
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "任务状态更新"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "联系人更新"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "已保存联系方式。"
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · 联系细节"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "俱乐部创建"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "输入一个俱乐部名称,您可以创建每天最多三个俱乐部。"
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "你的俱乐部"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "俱乐部及权限"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "移除俱乐部标志"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "移除俱乐部标志。"
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "俱乐部标志改变"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "保存俱乐部标志。"
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "邀请已创建"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "取消邀请"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "最后管理员必须保留访问权限。"
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "访问权限已更新"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "角色已保存。"
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "取消俱乐部访问权限"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "会员权限已结束。个人账户和俱乐部数据已保留。"
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "终止俱乐部访问权限"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "多试,再试15分钟。"
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "密码已更改"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "密码已更改。其他会话已失效。"
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "密码无效，或已启用双重身份验证。"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "双因素身份验证已启用"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "双重身份验证已启用。"
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "代码不适用,再试一次。"
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "您的俱乐部角色需要双重身份验证。"
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "双重身份验证已禁用"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "密码或验证码无效。"
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "我的账户"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "生日"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "老年"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "米兰生日"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "是"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "生日 %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "出口 "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "没有记录可用。"
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "首先验证当前俱乐部的文件。"
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "数据已更改。请重新验证文件。"
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "进口"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "已导入 %(count)s 名会员。"
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "进口取消了. 没有数据被进口. 查看会员号码和其他详细信息。"
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "选择一个 XLSX 文件不大于 2 MB。"
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "未包装的文件太大了。"
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "您可以同时进口1000名会员。"
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "第一名、最后名和会员号列是必要的。"
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "每人不超过1000名成员。"
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "行 %(line)s: 双重会员号。"
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "第%(line)s章: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "文件不包含会员。"
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "文件无法阅读. 使用有效的 XLSX 文件。"
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "进口成员"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "请再试一次。"
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "请求无法安全验证。请刷新页面并重新尝试。"
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "回到概述"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "记录不存在"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "此页面不存在，或者您没有访问权限。"
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "目前,该申请尚未提供。"
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "再试一次后。"
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "欢迎来到您的俱乐部"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "很高兴见到你。"
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "登录 OpenClubManager。"
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "电子邮箱地址"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "身份验证器验证码"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "登录"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "忘记密码？"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "需要访问权限？请向您的俱乐部管理员申请个人邀请。"
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "如果您的电子邮件地址存在账户，我们将发送重置链接给您。"
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "请求链接"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "返回登录"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "密码已保存。"
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "您现在可以使用您的新密码登录。"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "新密码"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "保存密码"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "此链接是无效的或已终止。"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "请求新链接"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "查看您的入口箱"
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "如果此电子邮件地址已存在账户，您将收到重置链接。请检查您的垃圾邮件文件夹。"
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"我们收到了重置您的 OpenClubManager 账户密码的请求。\n"
+"\n"
+"请在一小时内打开以下链接："
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "如果您没有要求新的密码，则无需进行任何操作。"
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "重置您的 OpenClubManager 密码"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "您的个人访问权限"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "欢迎加入俱乐部。"
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "使用您的邀请来设置您的访问权限。"
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "接受邀请"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "您已经有账户了吗?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "首次登录"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "然后重新打开邀请链接。"
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "滑到内容"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "主要航行"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "附近菜单"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "你的俱乐部"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "你的数据,你的数据。"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "开源 · 自家主持人"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "退出登录"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "开放菜单"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "一起做得更多"
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "開源:在你的硬件上,在你的手中。"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "您的俱乐部角色需要双重身份验证。 设置以访问俱乐部数据。"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "双因素身份验证"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "未启用"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "来自您身份验证应用程序的额外代码可以保护您的访问权限。"
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "您的登录已受到第二个因素保护。"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "禁用双重身份验证"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "现密码"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "停用"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "设置身份验证器用的二维码（QR 码）"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "使用您的身份验证应用程序扫描代码。将设置密钥保存在安全的地方。"
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "设置密钥"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "复制"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "请复制"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "复制"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "六位验证码"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "确认激活"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "设置身份验证器"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "更改密码"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "更改密码会使您之前的会话失效。"
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "我的成员和家庭"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "编辑联系细节"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "与我们联系的微小时刻"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "年度概述为%(value0)s。"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "年度"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "过滤生日"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "所有生日"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "千里生日"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "显示"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "米兰"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "老年人 %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "转身 %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s 生日"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "未记录出生日"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "将出生日期添加到会员管理中。"
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "一个账户,所有的俱乐部。"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "选择俱乐部"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "打开"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "您尚未加入任何俱乐部。请接受邀请或创建您的俱乐部。"
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "创建新俱乐部"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "创建俱乐部"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "欢迎"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "您好, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "很高兴你在这里,这里是你的俱乐部。"
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "加入会员"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "我的会员"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s 新"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "在过去的30天里"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "俱乐部的一部分"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "即将举行的事件"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "下一篇 事件 %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "共享体验的房间"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "开放任务"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "所有重要事物在一个地方"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "待缴会费"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "正在等待支付"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "一起"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "你的团体"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "加入,一起来吧!"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "所有事件"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "尚未发生事件"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "你的下一个共享时刻开始于这里。"
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "创建活动"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "任务一眼"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "所有任务"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "标签 %(value0)s 如已"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "优先事项"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "全部完成"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "你的下一个任务将出现在这里。"
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "来自您的俱乐部的新闻"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "所有新闻"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "留在这里连接"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "您俱乐部的新闻和信息"
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "发表新闻"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "即将到来的生日"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "生日在记录后出现。"
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "俱乐部财务"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "记录已收到的付款"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "管理会员费"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "我的家人和我"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "管理联系细节"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "会员将被标记为已留下;现有数据将被保留。"
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "会议的议程将转移到档案馆。"
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "此记录将被永久删除。 相关的其他数据也可能被删除。"
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "取消"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "最后更新于%(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "编辑"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "回复"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s 參加"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "第%(value0)s章 可能"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s 拒绝了邀请"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "您的帐户必须与会员联系,以便回复。"
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "更改状态"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "保存"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "家庭成员"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "会议时间表中的任务"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "创建任务"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "目前还没有与这些分钟相关的任务。"
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "改变历史"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "回到成员"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "安全地进口现有会员名单。"
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "下载 Excel 模板"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s 会员已验证"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "尚未导入任何数据。请查看预览并确认导入。"
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "名称"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "号码"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "进口 %(value0)s 成员"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "选择 Excel 文件"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "使用模板或与列的 XLSX 文件"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "和"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "使用 YYYY-MM-DD 日期. 每文件不超过 1000 名会员和 2 MB。"
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "會員名單(.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "验证文件"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "如果发生错误，则整个导入将被取消。 您可以在“俱乐部与访问”中邀请其他人。"
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "您的俱乐部,已有组织"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " 关于“%(value0)s”的文章"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "导入"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "创建 %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "财务管理"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA 授权"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "信件与出口"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "搜索 %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "搜索 %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "过滤器状态"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "所有状态"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "搜索"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "重置"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s 名会员"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "选择"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "日期 & 时间"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "时间 插槽"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "写的由"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "金额"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "年度费用"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "行动"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "选择 %(value0)s %(value1)s 的会员费"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "出口SEPA"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "开放 %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "第 %(current)s 页，共 %(pages)s 页 · %(counter)s 条记录"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "上一步"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "下一步"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "没有匹配记录"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "开始这里"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "尝试使用不同的搜索方式或重置筛选器。"
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "一旦创建了记录,你会在这里找到它们。"
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "此人将立即失去访问权限。 %(value0)s他们的个人账户、访问其他俱乐部以及现有俱乐部的相关数据将保留。需要发出新的邀请才能恢复访问权限。"
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "你的俱乐部"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "管理俱乐部"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "您俱乐部的熟悉符号 - 在导航、俱乐部选择和PDF出口中。"
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "新的会员费通知使用当前的标志。之前生成的通知保持其原始外观。"
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "保存标志"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "移除标志"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "邀请已准备好"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "此链接仅现在显示,有效7天,可一次使用,只与邀请人共享。"
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "邀请链接"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "个人邀请二维码（QR 码）"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "邀请访问权限"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "只能通过个人邀请创建新的账户。"
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "创建邀请链接"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "待处理的邀请"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · 到 %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "撤销"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "没有待处理的邀请。"
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "俱乐部访问"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "个人"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "访问权限"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "角色为%(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "终止访问权限"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "活动日志"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "过去50次操作记录。内容、密码和邀请链接在此处未存储。"
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "尚未活动。"
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "请稍后再试一次,您的请求无法在此时处理。"
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "打开概述或重新加载前一页。"
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "参考"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "回到俱乐部财务"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "过去 100 条通知和导出。重新下载已保存的文件。"
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "会员费信函"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "创建"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "文件"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "电子邮件交付"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "下载 PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "再次接收"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP 确认不代表收到。如果状态不确定，请先检查邮箱或邮件服务器。收件人、消息和 PDF 均未更改。"
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "重新发送。如果送达状态不确定，收件人可能会收到两封相同的邮件。"
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "还没有发出任何信件。"
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA 出口"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s 直接债务 · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "在应用程序中删除"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "下载 XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "在应用程序中取消导出"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "此不取消直接存款在银行. 永远不要重新提交已提交的文件。"
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "该文件未被银行提交或被完全拒绝。"
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "目前还没有建立SEPA出口。"
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA 直接借记 · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "个人会员费通知"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "请通过您的银行应用程序进行验证、下载并提交。"
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "每张会员费对应一个个人电子邮件，并附带PDF文件。"
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "每张会员费对应一个单独的 PDF 文件。"
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "银行资料与模板"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "格式：pain.008.001.08 · 欧元 · CORE · 结构化地址。请与您的银行确认提交截止日期和格式接受情况。预先通知必须已经发送。导出功能既不收取资金，也不记录支付。"
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "查看电子邮件地址、主题和邮件,在发送之前. 每个电子邮件只包含该会员的信。"
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "系统会将会员资料填入模板。已生成的信函保留原编号和内容。生成 PDF 不会发送预通知。"
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "全选"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "清除选中"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "受益者评论"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "我已经审查了收件人,并希望通过PDF附件发送这些电子邮件。"
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "验证导出"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "显示预览"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "下载 SEPA XML 文件"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "查询电子邮件发送"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "生成 PDF 信函"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "准备出口"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "直接扣款"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "总量"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "信用者"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "账户"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "收藏日期"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "直接扣款授权"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "文件已通过 DK 模式验证。这并不意味着符合银行的特定规则或实际账户的可访问性。"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "首頁 〉外文書 〉文學 〉文学 〉 %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · 截止日期为 %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "预告: %(value0)s 将从 %(value2)s (%(value3)s ) 账户收集 %(value1)s 。"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "信用者身份: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "授权编号：%(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "转到%(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "支付参考：%(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "返回授权"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "实际批准的 SEPA CORE 直接扣款授权的具体信息。"
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "保存授权"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "银行信息和收集许可证在保护地点。"
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "创建授权"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "未启用"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "目前还没有规定"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "记录已签署的直接扣款支付会员费的授权书。"
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "一个发送,一个模板,个人信件为您的俱乐部。"
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "银行信息用于会员费通知和 SEPA 导出。"
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "已保存俱乐部的IBAN。"
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "模特持有者"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "只有文本和这些位置持有者是允许的. 现有字母保留其原始模板。"
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "保存模板"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "选择语言"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "启用光模式"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "暗模式的启用"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "黑暗模式"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "建立你的俱乐部"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "您的账户已准备就绪。现在启用双重身份验证。"
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "选择您的密码。 接下来，使用身份验证应用程序来保护您的帐户。"
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "设置帐户"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "此设置链接有效一小时,可一次使用。"
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "使用通行密钥登录"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "通行密钥"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "使用通行密钥即可免密码登录。要使用 YubiKey，请在浏览器中选择“安全密钥”，然后按提示操作。"
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "要移除此通行密钥，请先设置另一把通行密钥或身份验证器应用。"
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "移除“%(name)s”"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "确认移除"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "要管理通行密钥，请先退出，再使用通行密钥登录，然后在五分钟内打开“我的账户”。"
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "通行密钥名称"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "例如,YubiKey在我的关键戒指上"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "添加通行密钥"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "此浏览器无法在本页面使用通行密钥。请用支持通行密钥的浏览器打开 HTTPS 地址。"
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "请按浏览器提示确认通行密钥。"
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "通行密钥未获确认。请再试一次。"
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "此通行密钥已在你的账户中注册。"
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "此设备不支持所请求的通行密钥。请尝试使用支持 PIN 或生物识别验证的 FIDO2 安全密钥。"
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "有些事情没事,再上传页面,再试一次。"
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "要使用通行密钥，请在浏览器中启用 JavaScript。"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "你的俱乐部角色要求双重身份验证。请设置通行密钥或身份验证器应用，以访问俱乐部数据。"
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "身份验证器应用程序"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "您可以使用您的密码和应用程序中的代码进行登录。"
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "停用身份验证器应用"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "请设置密码，然后使用通行密钥或身份验证器应用保护账户。"
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "当前密码不正确。"
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "通行密钥登录"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "已添加通行密钥"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "通行密钥已保存。"
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "通行密钥已移除。"
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "验证码无效。请使用新的验证码。"
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "要管理安全密钥，请使用通行密钥重新登录。"
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "你已登录。"
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "输入最多80个字符的名称。"
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "通行密钥已保存。请使用新通行密钥登录。"
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "已移除通行密钥"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "通行密钥已移除。请重新登录。"
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "此网址不支持通行密钥登录。"
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "使用通行密钥登录失败。请重新开始。"
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "无法设置通行密钥。请再试一次。"
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "请先设置另一把通行密钥或身份验证器应用。"
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "要设置身份验证器应用，请使用通行密钥重新登录。"
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "确认您的登录"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "请输入您身份验证应用程序中显示的当前六位代码。"
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "使用不同的帐户"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "请使用通行密钥登录此账户。"
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "您的登录尝试已过期。请再次输入您的电子邮件和密码。"
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "俱乐部账户 IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "输入三字母货币代码,如EUR。"
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "银行出口(CSV或CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "最多 5 MB 和 10,000 交易. 推荐格式: CAMT V8 XML 预订交易。"
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "文件必须是 5 MB 或更小。"
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "十数分离器"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "共计: 1 234 56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "时间: 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "未提供"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "请选择金额列，或分别指定借方和贷方金额列。"
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "每个 CSV 列都可以将其地图转移到一个字段。"
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "替换现有任务,包括分配金额"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "选择最多500个交易。"
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "用信号分配金额"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "将其保存为未来交易的规则"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "添加文本匹配(可选)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "例如，如果同一供应商也负责收取水费，则输入“电费”。系统会提示您确认该类别。"
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "银行对账单或余额证明"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "对账单上的账户"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "记账日期"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "起息日"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "单独的贷方金额列"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "单独的借方金额列"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "货币"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "反党"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "反党IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "付款附言"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "交易描述"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "银行参考"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "终点参考"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "银行类别"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "缺席数量. 检查十数分离器和列地图。"
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "残疾的金额。"
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "这个数量太大了。"
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "支持的格式是DD.MM.YYYY、DD.MM-YY、YYY-MM-DD 和DD/MM/YYY。"
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "此 CSV 字符编码不支持。"
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "加载 CSV 或 CAMT XML 文件。"
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV 必须有一个标题行,不超过 80 个列。"
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV 行有不同的列数。"
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "一个CSV字段太长了。"
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "您可以同时进口多达10万个交易。"
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV 文件是空的或无效的。"
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV 没有交易。"
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "声明上的账户不符合所选俱乐部账户。"
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "货币不符合俱乐部账户。"
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "借方和贷方金额必须大于零，每笔交易只能填写其中一项。"
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV 行 %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "无效或不安全的XML. DTD 和外部实体是禁止的。"
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "选择一个 CAMT.053 V2 或 V8 XML 交易的出口。"
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT 文件中缺少金额。"
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT 声明包含不同的货币。"
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT 金额不能带正负号。"
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "信用指数或CAMT债务指数是缺乏或双重的。"
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT文件不包含银行声明。"
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT 文件包含另一个帐户. 每个俱乐部帐户单独进口。"
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT 文件包含未预订的交易,仅出口预订的业务。"
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "一个CAMT包缺乏个别金额,使用一个标签化出口。"
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "一个 CAMT 线条项目使用不同的货币。"
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "一个 CAMT 线条项目具有负数。"
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "信用指数或CAMT存款指数是无效的。"
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT 行项目不会添加到预订的金额。"
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT 文件不包含预订交易。"
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "银行交易与年度和解"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "这个俱乐部账户已经存在了。"
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "俱乐部账户创建"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "加入俱乐部账户"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "在交易详细信息页面上编辑分裂交易。"
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "银行交易通过快速分配分类"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "交易分类: %(count)s 次。"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "现有任务保留: %(count)s。"
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "文件是空的或太大。"
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "银行进口预览创建"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "此文件已上传,您可以查看其现有进口。"
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "银行出口"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "选择一个 CAMT V8 XML 预订交易的出口,如果有。 您也可以通过地图他们的列来进口 CSV-CAMT V2/V8 和 CSV-MT940. 平面文本 MT940 未支持。"
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "此文件已被进口。"
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "银行导入列映射已确认"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "确认您希望导入已预览的交易。"
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "首先确认 CSV 列的映射关系。"
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "预览已更改。请审查并再次确认。"
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "银行交易进口"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "进口交易: %(count)s. 可能的翻译已转换: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "银行进口评论"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "原始银行出口下载"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "这个类别已经存在了。"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "银行类别变更"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "银行类别创建"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "银行类别"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "一个规则需要一个类别和对手的IBAN或信托人身份。"
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "规则的附加文本必须在此交易中显示。"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "银行交易分类和规则创建"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "银行交易分类"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "任务已保存。"
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "银行交易分类"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "银行委托规则允许"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "银行规则残疾"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "年度银行和解平衡记录"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "年度和解 %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "一个规则符合IBAN或信托人身份、交易方向和任何具体描述。"
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "几个规则提出不同的类别,手动选择一个类别。"
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "选择是否进口或排除每一个可能的复制。"
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "至少要分配一个类别。"
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "这个类别属于另一个俱乐部。"
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "分配金额必须加上银行交易的准确金额。"
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "分配金额必须与银行交易相同,不能为零。"
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} 年的会员费"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"{mitglied}，您好！\n"
+"\n"
+"请缴纳 {jahr} 年度会费，金额为 {betrag}。\n"
+"\n"
+"费用类型：{beitragsart}\n"
+"会员编号：{mitgliedsnummer}\n"
+"缴费截止日期：{faelligkeit}\n"
+"\n"
+"感谢您对我们俱乐部的支持。"
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"好看的,\n"
+"董事会"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "账户名称"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "蓝色"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "绿色"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "茶叶"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "紫色"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "粉红色"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "橙色"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "红色"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "灰色"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "颜色"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "自己的账户转账"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "扣款"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "入账"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "编辑: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "期初余额"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "关闭对声明的平衡"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "内容"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "支付方/支付参考"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "任命"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "俱乐部"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "动作"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "格式"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "交易"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "模型"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "有效到"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "平衡"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "注目"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "年度和解 %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "未经授予的交易"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "过滤器"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "共识 %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "选择的交易"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "选择一个类别......"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "任命所有选定的"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s 选择"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "节省任务..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "无法保存任务。"
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "无法确认保存。重新加载页面并检查分配。"
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "选择此页面上的所有交易"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "选择交易日期为 %(booked_on)s 为 %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "未知的对手"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "交易类别为%(booked_on)s为%(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "分裂交易"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "细节 / 分裂"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "没有交易符合此选项。"
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "页面 %(number)s 的 %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "任命规则"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "规则提出类别;现有任务保持。"
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· 创建 %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "启用"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "在对交易进行分类时，您可以保存规则，以便将来使用。"
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "财务管理"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "用于服务、捐款和其他俱乐部交易的类别。"
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "你的类别"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "颜色可以帮助你在一眼中识别任务。"
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "收入与支出"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "创建您的第一类"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "例如，添加“电费”或“会员费”。"
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "编辑类别"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "新类别"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "更新名称、颜色和目的。"
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "描述名称使交易更容易分类。"
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "保存更改"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "创建类别"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "准备预览"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "创建账户"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "进口银行声明,分类交易,和解平衡。"
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "俱乐部银行账户"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "开放交易"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "首先,使用 IBAN 创建俱乐部帐户,然后可以上传银行出口。"
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "最新进口"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "目前还没有银行出口。"
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "下载原始文件"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "进口完整"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "进口交易: %(imported_count)s. 可能的翻译已转换: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "查看交易"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "图1 CSV 列"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "查看提议的列和十数分离器. 缺失的货币将变为%(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "列地图和原始预览"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "审查并保存列映射"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "交易评论"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "已找到交易：%(count)s。预览显示前200笔交易。所有已确认的交易将被导入。"
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "来自CAMT声明的平衡"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "期末余额"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "於 %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "这些平衡适用于个人报告 记录年度平衡在年度和解中单独。"
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "可能的重复"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "交易在文件中出现多次"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "提议: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "解决可能的复制"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "这些条目与已导入的交易类似。 它们也可能是真实的重复支付。"
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "路径 %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "选择一个行动"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "已出席 - 滑雪"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "单独交易 - 进口"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "我已经审查了账户,数量和预览,并希望进口这些交易。"
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "进口交易"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "银行账户管理"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "银行交易"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "类别"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "反党IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "起息日"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "原始银行出口"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "分类和分配金额"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "您可以将交易分配到不同的类别。总金额必须等于 %(amount)s %(currency)s。要添加另一个分配，请填写额外的行并保存。"
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "提议: %(name)s。"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "提交 %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "保存任务"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "创建一个新的类别"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · 按记账日期"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "进口交易"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "影响包括转让"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "输出包括转让"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "未经授予的交易"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "导入交易的记账日期范围：%(booked_on)s 至 %(other_booked_on)s。"
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "和解检查是否符合数字,检查完整性,支持文件,其他账户和小现金单独。"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "开设平衡: %(opening_balance)s %(currency)s · 计算关闭平衡: %(expected)s %(currency)s · 关闭平等: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "差异: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "输入开关和关闭平衡,以便将账户和解。"
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "未经授予的交易"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "全集 按类别"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "自己的账户之间的转让 - 单独审查"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "目前尚未分类任何交易。"
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "银行声明中的平衡"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "保存并核对余额"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "跟随系统"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "由"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "假设"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "排序"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "升起"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "下降"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "排序"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "会员费通知 %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "会员费"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "截止日期 %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct 存款预告:我们将从 %(iban)s 帐户收集 %(amount)s 在 %(date)s 时,由 %(debtor)s 持有。"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "请通过 %(date)s 转换 %(amount)s 到:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "会员费通知。未列出增值税。"
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · 会员费"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "页面 %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "出口 %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "邀请"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "通行密钥"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "银行进口"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "年度和解"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "服务器管理员重置多因素身份验证"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "安装完成"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "样品数据创建"

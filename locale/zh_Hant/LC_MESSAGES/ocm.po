@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "請輸入一個值。"
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "請輸入單行內容，不要包含控制字元。"
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "無效配置入口。"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "安裝、備份或更新已經執行。"
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "需要 Python 3.9 或更新版本。"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "使用 Compose 安裝 Docker：%(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "安裝 age。在 Debian 或 Ubuntu 上，請執行 %(command)s。"
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "失蹤的%(name)s。%(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "尚未安裝 Docker Compose。請安裝 Compose 2.24.4 或更新版本。"
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "需要 Docker Compose 2.24.4 或更新版本。"
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "無法連線到 Docker。請啟動 Docker 並檢查使用者權限。"
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "設定錯誤或不行。執行 %(install_command)s。"
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "日常備份目錄(還支援安裝備份驅動器)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "您是否已經擁有用於備份的公開 age 金鑰？"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "公共金鑰(age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "公開 age 金鑰無效。"
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "設定完成後，請將復原金鑰存放在另一部裝置上。"
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "復原工具組目錄（保留現有檔案）"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "現有復原金鑰的檔案權限不安全。未變更任何檔案。"
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "將沿用現有復原金鑰。"
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "無法產生復原金鑰。"
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "我無法讀到公共鑰匙。"
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager 復原\n"
+"\n"
+"請將整個目錄複製到另一個裝置並妥善保存。\n"
+"接著從正式伺服器中移除私鑰。\n"
+"您需要 %(key_file)s 才能解密您的備份。\n"
+"\n"
+"同時也請將完整的備份目錄複製到另一個裝置。\n"
+"請在專案目錄中執行 %(check_command)s\n"
+"如果伺服器遺失，請在新安裝的環境中執行此指令：%(restore_command)s\n"
+"請參閱 %(install_doc)s 與 %(production_doc)s。\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"復原工具組：%(folder)s\n"
+"備份接收者的公鑰：%(recipient)s\n"
+"請立即將復原工具組另外保存。私鑰不會儲存在正式環境設定中。"
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "俱樂部域名(僅 %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP伺服器,用於傳送電子郵件"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP 埠"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "您的提供商是否使用暗示 TLS(通常在埠465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP使用者名稱(允許播放的空白)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP 密碼"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "傳送電子郵件地址"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "第%(error)s章 檢視細節,再試一次"
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "無效的轉型資料。"
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "需要有%(digest)s的影象。"
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "域名尚未在 DNS 中解析,將其 DNS 記錄放在這個伺服器上,然後再嘗試。"
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "%(port)s 埠已在使用。安裝之前檢查現有 Web 伺服器。"
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "剩餘空間不足 1 GiB。請為影像與資料騰出空間。"
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "俱樂部名稱"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "你的第一名"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "管理"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "管理員電子郵件地址"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "輸入有效的電子郵件地址和更短的名字。"
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "設定已完成，不會建立新的設定連結。"
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"開啟此單用連結在一個小時內:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"選擇您的密碼並啟用雙因素身份驗證。然後執行 %(check_command)s。"
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "無法閱讀設定狀態。"
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "導遊需要互動終端。直接執行 %(command)s。"
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"設定 OpenClubManager\n"
+"您需要一個指向此伺服器的網域，且連接埠 80 與 443 必須可從網際網路存取。"
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "重新使用現有生產配置。"
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "此安裝的生產配置不存在。從備份恢復它。沒有新鍵生成。"
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "無法檢查Docker 的量。"
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "生產資料已經存在,但其配置不見。在新的伺服器上執行 %(restore_command)s。"
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "現有安裝使用不同的影象。若要更改版本,請使用 %(update_command)s。"
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "下載釋出圖片和啟動服務..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "從來自的安裝:建立應用程式和開始服務..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "檢視公共 HTTPS訪問"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "建立的第一份加密備份: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "時間 03:15 時自動日複製(需要 sudo)"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "自動備份尚未安排。在Linux上,執行 %(schedule_command)s. 在其他系統中,在任務日程表中,安排 %(backup_command)s。"
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"此安裝已設定: %(scheme)s%(domain)s\n"
+"執行 %(check_command)s 檢查它。"
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "任務時間表的無效路徑。"
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "自動排程需要 Linux 並搭配 systemd。請將 %(backup_command)s 加入此系統的任務排程器中。"
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "服務帳戶無法與 systemd 共用。"
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "另一個 OpenClubManager備份服務已經安裝了。檢查現有日程表。"
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "無法安裝備份時機。"
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "無法重新載入 systemd。"
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "無法啟用備份時機。"
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "每天備份可啟用。還將完整備份目錄複製到單獨儲存。"
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "此釋出影象已經配置。執行 %(check_command)s 檢查安裝。"
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "檢查備份和測試恢復在更新之前 ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "獨立或已掛載儲存裝置上的復原私鑰路徑"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "無法下載釋出影象,執行安裝已儲存。"
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "更新在啟動後失敗。備份: %(snapshot)s. 前配置: %(config)s。資料庫遷移可能已經執行。使用 %(restore_command)s 恢復到新的安裝。"
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "更新完整。HTTPS、多元身份驗證和資料已被檢查。"
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "復原金鑰必須是權限為 600 的一般檔案。"
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "無法解密備份配置。"
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "備份配置太大。"
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "無效備份配置。"
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "無效資料庫影象。"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "電子郵件工作者已啟用。"
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "舊備份仍然可以列出清單,即使已經傳送過。先將清單與SMTP交付記錄比較。參見%(doc)s。"
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "你已經檢查了列,現在想啟用電子郵件工作者嗎?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "電子郵件工作者啟用。"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "恢復需要一個新的安裝目錄,沒有配置。現有安裝是儲存的。"
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "生產量已經存在,在新的伺服器上恢復。"
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "復原目標資料庫不是空的。"
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "未能還原整個資料庫。"
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "無法確定備份接收者。"
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "恢復完成。點選 DNS 到這個伺服器。電子郵件工作者停了。比較列與SMTP交付記錄,然後執行 %(mailer_command)s, %(check_command)s,和 %(schedule_command)s。"
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "復原失敗。目標執行個體已停止，備份已保留。請在新伺服器上重試。"
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "安裝和執行OpenClubManager。"
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "啟動導向設定或恢復中斷安裝"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "釋出的釋出圖片與%(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "檢查服務、HTTPS和備份"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "執行所有生產準備檢查"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "取代已結束的設定連結,在初始設定完成之前"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "建立加密的備份"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "允許在Linux上日常備份時機"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "恢復和交付驗證後重新回覆電子郵件工作者"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "傳送測試電子郵件到您的自己的入口箱"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "安裝備份和測試恢復後釋出影象"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "恢復在新的伺服器上"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "使用隔離資源測試備份"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP伺服器接受了測試電子郵件。檢查您的入口箱。"
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "電子郵件工作者在恢復後停下來。檢查交付後,執行 %(mailer_command)s。"
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "檢查電子郵件交付,並允許電子郵件工作人員完成生產準備檢查。"
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "服務、HTTPS和備份健康: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "每日備份時間表設定。"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "每日備份時間尚未配置。"
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "生產準備檢查不完整。檢視上述訊息。"
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "取消操作,工具不使用或檔案無法訪問。檢查狀態和配置。使用 %(install_command)s 恢復中斷的安裝。"
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "變數擴充套件和無效引用標誌不允許。"
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "生產配置中的無效逃脫序列。"
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "配置包含未知、重複或不有效的輸入。"
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "可變擴充套件和控制字元在生產配置中不允許。"
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "輸入一個有效的域名,沒有協議、埠或路徑。"
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "輸入您的實際生產域,而不是示例或示例域。"
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "需要隨機安裝鍵。使用 %(script)s。"
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP 主機不配置。"
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "無效的 SMTP 埠。"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "允許一個 SMTP加密模式: STARTTLS或 SSL。"
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "輸入有效的傳送地址為SMTP。"
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP使用者名稱和密碼必須結合起來。"
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "無效容器圖片參考。"
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "生產配置必須是當前使用者擁有常規檔案,有600許可權。"
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "生產配置檔案太大。"
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "生產配置不存在或無法讀取。單獨建立和填寫 %(config)s。"
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "備份或報告目錄必須由當前使用者所有,並且有700個許可權。"
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "使用專用生產專案名稱在 %(project)s 表單。"
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker 操作 %(command)s 失敗了。檢視伺服器詳細資訊。配置值不列印。"
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "無效的 Docker Compose 設定。"
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "意外的生產服務。"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "解除模式或強制性多元身份驗證不安全地配置。"
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker 是用不同的安裝鍵配置的。"
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS 和域名設定不匹配。"
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "應用程式隔離、資料庫隔離或容器許可是不安全的。"
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "電子郵件工作者不安全,或者其配置不匹配。"
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "生產資料庫不應使用示例或應用角色進行啟動。"
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL必須需要 SCRAM來驗證網路。"
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "生產量不應使用外部示例量。"
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "該應用程式和資料庫必須執行以建立備份。"
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "無法識別容器影象。"
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "無法識別釋放圖片參考。"
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "無法檢查執行安裝的配置。"
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "執行容器和生產配置使用不同的鍵,無法建立可用的備份。"
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "主機必須已安裝 age。"
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "請提供一個公開的 age 接收者金鑰。"
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "加密資料庫備份失敗。"
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "無法加密安裝配置。"
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "加密備份完整: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "備份不完整或其支票數量不匹配。"
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "當地內建備份影象失蹤。使用 %(command)s 輸入儲存的影象。"
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "無法下載備份圖片。"
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "備份影象不匹配。使用相同的伺服器架構和儲存的影象。"
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "請提供一個權限為 600 的私密 age 金鑰。"
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "備份配置太大。"
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "無法解密備份配置。"
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "恢復測試失敗: %(command)s。"
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "臨時測試專案已經在使用。"
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "恢復目標不是空的。"
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "資料庫恢復或解碼失敗。"
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "恢復,遷移,多元身份驗證和解碼透過在孤立的測試專案。"
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "外部 HTTPS、證書或健康檢查失敗。"
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "至少有一個生產容器缺少或不健康。"
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "沒有找到完整的加密備份。"
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "無效備份時刻印刷。"
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "最新完整的備份是太古老,或者它的時間表不有效。"
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "無效通知收件人的電子郵件地址。"
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager:生產健康檢查失敗"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "容器、備份或 HTTPS檢查失敗了。檢視本地生產日誌。 此訊息不包含會員資料或身份證。"
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "無法透過SMTP傳送警報,檢查當地日誌。"
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "生產操作為OpenClubManager。"
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "生產配置檢查:專用容量、解除模式、多元身份驗證和SMTP與 TLS。"
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "允許的 Compose 操作：%(commands)s。磁碟區不會自動刪除。"
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "使用此安裝金鑰的成功恢復測試需要在過去七天內。"
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "生產檢查透過了 HTTPS、帳戶、備份和恢復驗證。還檢查SMTP交付並獲得外部安全審查。"
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "容器、備份和 HTTPS是健康的。"
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "操作工具不可用,或者檔案無法訪問。"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "使用: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "立場論點"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "選修論"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "選項"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "子命令"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "顯示此幫助資訊和出發"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "論點 %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "未知的論點: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "需要以下引數: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "預期一個論點"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "模糊的選項: %(option)s可以匹配 %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "未知的明確論點 %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "無效 %(type)s 值: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "無效選擇: %(value)r(從 %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "未知 Parser %(parser_name)r (選項:%(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s錯誤: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "是"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "否"

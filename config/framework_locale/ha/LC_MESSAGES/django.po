@@ -1,0 +1,490 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ha\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "Ba a iya tantance %(datetime)s a yankin lokaci na %(current_timezone)s ba. Lokacin yana iya nufin lokuta biyu ko kuma ba ya samuwa."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "Kada %(field_label)s ya maimaitu ga %(date_field_label)s %(lookup_type)s."
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "Akwai %(model_name)s mai wannan %(field_label)s."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "Akwai %(model_name)s mai waɗannan %(field_labels)s."
+
+msgid "Change"
+msgstr "Canza"
+
+msgid "Clear"
+msgstr "Cire"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "Ba a cika ƙa’idar “%(name)s” ba."
+
+msgid "Currently"
+msgstr "A yanzu"
+
+msgid "Email"
+msgstr "Imel"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "Kada a sami fiye da lamba %(max)s bayan alamar raba lamba da gutsurenta."
+msgstr[1] "Kada a sami lambobi fiye da %(max)s bayan alamar raba lamba da gutsurenta."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "Kada a sami fiye da lamba %(max)s kafin alamar raba lamba da gutsurenta."
+msgstr[1] "Kada a sami lambobi fiye da %(max)s kafin alamar raba lamba da gutsurenta."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "Kada a sami fiye da lamba %(max)s gaba ɗaya."
+msgstr[1] "Kada jimillar lambobi ta wuce %(max)s."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "Kada sunan fayil ɗin ya wuce harafi %(max)d. A yanzu yana da haruffa %(length)d."
+msgstr[1] "Kada sunan fayil ɗin ya wuce haruffa %(max)d. A yanzu yana da haruffa %(length)d."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Ana buƙatar aƙalla harafi %(limit_value)d. A yanzu akwai haruffa %(show_value)d."
+msgstr[1] "Ana buƙatar aƙalla haruffa %(limit_value)d. A yanzu akwai haruffa %(show_value)d."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Kada wannan bayanin ya wuce harafi %(limit_value)d. A yanzu yana da haruffa %(show_value)d."
+msgstr[1] "Kada wannan bayanin ya wuce haruffa %(limit_value)d. A yanzu yana da haruffa %(show_value)d."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "Fara daga %(offset)s sannan a ƙara %(limit_value)s a kowane mataki. Misalai: %(offset)s, %(valid_value1)s, %(valid_value2)s."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "Dole wannan adadin ya zama ninkin %(limit_value)s."
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "Dole wannan adadin ya kai %(limit_value)s ko ya fi haka."
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "Dole wannan adadin ya zama %(limit_value)s ko ƙasa da haka."
+
+msgid "Enter a list of values."
+msgstr "Shigar da jerin ƙimomi."
+
+msgid "Enter a number."
+msgstr "Shigar da lamba."
+
+msgid "Enter a valid date."
+msgstr "Shigar da kwanan wata mai inganci."
+
+msgid "Enter a valid date/time."
+msgstr "Shigar da kwanan wata da lokaci masu inganci."
+
+msgid "Enter a valid email address."
+msgstr "Shigar da ingantaccen adireshin imel."
+
+msgid "Enter a valid integer."
+msgstr "Shigar da cikakkiyar lamba mai inganci."
+
+msgid "Enter a valid time."
+msgstr "Shigar da lokaci mai inganci."
+
+msgid "Enter a valid value."
+msgstr "Shigar da ƙima mai inganci."
+
+msgid "Enter a whole number."
+msgstr "Shigar da cikakkiyar lamba."
+
+msgid "Enter new password"
+msgstr "Shigar da sabuwar kalmar sirri"
+
+msgid "Enter the same password as before, for verification."
+msgstr "Sake shigar da kalmar sirrin da ka rubuta domin tabbatarwa."
+
+msgid "New password"
+msgstr "Sabuwar kalmar sirri"
+
+msgid "New password confirmation"
+msgstr "Tabbatar da sabuwar kalmar sirri"
+
+msgid "No"
+msgstr "A’a"
+
+msgid "No file was submitted."
+msgstr "Ba a aika wani fayil ba."
+
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Ba a aika wani fayil ba. Duba yadda fom ɗin yake tsara bayanan da zai aika."
+
+msgid "Null characters are not allowed."
+msgstr "Ba a yarda da harafin NUL ba."
+
+msgid "Old password"
+msgstr "Tsohuwar kalmar sirri"
+
+msgid "Password"
+msgstr "Kalmar sirri"
+
+msgid "Password change"
+msgstr "Canza kalmar sirri"
+
+msgid "Password change successful"
+msgstr "An yi nasarar canza kalmar sirri"
+
+msgid "Password confirmation"
+msgstr "Tabbatar da kalmar sirri"
+
+msgid "Password reset"
+msgstr "Sake saita kalmar sirri"
+
+msgid "Password reset complete"
+msgstr "An kammala sake saita kalmar sirri"
+
+msgid "Password reset sent"
+msgstr "An aika saƙon sake saita kalmar sirri"
+
+msgid "Password reset unsuccessful"
+msgstr "Sake saita kalmar sirri ya gaza"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "Ko dai ka aika fayil ko ka zaɓi akwatin cire tsohon fayil; kada ka yi duka biyun."
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "Zaɓi daga cikin zaɓuɓɓukan da suke akwai. %(value)s ba ya cikinsu."
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "Zaɓi daga cikin zaɓuɓɓukan da suke akwai. Abin da ka zaɓa ba ya cikinsu."
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "Kalmar sirrin ta yi kama da %(verbose_name)s sosai."
+
+msgid "The submitted file is empty."
+msgstr "Fayil ɗin da aka aika babu komai a ciki."
+
+msgid "The two password fields didn’t match."
+msgstr "Kalmomin sirrin da aka shigar ba su yi daidai ba."
+
+msgid "This field cannot be blank."
+msgstr "Ba za a iya barin wannan filin babu komai ba."
+
+msgid "This field cannot be null."
+msgstr "Dole a ba wannan filin wata ƙima."
+
+msgid "This field is required."
+msgstr "Dole ne a cika wannan filin."
+
+msgid "This password is entirely numeric."
+msgstr "Wannan kalmar sirri ta ƙunshi lambobi kawai."
+
+msgid "This password is too common."
+msgstr "Ana yawan amfani da wannan kalmar sirri."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "Wannan kalmar sirri ta yi gajarta sosai. Dole ta ƙunshi aƙalla harafi %d."
+msgstr[1] "Wannan kalmar sirri ta yi gajarta sosai. Dole ta ƙunshi aƙalla haruffa %d."
+
+msgid "Unknown"
+msgstr "Ba a sani ba"
+
+msgid "Upload a valid image. The file you uploaded was either not an image or a corrupted image."
+msgstr "Loda hoto mai inganci. Fayil ɗin da ka loda ya lalace ko kuma ba hoto ba ne."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "%(value)r ba ya cikin zaɓuɓɓukan da ake karɓa."
+
+msgid "Yes"
+msgstr "I"
+
+msgid "Your old password was entered incorrectly. Please enter it again."
+msgstr "Tsohuwar kalmar sirrin da ka shigar ba daidai ba ce. Sake shigar da ita."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "Kada ka yi amfani da kalmar sirri da mutane da yawa suke amfani da ita."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "Kada kalmar sirrinka ta ƙunshi lambobi kawai."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "Kada kalmar sirrinka ta yi kama da sauran bayananka sosai."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "Kalmar sirrinka dole ta ƙunshi aƙalla harafi %(min_length)d."
+msgstr[1] "Kalmar sirrinka dole ta ƙunshi aƙalla haruffa %(min_length)d."
+
+msgid "and"
+msgstr "da"
+
+msgid "email address"
+msgstr "adireshin imel"
+
+msgid "first name"
+msgstr "suna"
+
+msgid "last name"
+msgstr "sunan iyali"
+
+msgid "midnight"
+msgstr "tsakar dare"
+
+msgid "noon"
+msgstr "tsakar rana"
+
+msgid "username"
+msgstr "sunan mai amfani"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” ba ingantacciyar ƙima ba ce."
+
+msgid "Monday"
+msgstr "Litinin"
+
+msgid "Mon"
+msgstr "Lit"
+
+msgid "Tuesday"
+msgstr "Talata"
+
+msgid "Tue"
+msgstr "Tal"
+
+msgid "Wednesday"
+msgstr "Laraba"
+
+msgid "Wed"
+msgstr "Lar"
+
+msgid "Thursday"
+msgstr "Alhamis"
+
+msgid "Thu"
+msgstr "Alh"
+
+msgid "Friday"
+msgstr "Jummaʼa"
+
+msgid "Fri"
+msgstr "Jum"
+
+msgid "Saturday"
+msgstr "Asabar"
+
+msgid "Sat"
+msgstr "Asa"
+
+msgid "Sunday"
+msgstr "Lahadi"
+
+msgid "Sun"
+msgstr "Lah"
+
+msgid "January"
+msgstr "Janairu"
+
+msgid "jan"
+msgstr "Jan"
+
+msgctxt "alt. month"
+msgid "January"
+msgstr "Janairu"
+
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "Jan"
+
+msgid "February"
+msgstr "Faburairu"
+
+msgid "feb"
+msgstr "Fab"
+
+msgctxt "alt. month"
+msgid "February"
+msgstr "Faburairu"
+
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "Fab"
+
+msgid "March"
+msgstr "Maris"
+
+msgid "mar"
+msgstr "Mar"
+
+msgctxt "alt. month"
+msgid "March"
+msgstr "Maris"
+
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "Mar"
+
+msgid "April"
+msgstr "Afirilu"
+
+msgid "apr"
+msgstr "Afi"
+
+msgctxt "alt. month"
+msgid "April"
+msgstr "Afirilu"
+
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "Afi"
+
+msgid "May"
+msgstr "Mayu"
+
+msgid "may"
+msgstr "May"
+
+msgctxt "alt. month"
+msgid "May"
+msgstr "Mayu"
+
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "May"
+
+msgid "June"
+msgstr "Yuni"
+
+msgid "jun"
+msgstr "Yun"
+
+msgctxt "alt. month"
+msgid "June"
+msgstr "Yuni"
+
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "Yun"
+
+msgid "July"
+msgstr "Yuli"
+
+msgid "jul"
+msgstr "Yul"
+
+msgctxt "alt. month"
+msgid "July"
+msgstr "Yuli"
+
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "Yul"
+
+msgid "August"
+msgstr "Agusta"
+
+msgid "aug"
+msgstr "Agu"
+
+msgctxt "alt. month"
+msgid "August"
+msgstr "Agusta"
+
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "Agu"
+
+msgid "September"
+msgstr "Satumba"
+
+msgid "sep"
+msgstr "Sat"
+
+msgctxt "alt. month"
+msgid "September"
+msgstr "Satumba"
+
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "Sat"
+
+msgid "October"
+msgstr "Oktoba"
+
+msgid "oct"
+msgstr "Okt"
+
+msgctxt "alt. month"
+msgid "October"
+msgstr "Oktoba"
+
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "Okt"
+
+msgid "November"
+msgstr "Nuwamba"
+
+msgid "nov"
+msgstr "Nuw"
+
+msgctxt "alt. month"
+msgid "November"
+msgstr "Nuwamba"
+
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "Nuw"
+
+msgid "December"
+msgstr "Disamba"
+
+msgid "dec"
+msgstr "Dis"
+
+msgctxt "alt. month"
+msgid "December"
+msgstr "Disamba"
+
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "Dis"
+
+msgid "AM"
+msgstr "SF"
+
+msgid "a.m."
+msgstr "SF"
+
+msgid "PM"
+msgstr "YM"
+
+msgid "p.m."
+msgstr "YM"

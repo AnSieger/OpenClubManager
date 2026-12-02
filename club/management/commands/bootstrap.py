@@ -1,4 +1,5 @@
 import getpass
+from django.utils.translation import gettext_noop
 from django.core.management.base import BaseCommand, CommandError
 from django.contrib.auth import get_user_model
 from django.contrib.auth.password_validation import validate_password
@@ -34,7 +35,7 @@ class Command(BaseCommand):
             user.set_password(password); user.save()
             club = Club.objects.create(name=options['club'])
             Access.objects.create(club=club, user=user, role='admin')
-            Audit.objects.create(club=club, actor=user, action='Installation eingerichtet')
+            Audit.objects.create(club=club, actor=user, action=gettext_noop('Installation eingerichtet'))
             from django.utils import timezone
             setup.completed_at = timezone.now()
             setup.token_hash = ''

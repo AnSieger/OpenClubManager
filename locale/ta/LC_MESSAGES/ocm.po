@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "ஒரு மதிப்பை உள்ளிடவும்."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "கட்டுப்பாட்டு எழுத்துக்குறிகள் இல்லாமல் ஒரே வரியை உள்ளிடவும்."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "அமைப்புப் பதிவு செல்லுபடியாகவில்லை."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "நிறுவல், காப்புப்பிரதி எடுத்தல் அல்லது புதுப்பித்தல் ஏற்கெனவே நடைபெறுகிறது."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 அல்லது அதற்குப் பிந்தைய பதிப்பு தேவை."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Compose உடன் Docker ஐ நிறுவவும்: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age ஐ நிறுவவும். Debian அல்லது Ubuntu இல் %(command)s கட்டளையை இயக்கவும்."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s இல்லை. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose இல்லை. Compose 2.24.4 அல்லது அதற்குப் பிந்தைய பதிப்பை நிறுவவும்."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 அல்லது அதற்குப் பிந்தைய பதிப்பு தேவை."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker ஐ அணுக முடியவில்லை. Docker ஐத் தொடங்கி பயனரின் அனுமதிகளைச் சரிபார்க்கவும்."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "அமைப்பு இல்லை அல்லது செல்லுபடியாகவில்லை. %(install_command)s கட்டளையை இயக்கவும்."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "தினசரிக் காப்புப்பிரதிகள் வைப்பதற்கான அடைவு (இணைக்கப்பட்ட காப்புப்பிரதி இயக்ககத்தையும் பயன்படுத்தலாம்)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "காப்புப்பிரதிகளுக்கான பொதுவான age சாவி ஏற்கெனவே உங்களிடம் உள்ளதா?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "பொதுச் சாவி (age1…)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "பொதுவான age சாவி செல்லுபடியாகவில்லை."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "அமைத்த பிறகு மீட்டெடுப்புச் சாவியைத் தனிச் சாதனத்தில் பாதுகாக்கவும்."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "மீட்டெடுப்புத் தொகுப்புக்கான அடைவு (ஏற்கெனவே உள்ள கோப்புகள் தக்கவைக்கப்படும்)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "ஏற்கெனவே உள்ள மீட்டெடுப்புச் சாவியின் அனுமதிகள் பாதுகாப்பானவை அல்ல. எந்தக் கோப்பும் மாற்றப்படவில்லை."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "ஏற்கெனவே உள்ள மீட்டெடுப்புச் சாவி மீண்டும் பயன்படுத்தப்படுகிறது."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "மீட்டெடுப்புச் சாவியை உருவாக்க முடியவில்லை."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "பொதுச் சாவியைப் படிக்க முடியவில்லை."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager மீட்டெடுப்பு\n"
+"\n"
+"இந்த அடைவு முழுவதையும் ஒரு தனிச் சாதனத்தில் நகலெடுத்துப் பாதுகாப்பாக வைக்கவும்.\n"
+"பிறகு பயன்பாட்டுச் சேவையகத்திலிருந்து தனிச் சாவியை அகற்றவும்.\n"
+"காப்புப்பிரதிகளின் மறையாக்கத்தை நீக்க %(key_file)s தேவை.\n"
+"\n"
+"முழுமையான காப்புப்பிரதி அடைவுகளையும் ஒரு தனிச் சாதனத்தில் நகலெடுக்கவும்.\n"
+"திட்ட அடைவிலிருந்து %(check_command)s கட்டளையை இயக்கவும்.\n"
+"சேவையகத்தை இழந்தால் புதிய நிறுவலில் இதை இயக்கவும்: %(restore_command)s\n"
+"%(install_doc)s மற்றும் %(production_doc)s ஆவணங்களைப் பார்க்கவும்.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"மீட்டெடுப்புத் தொகுப்பு: %(folder)s\n"
+"காப்புப்பிரதி பெறுநரின் பொதுச் சாவி: %(recipient)s\n"
+"இப்போதே இதைத் தனியாகப் பாதுகாக்கவும். பயன்பாட்டு அமைப்பில் தனிச் சாவி சேமிக்கப்படுவதில்லை."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "சங்கத்தின் இணையக் களம் (%(scheme)s சேர்க்க வேண்டாம்)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "வெளிச்செல்லும் மின்னஞ்சலுக்கான SMTP சேவையகம்"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP துறை எண்"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "உங்கள் சேவை வழங்குநர் தொடக்கம் முதலே TLS இணைப்பைப் பயன்படுத்துகிறாரா (பொதுவாகத் துறை 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP பயனர்பெயர் (அனுமதிக்கப்பட்ட அஞ்சல் இடைமாற்றிக்குக் காலியாக விடவும்)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP கடவுச்சொல்"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "அனுப்புநரின் மின்னஞ்சல் முகவரி"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s விவரங்களைச் சரிபார்த்து மீண்டும் முயலவும்."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "வெளியீட்டின் மேனிலைத் தரவு செல்லுபடியாகவில்லை."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s மூலம் பதிப்பு நிலைநிறுத்தப்பட்ட வெளியீட்டுப் படிமம் தேவை."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "இணையக் களத்தின் முகவரி இன்னும் DNS இல் கிடைக்கவில்லை. அதன் DNS பதிவுகளை இந்தச் சேவையகத்தைச் சுட்டுமாறு அமைத்து மீண்டும் முயலவும்."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "துறை %(port)s ஏற்கெனவே பயன்பாட்டில் உள்ளது. நிறுவும் முன் ஏற்கெனவே இயங்கும் இணையச் சேவையகத்தைச் சரிபார்க்கவும்."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "காலியிடம் 1 GiB க்கும் குறைவாக உள்ளது. படிமங்களுக்கும் தரவுக்கும் இடம் ஒதுக்கவும்."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "சங்கத்தின் பெயர்"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "உங்கள் முதல் பெயர்"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "நிர்வாகம்"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "நிர்வாகியின் மின்னஞ்சல் முகவரி"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "செல்லுபடியாகும் மின்னஞ்சல் முகவரியையும் சுருக்கமான பெயர்களையும் உள்ளிடவும்."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "அமைப்பு ஏற்கெனவே முடிந்துவிட்டது. புதிய அமைப்பு இணைப்பு உருவாக்கப்படாது."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"ஒருமுறை மட்டுமே பயன்படுத்தக்கூடிய இந்த இணைப்பை ஒரு மணி நேரத்திற்குள் திறக்கவும்:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"கடவுச்சொல்லைத் தேர்ந்தெடுத்து இரு காரணி அங்கீகாரத்தை இயக்கவும். பிறகு %(check_command)s கட்டளையை இயக்கவும்."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "அமைப்பின் நிலையைப் படிக்க முடியவில்லை."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "அமைப்பு வழிகாட்டிக்கு நேரடியாக உள்ளீடு செய்யக்கூடிய முனையம் தேவை. %(command)s கட்டளையை நேரடியாக இயக்கவும்."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager ஐ அமைக்கவும்\n"
+"இந்தச் சேவையகத்தைச் சுட்டும் இணையக் களமும் இணையத்திலிருந்து அணுகக்கூடிய 80 மற்றும் 443 துறைகளும் தேவை."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "ஏற்கெனவே உள்ள பயன்பாட்டுச் சூழல் அமைப்பு மீண்டும் பயன்படுத்தப்படுகிறது."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "இந்த நிறுவலின் பயன்பாட்டுச் சூழல் அமைப்பு இல்லை. காப்புப்பிரதியிலிருந்து அதை மீட்டெடுக்கவும். புதிய சாவிகள் எதுவும் உருவாக்கப்படவில்லை."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker சேமிப்பகத் தொகுதிகளை ஆய்வு செய்ய முடியவில்லை."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "பயன்பாட்டுத் தரவு ஏற்கெனவே உள்ளது, ஆனால் அதன் அமைப்பு இல்லை. புதிய சேவையகத்தில் %(restore_command)s கட்டளையை இயக்கவும்."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "ஏற்கெனவே உள்ள நிறுவல் வேறொரு படிமத்தைப் பயன்படுத்துகிறது. பதிப்பை மாற்ற %(update_command)s கட்டளையைப் பயன்படுத்தவும்."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "வெளியீட்டுப் படிமங்கள் பதிவிறக்கப்பட்டு சேவைகள் தொடங்கப்படுகின்றன …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "மூல நிரலிலிருந்து நிறுவல்: செயலி கட்டமைக்கப்பட்டு சேவைகள் தொடங்கப்படுகின்றன …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "பொது HTTPS அணுகல் சரிபார்க்கப்படுகிறது …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "முதல் மறையாக்கப்பட்ட காப்புப்பிரதி உருவாக்கப்பட்டது: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "தினமும் 03:15 மணிக்கு தானாகக் காப்புப்பிரதி எடுக்கத் திட்டமிட வேண்டுமா (sudo தேவை)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "தானியங்கிக் காப்புப்பிரதிகள் இன்னும் திட்டமிடப்படவில்லை. Linux இல் %(schedule_command)s கட்டளையை இயக்கவும். பிற கணினிகளில் பணித் திட்டமிடலில் %(backup_command)s கட்டளையைச் சேர்க்கவும்."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"இந்த நிறுவல் ஏற்கெனவே அமைக்கப்பட்டது: %(scheme)s%(domain)s\n"
+"சரிபார்க்க %(check_command)s கட்டளையை இயக்கவும்."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "பணித் திட்டமிடலுக்கான பாதை செல்லுபடியாகவில்லை."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "தானியங்கித் திட்டமிடலுக்கு systemd கொண்ட Linux தேவை. இந்தக் கணினியின் பணித் திட்டமிடலில் %(backup_command)s கட்டளையைச் சேர்க்கவும்."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "இந்தச் சேவைக் கணக்கை systemd உடன் பயன்படுத்த முடியாது."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "வேறோர் OpenClubManager காப்புப்பிரதி சேவை ஏற்கெனவே நிறுவப்பட்டுள்ளது. ஏற்கெனவே உள்ள அட்டவணையைச் சரிபார்க்கவும். அது மாற்றி எழுதப்படாது."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "காப்புப்பிரதி நேரக்கட்டுப்பாட்டை நிறுவ முடியவில்லை."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd ஐ மீண்டும் ஏற்ற முடியவில்லை."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "காப்புப்பிரதி நேரக்கட்டுப்பாட்டை இயக்க முடியவில்லை."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "தினசரிக் காப்புப்பிரதிகள் இயக்கப்பட்டுள்ளன. முழுமையான காப்புப்பிரதி அடைவுகளைத் தனிச் சேமிப்பகத்திலும் நகலெடுக்கவும்."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "இந்த வெளியீட்டுப் படிமம் ஏற்கெனவே அமைக்கப்பட்டுள்ளது. நிறுவலைச் சரிபார்க்க %(check_command)s கட்டளையை இயக்கவும்."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "புதுப்பிக்கும் முன் காப்புப்பிரதி சரிபார்க்கப்பட்டு மீட்டெடுப்பு சோதிக்கப்படுகிறது …"
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "தனியான அல்லது இணைக்கப்பட்ட சேமிப்பகத்திலுள்ள தனிப்பட்ட மீட்டெடுப்புச் சாவியின் பாதை"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "வெளியீட்டுப் படிமத்தைப் பதிவிறக்க முடியவில்லை. இயங்கும் நிறுவல் தக்கவைக்கப்பட்டது."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "புதுப்பிப்பு தொடங்கிய பிறகு தோல்வியடைந்தது. காப்புப்பிரதி: %(snapshot)s. முந்தைய அமைப்பு: %(config)s. தரவுத்தளக் கட்டமைப்பு மாற்றங்கள் ஏற்கெனவே நடந்திருக்கலாம். %(restore_command)s மூலம் புதிய நிறுவலில் மீட்டெடுக்கவும்."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "புதுப்பிப்பு முடிந்தது. HTTPS, பல காரணி அங்கீகாரம் மற்றும் தரவு சரிபார்க்கப்பட்டன."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "மீட்டெடுப்புச் சாவி 600 அனுமதிகளுள்ள சாதாரணக் கோப்பாக இருக்க வேண்டும்."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "காப்புப்பிரதி அமைப்பின் மறையாக்கத்தை நீக்க முடியவில்லை."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "காப்புப்பிரதி அமைப்பு மிகப் பெரியதாக உள்ளது."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "காப்புப்பிரதி அமைப்பு செல்லுபடியாகவில்லை."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "தரவுத்தளப் படிமம் செல்லுபடியாகவில்லை."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "மின்னஞ்சல் அனுப்பும் சேவை ஏற்கெனவே இயக்கப்பட்டுள்ளது."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "பழைய காப்புப்பிரதியில் ஏற்கெனவே அனுப்பிய கட்டணப் பட்டியல்களும் அனுப்பும் வரிசையில் இருப்பதாகக் காட்டப்படலாம். முதலில் அந்த வரிசையை SMTP விநியோகப் பதிவுகளுடன் ஒப்பிடவும். %(doc)s ஆவணத்தைப் பார்க்கவும்."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "அனுப்பும் வரிசையைச் சரிபார்த்துவிட்டீர்களா? மின்னஞ்சல் அனுப்பும் சேவையை இப்போது இயக்க விரும்புகிறீர்களா?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "மின்னஞ்சல் அனுப்பும் சேவை இயக்கப்பட்டது."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "மீட்டெடுப்புக்கு ஏற்கெனவே எந்த அமைப்பும் இல்லாத புதிய நிறுவல் அடைவு தேவை. ஏற்கெனவே உள்ள நிறுவல்கள் தக்கவைக்கப்படும்."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "பயன்பாட்டுச் சேமிப்பகத் தொகுதி ஏற்கெனவே உள்ளது. புதிய சேவையகத்தில் மீட்டெடுக்கவும்."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "மீட்டெடுப்பிற்கான இலக்குத் தரவுத்தளம் காலியாக இல்லை."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "முழுத் தரவுத்தளத்தையும் மீட்டெடுக்க முடியவில்லை."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "காப்புப்பிரதி பெறுநரை அடையாளம் காண முடியவில்லை."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "மீட்டெடுப்பு முடிந்தது. DNS இந்தச் சேவையகத்தைச் சுட்டுமாறு அமைக்கவும். மின்னஞ்சல் அனுப்பும் சேவை இடைநிறுத்தப்பட்டுள்ளது. வரிசையை SMTP விநியோகப் பதிவுகளுடன் ஒப்பிட்ட பிறகு %(mailer_command)s, %(check_command)s மற்றும் %(schedule_command)s கட்டளைகளை இயக்கவும்."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "மீட்டெடுப்பு தோல்வியடைந்தது. இலக்கு நிறுத்தப்பட்டு காப்புப்பிரதி தக்கவைக்கப்பட்டது. மீண்டும் முயலப் புதிய சேவையகத்தைப் பயன்படுத்தவும்."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager ஐ நிறுவி இயக்கவும்."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "வழிகாட்டியுடன் நிறுவலைத் தொடங்கவும் அல்லது இடைநின்ற நிறுவலைத் தொடரவும்"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "%(digest)s மூலம் நிலைநிறுத்தப்பட்ட வெளியீட்டுப் படிமம்"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "சேவைகள், HTTPS மற்றும் காப்புப்பிரதிகளைச் சரிபார்க்கவும்"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "பயன்பாட்டிற்குத் தயாரா என்பதை அறிய அனைத்துச் சோதனைகளையும் இயக்கவும்"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "ஆரம்ப அமைப்பு முடிவதற்கு முன் காலாவதியான அமைப்பு இணைப்பை மாற்றவும்"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "மறையாக்கப்பட்ட காப்புப்பிரதியை உருவாக்கவும்"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux இல் தினசரிக் காப்புப்பிரதி நேரக்கட்டுப்பாட்டை இயக்கவும்"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "மீட்டெடுப்பு மற்றும் விநியோகச் சரிபார்ப்புக்குப் பிறகு மின்னஞ்சல் அனுப்பும் சேவையைத் தொடரவும்"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "சோதனை மின்னஞ்சலை உங்கள் சொந்த அஞ்சல் பெட்டிக்கு அனுப்பவும்"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "காப்புப்பிரதி எடுத்து மீட்டெடுப்பைச் சோதித்த பின் வெளியீட்டுப் படிமத்தை நிறுவவும்"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "புதிய சேவையகத்தில் மீட்டெடுக்கவும்"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "தனிமைப்படுத்தப்பட்ட வளங்களைக் கொண்டு காப்புப்பிரதியைச் சோதிக்கவும்"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP சேவையகம் சோதனை மின்னஞ்சலை ஏற்றுக்கொண்டது. உங்கள் அஞ்சல் பெட்டியைப் பார்க்கவும்."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "மீட்டெடுப்பிற்குப் பிறகு மின்னஞ்சல் அனுப்பும் சேவை இடைநிறுத்தப்பட்டுள்ளது. விநியோகங்களைச் சரிபார்த்த பிறகு %(mailer_command)s கட்டளையை இயக்கவும்."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "பயன்பாட்டுத் தயார்நிலைச் சோதனையை முடிக்க மின்னஞ்சல் விநியோகங்களைச் சரிபார்த்து அனுப்பும் சேவையை இயக்கவும்."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "சேவைகள், HTTPS மற்றும் காப்புப்பிரதிகள் சரியாக உள்ளன: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "தினசரிக் காப்புப்பிரதி நேரக்கட்டுப்பாடு அமைக்கப்பட்டுள்ளது."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "தினசரிக் காப்புப்பிரதி நேரக்கட்டுப்பாடு இன்னும் அமைக்கப்படவில்லை."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "பயன்பாட்டுத் தயார்நிலைச் சோதனைகள் நிறைவடையவில்லை. மேலுள்ள செய்திகளைப் பார்க்கவும்."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "செயல் ரத்து செய்யப்பட்டது அல்லது கருவியையோ கோப்பையோ அணுக முடியவில்லை. நிலையையும் அமைப்பையும் சரிபார்க்கவும். இடைநின்ற நிறுவலைத் தொடர %(install_command)s கட்டளையைப் பயன்படுத்தவும்."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "மாறிகளை விரிவாக்குவதும் செல்லாத மேற்கோள் குறிகளைப் பயன்படுத்துவதும் அனுமதிக்கப்படவில்லை."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "பயன்பாட்டுச் சூழல் அமைப்பில் செல்லாத தப்புவிப்பு வரிசை உள்ளது."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "அமைப்பில் அறியப்படாத, மீண்டும் இடம்பெற்ற அல்லது செல்லாத பதிவுகள் உள்ளன."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "பயன்பாட்டுச் சூழல் அமைப்பில் மாறி விரிவாக்கமும் கட்டுப்பாட்டு எழுத்துக்குறிகளும் அனுமதிக்கப்படவில்லை."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "நெறிமுறை, துறை எண் மற்றும் பாதை இல்லாமல் செல்லுபடியாகும் இணையக் களத்தை உள்ளிடவும்."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "செயல்விளக்க அல்லது எடுத்துக்காட்டுக் களத்திற்குப் பதிலாகப் பயன்பாட்டில் நீங்கள் உண்மையாகப் பயன்படுத்தும் இணையக் களத்தை உள்ளிடவும்."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "சீரற்ற முறையில் உருவாக்கப்பட்ட நிறுவல் சாவிகள் தேவை. %(script)s ஐப் பயன்படுத்தவும்."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP சேவையகம் அமைக்கப்படவில்லை."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "SMTP துறை எண் செல்லுபடியாகவில்லை."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "STARTTLS அல்லது SSL ஆகிய இரு SMTP மறையாக்க முறைகளில் ஒன்றை மட்டுமே இயக்கவும்."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP க்கு செல்லுபடியாகும் அனுப்புநர் முகவரியை உள்ளிடவும்."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP பயனர்பெயரையும் கடவுச்சொல்லையும் ஒன்றாக அமைக்க வேண்டும்."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "கொள்கலன் படிமத்திற்கான குறிப்பு செல்லுபடியாகவில்லை."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "பயன்பாட்டு அமைப்பு தற்போதைய பயனருக்குச் சொந்தமான, 600 அனுமதிகளுள்ள சாதாரணக் கோப்பாக இருக்க வேண்டும்."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "பயன்பாட்டு அமைப்புக் கோப்பு மிகப் பெரியதாக உள்ளது."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "பயன்பாட்டு அமைப்பு இல்லை அல்லது அதைப் படிக்க முடியவில்லை. %(config)s கோப்பைத் தனியாக உருவாக்கி நிரப்பவும்."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "காப்புப்பிரதி அல்லது அறிக்கை அடைவு தற்போதைய பயனருக்குச் சொந்தமாக இருக்க வேண்டும். அதன் அனுமதிகள் 700 ஆக இருக்க வேண்டும்."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "%(project)s வடிவத்தில் பயன்பாட்டுச் சூழலுக்கெனத் தனித்திட்டப் பெயரைப் பயன்படுத்தவும்."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker செயல் %(command)s தோல்வியடைந்தது. விவரங்களுக்குச் சேவையகத்தைச் சரிபார்க்கவும். அமைப்பு மதிப்புகள் வெளியிடப்படுவதில்லை."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Docker Compose அமைப்பு செல்லுபடியாகவில்லை."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "பயன்பாட்டுச் சூழலில் எதிர்பாராத சேவைகள் உள்ளன."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "வழுநீக்கப் பயன்முறை அல்லது கட்டாயப் பல காரணி அங்கீகாரத்தின் அமைப்பு பாதுகாப்பற்றது."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker வேறுபட்ட நிறுவல் சாவிகளுடன் அமைக்கப்பட்டுள்ளது."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS அமைப்புகளும் இணையக் கள அமைப்புகளும் பொருந்தவில்லை."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "செயலியின் தனிமைப்படுத்தல், தரவுத்தளத்தின் தனிமைப்படுத்தல் அல்லது கொள்கலனின் அனுமதிகள் பாதுகாப்பற்றவை."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "மின்னஞ்சல் அனுப்பும் சேவை பாதுகாப்பற்றது அல்லது அதன் அமைப்பு பொருந்தவில்லை."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "பயன்பாட்டுத் தரவுத்தளத்தைச் செயல்விளக்கப் பங்கையோ செயலிக்கான பங்கையோ பயன்படுத்தித் தொடங்கக் கூடாது."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "பிணைய அங்கீகாரத்திற்கு PostgreSQL கட்டாயம் SCRAM ஐக் கோர வேண்டும்."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "பயன்பாட்டிற்கான சேமிப்பகத் தொகுதிகள் வெளிப்புறச் செயல்விளக்கத் தொகுதிகளைப் பயன்படுத்தக் கூடாது."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "காப்புப்பிரதி உருவாக்கச் செயலியும் தரவுத்தளமும் இயங்கிக்கொண்டிருக்க வேண்டும்."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "கொள்கலன் படிமத்தை அடையாளம் காண முடியவில்லை."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "வெளியீட்டுப் படிமக் குறிப்புகளை அடையாளம் காண முடியவில்லை."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "இயங்கும் நிறுவலின் அமைப்பைச் சரிபார்க்க முடியவில்லை."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "இயங்கும் கொள்கலனும் பயன்பாட்டு அமைப்பும் வேறுபட்ட சாவிகளைப் பயன்படுத்துகின்றன. பயன்படுத்தக்கூடிய காப்புப்பிரதியை உருவாக்க முடியாது."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "சேவையகத்தில் age நிறுவப்பட்டிருக்க வேண்டும்."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "பெறுநருக்கான பொது age சாவியை வழங்கவும்."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "மறையாக்கப்பட்ட தரவுத்தளக் காப்புப்பிரதி தோல்வியடைந்தது."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "நிறுவல் அமைப்பை மறையாக்க முடியவில்லை."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "மறையாக்கப்பட்ட காப்புப்பிரதி முடிந்தது: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "காப்புப்பிரதி முழுமையடையவில்லை அல்லது அதன் சரிபார்ப்புத் தொகைகள் பொருந்தவில்லை."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "உள்ளூரில் கட்டமைத்த காப்புப்பிரதிப் படிமம் இல்லை. %(command)s மூலம் சேமித்த படிமங்களை இறக்குமதி செய்யவும்."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "காப்புப்பிரதிப் படிமத்தைப் பதிவிறக்க முடியவில்லை."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "காப்புப்பிரதிப் படிமம் பொருந்தவில்லை. அதே சேவையகக் கட்டமைப்பையும் சேமித்த படிமங்களையும் பயன்படுத்தவும்."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "600 அனுமதிகளுள்ள தனிப்பட்ட age சாவியை வழங்கவும்."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "காப்புப்பிரதி எடுத்த அமைப்பு மிகப் பெரியதாக உள்ளது."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "காப்புப்பிரதி எடுத்த அமைப்பின் மறையாக்கத்தை நீக்க முடியவில்லை."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "மீட்டெடுப்புச் சோதனை தோல்வியடைந்தது: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "தற்காலிகச் சோதனைத் திட்டம் ஏற்கெனவே பயன்பாட்டில் உள்ளது."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "மீட்டெடுப்பு இலக்கு காலியாக இல்லை."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "தரவுத்தள மீட்டெடுப்பு அல்லது மறையாக்க நீக்கம் தோல்வியடைந்தது."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "தனிமைப்படுத்தப்பட்ட சோதனைத் திட்டத்தில் மீட்டெடுப்பு, தரவுத்தளக் கட்டமைப்பு மாற்றங்கள், பல காரணி அங்கீகாரம் மற்றும் மறையாக்க நீக்கம் வெற்றியடைந்தன."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "வெளிப்புற HTTPS சோதனை, சான்றிதழ் சோதனை அல்லது நலநிலைச் சோதனை தோல்வியடைந்தது."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "பயன்பாட்டுக் கொள்கலன்களில் குறைந்தது ஒன்று இல்லை அல்லது சரியாக இயங்கவில்லை."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "முழுமையான மறையாக்கப்பட்ட காப்புப்பிரதி கிடைக்கவில்லை."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "காப்புப்பிரதியின் நேரமுத்திரை செல்லுபடியாகவில்லை."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "சமீபத்திய முழுமையான காப்புப்பிரதி மிகவும் பழையது அல்லது அதன் நேரமுத்திரை செல்லுபடியாகவில்லை."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "எச்சரிக்கையைப் பெறுபவரின் மின்னஞ்சல் முகவரி செல்லுபடியாகவில்லை."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: பயன்பாட்டுச் சூழலின் நலநிலைச் சோதனை தோல்வியடைந்தது"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "கொள்கலன், காப்புப்பிரதி அல்லது HTTPS சோதனை தோல்வியடைந்தது. உள்ளூர் பயன்பாட்டுப் பதிவுகளைப் பார்க்கவும். இந்தச் செய்தியில் உறுப்பினர் தரவோ உள்நுழைவு விவரங்களோ இல்லை."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "எச்சரிக்கையை SMTP வழியாக அனுப்ப முடியவில்லை. உள்ளூர்ப் பதிவுகளைச் சரிபார்க்கவும்."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager பயன்பாட்டுச் சூழலுக்கான செயல்பாடுகள்."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "பயன்பாட்டு அமைப்பு சரிபார்க்கப்பட்டது: தனிச் சேமிப்பகத் தொகுதிகள் உள்ளன, வழுநீக்கம் முடக்கப்பட்டுள்ளது, பல காரணி அங்கீகாரம் இயக்கப்பட்டுள்ளது, SMTP உடன் TLS பயன்படுத்தப்படுகிறது. சேவைகள் எதுவும் தொடங்கப்படவில்லை."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "அனுமதிக்கப்பட்ட Compose செயல்கள்: %(commands)s. சேமிப்பகத் தொகுதிகள் தானாக நீக்கப்படாது."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "கடந்த ஏழு நாட்களுக்குள் இந்த நிறுவல் சாவியுடன் மீட்டெடுப்புச் சோதனை வெற்றிகரமாக நடந்திருக்க வேண்டும்."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS, கணக்குகள், காப்புப்பிரதிகள் மற்றும் மீட்டெடுப்புச் சரிபார்ப்புக்கான பயன்பாட்டுச் சோதனைகள் வெற்றியடைந்தன. SMTP விநியோகத்தையும் சரிபார்த்து வெளித் தரப்பினரின் பாதுகாப்பு மதிப்பாய்வைப் பெறவும்."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "கொள்கலன்கள், காப்புப்பிரதிகள் மற்றும் HTTPS சரியாக உள்ளன."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "நிர்வாகக் கருவி கிடைக்கவில்லை அல்லது ஒரு கோப்பை அணுக முடியவில்லை."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "பயன்பாடு: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "இடம்சார் வாதங்கள்"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "விருப்ப வாதங்கள்"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "விருப்பங்கள்"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "துணைக் கட்டளைகள்"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "இந்த உதவிச் செய்தியைக் காட்டி வெளியேறவும்"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "வாதம் %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "அடையாளம் காணப்படாத வாதங்கள்: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "பின்வரும் வாதங்கள் தேவை: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "ஒரு வாதம் தேவை"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "தெளிவற்ற விருப்பம்: %(option)s என்பது %(matches)s ஆகியவற்றுடன் பொருந்தக்கூடும்"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "வெளிப்படையாகக் குறிப்பிட்ட வாதம் %r புறக்கணிக்கப்பட்டது"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "%(type)s வகைக்குச் செல்லாத மதிப்பு: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "செல்லாத தேர்வு: %(value)r (இவற்றில் ஒன்றைத் தேர்ந்தெடுக்கவும்: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "அறியப்படாத பகுப்பி %(parser_name)r (தேர்வுகள்: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: பிழை: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "ஆம்"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "இல்லை"

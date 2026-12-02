@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: my\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "တန်ဖိုးတစ်ခု ထည့်ပါ။"
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "ထိန်းချုပ်အက္ခရာများ မပါသော စာတစ်ကြောင်းကို ထည့်ပါ။"
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "ဆက်တင်ဖိုင်ရှိ အချက်အလက်တစ်ခု မမှန်ပါ။"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "ထည့်သွင်းခြင်း၊ အရန်သိမ်းခြင်း သို့မဟုတ် အဆင့်မြှင့်ခြင်းကို ဆောင်ရွက်နေပြီး ဖြစ်သည်။"
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း လိုအပ်သည်။"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Compose ပါဝင်သော Docker ကို ထည့်သွင်းပါ: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age ကို ထည့်သွင်းပါ။ Debian သို့မဟုတ် Ubuntu တွင် %(command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s မရှိပါ။ %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose မရှိပါ။ Compose 2.24.4 သို့မဟုတ် နောက်ပိုင်းဗားရှင်းကို ထည့်သွင်းပါ။"
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း လိုအပ်သည်။"
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker ကို ချိတ်ဆက်၍ မရပါ။ Docker ကို ဖွင့်ပြီး အသုံးပြုသူ၏ ခွင့်ပြုချက်များကို စစ်ဆေးပါ။"
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "ဆက်တင် မရှိပါ သို့မဟုတ် မမှန်ပါ။ %(install_command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "နေ့စဉ် အရန်မိတ္တူများ သိမ်းမည့် ဖိုင်တွဲ (ချိတ်ဆက်ထားသော အရန်သိမ်းဒရိုက်ကိုလည်း သုံးနိုင်သည်)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "အရန်သိမ်းရန် age အများသုံးကီး ရှိပြီးသားလား။"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "အများသုံးကီး (age1…)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "age အများသုံးကီး မမှန်ပါ။"
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "ပြင်ဆင်ပြီးနောက် ပြန်လည်ရယူရန်ကီးကို သီးခြားစက်တွင် သိမ်းထားပါ။"
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "ပြန်လည်ရယူရေး ဖိုင်များထားမည့် ဖိုင်တွဲ (ရှိပြီးသားဖိုင်များကို ဆက်ထားမည်)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "ရှိပြီးသား ပြန်လည်ရယူရန်ကီး၏ ခွင့်ပြုချက်များ လုံခြုံမှု မရှိပါ။ မည်သည့်ဖိုင်မျှ မပြောင်းလဲခဲ့ပါ။"
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "ရှိပြီးသား ပြန်လည်ရယူရန်ကီးကို ပြန်သုံးနေသည်။"
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "ပြန်လည်ရယူရန်ကီးကို ဖန်တီး၍ မရပါ။"
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "အများသုံးကီးကို ဖတ်၍ မရပါ။"
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager ပြန်လည်ရယူရေး\n"
+"\n"
+"ဤဖိုင်တွဲတစ်ခုလုံးကို သီးခြားစက်သို့ ကူးပြီး လုံခြုံစွာ သိမ်းထားပါ။\n"
+"ထို့နောက် လက်တွေ့အသုံးပြုသော ဆာဗာမှ သီးသန့်ကီးကို ဖယ်ရှားပါ။\n"
+"အရန်မိတ္တူများကို စာဝှက်ဖြည်ရန် %(key_file)s လိုအပ်သည်။\n"
+"\n"
+"အရန်မိတ္တူ ဖိုင်တွဲအပြည့်အစုံကိုလည်း သီးခြားစက်သို့ ကူးထားပါ။\n"
+"ပရောဂျက်ဖိုင်တွဲမှ %(check_command)s ကို အသုံးပြုပါ။\n"
+"ဆာဗာ ပျောက်ဆုံးသွားပါက အသစ်ထည့်သွင်းထားသော စက်တွင် %(restore_command)s ကို အသုံးပြုပါ။\n"
+"%(install_doc)s နှင့် %(production_doc)s ကို ကြည့်ပါ။\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"ပြန်လည်ရယူရေး ဖိုင်တွဲ: %(folder)s\n"
+"အရန်မိတ္တူ စာဝှက်ရန် လက်ခံသူအများသုံးကီး: %(recipient)s\n"
+"ယခုပင် သီးခြား သိမ်းထားပါ။ သီးသန့်ကီးကို ဆာဗာ၏ လုပ်ငန်းသုံးဆက်တင်ဖိုင်တွင် မသိမ်းပါ။"
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "အသင်း၏ ဒိုမိန်း (%(scheme)s မထည့်ပါနှင့်)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "အထွက်အီးမေးလ်အတွက် SMTP ဆာဗာ"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP ပေါက်နံပါတ်"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "သင့်ဝန်ဆောင်မှုပေးသူက စတင်ချိတ်ဆက်စဉ်ကပင် TLS သုံးပါသလား (ပုံမှန်အားဖြင့် ပေါက် 465)။"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP အသုံးပြုသူအမည် (ခွင့်ပြုထားသော relay သုံးပါက ကွက်လပ်ထားပါ)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP စကားဝှက်"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "ပေးပို့သူ အီးမေးလ်လိပ်စာ"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s အချက်အလက်များကို စစ်ဆေးပြီး ထပ်မံကြိုးစားပါ။"
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "ထုတ်ဝေဗားရှင်းဆိုင်ရာ အချက်အလက် မမှန်ပါ။"
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s ဖြင့် သတ်မှတ်ထားသော ထုတ်ဝေဗားရှင်း image လိုအပ်သည်။"
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "DNS တွင် ဒိုမိန်းကို ရှာမတွေ့သေးပါ။ ၎င်း၏ DNS မှတ်တမ်းများကို ဤဆာဗာသို့ ညွှန်ပြပြီး ထပ်ကြိုးစားပါ။"
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "ပေါက် %(port)s ကို အသုံးပြုနေပြီး ဖြစ်သည်။ မထည့်သွင်းမီ ရှိပြီးသား ဝဘ်ဆာဗာကို စစ်ဆေးပါ။"
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "နေရာလွတ် 1 GiB အောက်သာ ကျန်သည်။ image များနှင့် အချက်အလက်များအတွက် နေရာ လွတ်အောင်လုပ်ပါ။"
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "အသင်းအမည်"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "သင့်အမည်"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "စီမံခန့်ခွဲရေး"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "စီမံသူ၏ အီးမေးလ်လိပ်စာ"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "မှန်ကန်သော အီးမေးလ်လိပ်စာနှင့် ပိုတိုသော အမည်များကို ထည့်ပါ။"
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "ပြင်ဆင်သတ်မှတ်မှု ပြီးစီးပြီး ဖြစ်သည်။ ပြင်ဆင်ရန် လင့်ခ်အသစ် ဖန်တီးမည် မဟုတ်ပါ။"
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"အောက်ပါ တစ်ကြိမ်သုံးလင့်ခ်ကို တစ်နာရီအတွင်း ဖွင့်ပါ။\n"
+"\n"
+"%(link)s\n"
+"\n"
+"စကားဝှက် ရွေးပြီး နှစ်ဆင့်အတည်ပြုခြင်းကို ဖွင့်ပါ။ ထို့နောက် %(check_command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "ပြင်ဆင်သတ်မှတ်မှု အခြေအနေကို ဖတ်၍ မရပါ။"
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "ဤပြင်ဆင်မှုအတွက် အပြန်အလှန် စာရိုက်သွင်းနိုင်သော terminal လိုအပ်သည်။ %(command)s ကို တိုက်ရိုက် အသုံးပြုပါ။"
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager ကို ပြင်ဆင်ရန်\n"
+"ဤဆာဗာသို့ ညွှန်ပြထားသော ဒိုမိန်းတစ်ခုနှင့် အင်တာနက်မှ ဆက်သွယ်နိုင်သော ပေါက် 80 နှင့် 443 လိုအပ်သည်။"
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "ရှိပြီးသား လုပ်ငန်းသုံးဆက်တင်များကို ပြန်သုံးနေသည်။"
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "ဤစနစ်၏ လုပ်ငန်းသုံးဆက်တင်ဖိုင် မရှိပါ။ အရန်မိတ္တူမှ ပြန်လည်ရယူပါ။ ကီးအသစ်များ မဖန်တီးထားပါ။"
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker volume များကို စစ်ဆေး၍ မရပါ။"
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "လုပ်ငန်းသုံး အချက်အလက်များ ရှိပြီး ဆက်တင်ဖိုင် ပျောက်နေသည်။ ဆာဗာအသစ်တွင် %(restore_command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "ရှိပြီးသား စနစ်က အခြား image ကို သုံးထားသည်။ ဗားရှင်းပြောင်းရန် %(update_command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "ထုတ်ဝေထားသော image များကို ရယူပြီး ဝန်ဆောင်မှုများ စတင်နေသည် …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "ရင်းမြစ်ကုဒ်မှ ထည့်သွင်းနေသည်: အက်ပ်ကို တည်ဆောက်ပြီး ဝန်ဆောင်မှုများ စတင်နေသည် …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "ပြင်ပမှ HTTPS ဖြင့် ဆက်သွယ်နိုင်မှုကို စစ်ဆေးနေသည် …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "ပထမဆုံး စာဝှက်ထားသော အရန်မိတ္တူ ဖန်တီးပြီးပါပြီ: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "နေ့စဉ် 03:15 တွင် အလိုအလျောက် အရန်သိမ်းရန် သတ်မှတ်မလား (sudo လိုအပ်သည်)။"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "အလိုအလျောက် အရန်သိမ်းရန် မသတ်မှတ်ရသေးပါ။ Linux တွင် %(schedule_command)s ကို အသုံးပြုပါ။ အခြားစနစ်များတွင် %(backup_command)s ကို အချိန်ဇယားဖြင့် လုပ်ဆောင်ရန် သတ်မှတ်ပါ။"
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"စနစ်ကို ပြင်ဆင်ထားပြီး ဖြစ်သည်: %(scheme)s%(domain)s\n"
+"စစ်ဆေးရန် %(check_command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "အချိန်ဇယား သတ်မှတ်မှုအတွက် ဖိုင်လမ်းကြောင်း မမှန်ပါ။"
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "အလိုအလျောက် အချိန်ဇယားအတွက် systemd ပါသည့် Linux လိုအပ်သည်။ ဤစနစ်၏ အချိန်ဇယားတွင် %(backup_command)s ကို ထည့်ပါ။"
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "ဝန်ဆောင်မှုအကောင့်ကို systemd နှင့် အသုံးပြု၍ မရပါ။"
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "အခြား OpenClubManager အရန်သိမ်းဝန်ဆောင်မှု တစ်ခု ရှိပြီးသား ဖြစ်သည်။ ရှိပြီးသား အချိန်ဇယားကို စစ်ဆေးပါ။ ၎င်းကို အစားထိုးမည် မဟုတ်ပါ။"
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "အရန်သိမ်းချိန် သတ်မှတ်စနစ်ကို ထည့်သွင်း၍ မရပါ။"
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd ကို ပြန်ဖွင့်၍ မရပါ။"
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "အရန်သိမ်းချိန် သတ်မှတ်စနစ်ကို ဖွင့်၍ မရပါ။"
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "နေ့စဉ် အရန်သိမ်းမှုကို ဖွင့်ပြီးပါပြီ။ အရန်မိတ္တူ ဖိုင်တွဲအပြည့်အစုံများကို သီးခြားသိုလှောင်ရာသို့လည်း ကူးထားပါ။"
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "ဤထုတ်ဝေဗားရှင်း image ကို သတ်မှတ်ထားပြီး ဖြစ်သည်။ ထည့်သွင်းမှုကို စစ်ဆေးရန် %(check_command)s ကို သုံးပါ။"
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "အဆင့်မမြှင့်မီ အရန်မိတ္တူကို စစ်ဆေးပြီး ပြန်လည်ရယူမှုကို စမ်းသပ်နေသည် …"
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "သီးခြား သို့မဟုတ် ချိတ်ဆက်ထားသော ဒရိုက်ရှိ ပြန်လည်ရယူရေး သီးသန့်ကီး၏ လမ်းကြောင်း"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "ထုတ်ဝေဗားရှင်း image ကို ရယူ၍ မရပါ။ လက်ရှိလည်ပတ်နေသော စနစ်ကို မပြောင်းလဲခဲ့ပါ။"
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "အဆင့်မြှင့်နေစဉ် အမှားဖြစ်ခဲ့သည်။ အရန်မိတ္တူ: %(snapshot)s။ ယခင်ဆက်တင်: %(config)s။ ဒေတာဘေ့စ် ပြောင်းရွှေ့မှုများ လုပ်ဆောင်ပြီး ဖြစ်နိုင်သည်။ စနစ်အသစ်တွင် %(restore_command)s ဖြင့် ပြန်လည်ရယူပါ။"
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "အဆင့်မြှင့်ပြီးပါပြီ။ HTTPS၊ အဆင့်ဆင့်အတည်ပြုခြင်းနှင့် အချက်အလက်များကို စစ်ဆေးပြီး ဖြစ်သည်။"
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "ပြန်လည်ရယူရန်ကီးသည် ခွင့်ပြုချက် 600 သတ်မှတ်ထားသော ပုံမှန်ဖိုင် ဖြစ်ရမည်။"
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "အရန်မိတ္တူ၏ ဆက်တင်များကို စာဝှက်ဖြည်၍ မရပါ။"
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "အရန်မိတ္တူ၏ ဆက်တင်ဖိုင် ကြီးလွန်းပါသည်။"
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "အရန်မိတ္တူ၏ ဆက်တင်များ မမှန်ပါ။"
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "ဒေတာဘေ့စ် image မမှန်ပါ။"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "အီးမေးလ်ပို့ဝန်ဆောင်မှုကို ဖွင့်ထားပြီး ဖြစ်သည်။"
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "ပေးပို့ပြီးသော ငွေတောင်းခံလွှာများသည် အဟောင်း အရန်မိတ္တူတွင် ပို့ရန်စောင့်နေဆဲဟု မှတ်သားထားနိုင်သည်။ စောင့်နေသော စာရင်းကို SMTP ပို့ဆောင်မှုမှတ်တမ်းများနှင့် ဦးစွာ တိုက်စစ်ပါ။ %(doc)s ကို ကြည့်ပါ။"
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "စောင့်နေသောစာရင်းကို စစ်ဆေးပြီး အီးမေးလ်ပို့ဝန်ဆောင်မှုကို ယခု ဖွင့်လိုပါသလား။"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "အီးမေးလ်ပို့ဝန်ဆောင်မှုကို ဖွင့်ပြီးပါပြီ။"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "ပြန်လည်ရယူရန် ဆက်တင် မရှိသော တပ်ဆင်မှုဖိုင်တွဲအသစ် လိုအပ်သည်။ ရှိပြီးသားတပ်ဆင်မှုများကို ဆက်ထားမည်။"
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "လုပ်ငန်းသုံး volume ရှိပြီးသား ဖြစ်သည်။ ဆာဗာအသစ်တွင် ပြန်လည်ရယူပါ။"
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "ပြန်လည်ရယူမည့် ဒေတာဘေ့စ်တွင် အချက်အလက်များ ရှိနေသည်။"
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "ဒေတာဘေ့စ်တစ်ခုလုံးကို ပြန်လည်ရယူ၍ မရပါ။"
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "အရန်မိတ္တူ စာဝှက်ရန် လက်ခံသူကို ရှာမရပါ။"
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "ပြန်လည်ရယူမှု ပြီးစီးပါပြီ။ DNS ကို ဤဆာဗာသို့ ညွှန်ပြပါ။ အီးမေးလ်ပို့ဝန်ဆောင်မှု ခေတ္တ ရပ်နားထားသည်။ စောင့်နေသောစာရင်းကို SMTP ပို့ဆောင်မှုမှတ်တမ်းများနှင့် တိုက်စစ်ပြီး %(mailer_command)s၊ %(check_command)s နှင့် %(schedule_command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "ပြန်လည်ရယူ၍ မရပါ။ ပစ်မှတ်စနစ်ကို ရပ်တန့်ပြီး အရန်မိတ္တူကို ဆက်ထားသည်။ ဆာဗာအသစ်ဖြင့် ထပ်မံကြိုးစားပါ။"
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager ကို ထည့်သွင်းပြီး စီမံအသုံးပြုပါ။"
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "လမ်းညွှန်ဖြင့် စတင်ပြင်ဆင်ရန် သို့မဟုတ် ပြတ်တောက်ခဲ့သော တပ်ဆင်မှုကို ဆက်လုပ်ရန်"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "%(digest)s ဖြင့် တိကျစွာ သတ်မှတ်ထားသော ထုတ်ဝေဗားရှင်း image"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "ဝန်ဆောင်မှုများ၊ HTTPS နှင့် အရန်မိတ္တူများကို စစ်ဆေးရန်"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "လုပ်ငန်းသုံး အဆင်သင့်ဖြစ်မှု စစ်ဆေးချက် အားလုံးကို လုပ်ဆောင်ရန်"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "ပထမဆုံး ပြင်ဆင်မှု မပြီးမီ သက်တမ်းကုန်သွားသော ပြင်ဆင်ရေးလင့်ခ်ကို အစားထိုးရန်"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "စာဝှက်ထားသော အရန်မိတ္တူ ဖန်တီးရန်"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux တွင် နေ့စဉ် အရန်သိမ်းချိန် သတ်မှတ်ရန်"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "ပြန်လည်ရယူပြီး ပို့ဆောင်မှုများကို စစ်ဆေးပြီးနောက် အီးမေးလ်ပို့ဝန်ဆောင်မှု ပြန်ဖွင့်ရန်"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "သင့်ဝင်စာပုံးသို့ စမ်းသပ်အီးမေးလ် ပို့ရန်"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "အရန်သိမ်းပြီး ပြန်လည်ရယူမှုကို စမ်းသပ်ပြီးနောက် ထုတ်ဝေဗားရှင်း image ထည့်သွင်းရန်"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "ဆာဗာအသစ်တွင် ပြန်လည်ရယူရန်"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "သီးခြားအရင်းအမြစ်များကို အသုံးပြု၍ အရန်မိတ္တူကို စမ်းသပ်ရန်"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP ဆာဗာက စမ်းသပ်အီးမေးလ်ကို လက်ခံပြီးပါပြီ။ သင့်ဝင်စာပုံးကို စစ်ဆေးပါ။"
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "ပြန်လည်ရယူပြီးနောက် အီးမေးလ်ပို့ဝန်ဆောင်မှုကို ခေတ္တ ရပ်နားထားသည်။ ပို့ဆောင်မှုများကို စစ်ဆေးပြီးနောက် %(mailer_command)s ကို အသုံးပြုပါ။"
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "လုပ်ငန်းသုံး အဆင်သင့်ဖြစ်မှုကို အပြီးသတ် စစ်ဆေးရန် အီးမေးလ်ပို့ဆောင်မှုများကို စစ်ဆေးပြီး အီးမေးလ်ပို့ဝန်ဆောင်မှုကို ဖွင့်ပါ။"
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "ဝန်ဆောင်မှုများ၊ HTTPS နှင့် အရန်မိတ္တူများ ကောင်းမွန်သည်: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "နေ့စဉ် အရန်သိမ်းချိန်ကို သတ်မှတ်ထားသည်။"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "နေ့စဉ် အရန်သိမ်းချိန်ကို မသတ်မှတ်ရသေးပါ။"
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "လုပ်ငန်းသုံး အဆင်သင့်ဖြစ်မှုကို အပြည့်အဝ မစစ်ဆေးရသေးပါ။ အထက်ပါစာများကို ပြန်စစ်ပါ။"
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "လုပ်ဆောင်မှုကို ပယ်ဖျက်ခဲ့သည်၊ လိုအပ်သော ကိရိယာ မရှိပါ သို့မဟုတ် ဖိုင်ကို အသုံးပြု၍ မရပါ။ အခြေအနေနှင့် ဆက်တင်များကို စစ်ဆေးပါ။ ပြတ်တောက်ခဲ့သော တပ်ဆင်မှုကို %(install_command)s ဖြင့် ဆက်လုပ်ပါ။"
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "ကိန်းရှင်များကို ချဲ့ထွင်အသုံးပြုခြင်းနှင့် မမှန်သော ကိုးကားအမှတ်အသားများကို ခွင့်မပြုပါ။"
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "လုပ်ငန်းသုံးဆက်တင်ဖိုင်တွင် escape စာလုံးတွဲ မမှန်ပါ။"
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "ဆက်တင်ဖိုင်တွင် မသိသော၊ ထပ်နေသော သို့မဟုတ် မမှန်သော အချက်အလက်များ ပါဝင်နေသည်။"
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "လုပ်ငန်းသုံးဆက်တင်ဖိုင်တွင် ကိန်းရှင်ချဲ့ထွင်မှုနှင့် ထိန်းချုပ်အက္ခရာများကို ခွင့်မပြုပါ။"
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "protocol၊ ပေါက်နံပါတ်နှင့် လမ်းကြောင်း မပါသော မှန်ကန်သည့် ဒိုမိန်းကို ထည့်ပါ။"
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "နမူနာဒိုမိန်းအစား တကယ်အသုံးပြုမည့် ဒိုမိန်းကို ထည့်ပါ။"
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "ကျပန်း ဖန်တီးထားသော တပ်ဆင်ရေးကီးများ လိုအပ်သည်။ %(script)s ကို အသုံးပြုပါ။"
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP ဆာဗာကို မသတ်မှတ်ရသေးပါ။"
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "SMTP ပေါက်နံပါတ် မမှန်ပါ။"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "SMTP စာဝှက်စနစ်တစ်မျိုးတည်းကို ဖွင့်ပါ: STARTTLS သို့မဟုတ် SSL။"
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP အတွက် မှန်ကန်သော ပေးပို့သူလိပ်စာကို ထည့်ပါ။"
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP အသုံးပြုသူအမည်နှင့် စကားဝှက်ကို အတူ သတ်မှတ်ရမည်။"
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "ကွန်တိန်နာ image ကို ရည်ညွှန်းထားပုံ မမှန်ပါ။"
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "လုပ်ငန်းသုံး ဆက်တင်ဖိုင်သည် လက်ရှိအသုံးပြုသူ ပိုင်ဆိုင်သော ပုံမှန်ဖိုင်ဖြစ်ပြီး ခွင့်ပြုချက် 600 ရှိရမည်။"
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "လုပ်ငန်းသုံး ဆက်တင်ဖိုင် ကြီးလွန်းပါသည်။"
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "လုပ်ငန်းသုံး ဆက်တင်ဖိုင် မရှိပါ သို့မဟုတ် ဖတ်မရပါ။ %(config)s ကို သီးခြား ဖန်တီးဖြည့်သွင်းပါ။"
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "အရန်မိတ္တူ သို့မဟုတ် အစီရင်ခံစာ ဖိုင်တွဲသည် လက်ရှိအသုံးပြုသူ ပိုင်ဆိုင်ပြီး ခွင့်ပြုချက် 700 ရှိရမည်။"
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "%(project)s ပုံစံဖြင့် လုပ်ငန်းသုံးပရောဂျက်အမည် သီးခြား ပေးပါ။"
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker လုပ်ဆောင်ချက် %(command)s မအောင်မြင်ပါ။ အသေးစိတ်ကို ဆာဗာတွင် စစ်ဆေးပါ။ ဆက်တင်တန်ဖိုးများကို မပြသပါ။"
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Docker Compose ဆက်တင် မမှန်ပါ။"
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "မမျှော်လင့်ထားသော လုပ်ငန်းသုံး ဝန်ဆောင်မှုများ တွေ့ရှိသည်။"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "အမှားရှာဖွေရေးမုဒ် သို့မဟုတ် မဖြစ်မနေ လိုအပ်သော အဆင့်ဆင့်အတည်ပြုခြင်း၏ ဆက်တင် လုံခြုံမှု မရှိပါ။"
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker တွင် အခြားတပ်ဆင်ရေးကီးများကို သတ်မှတ်ထားသည်။"
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS ဆက်တင်များနှင့် ဒိုမိန်းဆက်တင်များ မကိုက်ညီပါ။"
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "အက်ပ် သီးခြားခွဲထားမှု၊ ဒေတာဘေ့စ် သီးခြားခွဲထားမှု သို့မဟုတ် ကွန်တိန်နာခွင့်ပြုချက်များ လုံခြုံမှု မရှိပါ။"
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "အီးမေးလ်ပို့ဝန်ဆောင်မှု လုံခြုံမှု မရှိပါ သို့မဟုတ် ၎င်း၏ဆက်တင် မကိုက်ညီပါ။"
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "လုပ်ငန်းသုံး ဒေတာဘေ့စ်ကို နမူနာ သို့မဟုတ် အက်ပ်၏ အသုံးပြုသူအခန်းကဏ္ဍဖြင့် ကနဦး မဖန်တီးရပါ။"
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL ၏ ကွန်ရက်မှ အတည်ပြုမှုအတွက် SCRAM ကို မဖြစ်မနေ သတ်မှတ်ပါ။"
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "လုပ်ငန်းသုံး volume များအဖြစ် ပြင်ပနမူနာ volume များကို အသုံးမပြုရပါ။"
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "အရန်သိမ်းရန် အက်ပ်နှင့် ဒေတာဘေ့စ် နှစ်ခုစလုံး လည်ပတ်နေရမည်။"
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "ကွန်တိန်နာ image ကို ဖော်ထုတ်၍ မရပါ။"
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "ထုတ်ဝေဗားရှင်း image ရည်ညွှန်းချက်များကို ဖော်ထုတ်၍ မရပါ။"
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "လည်ပတ်နေသော စနစ်၏ ဆက်တင်များကို အတည်ပြု၍ မရပါ။"
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "လည်ပတ်နေသော ကွန်တိန်နာနှင့် လုပ်ငန်းသုံးဆက်တင်ဖိုင်တွင် ကီးများ မတူပါ။ ပြန်သုံးနိုင်မည့် အရန်မိတ္တူကို ဖန်တီး၍ မရပါ။"
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "ဆာဗာတွင် age ကို ထည့်သွင်းထားရမည်။"
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "age လက်ခံသူ၏ အများသုံးကီးကို ထည့်ပါ။"
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "စာဝှက်ထားသော ဒေတာဘေ့စ် အရန်မိတ္တူကို ဖန်တီး၍ မရပါ။"
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "တပ်ဆင်မှုဆက်တင်များကို စာဝှက်၍ မရပါ။"
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "စာဝှက်ထားသော အရန်မိတ္တူ အဆင်သင့်ဖြစ်ပါပြီ: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "အရန်မိတ္တူ မပြည့်စုံပါ သို့မဟုတ် စစ်ဆေးတန်ဖိုးများ မကိုက်ညီပါ။"
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "စက်တွင်း တည်ဆောက်ထားသော အရန်မိတ္တူ image ပျောက်နေသည်။ သိမ်းထားသည့် image များကို %(command)s ဖြင့် ထည့်သွင်းပါ။"
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "အရန်မိတ္တူ image ကို ရယူ၍ မရပါ။"
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "အရန်မိတ္တူ image မကိုက်ညီပါ။ တူညီသော ဆာဗာဗိသုကာနှင့် သိမ်းထားသော image များကို သုံးပါ။"
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "ခွင့်ပြုချက် 600 ရှိသော age သီးသန့်ကီးကို ပေးပါ။"
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "အရန်သိမ်းထားသော ဆက်တင်ဖိုင် ကြီးလွန်းပါသည်။"
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "အရန်သိမ်းထားသော ဆက်တင်ဖိုင်ကို စာဝှက်ဖြည်၍ မရပါ။"
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "ပြန်လည်ရယူမှု စမ်းသပ်ချက် မအောင်မြင်ပါ: %(command)s။"
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "ယာယီ စမ်းသပ်ပရောဂျက်ကို အသုံးပြုနေပြီး ဖြစ်သည်။"
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "ပြန်လည်ရယူမည့် နေရာတွင် အချက်အလက်များ ရှိနေသည်။"
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "ဒေတာဘေ့စ် ပြန်လည်ရယူခြင်း သို့မဟုတ် စာဝှက်ဖြည်ခြင်း မအောင်မြင်ပါ။"
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "သီးခြား စမ်းသပ်ပရောဂျက်တွင် ပြန်လည်ရယူခြင်း၊ ဒေတာဘေ့စ် ပြောင်းရွှေ့ခြင်း၊ အဆင့်ဆင့်အတည်ပြုခြင်းနှင့် စာဝှက်ဖြည်ခြင်းတို့ အောင်မြင်သည်။"
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "ပြင်ပ HTTPS၊ လက်မှတ် သို့မဟုတ် ဝန်ဆောင်မှု ကောင်းမွန်မှု စစ်ဆေးချက် မအောင်မြင်ပါ။"
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "လုပ်ငန်းသုံး ကွန်တိန်နာ အနည်းဆုံးတစ်ခု ပျောက်နေသည် သို့မဟုတ် ကောင်းစွာ မလည်ပတ်ပါ။"
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "ပြည့်စုံသော စာဝှက်ထားသည့် အရန်မိတ္တူ မတွေ့ပါ။"
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "အရန်မိတ္တူ အချိန်မှတ်တမ်း မမှန်ပါ။"
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "နောက်ဆုံး ပြည့်စုံသော အရန်မိတ္တူသည် ဟောင်းလွန်းသည် သို့မဟုတ် ၎င်း၏ အချိန်မှတ်တမ်း မမှန်ပါ။"
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "သတိပေးအီးမေးလ် လက်ခံသူလိပ်စာ မမှန်ပါ။"
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: လုပ်ငန်းသုံးစနစ် ကောင်းမွန်မှု စစ်ဆေးချက် မအောင်မြင်ပါ"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "ကွန်တိန်နာ၊ အရန်မိတ္တူ သို့မဟုတ် HTTPS စစ်ဆေးချက် မအောင်မြင်ပါ။ ဆာဗာပေါ်ရှိ လုပ်ငန်းသုံး မှတ်တမ်းများကို စစ်ဆေးပါ။ ဤအကြောင်းကြားစာတွင် အသင်းဝင်အချက်အလက်နှင့် အကောင့်ဝင်အချက်အလက်များ မပါဝင်ပါ။"
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP မှတစ်ဆင့် သတိပေးစာ ပို့၍ မရပါ။ စက်တွင်း မှတ်တမ်းများကို စစ်ဆေးပါ။"
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager လုပ်ငန်းသုံး စီမံခန့်ခွဲမှု။"
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "လုပ်ငန်းသုံးဆက်တင်များကို စစ်ဆေးပြီးပါပြီ: သီးသန့် volume များ၊ အမှားရှာဖွေရေးမုဒ် ပိတ်ထားမှု၊ အဆင့်ဆင့်အတည်ပြုခြင်း ဖွင့်ထားမှုနှင့် TLS ပါသော SMTP။ မည်သည့်ဝန်ဆောင်မှုမျှ မစတင်ရသေးပါ။"
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "ခွင့်ပြုထားသော Compose လုပ်ဆောင်ချက်များ: %(commands)s။ Volume များကို အလိုအလျောက် ဖျက်မည် မဟုတ်ပါ။"
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "ဤတပ်ဆင်ရေးကီးဖြင့် ပြန်လည်ရယူမှု စမ်းသပ်ချက်ကို ပြီးခဲ့သည့် ခုနစ်ရက်အတွင်း အောင်မြင်ထားရမည်။"
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS၊ အကောင့်များ၊ အရန်မိတ္တူများနှင့် ပြန်လည်ရယူမှုဆိုင်ရာ လုပ်ငန်းသုံး စစ်ဆေးချက်များ အောင်မြင်သည်။ SMTP ပို့ဆောင်မှုကိုလည်း စစ်ဆေးပြီး ပြင်ပ လုံခြုံရေး စစ်ဆေးမှု ပြုလုပ်ပါ။"
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "ကွန်တိန်နာများ၊ အရန်မိတ္တူများနှင့် HTTPS တို့ ကောင်းမွန်သည်။"
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "စီမံခန့်ခွဲရေးကိရိယာ မရှိပါ သို့မဟုတ် ဖိုင်ကို အသုံးပြု၍ မရပါ။"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "အသုံးပြုပုံ: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "အစဉ်လိုက် ထည့်ရမည့် အချက်အလက်များ"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "ထည့်သွင်းနိုင်သော အပိုအချက်အလက်များ"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "ရွေးချယ်စရာများ"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "အမိန့်ခွဲများ"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "ဤအကူအညီစာကို ပြပြီး ထွက်ရန်"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "အချက်အလက် %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "မသိသော အချက်အလက်များ: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "အောက်ပါ အချက်အလက်များ လိုအပ်သည်: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "အချက်အလက်တစ်ခု လိုအပ်သည်"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "ရွေးချယ်စရာ မရှင်းလင်းပါ: %(option)s သည် %(matches)s တို့နှင့် ကိုက်ညီနိုင်သည်"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "သီးခြား ပေးထားသော အချက်အလက် %r ကို လျစ်လျူရှုထားသည်"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "%(type)s အမျိုးအစားအတွက် တန်ဖိုး %(value)r မမှန်ပါ"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "ရွေးချယ်မှု %(value)r မမှန်ပါ (%(choices)s မှ ရွေးပါ)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "အမိန့်ခွဲ ဖတ်သည့်စနစ် %(parser_name)r ကို မသိပါ (ရွေးချယ်စရာများ: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: အမှား: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "ဟုတ်ကဲ့"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "မဟုတ်ပါ"

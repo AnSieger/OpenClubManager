@@ -8,6 +8,8 @@
 - SMTP-Zugangsdaten für den E-Mail-Versand: Server, Port, Benutzer, Passwort und erlaubte Absenderadresse. Üblich sind STARTTLS auf Port 587 oder direktes TLS auf Port 465.
 - Einen getrennten Aufbewahrungsort für Wiederherstellungsschlüssel und vollständige Backupordner. Ein eingebundenes Sicherungslaufwerk lässt sich als Backupziel wählen.
 
+Der Assistent und `./ocm` verwenden die Sprache des Terminals. Sie werten `LANGUAGE` sowie die wirksame Einstellung aus `LC_ALL`, `LC_MESSAGES` und `LANG` aus. Zum Beispiel zeigt `LANGUAGE=fr_CA ./ocm --help` die französisch-kanadische Hilfe an. Befehlsnamen, Optionen und Dateipfade bleiben für Skripte und Anleitungen identisch.
+
 Der Assistent erklärt fehlende Voraussetzungen und verändert keine Systempakete, DNS-Einstellungen oder Firewallregeln. Einrichtung und Betrieb laufen mit demselben Benutzer. Das Skript ist für Linux und macOS vorgesehen; Windows benötigt eine Linux-Umgebung. Die produktive Anwendung läuft im Container mit Python 3.12.
 
 ## 1. Herunterladen und einrichten
@@ -36,7 +38,7 @@ Nach dem Start prüft der Assistent Container und öffentliches HTTPS und erstel
 Der Assistent zeigt einen Einrichtungslink. Er ist **eine Stunde gültig**, wird ausschließlich im Terminal angezeigt und nicht per E-Mail versandt. Teile ihn nicht öffentlich.
 
 1. Link öffnen und ein eigenes Passwort mit mindestens zwölf Zeichen wählen.
-2. Unter **Mein Konto** die Zwei-Faktor-Anmeldung mit einer Authenticator-App aktivieren.
+2. Unter **Mein Konto** einen Passkey registrieren (zum Beispiel auf einem FIDO2-YubiKey) oder die Zwei-Faktor-Anmeldung mit einer Authenticator-App aktivieren.
 3. Danach kannst du die Vereinsverwaltung nutzen. Privilegierte Rollen bleiben bis zur MFA-Einrichtung auf die Kontoeinstellungen beschränkt.
 
 Der Einrichtungslink kann einmal verwendet werden. Nach Abschluss ist die Einrichtung gesperrt. Vor dem Abschluss lässt sich ein abgelaufener Link ersetzen; dabei werden auch zuvor geöffnete Einrichtungssitzungen ungültig:

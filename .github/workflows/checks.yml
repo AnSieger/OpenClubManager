@@ -19,10 +19,12 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: python scripts/fetch_sepa_schema.py
       - run: sudo apt-get update && sudo apt-get install -y gettext
-      - run: python manage.py compilemessages -l en --ignore=.venv
-        env:
-          DJANGO_DEBUG: '1'
-      - run: git diff --exit-code -- locale
+      - name: Check compiled translations and format placeholders
+        run: |
+          for source in locale/*/LC_MESSAGES/*.po config/framework_locale/*/LC_MESSAGES/django.po; do
+            msgfmt --check-format "$source" -o "$RUNNER_TEMP/catalog.mo"
+            cmp "$RUNNER_TEMP/catalog.mo" "${source%.po}.mo"
+          done
       - run: python manage.py test club
         env:
           DJANGO_DEBUG: '1'

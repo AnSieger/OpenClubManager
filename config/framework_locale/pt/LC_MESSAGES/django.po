@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s não poderia ser interpretado na zona horária %(current_timezone)s; pode ser ambíguo ou não existir."
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "A contrapartida “%(name)s” é violada."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "Assegurar este valor é um multiplico de tamanho passo %(limit_value)s, começando a partir de %(offset)s, por exemplo %(offset)s, %(valid_value1)s, %(valid_value2)s, e assim por diante."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "Assegurar que esse valor é um multiplico de tamanho passo %(limit_value)s."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "Esta palavra-passe é muito curta. Deve conter pelo menos %d caracteres."
+msgstr[1] "Esta palavra-passe é muito curta. Deve conter pelo menos %d caracteres."
+msgstr[2] "Esta palavra-passe é muito curta. Deve conter pelo menos %d caracteres."
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” não é um valor válido."

@@ -1,0 +1,3805 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "ภาพรวม"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "สมาชิก"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "ครอบครัว"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "กลุ่ม"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "กิจกรรม"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "ข่าวของชมรม"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "งาน"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "ตารางเวร"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "รายงานการประชุม"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "ค่าบำรุงและการเงิน"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "วันเกิด"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "การเข้าถึงไม่พร้อม"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "ไม่พบหน้านี้"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "ไม่พร้อมใช้งานชั่วคราว"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "มีการรับรองเพียงผู้มีสถานที่ที่อ้างอิงใน {คอร์ลี่บรช} ไม่สามารถพิมพ์คุณสมบัติหรือรหัสได้"
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "IBAN ของชมรม"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "ปล่อยว่างไว้เพื่อเก็บ IBAN ที่บันทึกไว้"
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "ปรับรหัสประเทศ ISO มีสองด้ายเช่น DE"
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "ใช้ 1-10 หมายเลขหรือ hyphens"
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN ของเจ้าของบัญชี"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "จำเป็นสำหรับคำสั่งใหม่ หากต้องการให้ว่างไว้เพื่อเก็บ IBAN ที่บันทึกไว้"
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "ตกลงระยะเวลาแจ้งล่วงหน้าที่สั้นลงกับเจ้าของบัญชีแล้ว"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "เปิดใช้งานเฉพาะเมื่อมีเอกสารมอบอำนาจที่ถูกต้องเท่านั้น เก็บเอกสารมอบอำนาจที่ลงนามแยกไว้"
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "ปรับวันการส่งเงินในธภัณฑ์ที่จริงรวมถึงการจัดเก็บที่ถูกถอนหรือคืน การโหลด XML ไม่เป็นการส่งออก"
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "ปรับรหัสประเทศ ISO สองจดหมาย"
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "วันที่ออกคำสั่งไม่สามารถเป็นวันที่ในอนาคต"
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "กรุณากรอกวันที่ส่งไปยังธนาคาร ระหว่างวันที่ออกคำสั่ง และวันนี้"
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "ยืนยันข้อตกลงในการลดระยะเวลาแจ้งล่วงหน้า"
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "เอกสารนี้ได้ถูกใช้ในจดหมายหรือการส่งออกแล้ว การเปลี่ยนแปลงเอกสารนี้ต้องกระบวนการเปลี่ยนแปลงเอกสารแยกต่างหาก และไม่สามารถทำได้ที่นี่"
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "เลือกค่าบำรุง"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "เลือกจำนวนค่าธรรมเนียมสมาชิกไม่เกิน 500 ราย"
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "วิธีการชำระเงินในจดหมาย"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "การโอนเงินผ่านธนาคาร"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "การหักบัญชีโดยตรง SEPA / การแจ้งล่วงหน้า"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "หัวเรื่องอีเมล"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "ข้อความอีเมลสั้น ๆ"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "หัวเรื่องต้องไม่มีการขึ้นบรรทัดใหม่"
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "เลือกค่าสมาชิกได้ไม่เกิน 100 รายการต่อการส่งอีเมลหนึ่งชุด"
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "ไม่สามารถเขียนทับรหัสประจำตัวเจ้าหนี้ที่ใช้งานอยู่ได้ หากเปลี่ยนเจ้าหนี้ ต้องขอหนังสือยินยอมให้หักบัญชีฉบับใหม่"
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "อัปเดตแม่แบบเอกสารการเงินแล้ว"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "ข้อมูลธนาคารและแม่แบบจดหมายถูกบันทึกไว้"
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "ข้อมูลธนาคารและแม่แบบจดหมาย"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "อัปเดตหนังสือยินยอมให้หักบัญชี SEPA แล้ว"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "ลงบันทึกหนังสือยินยอมให้หักบัญชี SEPA แล้ว"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "บันทึกหนังสือยินยอมให้หักบัญชี SEPA แล้ว"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "แก้ไขหนังสือยินยอมให้หักบัญชี SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "สร้างหนังสือยินยอมให้หักบัญชี SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "ค่าสมาชิกที่เลือกไว้มีเอกสารที่ระบุวิธีการชำระเงินที่แตกต่าง โปรดเลือกวิธีการชำระเงินเดิม"
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "แสดงตัวอย่าง"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "สร้างหนังสือแจ้งค่าบำรุงแล้ว"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "สร้างใบแจ้งหนี้"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "ค่าบำรุงสมาชิกของคุณ"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"สวัสดี\n"
+"\n"
+"เราได้แนบจดหมายแจ้งค่าสมาชิกมาพร้อมอีเมลนี้ ขอบคุณที่สนับสนุนชมรมของเรา\n"
+"\n"
+"ขอแสดงความนับถือ\n"
+"คณะกรรมการ"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "ไม่สามารถส่งอีเมลแจ้งค่าสมาชิกสำหรับรายการที่ชำระแล้วได้"
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "มีรายการส่งอีเมลสำหรับค่าสมาชิกที่เลือกอยู่แล้ว โปรดตรวจสอบสถานะในคลังจดหมาย"
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "ยืนยันการส่งไปยังผู้รับตามรายชื่อ"
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "เพิ่มอีเมลแจ้งค่าสมาชิกลงในคิวแล้ว ดูสถานะได้ในคลังจดหมาย"
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "ใบแจ้งหนี้ทางอีเมล"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "ไม่สามารถเพิ่มรายการนี้กลับเข้าคิวส่งได้"
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "โปรดยืนยันการส่งอีกครั้ง หากสถานะการส่งยังไม่แน่นอน ผู้รับอาจได้รับอีเมลซ้ำ"
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "เพิ่มอีเมลแจ้งค่าสมาชิกกลับเข้าคิวแล้ว"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "เพิ่มรายการนี้กลับเข้าคิวส่งแล้ว"
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "จดหมายและรายการส่งออก SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "ดาวน์โหลดหนังสือแจ้งค่าบำรุงแล้ว"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "ส่งออกไฟล์ SEPA XML แล้ว"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "สร้างไฟล์ SEPA XML"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "ดาวน์โหลดไฟล์ SEPA XML อีกครั้งแล้ว"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "ยืนยันว่าไฟล์ยังไม่ถูกส่งให้ธนาคาร หรือธนาคารปฏิเสธไฟล์นั้นทั้งไฟล์"
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "การส่งออก SEPA ถูกลบออกจากแอป"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "ทิ้งรายการส่งออกในแอปแล้ว คำสั่งที่ส่งไปยังธนาคารยังมีผล และสามารถส่งออกค่าบำรุงอีกครั้งได้"
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "ชาย"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "ผู้ปกครอง"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "หัวหน้ากลุ่ม"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "กลุ่ม"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "บทบาท"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "สมาชิกในกลุ่ม"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "วันที่ในขณะนี้การแจ้งเตือน SEPA ที่ถูกส่งโดยหน้า การสร้าง PDF ไม่ส่ง"
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "ถูกล็อคเนื่องจากเอกสารค่าสมาชิกที่มีอยู่ หรือการส่งออก SEPA"
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "การสิ้นต้องเป็นหลังการเริ่มต้น"
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "วันที่เกิดไม่สามารถอยู่ในอนุมัติ"
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "จำนวนเงินต้องไม่ติดลบ"
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "กรุณากรอกปีค่าธรรมเนียมสมาชิกที่ถูกต้อง"
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "วันที่ส่งต้องไม่เป็นวันในอนาคต"
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "ผู้ประกอบที่ไม่สามารถใช้ได้"
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "ชื่อ"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "นามสกุล"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "รหัสผ่าน"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "อย่างน้อย 12 ตัวอักษร ใช้รหัสผ่านที่ไม่ซ้ำกันสำหรับแอปนี้"
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "ยืนยันรหัสผ่าน"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "รหัสผ่านไม่ตรงกัน"
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "สมาชิก"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "โลโก้ชมรม"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG หรือ WebP, ถึง 2 MB และ 4 มิลิโคน pixels ความสระบายความยืดหยุ่นจะถูกเก็บไว้"
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: ไม่มีที่อยู่อีเมลที่ถูกต้อง"
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "อีเมลแจ้งค่าสมาชิกอยู่ในคิวส่ง"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "เซิร์ฟเวอร์อีเมลรับอีเมลแจ้งค่าสมาชิกแล้ว"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "ยังไม่แน่ชัดว่าอีเมลแจ้งค่าสมาชิกส่งถึงผู้รับแล้วหรือไม่"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "ยังไม่ได้ส่งอีเมลแจ้งค่าสมาชิก"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "ยอดเงินในหนังสือแจ้งค่าบำรุงต้องมากกว่าศูนย์"
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "ค่าบำรุงและสมาชิกต้องอยู่ในชมรมเดียวกัน"
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: ไม่มีที่อยู่ทางไปรษณีย์"
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "ก่อนแรกเพิ่มผู้ถือบัญชีที่อยู่ที่ส่งและ Club IBAN ในการตั้งค่าของจดหมาย"
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "เหล็กที่สมบูรณ์เป็นยาวมาก การสั้นข้อความหรือผู้ถือสถานที่ที่ถี่"
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: ไม่มีหนังสือยินยอมให้หักบัญชี SEPA"
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: ไม่มีหนังสือยินยอมให้หักบัญชีที่มีผลอยู่"
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "ไม่มีรหัสเจ้าหนี้"
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "โลโก้ไม่ต้องมีขนาดใหญ่กว่า 2 MB"
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "โลโก้ไม่ต้องมีมากกว่า 4 มิลลิโคน Pixel และ 8192 Pixel ในแต่ละด้าน"
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "ใช้ภาพที่คงเป็นโลโก้ของคอล์ป"
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "การโหลดไฟล์ PNG, JPEG หรือ WebP ที่มีผลที่เหมาะสม SVG และฟิล์มอื่น ๆ ไม่สามารถให้ได้"
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "ชื่อชมรม"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "เมือง / สถานที่"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "การจัดการ"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "คณะกรรมการ"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "เหรัญญิก"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "เลขานุการ"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "ชื่อครอบครัว"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "อีเมล"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "โทรศัพท์"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "ที่อยู่"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "วันเกิด"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "วันที่สมัครสมาชิก"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "หมายเลขสมาชิก"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "สถานะ"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "ใช้งานได้"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "ไม่ร่วมกิจกรรม"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "พ้นสมาชิกภาพแล้ว"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "ชื่อของกลุ่ม"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "ลักษณะ"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "กลุ่มเป้าหมาย"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "สมาชิกทั้งหมด"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "คําหมายเลข"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "เปิด"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "สิ้นสุด"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "หมวดหมู่"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "การประชุม"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "การฝึกอบรม"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "กิจกรรม"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "อื่น ๆ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "ตอบรับ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "ยังไม่แน่ใจ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "ปฏิเสธ"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "ข่าว"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "การทํางาน"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "วันครบกำหนดชำระ"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "มอบหมายให้"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "รอดำเนินการ"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "กำลังดำเนินการ"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "เสร็จแล้ว"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "ลำดับความสำคัญ"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "ปกติ"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "สูง"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "จากรายงานการประชุม"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "เวร"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "มอบหมายให้"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "วัน"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "รายงานการประชุม"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "ฉบับร่าง"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "อนุมัติแล้ว"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "เก็บเข้าคลังแล้ว"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "ประเภทค่าบำรุง"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "ค่าธรรมเนียมรายปี (ยูโร)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "จำนวนเงิน (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "ปีที่เรียกเก็บค่าบำรุง"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "ชำระเมื่อ"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "วันที่ส่งหนังสือแจ้งล่วงหน้า"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "ผู้ถือบัญชี / ผู้รับเงิน"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "ถนน"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "หมายเลขบ้าน"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "รหัสไปรษณีย์"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "รหัสประเทศ"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (ตัวเลือกใน EEA)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "รหัสเจ้าหนี้"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "คำนำหน้าเลขที่เอกสาร"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "หัวเรื่องของแม่แบบ"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "แม่แบบจดหมาย"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "คำลงท้ายและผู้ส่ง"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "หักบัญชีประจำ (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "หักบัญชีครั้งแรก (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "ครั้งเดียว (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "หักบัญชีครั้งสุดท้าย (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "เจ้าของบัญชี"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "เลขอ้างอิงหนังสือยินยอม"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "ลงนามเมื่อ"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "ลำดับการหักบัญชี"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "ถนนที่เจ้าของบัญชีอาศัยอยู่"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "เมืองของเจ้าของบัญชี"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "เวลาการแจ้งให้ความตระว่า (วันของวันคราม)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "วันที่ส่งให้ธนาคารครั้งล่าสุด"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "มีหนังสือยินยอมที่ยังมีผลอยู่"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "รอส่ง"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "กำลังส่ง"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "เซิร์ฟเวอร์อีเมลรับแล้ว"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "ไม่ได้ส่ง"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "ไม่แน่ใจว่าส่งถึงผู้รับแล้ว"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "กิจกรรม"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "ค่าบำรุงสมาชิก"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "ประเภทค่าบำรุง"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "ปรับ IBAN ที่มีผลใช้ได้"
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "ความยาว IBAN หรือรหัสประเทศ SEPA"
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "ส่วนเลขบัญชีภายในประเทศของ IBAN นี้ต้องมีเฉพาะตัวเลข"
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "การตรวจสอบ IBAN มีค่าใช้จ่ายไม่สามารถใช้ได้"
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC มี 8 หรือ 11 หมายเลขรุ่น ISO 9362"
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "การเข้าถึงตัวเลือกที่รับรองผู้รับเงินที่มีผลใช้ได้"
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "ตัวเลือกที่ระบุว่าผู้รับเงินในประเทศอาร์มเนียมมี 18 หมายเลข"
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "การตรวจสอบค่าใช้จ่ายที่รับรองผู้รับเงินไม่สามารถใช้ได้"
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "การอ้างอิงต้องใช้ตัวอักษร SEPA 1-35 ที่ได้รับความสามารถ (ไม่มีการลอก)"
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "การอ้างอิงไม่สามารถนําหรือการสระว่ายหรือสลักหรือมี //"
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "ข้อความ SEPA มีอักขระที่ไม่อนุญาตหรือยาวเกิน %(maximum)s อักขระ โปรดตรวจสอบชื่อ ที่อยู่ และข้อมูลอ้างอิงการชำระเงิน"
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "ที่อยู่ที่ได้รับเงินต้องการที่เมืองและรหัสประเทศ ISO"
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "โปรไฟล์การส่งออกนี้ต้องใช้ BIC สําหรับบัญชีผู้รับเงิน"
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": เลือกค่าบำรุงรายการเดียวกันซ้ำ"
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "ค่าสมาชิก หรือข้อมูลที่เกี่ยวข้องกับค่าสมาชิกหนึ่งรายการ เป็นของชมรมอื่น"
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": ชำระค่าบำรุงรายการนี้แล้ว"
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": ส่งออกค่าบำรุงรายการนี้แล้ว โปรดดาวน์โหลดไฟล์เดิมอีกครั้ง"
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": ค่าเงินเงินโดยตรงต้องมีระหว่าง € 0.01 และ € 999,999,999.999"
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": วันครบกำหนดต้องเป็นวันทำการของระบบ TARGET ในอนาคต"
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": ไม่มีหนังสือยินยอมให้หักบัญชี SEPA"
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "หนังสือยินยอมฉบับนี้เป็นของชมรมอื่น"
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "หนังสือยินยอมนี้ปิดใช้งานหรือถูกเพิกถอนแล้ว"
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "คำสั่งนี้ (คำสั่งเดียว/คำสั่งสุดท้าย) ได้ถูกส่งออกแล้ว"
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "ที่อยู่ของผู้มีบัญชีต้องใช้เมืองและรหัสประเทศ ISO"
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "โปรไฟล์การส่งออกนี้ต้องใช้ BIC สําหรับบัญชีนี้"
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "วันที่ในหนังสือยินยอมเป็นวันในอนาคต"
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "วันที่ส่งรายการให้ธนาคารครั้งล่าสุดไม่ถูกต้อง"
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "ไม่มีการใช้หนังสือยินยอมนี้มาอย่างน้อย 36 เดือน"
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "ลำดับการหักบัญชีไม่ถูกต้อง"
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "เวลาการแจ้งให้ความแจ้งต้องเป็น 1-14 วันในวันคราม"
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "ไม่ได้ระบุวันที่ส่งหนังสือแจ้งล่วงหน้า หรือระยะเวลาแจ้งล่วงหน้ายังไม่ครบ"
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "คำสั่ง (mandate) เพียงครั้งเดียว/คำสั่งสุดท้าย สามารถมีค่าสมาชิกได้เพียงรายการเดียวต่อการส่งออก"
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "เลือกค่าธรรมเนียมสมาชิกอย่างน้อย 1 ราย"
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "ส่งออกค่าบำรุงได้ไม่เกิน 500 รายการต่อครั้ง"
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "สคีมาการตรวจสอบ SEPA ขาดหายหรือไม่ถูกต้อง โปรดติดต่อผู้ดูแลเซิร์ฟเวอร์"
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "ไฟล์ไม่เป็นไปตามโครงสร้างที่ DK กำหนด โปรดตรวจสอบรายละเอียดเจ้าหนี้และหนังสือยินยอมให้หักบัญชี"
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "ยังไม่จัดหมวดหมู่"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s รายการ"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "พยายามเข้าสู่ระบบหลายครั้งเกินไป โปรดลองอีกครั้งใน 15 นาที"
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "ลงชื่อเข้าใช้"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "เข้าสู่ระบบไม่สำเร็จ"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "เข้าสู่ระบบไม่สำเร็จ โปรดตรวจสอบอีเมลและรหัสผ่าน"
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "ออกออกจากระบบ"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "ลองหลายครั้งเกินไป โปรดลองใหม่ภายหลัง"
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "การเชิญนี้ไม่ถูกต้อง หมดอายุ หรือถูกใช้งานแล้ว"
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "อีเมลนี้มีบัญชีอยู่แล้ว โปรดเข้าสู่ระบบก่อน แล้วเปิดคำเชิญอีกครั้ง"
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "อีเมลนี้มีบัญชีอยู่แล้ว โปรดเข้าสู่ระบบก่อน"
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "ตอบรับคำเชิญแล้ว"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "ยินดีต้อนรับ! การเข้าถึงของคุณได้รับการตั้งค่าแล้ว"
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "ชำระแล้ว"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "อัปเดตแล้ว"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "การสร้าง"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "บันทึก%(resource)sแล้ว"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "แก้ไข%(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "สร้าง%(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "ไม่สามารถลบค่าสมาชิกที่ส่งออกแล้วได้ หากเหมาะสม ให้ยกเลิกรายการส่งออกในแอปก่อน"
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "ผู้ประกอบการออก"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "ลบแล้ว"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "บันทึกการเปลี่ยนแปลงแล้ว"
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "ค่าบำรุงยังอ้างอิงรายการนี้อยู่ จึงไม่สามารถลบได้"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "บันทึกการพ้นสมาชิกภาพ"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "คลังเอกสาร"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "ลบรายการ"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "การตอบสนองงาน"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "บันทึกคำตอบของคุณแล้ว"
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "อัปเดตสถานะงานแล้ว"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "อัปเดตข้อมูลติดต่อแล้ว"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "ข้อมูลติดต่อถูกบันทึกไว้"
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · ข้อมูลติดต่อ"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "สร้างชมรมแล้ว"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "เลือกชื่อคอล์ป คุณสามารถสร้างได้ถึงสามคอล์บต่อวัน"
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "สโมสรของคุณ"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "ชมรมและสิทธิ์การเข้าถึง"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "ลบโลโก้ชมรมแล้ว"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "ลบโลโก้ชมรมแล้ว"
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "เปลี่ยนโลโก้ชมรมแล้ว"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "บันทึกโลโก้ชมรมแล้ว"
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "สร้างคำเชิญแล้ว"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "เพิกถอนคำเชิญแล้ว"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "ผู้ดูแลระบบคนสุดท้ายต้องมีสิทธิ์เข้าถึงอยู่เสมอ"
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "บทบาทการเข้าถึงได้รับการอัปเดต"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "บทบาทถูกบันทึก"
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "สิทธิ์การเข้าถึงชมรมถูกยกเลิก"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "สิทธิ์การเข้าถึงชมรมสิ้นสุดแล้ว ระบบยังเก็บบัญชีส่วนบุคคลและข้อมูลชมรมไว้"
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "ยุติสิทธิ์การเข้าถึงสโมสร"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "พยายามหลายครั้งเกินไป โปรดลองอีกครั้งใน 15 นาที"
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "เปลี่ยนรหัสผ่าน"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "เปลี่ยนรหัสผ่านแล้ว เซสชันอื่นๆ ถูกยกเลิก"
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "รหัสผ่านไม่ถูกต้อง หรือการยืนยันสองปัจจัยได้ถูกเปิดใช้งานแล้ว"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "การยืนยันแบบสองปัจจัยเปิดใช้งาน"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "เปิดการยืนยันตัวตนแบบสองปัจจัยแล้ว"
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "รหัสไม่สามารถใช้ได้ โปรดได้"
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "บทบาทในชมรมของคุณต้องการการยืนยันตัวตนแบบสองปัจจัย"
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "ปิดการยืนยันตัวตนแบบสองปัจจัยแล้ว"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "รหัสผ่านหรือรหัสยืนยันไม่ถูกต้อง"
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "บัญชีของฉัน"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "วันวันที่เกิด"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "อัติคาน"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "วันเกิดอายุครบรอบสิบปี"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "ใช่"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "วันเกิดในปี %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "การส่งออก "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "ไม่มีข้อมูล"
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "ตรวจสอบไฟล์สำหรับชมรมปัจจุบันก่อน"
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "ข้อมูลมีการเปลี่ยนแปลง โปรดตรวจสอบไฟล์อีกครั้ง"
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "นำเข้าแล้ว"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "นำเข้าสมาชิกแล้ว %(count)s คน"
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "การนําเข้าถอนไม่นําข้อมูลได้ตรวจสอบหมายเลขสมาชิกและรายละเอียดอื่น ๆ"
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "เลือกไฟล์ XLSX ไม่ใหญ่กว่า 2 MB"
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "ไฟล์ที่ไม่พกพกได้ขนาดใหญ่มาก"
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "นำเข้าสมาชิกได้สูงสุดครั้งละ 1,000 คน"
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "ชื่อแรกชื่อชื่อและหมายเลขสมาชิกที่ต้องการ"
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "นำเข้าสมาชิกได้ไม่เกิน 1,000 คนต่อครั้ง"
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "แถวที่ %(line)s: หมายเลขสมาชิกซ้ำ"
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "แถวที่ %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "ไฟล์ไม่มีสมาชิก"
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "โปรไฟล์ไม่สามารถอ่านได้ ใช้ไฟล์ XLSX ที่มีผลที่เหมาะสม"
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "นำเข้าสมาชิก"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "กรุณาทดลองได้"
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "ไม่สามารถตรวจสอบคำขอได้อย่างปลอดภัย กรุณาโหลดหน้าใหม่และลองอีกครั้ง"
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "กลับไปยังภาพรวม"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "การลงทะเบียนไม่สามารถใช้ได้"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "หน้าในนี้ไม่มีอยู่ หรือคุณไม่มีสิทธิ์ในการเข้าถึง"
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "ขณะนี้แอปไม่พร้อมใช้งาน"
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "ทดลองอีกครั้งนี้"
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "ยินดีต้อนรับสู่ชมรมของคุณ"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "ยินดีที่ได้พบคุณ"
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "เข้าสู่ระบบ OpenClubManager"
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "ที่อยู่อีเมล"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "รหัสจากแอปยืนยันตัวตน"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "เข้าสู่ระบบ"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "ลืมรหัสผ่านใช่ไหม"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "ต้องการเข้าถึง? ขอคำเชิญจากผู้ดูแลชมรมของคุณ"
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "หากมีบัญชีที่ใช้อีเมลนี้ เราจะส่งลิงก์สำหรับตั้งรหัสผ่านใหม่ให้"
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "ขอลิงก์"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "กลับไปสู่หน้าเข้าสู่ระบบ"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "บันทึกรหัสผ่านแล้ว"
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "ตอนนี้คุณสามารถเข้าสู่ระบบด้วยรหัสผ่านใหม่ของคุณได้"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "รหัสผ่านใหม่"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "บันทึกรหัสผ่าน"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "หมายเลขรุ่นนี้ไม่สามารถใช้ได้หรือใช้เวลา"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "ขอลิงก์ใหม่"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "โปรดตรวจสอบในกล่องเข้าของคุณ"
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "หากมีบัญชีที่ใช้อีเมลนี้ คุณจะได้รับลิงก์สำหรับตั้งรหัสผ่านใหม่ โปรดตรวจดูโฟลเดอร์สแปมด้วย"
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"มีคำขอให้รีเซ็ตรหัสผ่านบัญชี OpenClubManager ของคุณ\n"
+"\n"
+"โปรดเปิดลิงก์นี้ภายในหนึ่งชั่วโมง:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "หากคุณไม่ได้ขอรหัสผ่านใหม่ คุณไม่จำเป็นต้องทำอะไร"
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "ตั้งค่ารหัสผ่าน OpenClubManager ใหม่"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "สิทธิ์การเข้าถึงส่วนบุคคลของคุณ"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "ยินดีต้อนรับสู่ชมรม"
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "ใช้คำเชิญของคุณเพื่อตั้งค่าการเข้าถึง"
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "ตอบรับคำเชิญ"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "มีบัญชีได้แล้ว"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "เข้าสู่ระบบก่อน"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "และจากนั้นเปิดลิงก์เชิญอีกครั้ง"
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "ข้ามไปยังเนื้อหา"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "เมนูหลัก"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "เหล็กที่ปิด Menu"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "ชมรมของคุณ"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "คลบของคุณข้อมูลของคุณ"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "โซนต์เปิด · โฮสติ้งด้วยตัวเอง"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "ออกจากระบบ"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "แพนูเปิด"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "การทําได้เพิ่มเติมร่วมกัน"
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "หลักที่เปิดบนฮาร์ดแวร์ของคุณ ในมือของคุณ"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "บทบาทในชมรมของคุณต้องการการยืนยันตัวตนแบบสองปัจจัย ตั้งค่าเพื่อเข้าถึงข้อมูลของชมรม"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "การยืนยันแบบสองปัจจัย"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "ยังไม่เปิดใช้งาน"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "รหัสเพิ่มเติมจากแอปยืนยันตัวตนของคุณ ช่วยปกป้องสิทธิ์การเข้าถึงของคุณ"
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "การเข้าสู่ระบบของคุณได้รับการปกป้องด้วยปัจจัยที่สอง"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "ปิดการยืนยันตัวตนแบบสองปัจจัย"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "รหัสผ่านปัจจุบัน"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "ปิดใช้งาน"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "รหัส QR สำหรับการตั้งค่าตัวตรวจสอบ"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "สแกนรหัสด้วยแอปยืนยันตัวตนของคุณ แล้วเก็บคีย์สำหรับตั้งค่าไว้ในที่ปลอดภัย"
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "คีย์สำหรับตั้งค่า"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "คัดลอกแล้ว"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "กรุณาคลิก"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "คัดลอก"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "รหัสหกหลัก"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "ยืนยันการเปิดใช้งาน"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "ตั้งค่าแอปยืนยันตัวตน"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "เปลี่ยนรหัสผ่าน"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "การเปลี่ยนรหัสผ่านจะทำให้เซสชันอื่นๆ ของคุณหมดอายุ"
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "การเป็นสมาชิกและครอบครัวของฉัน"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "การปรับข้อมูลติดต่อ"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "การเชื่อมต่อเรา"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "ภาพรวมประจำปี %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "ปี"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "กรองวันเกิด"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "วันเกิดทั้งหมด"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "วันเกิดอายุครบรอบสิบปี"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "แสดง"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "วันเกิดครบรอบสิบปี"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "อายุ %(value0)s ปี"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "จะมีอายุครบ %(value0)s ปี"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "วันเกิด %(value0)s คน"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "ยังไม่ได้บันทึกวันเกิด"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "เพิ่มวันเกิดในหน้าจัดการสมาชิก"
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "บัญชีเดียวสำหรับทุกชมรมของคุณ"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "เลือกชมรม"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "เปิด"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "คุณยังไม่ได้ถูกกำหนดให้กับชมรมใด โปรดตอบรับคำเชิญหรือสร้างชมรมของคุณ"
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "สร้างชมรมใหม่"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "สร้างชมรม"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "ยินดี"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "สวัสดี %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "ยินดีต้อนรับ นี่คือภาพรวมของชมรมคุณ"
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "เพิ่มสมาชิก"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "การเป็นสมาชิกของฉัน"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "ใหม่ +%(value0)s"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "ใน 30 วันล่าสุด"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "ส่วนหนึ่งของคอล์ปร่วมกัน"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "กิจกรรมที่กำลังจะมาถึง"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "กิจกรรมถัดไปในวันที่ %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "ห้องสําหรับประสบการณ์ที่ jaguar"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "งานที่ยังไม่เสร็จ"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "เรื่องสำคัญทั้งหมดในที่เดียว"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "ค่าสมาชิกค้างชำระ"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "กำลังรอการชำระเงิน"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "ด้วยการร่วมกัน"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "กลุ่มของคุณ"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "มาร่วมกิจกรรมและพบปะกัน"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "กิจกรรมทั้งหมด"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "ยังไม่มีกิจกรรม"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "กิจกรรมครั้งต่อไปที่เราจะได้พบกันเริ่มต้นที่นี่"
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "การสร้างกิจกรรม"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "ภาพรวมงาน"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "งานทั้งหมด"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "ทำเครื่องหมายว่า %(value0)s เสร็จแล้ว"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "ความสําคัญสูง"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "เสร็จทั้งหมดแล้ว"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "งานถัดไปของคุณจะแสดงที่นี่"
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "ข่าวจากชมรมของคุณ"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "ข่าวทั้งหมด"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "ติดตามข่าวสารของชมรมได้ที่นี่"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "ข่าวและข้อมูลสำหรับชมรมของคุณ"
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "เผยแพร่ข่าว"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "วันเกิดที่กำลังจะมาถึง"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "เมื่อบันทึกวันเกิดแล้ว ข้อมูลจะปรากฏที่นี่"
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "การเงินของชมรม"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "ยอดรับชำระที่บันทึกแล้ว"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "จัดการค่าบำรุง"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "ครอบครัวของฉันและตัวฉัน"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "การจัดการข้อมูลติดต่อ"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "ผู้ประกอบจะถูกหมายเลขเป็นที่อยู่แล้วข้อมูลที่มีอยู่จะถูกเก็บได้"
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "รายงานการประชุมจะถูกย้ายเข้าคลังเอกสาร"
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "ระบบจะลบรายการนี้อย่างถาวร ข้อมูลที่เชื่อมโยงอาจถูกลบด้วย"
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "ยกเลิก"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "อัปเดตล่าสุดที่ %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "แก้ไข"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "คําตอบ"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "เข้าร่วม %(value0)s คน"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "ยังไม่แน่ใจ %(value0)s คน"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s ปฏิเสธการเข้าร่วม"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "การรับรองบัญชีของคุณต้องถูกเชื่อมต่อกับสมาชิกเพื่อตอบสนอง"
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "เปลี่ยนสถานะ"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "บันทึก"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "สมาชิกในครอบครัว"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "งานจากรายงานการประชุม"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "สร้างงาน"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "ยังไม่มีงานที่เชื่อมโยงกับรายงานการประชุมนี้"
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "ประวัติการเปลี่ยนแปลง"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "กลับไปยังรายชื่อสมาชิก"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "การนําเข้ารายการสมาชิกที่มีอยู่อย่างปลอดภัย"
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "ดาวน์โหลดแม่แบบ Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "ตรวจสอบข้อมูลสมาชิกแล้ว %(value0)s คน"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "ยังไม่มีข้อมูลใดถูกนำเข้า ตรวจสอบตัวอย่างและยืนยันการนำเข้า"
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "ชื่อ"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "หมายเลข"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "นำเข้าสมาชิก %(value0)s คน"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "เลือกไฟล์ Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "ใช้แม่แบบหรือไฟล์ XLSX ที่มีคอลัมน์"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "และ"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "ใช้วัน YYYY-MM-DD ไม่กว่า 1,000 ผู้ประกอบและ 2 MB per file"
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "รายชื่อสมาชิก (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "ตรวจสอบไฟล์"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "หากเกิดข้อผิดพลาด ระบบจะยกเลิกการนำเข้าทั้งหมด หลังจากนั้นคุณเชิญสมาชิกได้ที่ “ชมรมและสิทธิ์การเข้าถึง”"
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "จัดการชมรมของคุณอย่างเป็นระบบ"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " สําหรับ “%(value0)s”"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "นำเข้า"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "การสร้าง %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "การจัดการการเงิน"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "หนังสือยินยอมให้หักบัญชี SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "จดหมายและรายการส่งออก"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "การค้นหา %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "การค้นหา %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "การกรองสถานะ"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "ทุกสถานะ"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "ค้นหา"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "รีเซ็ต"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "สมาชิก %(counter)s คน"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "รายการที่เลือก"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "วันและเวลา"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "ช่วงเวลา"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "เขียนโดย"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "จำนวนเงิน"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "ค่าธรรมเนียมรายปี"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "การดําเนินการ"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "เลือกค่าบำรุงจำนวน %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "ส่งออก SEPA แล้ว"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "เปิด %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "หน้า %(current)s จาก %(pages)s · %(counter)s รายการ"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "ก่อนหน้า"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "ถัดไป"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "ไม่พบรายการที่ตรงกัน"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "เริ่มที่นี่"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "ลองค้นหาใหม่ หรือรีเซ็ตตัวกรอง"
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "เมื่อสร้างรายการแล้ว คุณจะพบรายการนั้นที่นี่"
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "บุคคลนี้จะสูญเสียสิทธิ์การเข้าถึงทันที %(value0)sข้อมูลบัญชีส่วนตัว, การเข้าถึงชมรมอื่น ๆ และข้อมูลชมรมเดิม จะยังคงอยู่ ข้อมูลจะถูกกู้คืนได้เมื่อมีการส่งคำเชิญใหม่"
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "คลบของคุณ"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "จัดการชมรม"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "สัญญาณที่รู้จักกันสําหรับคอล์ปของคุณ - ในการสอดคล้องเลือกคอล์บและส่งออก PDF"
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "จดหมายค่าสมาชิกใหม่ใช้โลโก้ปัจจุบัน จดหมายที่สร้างไว้ก่อนหน้านี้ยังคงรูปแบบเดิม"
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "บันทึกโลโก้"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "ลบโลโก้"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "คำเชิญพร้อมใช้งานแล้ว"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "ลิงก์นี้จะแสดงให้เห็นในครั้งนี้เท่านั้น มีอายุเจ็ดวันและใช้ได้ครั้งเดียว โปรดส่งให้เฉพาะผู้ได้รับเชิญ"
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "ลิงก์คำเชิญ"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "รหัส QR สำหรับการเชิญส่วนตัว"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "เชิญผู้ใช้งาน"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "สามารถสร้างบัญชีใหม่ได้เฉพาะผ่านการเชิญชวนส่วนตัวเท่านั้น"
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "สร้างลิงก์เชิญ"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "คำเชิญที่รอการตอบรับ"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · ถึง %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "เพิกถอน"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "ไม่มีคำเชิญที่รอการตอบรับ"
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "สิทธิ์การเข้าถึงชมรม"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "ผู้คน"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "การเข้าถึง"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "บทบาทของ %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "ยุติสิทธิ์การเข้าถึง"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "บันทึกกิจกรรม"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "50 การกระทำล่าสุด เนื้อหา รหัสผ่าน และลิงก์สำหรับการเชิญ ไม่ได้ถูกเก็บรักษาไว้ที่นี่"
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "ยังไม่มีกิจกรรม"
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "กรุณาทดสอบครั้งนี้การขอของคุณไม่สามารถประมวลผลได้ในขณะนี้"
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "เปิดหน้าหน้าหน้าหรือโหลดหน้าหน้า"
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "การอ้างอิง"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "กลับไปยังการเงินของชมรม"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "จดหมายและรายการส่งออก 100 รายการล่าสุด ดาวน์โหลดไฟล์ที่บันทึกไว้ได้อีกครั้ง"
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "หนังสือแจ้งค่าบำรุง"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "การสร้าง"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "เอกสาร"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "การส่งอีเมล"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "ดาวน์โหลด PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "นำเข้าคิวส่งอีกครั้ง"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "การที่เซิร์ฟเวอร์ SMTP รับอีเมลไว้ไม่ได้ยืนยันว่าผู้รับได้รับแล้ว หากสถานะไม่แน่นอน ให้ตรวจสอบกล่องจดหมายหรือเซิร์ฟเวอร์อีเมลก่อน ผู้รับ ข้อความ และไฟล์ PDF ยังคงเดิม"
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "ส่งอีกครั้ง หากยังไม่ทราบสถานะการส่งที่แน่ชัด ผู้รับอาจได้รับอีเมลซ้ำ"
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "ยังไม่ได้สร้างจดหมาย"
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "การส่งออก SEPA"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s การเงินโดยตรง · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "ลบออกจากแอป"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "ดาวน์โหลด XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "ทิ้งรายการส่งออกในแอป"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "การดำเนินการนี้ไม่ได้ยกเลิกการหักบัญชีที่ธนาคาร ห้ามส่งไฟล์ที่เคยส่งแล้วซ้ำ"
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "ยังไม่ได้ส่งไฟล์นี้ให้ธนาคาร หรือธนาคารปฏิเสธไฟล์ทั้งฉบับ"
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "ยังไม่ได้สร้างรายการส่งออก SEPA"
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "การหักบัญชีโดยตรง SEPA · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "หนังสือแจ้งค่าบำรุงรายบุคคล"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "ยืนยัน, ดาวน์โหลด และส่งผ่านแอปพลิเคชันธนาคารของคุณ"
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "อีเมลส่วนบุคคลหนึ่งฉบับต่อค่าสมาชิกหนึ่งรายการ พร้อมไฟล์ PDF ของรายการนั้น"
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "ค่าสมาชิกแต่ละรายการ จะถูกรวมอยู่ในไฟล์ PDF เพียงไฟล์เดียว"
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "ข้อมูลธนาคารและแม่แบบ"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "รูปแบบ pain.008.001.08 · สกุลเงินยูโร · CORE · ที่อยู่แบบมีโครงสร้าง โปรดสอบถามธนาคารเรื่องกำหนดส่งและรูปแบบที่รองรับ ต้องส่งหนังสือแจ้งล่วงหน้าแล้ว การส่งออกไฟล์ไม่ได้เรียกเก็บเงินหรือบันทึกการชำระเงิน"
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "ตรวจสอบที่อยู่อีเมล หัวเรื่อง และข้อความก่อนส่ง อีเมลแต่ละฉบับจะแนบเฉพาะจดหมายของสมาชิกคนนั้น ระบบจะไม่สร้างรายการส่งเดิมซ้ำ"
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "ระบบจะกรอกข้อมูลสมาชิกลงในแม่แบบ จดหมายที่มีอยู่แล้วจะคงหมายเลขและเนื้อหาเดิม การสร้าง PDF ไม่ได้ส่งหนังสือแจ้งล่วงหน้า"
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "เลือกทั้งหมด"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "ล้างการเลือก"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "ตรวจสอบรายชื่อผู้รับ"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "ฉันตรวจสอบรายชื่อผู้รับแล้ว และต้องการส่งอีเมลเหล่านี้พร้อมไฟล์ PDF ที่แนบมา"
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "ตรวจสอบรายการส่งออก"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "แสดงตัวอย่าง"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "ดาวน์โหลดไฟล์ SEPA XML"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "เพิ่มอีเมลลงในคิวส่ง"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "สร้างจดหมายเป็นไฟล์ PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "พร้อมส่งออก"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "การหักบัญชีโดยตรง"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "จำนวนเงินรวม"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "เจ้าหนี้"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "บัญชี"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "วันที่หักบัญชี"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "หนังสือยินยอมให้หักบัญชี"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "ระบบตรวจสอบไฟล์ตามโครงสร้างที่ DK กำหนด ผลตรวจไม่ได้ยืนยันว่าไฟล์ตรงตามกฎเฉพาะของธนาคาร หรือบัญชีสามารถทำธุรกรรมได้จริง"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "ตัวอย่างจดหมาย · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · ครบกำหนด %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "แจ้งล่วงหน้า: จะหักเงิน %(value0)s ในวันที่ %(value1)s จากบัญชี %(value2)s (%(value3)s)"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "รหัสเจ้าหนี้: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "เลขอ้างอิงหนังสือยินยอม: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "โอนเงินไปยัง %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "หมายเลขอ้างอิงการชำระเงิน: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "กลับไปยังหนังสือยินยอมให้หักบัญชี"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "รายละเอียดจากการอนุมัติคำสั่งชำระเงินโดยตรง (SEPA CORE) ที่มีผลบังคับใช้จริง"
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "บันทึกหนังสือยินยอม"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "เก็บข้อมูลธนาคารและหนังสือยินยอมให้หักบัญชีไว้ในที่ปลอดภัย"
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "สร้างหนังสือยินยอมให้หักบัญชี"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "ไม่ได้ใช้งาน"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "ยังไม่มีหนังสือยินยอมให้หักบัญชี"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "บันทึกเอกสารมอบอำนาจเพื่อเก็บค่าสมาชิกผ่านการหักเงินโดยตรง"
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "ผู้ส่งหนึ่ง Template واحد เหล็กที่ส่วนบุคคลสําหรับคอล์ปของคุณ"
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "ข้อมูลธนาคารใช้สำหรับการส่งจดหมายค่าสมาชิกและสำหรับการส่งข้อมูลไปยัง SEPA"
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "หมายเลข IBAN ของสโมสรถูกบันทึกไว้"
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "ตัวแทนค่าในแม่แบบ"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "อนุญาตให้ใช้เฉพาะข้อความและตัวแทนค่าเหล่านี้ จดหมายที่มีอยู่จะคงแม่แบบเดิม"
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "บันทึกแม่แบบ"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "เลือกภาษา"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "เปิดโหมดสว่าง"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "ปรับตัว mode สีดํา"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "โมดาร์ค"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "ตั้งค่าชมรมของคุณ"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "บัญชีของคุณพร้อมแล้ว เปิดใช้งานการยืนยันสองปัจจัย"
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "เลือกรหัสผ่านของคุณ ต่อไป ให้รักษาบัญชีของคุณด้วยแอปยืนยันตัวตน"
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "การตั้งค่าบัญชี"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "ลิงก์ตั้งค่านี้มีอายุหนึ่งชั่วโมงและใช้ได้ครั้งเดียว"
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "เข้าสู่ระบบด้วยพาสคีย์"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "พาสคีย์"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "พาสคีย์ช่วยให้คุณเข้าสู่ระบบได้โดยไม่ต้องใช้รหัสผ่าน หากต้องการใช้ YubiKey ให้เลือก “คีย์ความปลอดภัย” ในเบราว์เซอร์แล้วทำตามขั้นตอน"
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "หากต้องการนำพาสคีย์นี้ออก ให้ตั้งค่าพาสคีย์อีกอันหรือแอปยืนยันตัวตนก่อน"
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "นำ “%(name)s” ออก"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "ยืนยันการลบ"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "หากต้องการจัดการพาสคีย์ ให้ออกจากระบบแล้วเข้าสู่ระบบอีกครั้งด้วยพาสคีย์ จากนั้นเปิด “บัญชีของฉัน” ภายในห้านาที"
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "ชื่อพาสคีย์"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "เช่น YubiKey ที่พวงกุญแจของฉัน"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "เพิ่มพาสคีย์"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "เบราว์เซอร์นี้ไม่สามารถใช้พาสคีย์บนหน้านี้ โปรดเปิดที่อยู่ HTTPS ในเบราว์เซอร์ที่รองรับพาสคีย์"
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "ทำตามขั้นตอนในเบราว์เซอร์เพื่อยืนยันพาสคีย์"
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "ยังไม่ได้ยืนยันพาสคีย์ คุณลองอีกครั้งได้"
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "พาสคีย์นี้ลงทะเบียนกับบัญชีของคุณแล้ว"
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "อุปกรณ์นี้ไม่รองรับพาสคีย์ที่ร้องขอ ลองใช้คีย์ความปลอดภัย FIDO2 ที่มี PIN หรือการยืนยันด้วยข้อมูลชีวมิติ"
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "สิ่งที่ผิดผิดได้ การโหลดหน้าและทดลองอีก"
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "เปิดใช้งาน JavaScript ในเบราว์เซอร์เพื่อใช้พาสคีย์"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "บทบาทของคุณในชมรมกำหนดให้ใช้การยืนยันตัวตนแบบสองปัจจัย ตั้งค่าพาสคีย์หรือแอปยืนยันตัวตนเพื่อเข้าถึงข้อมูลชมรม"
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "แอปยืนยันตัวตน"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "คุณสามารถเข้าสู่ระบบด้วยรหัสผ่านและรหัสจากแอปของคุณ"
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "ปิดใช้งานแอปยืนยันตัวตน"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "เลือกรหัสผ่านของคุณ จากนั้นตั้งค่าพาสคีย์หรือแอปยืนยันตัวตนเพื่อปกป้องบัญชี"
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "รหัสผ่านปัจจุบันไม่ถูกต้อง"
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "การเข้าสู่ระบบด้วยพาสคีย์"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "เพิ่มพาสคีย์แล้ว"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "บันทึกพาสคีย์แล้ว"
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "นำพาสคีย์ออกแล้ว"
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "รหัสยืนยันไม่ถูกต้อง กรุณาใช้รหัสใหม่"
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "เข้าสู่ระบบอีกครั้งด้วยพาสคีย์เพื่อจัดการคีย์ความปลอดภัยของคุณ"
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "คุณได้ลงทะเบียนใน"
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "ปิดชื่อได้ถึง 80 หมายเลข"
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "บันทึกพาสคีย์แล้ว โปรดเข้าสู่ระบบด้วยพาสคีย์ใหม่"
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "นำพาสคีย์ออกแล้ว"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "นำพาสคีย์ออกแล้ว โปรดเข้าสู่ระบบอีกครั้ง"
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "ไม่สามารถเข้าสู่ระบบด้วยพาสคีย์ที่ที่อยู่นี้"
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "เข้าสู่ระบบด้วยพาสคีย์ไม่สำเร็จ โปรดเริ่มใหม่"
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "ตั้งค่าพาสคีย์ไม่สำเร็จ โปรดลองอีกครั้ง"
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ตั้งค่าพาสคีย์อีกอันหรือแอปยืนยันตัวตนก่อน"
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "เข้าสู่ระบบอีกครั้งด้วยพาสคีย์เพื่อตั้งค่าแอปยืนยันตัวตน"
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "ยืนยันการลงชื่อเข้าใช้"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "กรุณากรอกรหัส 6 หลักปัจจุบันที่ได้จากแอปยืนยันตัวตนของคุณ"
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "ใช้บัญชีที่แตกต่างกัน"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "ใช้พาสคีย์เพื่อเข้าสู่ระบบบัญชีนี้"
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "คำขอเข้าสู่ระบบหมดอายุแล้ว โปรดกรอกอีเมลและรหัสผ่านอีกครั้ง"
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "IBAN ของบัญชีชมรม"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "หมายเลขเงินสามดหมายเช่น EUR"
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "ไฟล์ที่ส่งออกจากธนาคาร (CSV หรือ CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "ขนาดไฟล์ไม่เกิน 5 MB และไม่เกิน 10,000 รายการ แนะนำให้ใช้ไฟล์ CAMT V8 XML สำหรับธุรกรรมที่บันทึกบัญชีแล้ว"
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "ไฟล์ต้องมีขนาด 5 MB หรือขนาดเล็กกว่า"
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "เครื่องหมายทศนิยม"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "จุลภาค: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "จุด: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "ไม่ได้ระบุ"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "จับคู่คอลัมน์จำนวนเงิน หรือจับคู่ทั้งคอลัมน์เดบิตและเครดิต"
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "คอลลาม CSV ทุกสามารถทําเครื่องมือได้เพียงหนึ่ง"
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "การเปลี่ยนการทํางานที่อยู่รวมถึงจํานวนที่แตกต่างกัน"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "เลือกการซื้อขายถึง 500 ในเวลา"
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "จํานวน Split ด้วยการหมาย"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "บันทึกเป็นกฎสำหรับธุรกรรมครั้งถัดไป"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "ข้อความเพิ่มเติมที่ใช้จับคู่ (ไม่บังคับ)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "ตัวอย่างเช่น ระบุ “ค่าไฟฟ้า” หากผู้ให้บริการรายเดียวกันเรียกเก็บค่าน้ำด้วย กฎจะแนะนำหมวดหมู่ให้คุณยืนยัน"
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "รายการเดินบัญชีหรือหลักฐานยอดคงเหลือ"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "บัญชีที่ระบุในรายการเดินบัญชี"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "วันที่บันทึกรายการ"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "วันที่มีผลทางบัญชี"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "คอลัมน์เครดิตแยกต่างหาก"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "คอลัมน์เดบิตแยกต่างหาก"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "ค่าเงิน"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "คู่รายการ"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "IBAN ของคู่รายการ"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "ข้อมูลอ้างอิงการชำระเงิน"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "รายละเอียดธุรกรรม"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "เลขอ้างอิงของธนาคาร"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "เลขอ้างอิงตลอดเส้นทางธุรกรรม"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "หมวดหมู่ธุรกรรมธนาคาร"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "จํานวนไม่ใช้ได้ตรวจสอบตัวแยกทัดไปและการทําเครื่องมือคอลูม"
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "จำนวนเงินไม่ถูกต้อง"
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "จำนวนเงินสูงเกินไป"
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "วันไม่ใช้ฟาร์มที่สนับสนุนเป็น DD.MM.YYYY, DD.MM YYY, YYY-MM-DD และ DD / MM / YYYY"
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "การรหัสตัวอย่าง CSV ที่ไม่ได้สนับสนุน"
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "การโหลดไฟล์ CSV หรือ CAMT XML"
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV จะมีสายhead ที่ไม่กว่า 80 คอลูมน"
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "เคลน CSV มีหมายเลขคอลูมที่แตกต่างกัน"
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "ช่องข้อมูลใน CSV ยาวเกินไป"
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "คุณสามารถนําเข้าถึง 10,000 การซื้อขายในเวลา"
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "ไฟล์ CSV มีไม่เสียหรือไม่เสีย"
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV มีการซื้อขายไม่"
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "การใช้บัญชีบนข้อตึกไม่ตรงกับบัญชีคอลลบที่เลือก"
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "ค่าเงินไม่ตรงกับบัญชีคอล์ป"
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "การเงินและเงินค่าใช้จ่ายต้องเป็นดี เพียงหนึ่งด้านสามารถมีจํานวนได้"
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "แถวที่ %(row)s ใน CSV: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "XML ไม่ถูกต้องหรือไม่ปลอดภัย ไม่อนุญาตให้ใช้ DTD หรือเอนทิตีภายนอก"
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "เลือก CAMT.053 V2 หรือ V8 XML การส่งออกของการซื้อขายที่ถูกจัดเก็บ"
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "ไม่พบจำนวนเงินในไฟล์ CAMT"
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "แถลงการณ์ CAMT มีสลูนที่แตกต่างกัน"
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "จำนวนเงินในไฟล์ CAMT ต้องไม่มีเครื่องหมายบวกหรือลบ"
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "แช่งชี้เงินหรือ Credit CAMT มีไม่สามารถใช้หรือไม่กังวล"
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "ไฟล์ CAMT มีข้อตึกการเงิน"
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "เคลน CAMT มีบัญชีอื่น ๆ การนําเข้าบัญชีแต่ละคอลลบโดยเฉพาะ"
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "ไฟล์ CAMT มีการซื้อขายที่ไม่ได้รับการซื้อขายเพียงการซื้อขาย"
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "รายการแบบกลุ่มใน CAMT ไม่ได้ระบุจำนวนเงินของแต่ละรายการ ให้ใช้ไฟล์ส่งออกที่แจกแจงรายการ"
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "หมายเลขชิ้นส่วน CAMT ใช้สลูนที่แตกต่างกัน"
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "หมายเลขชิ้นส่วน CAMT มีจํานวนไม่ดี"
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "แช่งชี้เงินหรือเงิน CAMT มีไม่สามารถใช้ได้"
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "หมายเลขชิ้นส่วน CAMT ไม่เพิ่มจํานวนที่ถูกจอง"
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "ไฟล์ CAMT มีการซื้อขายที่ถูกจัดเก็บ"
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "รายการเดินบัญชีและการกระทบยอดประจำปี"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "มีบัญชีชมรมนี้อยู่แล้ว"
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "สร้างบัญชีชมรมแล้ว"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "เพิ่มบัญชีชมรม"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "แก้ไขการแยกรายการได้ที่หน้ารายละเอียดธุรกรรม"
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "จัดหมวดหมู่ธุรกรรมธนาคารด้วยคำสั่งด่วนแล้ว"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "จัดหมวดหมู่แล้ว %(count)s รายการ"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "คงการจัดหมวดหมู่เดิมไว้ %(count)s รายการ"
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "ไฟล์เป็นกล้าหรือขนาดใหญ่มาก"
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "สร้างตัวอย่างข้อมูลธนาคารที่จะนำเข้าแล้ว"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "เคลนไฟล์นี้ได้ถูกโหลดแล้ว คุณสามารถตรวจสอบการนําเข้าที่มีอยู่"
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "อัปโหลดไฟล์ที่ส่งออกจากธนาคาร"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "หากมี ให้เลือกไฟล์ CAMT V8 XML ของธุรกรรมที่บันทึกบัญชีแล้ว คุณยังนำเข้าไฟล์ CSV-CAMT V2/V8 และ CSV-MT940 ได้โดยจับคู่คอลัมน์ ระบบไม่รองรับ MT940 แบบข้อความล้วน"
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "เคลนนี้ได้นําเข้า"
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "ยืนยันการจับคู่คอลัมน์ข้อมูลธนาคารแล้ว"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "ยืนยันการนำเข้าธุรกรรมที่แสดงในตัวอย่าง"
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "ยืนยันการจับคู่คอลัมน์ CSV ก่อน"
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "รูปตัวอย่างมีการเปลี่ยนแปลง โปรดตรวจสอบและยืนยันอีกครั้ง"
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "นำเข้าธุรกรรมธนาคารแล้ว"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "การซื้อขายที่นําเข้า: %(count)s. การกัดลอกที่สามารถถูกเลี่ยงได้: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "ตรวจสอบข้อมูลธนาคารที่จะนำเข้า"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "ดาวน์โหลดไฟล์ต้นฉบับจากธนาคารแล้ว"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "มีหมวดหมู่นี้อยู่แล้ว"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "แก้ไขหมวดหมู่ธุรกรรมธนาคารแล้ว"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "สร้างหมวดหมู่ธุรกรรมธนาคารแล้ว"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "หมวดหมู่ธุรกรรมธนาคาร"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "การกําหนดต้องเป็นหนึ่งประเภทและ IBAN ของคู่มือหรือ ID ผู้รับเงิน"
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "หมายเลขรุ่นเพิ่มเติมสําหรับข้อกําหนดต้องปรากฏในการซื้อขายนี้"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "จัดหมวดหมู่ธุรกรรมธนาคารและสร้างกฎแล้ว"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "จัดหมวดหมู่ธุรกรรมธนาคารแล้ว"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "บันทึกการจัดหมวดหมู่แล้ว"
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "จัดหมวดหมู่ธุรกรรมธนาคาร"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "เปิดใช้กฎจัดหมวดหมู่รายการธนาคารแล้ว"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "ปิดใช้กฎจัดหมวดหมู่รายการธนาคารแล้ว"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "บันทึกยอดคงเหลือสำหรับการกระทบยอดธนาคารประจำปีแล้ว"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "การกระทบยอดประจำปี %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "กฎจะตรวจสอบ IBAN หรือรหัสเจ้าหนี้ ทิศทางเงินเข้าออก และข้อความบรรยายที่ระบุไว้"
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "หมายเลขข้อกําหนดหลายคนแนะนําให้เป็นประเภทที่แตกต่างกัน เลือกหมึกด้วยมือ"
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "เลือกว่าที่จะนําเข้าหรือลบทุกแบบที่สามารถได้"
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "การจัดให้เป็นส่วนหนึ่งอย่างน้อย"
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "ประเภทเป็นของคอล์ปอื่น ๆ"
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "ผลรวมของยอดที่แบ่งต้องเท่ากับยอดธุรกรรมในบัญชีธนาคารพอดี"
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "ยอดที่แบ่งต้องมีเครื่องหมายเดียวกับยอดธุรกรรมธนาคาร และต้องไม่เป็นศูนย์"
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "ค่าบำรุงสมาชิกประจำปี {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"เรียน คุณ{mitglied}\n"
+"\n"
+"กรุณาชำระค่าสมาชิกจำนวน {betrag} สำหรับปี {jahr}\n"
+"\n"
+"ประเภทค่าสมาชิก: {beitragsart}\n"
+"หมายเลขสมาชิก: {mitgliedsnummer}\n"
+"กำหนดชำระ: {faelligkeit}\n"
+"\n"
+"ขอบคุณที่สนับสนุนชมรมของเรา"
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"มองไปอย่างดี\n"
+"แผ่น"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "ชื่อบัญชี"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "สีน้ำเงิน"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "สีเขียว"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "สีเขียวอมฟ้า"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "สีม่วง"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "สีชุบ"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "อาร์รน"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "สีแดง"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "สีเทา"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "สี"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "โอนเงินระหว่างบัญชีของตนเอง"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "เงินออกจากบัญชี"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "เงินเข้าบัญชี"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "ข้อความ: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "ยอดคงเหลือต้นงวด"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "ยอดคงเหลือปลายงวดตามรายการเดินบัญชี"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "เนื้อหา"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "คู่รายการ / ข้อมูลอ้างอิงการชำระเงิน"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "การจัดหมวดหมู่"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "ชมรม"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "คำสั่ง"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "รูปแบบ"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "ธุรกรรม"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "รูปแบบ"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "ใช้ได้ถึง"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "ยอดคงเหลือ"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "หมายเหตุ"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "การกระทบยอดประจำปี %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "เฉพาะธุรกรรมที่ยังไม่จัดหมวดหมู่"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "ตัวกรอง"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "กระทบยอดปี %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "ธุรกรรมที่เลือก"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "เลือกหมวดหมู่ …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "ใช้กับทุกรายการที่เลือก"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s เลือก"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "กำลังบันทึกการจัดหมวดหมู่ …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "บันทึกการจัดหมวดหมู่ไม่สำเร็จ"
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "ไม่สามารถยืนยันการบันทึกได้ โหลดหน้าใหม่และตรวจสอบการกำหนดค่า"
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "เลือกธุรกรรมทั้งหมดในหน้านี้"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "เลือกธุรกรรมวันที่ %(booked_on)s จำนวน %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "ไม่ทราบคู่รายการ"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "หมวดหมู่สำหรับธุรกรรมวันที่ %(booked_on)s จำนวน %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "แยกรายการธุรกรรม"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "รายละเอียด / แยกรายการ"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "ไม่มีธุรกรรมที่ตรงกับเงื่อนไขที่เลือก"
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "หน้า %(number)s ของ %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "กฎการจัดหมวดหมู่"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "กุหลุมแนะนํา Category การประยุกต์ที่อยู่ในจะถูกเก็บไว้"
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "·สร้าง %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "เปิดใช้งาน"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "ขณะจัดหมวดหมู่ธุรกรรม คุณสามารถบันทึกกฎไว้ใช้กับธุรกรรมในอนาคตได้"
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "การจัดการการเงิน"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "หมวดหมู่สำหรับค่าสาธารณูปโภค เงินบริจาค และธุรกรรมอื่นของชมรม"
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "หมวดหมู่ของคุณ"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "สีช่วยให้คุณรับรู้การทํางานในหน้า"
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "รายรับและรายจ่าย"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "สร้างหมวดหมู่แรกของคุณ"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "ตัวอย่างเช่น เพิ่ม \"ค่าไฟฟ้า\" หรือ \"ค่าสมาชิก\""
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "แก้ไขหมวดหมู่"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "หมวดหมู่ใหม่"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "แก้ไขชื่อ สี และวัตถุประสงค์"
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "ชื่ออธิบายทําให้การซื้อขายง่ายต่อการจัดหา"
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "บันทึกการเปลี่ยนแปลง"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "สร้างหมวดหมู่"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "เตรียมตัวอย่าง"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "การสร้างบัญชี"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "นำเข้ารายการเดินบัญชี จัดหมวดหมู่ธุรกรรม และกระทบยอดคงเหลือ"
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "บัญชีธนาคารของชมรม"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "เปิดดูธุรกรรม"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "การสร้างบัญชีคอล์ปโดยใช้ IBAN ของมัน คุณสามารถโหลดการส่งออกของธภัณฑ์ได้"
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "รายการนำเข้าล่าสุด"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "ยังไม่ได้อัปโหลดไฟล์ที่ส่งออกจากธนาคาร"
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "ดาวน์โหลดไฟล์ต้นฉบับ"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "นำเข้าเสร็จแล้ว"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "นำเข้าธุรกรรมแล้ว %(imported_count)s รายการ ข้ามรายการที่อาจซ้ำ %(skipped_count)s รายการ"
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "ดูธุรกรรม"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. จับคู่คอลัมน์ CSV"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "ตรวจสอบการจับคู่คอลัมน์ที่แนะนำและเครื่องหมายทศนิยม หากไม่ได้ระบุสกุลเงิน ระบบจะใช้ %(currency)s"
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "การจับคู่คอลัมน์และตัวอย่างต้นฉบับ"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "ตรวจสอบและบันทึกการจับคู่คอลัมน์"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "ตรวจสอบธุรกรรม"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "พบธุรกรรม %(count)s รายการ ตัวอย่างแสดง 200 รายการแรก ระบบจะนำเข้าทุกรายการที่ยืนยัน"
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "ยอดคงเหลือจากรายการเดินบัญชี CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "ยอดคงเหลือปลายงวด"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "ใน %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "ยอดคงเหลือเหล่านี้ใช้กับใบแจ้งยอดฉบับนี้เท่านั้น ให้บันทึกยอดคงเหลือรายปีแยกต่างหากเมื่อกระทบยอดประจำปี"
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "รายการที่อาจซ้ำ"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "ธุรกรรมนี้ปรากฏในไฟล์หลายครั้ง"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "คําแนะนํา: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "ตรวจสอบรายการที่อาจซ้ำ"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "บันทึกเหล่านี้คล้ายกับรายการที่นำเข้าแล้ว อาจเป็นรายการชำระเงินซ้ำที่ถูกต้อง"
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "เหล็ก %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "เลือกการกระทํา"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "มีอยู่แล้ว — ข้าม"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "เป็นคนละธุรกรรม — นำเข้า"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "ฉันตรวจสอบบัญชี จำนวนเงิน และตัวอย่างข้อมูลแล้ว และต้องการนำเข้าธุรกรรมเหล่านี้"
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "นำเข้าธุรกรรม"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "จัดการบัญชีธนาคาร"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "รายการเดินบัญชี"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "หมวดหมู่"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "IBAN ของคู่รายการ"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "วันที่มีผลทางบัญชี"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "ไฟล์ต้นฉบับจากธนาคาร"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "หมวดหมู่และยอดเงินที่แบ่ง"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "คุณแบ่งยอดธุรกรรมออกเป็นหลายหมวดหมู่ได้ ยอดรวมต้องเท่ากับ %(amount)s %(currency)s หากต้องการแบ่งเพิ่ม ให้กรอกข้อมูลในแถวว่างแล้วบันทึก"
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "คําแนะนํา: %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "การจัดหมวดหมู่ %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "บันทึกการจัดหมวดหมู่"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "สร้างหมวดหมู่ใหม่"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · ตามวันที่บันทึกรายการ"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "ธุรกรรมที่นำเข้าแล้ว"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "เงินเข้ารวมเงินโอน"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "เงินออกรวมเงินโอน"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "ธุรกรรมที่ยังไม่จัดหมวดหมู่"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "วันที่บันทึกรายการที่นำเข้า: %(booked_on)s ถึง %(other_booked_on)s"
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "การกระทบยอดใช้ตรวจสอบว่าตัวเลขตรงกันหรือไม่ โปรดตรวจสอบความครบถ้วน เอกสารประกอบ บัญชีอื่น และเงินสดย่อยแยกต่างหาก"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "ยอดยกมา: %(opening_balance)s %(currency)s · ยอดปลายงวดที่คำนวณได้: %(expected)s %(currency)s · ยอดปลายงวดในใบแจ้งยอด: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "ผลต่าง: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "ปิดและปิดสถังการเปิดเพื่อให้ความสมดหมายของบัญชี"
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "ตรวจสอบธุรกรรมที่ยังไม่จัดหมวดหมู่"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "ยอดรวมแยกตามหมวดหมู่"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "โอนเงินระหว่างบัญชีของตนเอง — ตรวจสอบแยกต่างหาก"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "ยังไม่ได้จัดหมวดหมู่ธุรกรรม"
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "ยอดคงเหลือในรายการเดินบัญชี"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "บันทึกและกระทบยอด"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "ใช้การตั้งค่าของระบบ"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "เรียงตาม"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "การกําหนดค่า"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "เรียงลำดับ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "การขึ้นไป"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "การลง"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "เรียงลำดับ"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "หนังสือแจ้งค่าบำรุงสมาชิก %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "ค่าบำรุงสมาชิก"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "ครบกำหนด %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "แจ้งล่วงหน้าการหักบัญชี SEPA: เราจะหักเงินจำนวน %(amount)s ในวันที่ %(date)s จากบัญชี %(iban)s ของ %(debtor)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "กรุณาส่ง %(amount)s โดย %(date)s ไปที่:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "หนังสือแจ้งค่าบำรุงสมาชิก ไม่ได้แยกแสดงภาษีมูลค่าเพิ่ม"
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · ค่าสมาชิก"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "หน้า %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "การส่งออก %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "คำเชิญ"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "พาสคีย์"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "การนำเข้าข้อมูลธนาคาร"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "การกระทบยอดประจำปี"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "รีเซ็ตการยืนยันหลายปัจจัยโดยผู้ดูแลระบบ"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "ติดตั้งเสร็จแล้ว"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "สร้างข้อมูลตัวอย่างแล้ว"

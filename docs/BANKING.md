@@ -35,7 +35,7 @@ IBANs, Originaldateien, Importvorschauen, Buchungsbeschreibungen, Regelbedingung
 
 Das Jahr richtet sich nach dem **Buchungsdatum**. Anfangsbestand und Endbestand laut Kontoauszug mit einer Nachweisnotiz erfassen. Die Anwendung zeigt Zugänge, Abgänge, offene Zuordnungen, Kategoriesalden und die Differenz zwischen errechnetem und dokumentiertem Endbestand. Kontoüberträge beeinflussen den Kontobestand und werden in der Kategorienübersicht gesondert markiert. Es gibt noch keine konsolidierte Auswertung mehrerer Konten oder Barkassen.
 
-Ein ausgeglichener Bestand beweist weder vollständige Daten noch eine abgeschlossene Kassenprüfung. Ein eigener Prüferzugang, Beleganhänge, Prüfbericht/PDF, signierte Dokumente und ein gesperrter Jahresabschluss folgen als gesonderte Ausbaustufe. Diese erste Ausbaustufe erzeugt oder finalisiert noch keinen Kassenprüfungsbericht. Die neuen Bankseiten sind zunächst deutschsprachig.
+Ein ausgeglichener Bestand beweist weder vollständige Daten noch eine abgeschlossene Kassenprüfung. Ein eigener Prüferzugang, Beleganhänge, Prüfbericht/PDF, signierte Dokumente und ein gesperrter Jahresabschluss folgen als gesonderte Ausbaustufe. Diese erste Ausbaustufe erzeugt oder finalisiert noch keinen Kassenprüfungsbericht.
 
 ## Formatgrundlagen
 

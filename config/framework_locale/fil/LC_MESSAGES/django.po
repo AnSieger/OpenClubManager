@@ -1,0 +1,490 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: fil\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 || n % 10 == 6 || n % 10 == 9);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s ay hindi maaaring sinasalin sa time zone %(current_timezone)s; maaaring ito ay ambiguous o maaaring hindi ito umiiral."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(field_label)s ay dapat na natatanging para sa %(date_field_label)s %(lookup_type)s."
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "%(model_name)s na may ito %(field_label)s ay umiiral na."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "%(model_name)s na may ito %(field_labels)s ay umiiral na."
+
+msgid "Change"
+msgstr "Pagbabago"
+
+msgid "Clear"
+msgstr "Mga Clear"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "Ang pag-iwas sa “%(name)s” ay nakuha."
+
+msgid "Currently"
+msgstr "Ngayon ay"
+
+msgid "Email"
+msgstr "Email"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "Siguraduhin na mayroon na hindi higit sa %(max)s decimal na lugar."
+msgstr[1] "Siguraduhin na walang higit sa %(max)s decimal na lugar."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "Siguraduhin na mayroon kang hindi higit sa %(max)s digits bago ang decimal point."
+msgstr[1] "Siguraduhin na mayroon nang higit sa %(max)s digits bago ang decimal point."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "Siguraduhin na walang higit sa %(max)s digit sa kabuuan."
+msgstr[1] "Siguraduhin na walang higit sa %(max)s digits sa kabuuang."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "Siguraduhin na ang pangalan ng file na ito ay may karamihan sa %(max)d character (na may %(length)d)."
+msgstr[1] "Siguraduhin na ang file name na ito ay may karamihan sa %(max)d character (na mayroon itong %(length)d)."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Siguraduhin na ang halaga na ito ay may hindi bababa sa %(limit_value)d character (na may %(show_value)d)."
+msgstr[1] "Siguraduhin na ang halaga na ito ay may hindi bababa sa %(limit_value)d character (na mayroon itong %(show_value)d)."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Siguraduhin na ang halaga na ito ay may karamihan sa %(limit_value)d character (na may %(show_value)d)."
+msgstr[1] "Siguraduhin na ang halaga na ito ay may karamihan sa %(limit_value)d character (na mayroon itong %(show_value)d)."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "Siguraduhin na ang halaga na ito ay isang multiplex ng hakbang laki %(limit_value)s, simula mula sa %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, atbp."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "Siguraduhin na ang halaga na ito ay isang multiplex ng hakbang laki %(limit_value)s."
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "Siguraduhin na ang halaga na ito ay mas mataas kaysa o katumbas ng %(limit_value)s."
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "Siguraduhin na ang halaga na ito ay mas mababa sa o katumbas ng %(limit_value)s."
+
+msgid "Enter a list of values."
+msgstr "Ipasok ang isang listahan ng mga value."
+
+msgid "Enter a number."
+msgstr "Maglagay ng numero."
+
+msgid "Enter a valid date."
+msgstr "Maglagay ng wastong petsa."
+
+msgid "Enter a valid date/time."
+msgstr "Maglagay ng wastong petsa at oras."
+
+msgid "Enter a valid email address."
+msgstr "Maglagay ng wastong email address."
+
+msgid "Enter a valid integer."
+msgstr "Maglagay ng wastong buong bilang."
+
+msgid "Enter a valid time."
+msgstr "Maglagay ng wastong oras."
+
+msgid "Enter a valid value."
+msgstr "Maglagay ng wastong halaga."
+
+msgid "Enter a whole number."
+msgstr "Maglagay ng buong bilang."
+
+msgid "Enter new password"
+msgstr "Ilagay ang bagong password"
+
+msgid "Enter the same password as before, for verification."
+msgstr "Ilagay ang parehong password tulad ng dati, para sa pagpapatunay."
+
+msgid "New password"
+msgstr "Bagong password"
+
+msgid "New password confirmation"
+msgstr "Kumpirmahin ang bagong password"
+
+msgid "No"
+msgstr "Hindi"
+
+msgid "No file was submitted."
+msgstr "Walang isinumiteng file."
+
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Hindi na ipinadala ang file. tingnan ang type ng encoding sa form."
+
+msgid "Null characters are not allowed."
+msgstr "Hindi na pinapayagan ang zero characters."
+
+msgid "Old password"
+msgstr "Dating password"
+
+msgid "Password"
+msgstr "Password"
+
+msgid "Password change"
+msgstr "Pagbabago ng password"
+
+msgid "Password change successful"
+msgstr "Matagumpay na pagbabago ng password"
+
+msgid "Password confirmation"
+msgstr "Kumpirmahin ang password"
+
+msgid "Password reset"
+msgstr "Pag-reset ng password"
+
+msgid "Password reset complete"
+msgstr "Natapos na ang pag-reset ng password"
+
+msgid "Password reset sent"
+msgstr "Naka-padala na ang pag-reset ng password"
+
+msgid "Password reset unsuccessful"
+msgstr "Nabigo ang pag-reset ng password"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "Sila ay mag-submit ng isang file o tingnan ang malinaw checkbox, hindi pareho."
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "Piliin ang isang valid na pagpipilian. %(value)s ay hindi isa sa mga magagamit na pagpipili."
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "Piliin ang isang valid na pagpipilian. Ang pagpipilian na ito ay hindi isa sa mga magagamit na pagpipili."
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "Ang password ay masyadong katulad ng %(verbose_name)s."
+
+msgid "The submitted file is empty."
+msgstr "Walang laman ang isinumiteng file."
+
+msgid "The two password fields didn’t match."
+msgstr "Hindi magkatugma ang dalawang password."
+
+msgid "This field cannot be blank."
+msgstr "Hindi maaaring iwang blangko ang patlang na ito."
+
+msgid "This field cannot be null."
+msgstr "Hindi ito maaaring maging zero."
+
+msgid "This field is required."
+msgstr "Kailangang punan ang patlang na ito."
+
+msgid "This password is entirely numeric."
+msgstr "Pawang numero ang laman ng password na ito."
+
+msgid "This password is too common."
+msgstr "Masyadong karaniwan ang password na ito."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "Ang password na ito ay masyadong maikli. Dapat itong maglaman ng hindi bababa sa %d na karakter."
+msgstr[1] "Ang password na ito ay masyadong maikli. Dapat itong maglaman ng hindi bababa sa %d na karakter."
+
+msgid "Unknown"
+msgstr "Unknown ang"
+
+msgid "Upload a valid image. The file you uploaded was either not an image or a corrupted image."
+msgstr "I-upload ang isang valid na larawan. Ang file na iyong upload ay hindi isang larawan o isang corrupted imahe."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "Ang halaga ng %(value)r ay hindi isang valid na pagpipilian."
+
+msgid "Yes"
+msgstr "Oo"
+
+msgid "Your old password was entered incorrectly. Please enter it again."
+msgstr "Mali ang dating password na inilagay mo. Ilagay itong muli."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "Ang iyong password ay hindi maaaring maging isang karaniwang ginagamit na password."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "Ang iyong password ay hindi maaaring ganap na numeriko."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "Ang iyong password ay hindi dapat masyadong magkatulad sa iyong ibang personal na impormasyon."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "Ang iyong password ay dapat maglaman ng hindi bababa sa %(min_length)d na karakter."
+msgstr[1] "Ang iyong password ay dapat may hindi bababa sa %(min_length)d na karakter."
+
+msgid "and"
+msgstr "at"
+
+msgid "email address"
+msgstr "Email address"
+
+msgid "first name"
+msgstr "ang pangalan"
+
+msgid "last name"
+msgstr "ang pangalan"
+
+msgid "midnight"
+msgstr "Midnight"
+
+msgid "noon"
+msgstr "ang"
+
+msgid "username"
+msgstr "ang user"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "Ang “%(pk)s” ay hindi isang valid na halaga."
+
+msgid "Monday"
+msgstr "Lunes"
+
+msgid "Mon"
+msgstr "Lun"
+
+msgid "Tuesday"
+msgstr "Martes"
+
+msgid "Tue"
+msgstr "Mar"
+
+msgid "Wednesday"
+msgstr "Miyerkules"
+
+msgid "Wed"
+msgstr "Miy"
+
+msgid "Thursday"
+msgstr "Huwebes"
+
+msgid "Thu"
+msgstr "Huw"
+
+msgid "Friday"
+msgstr "Biyernes"
+
+msgid "Fri"
+msgstr "Biy"
+
+msgid "Saturday"
+msgstr "Sabado"
+
+msgid "Sat"
+msgstr "Sab"
+
+msgid "Sunday"
+msgstr "Linggo"
+
+msgid "Sun"
+msgstr "Lin"
+
+msgid "January"
+msgstr "Enero"
+
+msgid "jan"
+msgstr "Ene"
+
+msgctxt "alt. month"
+msgid "January"
+msgstr "Enero"
+
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "Ene"
+
+msgid "February"
+msgstr "Pebrero"
+
+msgid "feb"
+msgstr "Peb"
+
+msgctxt "alt. month"
+msgid "February"
+msgstr "Pebrero"
+
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "Peb"
+
+msgid "March"
+msgstr "Marso"
+
+msgid "mar"
+msgstr "Mar"
+
+msgctxt "alt. month"
+msgid "March"
+msgstr "Marso"
+
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "Mar"
+
+msgid "April"
+msgstr "Abril"
+
+msgid "apr"
+msgstr "Abr"
+
+msgctxt "alt. month"
+msgid "April"
+msgstr "Abril"
+
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "Abr"
+
+msgid "May"
+msgstr "Mayo"
+
+msgid "may"
+msgstr "May"
+
+msgctxt "alt. month"
+msgid "May"
+msgstr "Mayo"
+
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "May"
+
+msgid "June"
+msgstr "Hunyo"
+
+msgid "jun"
+msgstr "Hun"
+
+msgctxt "alt. month"
+msgid "June"
+msgstr "Hunyo"
+
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "Hun"
+
+msgid "July"
+msgstr "Hulyo"
+
+msgid "jul"
+msgstr "Hul"
+
+msgctxt "alt. month"
+msgid "July"
+msgstr "Hulyo"
+
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "Hul"
+
+msgid "August"
+msgstr "Agosto"
+
+msgid "aug"
+msgstr "Ago"
+
+msgctxt "alt. month"
+msgid "August"
+msgstr "Agosto"
+
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "Ago"
+
+msgid "September"
+msgstr "Setyembre"
+
+msgid "sep"
+msgstr "Set"
+
+msgctxt "alt. month"
+msgid "September"
+msgstr "Setyembre"
+
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "Set"
+
+msgid "October"
+msgstr "Oktubre"
+
+msgid "oct"
+msgstr "Okt"
+
+msgctxt "alt. month"
+msgid "October"
+msgstr "Oktubre"
+
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "Okt"
+
+msgid "November"
+msgstr "Nobyembre"
+
+msgid "nov"
+msgstr "Nob"
+
+msgctxt "alt. month"
+msgid "November"
+msgstr "Nobyembre"
+
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "Nob"
+
+msgid "December"
+msgstr "Disyembre"
+
+msgid "dec"
+msgstr "Dis"
+
+msgctxt "alt. month"
+msgid "December"
+msgstr "Disyembre"
+
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "Dis"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "a.m."
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "p.m."
+msgstr "PM"

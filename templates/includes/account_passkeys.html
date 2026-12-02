@@ -1,0 +1,40 @@
+{% load i18n %}
+<section class="panel detail-panel" aria-labelledby="passkeys-title">
+  <h2 id="passkeys-title">{% translate 'Passkeys' %}</h2>
+  <p>{% translate 'Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen.' %}</p>
+  {% if passkeys %}
+    <ul class="passkey-list">
+      {% for key in passkeys %}
+        <li>
+          <strong>{{ key.name }}</strong>
+          {% if mfa_required and not mfa.enabled and passkeys|length == 1 %}
+            <small>{% translate 'Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein.' %}</small>
+          {% elif mfa.enabled or recent_passkey %}
+            <details>
+              <summary>{% blocktranslate with name=key.name %}„{{ name }}“ entfernen{% endblocktranslate %}</summary>
+              <form class="record-form passkey-remove" action="{% url 'passkey_remove' key.pk %}" method="post">
+                {% csrf_token %}
+                {% include 'includes/passkey_confirmation.html' with field_id=key.pk %}
+                <button class="button danger" type="submit">{% translate 'Entfernen bestätigen' %}</button>
+              </form>
+            </details>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  {% if passkeys and not mfa.enabled and not recent_passkey %}
+    <p>{% translate 'Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“.' %}</p>
+  {% else %}
+    <form id="passkey-register" class="record-form" action="{% url 'passkey_register_begin' %}" method="post" data-passkey="create" data-finish="{% url 'passkey_register_finish' %}" hidden>
+      {% csrf_token %}
+      <div class="field">
+        <label for="passkey-name">{% translate 'Name des Passkeys' %}</label>
+        <input id="passkey-name" name="name" maxlength="80" autocomplete="off" placeholder="{% translate 'z. B. YubiKey am Schlüsselbund' %}" required>
+      </div>
+      {% include 'includes/passkey_confirmation.html' %}
+      <button type="submit" class="button primary">{% translate 'Passkey hinzufügen' %}</button>
+    </form>
+    {% include 'includes/passkey_status.html' %}
+  {% endif %}
+</section>

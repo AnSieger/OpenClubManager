@@ -1,0 +1,3813 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Огляд"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Учасники"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Сім’ї"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Групи"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Події"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Новини клубу"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Завдання"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Графіки чергувань"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Протоколи засідань"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Внески та фінанси"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Дні народження"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Доступ недоступний"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Сторінка не знайдена"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "тимчасово недоступні"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Дозволяється тільки перераховані місця в {curly braces}. Немає форматування, атрибутів або коду."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "IBAN клубу"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Залиште порожнім, щоб зберегти збережений IBAN."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Введіть код країни ISO двох букв, наприклад, DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Використовуйте 1–10 букв, цифр або гіфен."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN власника рахунку"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Необхідно для нового мандату. Залиште поле порожнім, щоб зберегти збережений IBAN."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Згідно з договором, з власником рахунку було узгоджено коротший термін повідомлення."
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Увімкніть лише в тому випадку, якщо існує дійсний документ про надання дозволу. Зберігайте підписаний документ окремо."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Введіть фактичну дату подання банківської заявки, включаючи відхилені або повернуті колекції. Завантаження XML не розраховується як подання."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Введіть два літери ISO Country Code."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Дата згоди на пряме дебетування не може бути в майбутньому."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Введіть дату подання в банк між датою виписки та сьогоднішньою датою."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Підтвердіть угоду про скорочений термін сповіщення."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Ця довіреність вже використовується у листах або експортах. Зміни в її ідентифікації потребують окремого процесу зміни довіреності і не можуть бути внесені тут."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Виберіть плату за членство"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Виберіть не більше 500 плати членства."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Спосіб оплати в листі"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Банківський переказ"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA прямий дебют / попереднє повідомлення"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "Тема електронної пошти"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Короткий електронний лист"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Тема не повинна містити лінійні перериви."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Виберіть не більше 100 плати членства на кожну партію електронних листів."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Ідентифікатор кредитора, який вже використовується, не можна перезаписати. Зміна ідентифікатора кредитора вимагає нових документів."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Фінансовий шаблон оновлений"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Банківські дані та шаблон листа збережено."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Банківські дані та шаблони"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "Договір SEPA оновлено"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "Договір SEPA записано"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "Договір SEPA збережено"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Редагуйте договір SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Створіть договір SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "Вибрана плата за членство вже має лист з іншим способом оплати. Виберіть оригінальний спосіб оплати."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Попередній перегляд"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Згенеровано листи про плату за членство"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Сформувати рахунок"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Ваша членська плата"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Привіт,\n"
+"\n"
+"Будь ласка, ознайомтеся з листом про оплату членської плати, який додано до цього повідомлення. Дякуємо за вашу підтримку нашого клубу.\n"
+"\n"
+"З повагою,\n"
+"Дирекція"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Плата за членство не може бути відправлена електронною поштою."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Для вибраної плати за членство вже існує електронне повідомлення. Перевірте його статус у архіві листів."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Підтвердіть відправку до зазначених отримувачів."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Електронні листи про оплату членських внесків були відправлені. Перевірте їх статус у розділі \"Архів листів\"."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Розрахунки по електронній пошті"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Таку доставку не можна знову відшкодувати."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Підтвердіть повторну відправку. Якщо статус доставки невизначений, можлива надсилання дублікатів електронних листів."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "Повідомлення про плату за членство було відправлено повторно"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Повторно було відкладено доставку."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Експорт та експорт SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Завантажено лист про плату за членство"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML експортується"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Створити XML-файл SEPA"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "Створення SEPA XML знову завантажено"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Підтвердіть, що файл не був поданий або повністю відхилений банком."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "Експорт SEPA скасовано в додатку"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Експорт відмінених платежів у додатку. Це не скасовує жодного банківського інструкту. Плати за членство можна експортувати знову."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "сім'я"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "охоронці"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Керівник групи"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Група"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "Роль"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Члени групи"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "Фактична дата надсилання попереднього повідомлення SEPA. Створення PDF не означає надсилання повідомлення."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Заблоковано через наявний лист про членство або експорт SEPA."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Починати потрібно після початку."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Дата народження не може бути в майбутньому."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Сума не може бути негативною."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Введіть дійсний рік оплати членства."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Дата передачі не може бути в майбутньому."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Неприпустимий учасник."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Ім’я"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Прізвище"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Пароль"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Принаймні 12 символів. Використовуйте унікальний пароль для цього додатку."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Підтвердити пароль"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Паролі не збігаються."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Учасник"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Клуб логотипу"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG або WebP, до 2 Мб і 4 мільйони пікселів."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Важливий електронний адрес відсутній."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "Повідомлення про плату за членство було відправлено"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "Повідомлення про плату за членство прийнято сервером електронної пошти"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Немає гарантії доставки плати за членство електронною поштою"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "Повідомлення про плату за членство не було відправлено"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Листи про плату за членство вимагають позитивної суми."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Плата за членство та член повинні належати до одного клубу."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)sПоштовий адрес відсутній."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Спочатку вкажіть у налаштуваннях листа власника рахунку, адресу відправника та IBAN клубу."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Завершене письмо занадто довге. скорочуйте текст або повторюйте місцезнаходження."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: Відсутнє доручення SEPA."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Відсутній активний доручення."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Кредитор ідентифікатора відсутній."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Лого не повинно бути більшим, ніж 2 Мб."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Лого не повинно мати більше 4 мільйонів пікселів і 8192 пікселів на бік."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Використовуйте постійний зображення як логотип клубу."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Завантажити дійсний файл PNG, JPEG або WebP. SVG та інші формати файлів не дозволяються."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Назва клубу"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Місто / Місцезнаходження"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Адміністрування"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Правління"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Скарбник"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Секретар"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Назва сім'ї"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "Електронна пошта"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Телефон"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Адреса"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Дата народження"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Дата вступу"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Номер учасника"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Статус"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Активний"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Пасивні"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Членство припинено"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Групове ім'я"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Опис"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "аудиторія"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Всі члени"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Назва"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Початок"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Кінцевий"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Категорія"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "Зустріч"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Тренінг"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "Події"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Інші"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "Прийняття"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Можливо"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Відмовитися"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Новини Стаття"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Завдання"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Строк оплати"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "Присвоєно до"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Відкрито"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "Прогрес"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Виконано"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Пріоритет"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "Нормальний"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "Високий"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "З протоколу зборів"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Чергування"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "Присвоєно до"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Дата"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Протокол засідання"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Проект"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Узгоджено"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Архіви"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Вид внеску"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Річна плата (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Сума ( € )"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Рік плати за членство"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Дата оплати"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "попереднє повідомлення надіслано"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Кредитор / кредитор"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Вулиця"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "номер будинку"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Поштовий код"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Кодекс країни"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (опціональна в межах ЕАЕ)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Кредитор Ідентифікатор"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Номер префіксу"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Тема шаблону"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Шаблони листа"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Закриття та відправлення"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Регулярне списання (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Перше списання (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Разове списання (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Останнє списання (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Власник рахунку"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Посилання на документ"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "підписано на"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Тип прямого дебетування"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Улиця бухгалтера"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Місто бухгалтерського обліку"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Договоренний термін повідомлення (календарні дні)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Останнє подання до банку"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Документ дійсний та активний."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "У черзі"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "відправлення"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Прийнятий поштовим сервером"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Не надіслано"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Доставка невідома"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "Події"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Плата за членство"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Типи платежів"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Введіть діючу IBAN."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "Неправильна довжина IBAN або код країни SEPA."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Національна частина рахунку цього IBAN повинна містити тільки цифри."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "Неправильна контрольна сума IBAN."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "За стандартом ISO 9362 код BIC складається з 8 або 11 символів."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Введіть дійсний ідентифікатор кредитора."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Ідентифікатор німецького кредитора має 18 символів."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Кредитор ідентифікує чекс недійсний."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Референти вимагають від 1 до 35 дозволених символів SEPA (без умилу)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Референти не можуть мати провідних або провідних проміжок або слайдів, або містять //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Текст SEPA містить недійсні символи або перевищує %(maximum)s перевірте імена, адреси та дані для оплати."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Адреса кредитора вимагає міського і ISO-коду країни."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Цей експортний профіль вимагає BIC для кредиторського рахунку."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Плата за членство обрано двічі."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Плата за членство або один із пов'язаних записів належить іншому клубу."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Плата за членство вже сплачена."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Плата за членство вже експортовано. Завантажте поточний файл знову."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr "Сума прямого дебету повинна бути від 0,01 до 999,999,999 євро."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Дата платежу повинна бути робочим днем, наступним за TARGET."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Немає згоди на пряме дебетування SEPA."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Повноваження належать іншому клубу."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Документ не дійсний або скасовано."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Ця одноразова/остання заявка вже була експортована."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Адреса власника рахунку вимагає міського і ISO-коду країни."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Для цього експортного профілю потрібен BIC."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Дата документа – у майбутньому."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Останній термін подання заявки банк недійсний."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Документ не використовувався протягом щонайменше 36 місяців."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Серія колекції недійсна."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "Термін повідомлення повинен бути від 1 до 14 календарних днів."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Не зазначено дату надсилання попереднього повідомлення або не дотримано строку повідомлення."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Одноразовий/остаточний дозвіл може містити лише один платіж за членство на експорт."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Виберіть щонайменше одну активну плату членства."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Не більше 500 плати за членство на експорт."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Схема валідації SEPA відсутня або некоректна. Зверніться до адміністратора сервера."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Файл не відповідає схемі валідації DK. Перевірте деталі кредитора та мандата."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Невизначені"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s запис"
+msgstr[1] "%(counter)s записи"
+msgstr[2] "%(counter)s записів"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Занадто багато спроб входу. Спробуйте ще раз через 15 хвилин."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Увійти"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Не вдалося ввійти"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Вхід не вдався. Перевірте свою електронну пошту та пароль."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Вийти"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Попробуйте багато, спробуйте ще раз."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Це запрошення недійсне, закінчилося термін дії або вже було використано."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Для цього електронного адреси вже існує обліковий запис. Спочатку увійдіть, а потім знову відкрийте запрошення."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Для цього електронного адреси вже існує обліковий запис. Спочатку увійдіть."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Запрошення прийнято"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Ласкаво просимо! Ваш доступ налаштовано."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Сплачено"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Оновлено"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Створено"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s збережено."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Реєстрація %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Завантажити %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Експортовані плати за членство не можна видалити. Спочатку, якщо необхідно, відмініть експорт у додатку."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Член відправився"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Видалено"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Збережено."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Цей запис все ще використовується для оплати членських внесків і не може бути видалено."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Зареєструвати вихід із клубу"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Архівувати"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Видалити запис"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Реакція на події"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Ваша відповідь збережена."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Статус завдання оновлений"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Контактні дані оновлені"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Контактні дані збережено."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Контактні дані"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Клуб створений"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Введіть назву клубу. Ви можете створити до трьох клубів на день."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Ваші клуби"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Клуб та доступ"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Лого клубу видалено"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Лого клубу видалено."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Змінено логотип клубу"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Лого клубу збережено."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Запрошення створено"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Запрошення скасовано"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Останній адміністратор повинен зберегти доступ."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Роль доступу оновлена"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Роль збережена."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Доступ до клубу скасовано"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Доступ до клубу припинено. Особистий обліковий запис та дані клубу збережені."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Припинити доступ до клубу"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Попробуйте знову за 15 хвилин."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Змінено пароль"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Пароль змінено. Всі інші сесії були скасовані."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Неправильний пароль або двофакторна аутентифікація вже активована."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Двофакторна аутентифікація увімкнена"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "Двофакторна аутентифікація тепер увімкнена."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Код недійсний, спробуйте знову."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Ваша роль у клубі вимагає двофакторної автентифікації."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "Двофакторна аутентифікація вимкнена"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Пароль або код недійсний."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Мій обліковий запис"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "День народження"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "вік"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Ювілейний день народження"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Так"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "День народження %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "експорт "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Доступних записів немає."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Спочатку перевірте файл для поточного клубу."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Дані були змінені. Перевірте файл ще раз."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "Імпорт"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "Імпортовано %(count)s учасника."
+msgstr[1] "Імпортовано %(count)s учасників."
+msgstr[2] "Імпортовано %(count)s учасників."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Ввезення скасовано. немає ввезення даних. перевірте номер членів та інші деталі знову."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Виберіть файл XLSX не більше 2 Мб."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Непакований файл занадто великий."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Ви можете ввезення до 1000 членів одночасно."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Перше ім'я, останнє ім'я та колонки номерів членів потрібні."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Не більше 1000 членів на імпорт."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Рядок %(line)s: номер учасника повторюється."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Рядок %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Файл не містить членів."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Файл не можна прочитати. використовуйте дійсний файл XLSX."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Члени імпорту"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Будь ласка, спробуйте ще раз."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "Запит не вдалося безпечно підтвердити. Перезавантажте сторінку та спробуйте ще раз."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Повернення до перегляду"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Рекорд недоступний"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Ця сторінка не існує або у вас немає доступу до неї."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Заявка на даний момент недоступна."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Попробуйте знову пізніше."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Ласкаво просимо до Вашого клубу"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Раді вас бачити."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Увійти в OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "Електронна пошта"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Код із застосунку автентифікації"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Увійти"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Забули пароль?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Потрібен доступ? Зверніться до адміністратора вашого клубу за особивою запрошенням."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Ми надішлемо вам посилання для відновлення пароля, якщо існує обліковий запис для вашої електронної пошти."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Запрошуємо на посилання"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Повернутися до входу"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Пароль збережено."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Ви можете увійти, використовуючи свій новий пароль."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Новий пароль"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Зберегти пароль"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Цей посилання є недійсним або вичерпаним."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Запрошуємо на новий зв'язок"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Перевірте свій вхідний ящик."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Якщо існує обліковий запис для цієї електронної пошти, ви отримаєте посилання для відновлення пароля. Також перевірте папку \"Спам\"."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"Надійшов запит на скидання пароля для вашого облікового запису OpenClubManager.\n"
+"\n"
+"Відкрийте це посилання протягом години:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Якщо ви не замовляли новий пароль, вам не потрібно нічого робити."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Скиньте свій пароль для OpenClubManager"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "ВАШІ ПЕРСОНАЛЬНІ ПРАВА ДОСТУПУ"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Вітаємо в клубі."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Використовуйте запрошення, щоб налаштувати доступ."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Прийняти запрошення"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "У вас вже є рахунок?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Увійдіть спочатку"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "і потім відновити посилання на запрошення."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Перейти до вмісту"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Основна навігація"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Близький меню"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "Ваш клуб"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Ваш клуб, ваші дані"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Відкритий код · Самогостійна"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Вийти"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Відкритий меню"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Досягте більше разом."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Відкритий код. на вашому харчовому пристрої. у ваших руках."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Ваша роль у клубі вимагає двофакторної автентифікації. Налаштуйте її для доступу до даних клубу."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Двофакторна аутентифікація"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Досі не дозволено"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Додатковий код з вашого додатку для аутентифікації захищає ваш доступ."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Ваш вхід захищений другим фактором."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Вимкнути двофакторну аутентифікацію"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Поточний пароль"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Вимкнути"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "QR-код для налаштування аутентифікатора"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Відскануйте код за допомогою вашого додатку для аутентифікації. Зберігайте ключ налаштування в безпечному місці."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Ключ налаштування"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "Копіювати"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Будь ласка, копіюйте"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Копіювати"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Шестизначний код"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Підтвердити активацію"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Налаштувати застосунок-автентифікатор"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Змінити пароль"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Зміна вашого пароля скасовує всі інші активні сесії."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Мої члени та сім'я"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Редагувати контактні дані"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "Маленькі моменти, що зв'язують нас"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Загальна кількість учасників – %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "рік"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Фільтр День народження"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Всі дні народження"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Ювілейні дні народження"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Показати"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Ювілей"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Вік %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Виповнюється %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s День народження"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "День народження не записується"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Додайте дати народження в членське управління."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "1 рахунок, всі ваші клуби."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Вибір клубу"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Відкрити"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Ви ще не прив'язані до жодного клубу. Прийміть запрошення або створіть свій клуб."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Створення нового клубу"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Створення Клуб"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "Вітання"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Вітання, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Я дуже радий, що ви тут. – Це ваш клуб на погляд."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Додати член"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Мої члени"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s нових"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "За останні 30 днів"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Частина клубу разом"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Наступні події"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Наступна статтяУкрзалізниця %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Кімната для спільних досвідів"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Відкриті завдання"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Все важливе в одному місці"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Несплачені внески"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Очікування оплати"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "разом"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Ваші групи"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Приєднуйтесь до нас, приїжджайте разом!"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Всі події"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Події ще немає"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Ваш наступний спільний момент починається тут."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Створення Event"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Завдання на один погляд"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Всі завдання"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Позначити «%(value0)s» як виконане"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Висока пріоритетність"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Все зроблено"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Ваші наступні завдання з'явиться тут."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Новини з Вашого клубу"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Всі новини"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Залишайтеся пов'язаними тут"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Новини та інформація для Вашого клубу."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Опубліковані новини"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Наступні дня народження"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "День народження з'являється тут, як тільки вони були записані."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Клуб фінансів"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Записані отримані платежі"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Управління платою за членство"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Моя сім'я і я"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Управління контактними даними"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Член буде ознайомитися як залишився. існуючі дані будуть зберігатися."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Протоколи засідання будуть передані в архіви."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Цей запис буде безповоротно видалено. Також можуть бути видалені пов'язані дані."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Скасувати"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Останнє оновлення: %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Редагувати"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Відповіді"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s Присутність"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s Можливо"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s відмовився від запрошення"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Ваш обліковий запис повинен бути пов'язаний з членством, щоб відповісти."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Змінити статус"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Зберегти"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Члени сім'ї"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Завдання з протоколу зборів"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Створення завдання"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Досі немає завдань, пов'язаних з цими хвилинами."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Зміни в історії"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Повернення до членів"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Ввезення існуючих списків членів безпечно."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Завантажити шаблон Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s – члени підтверджено"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Поки ще жодна інформація не імпортовано. Перевірте попередній перегляд та підтвердіть імпорт."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Ім'я"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "Кількість"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "імпорт %(value0)s Члени"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Вибрати файл Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Використовуйте шаблон або файл XLSX з колонками"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "та"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "Використовуйте дані YYY-MM-DD. Не більше 1000 членів і 2 Мб за файл."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Список членів ( .xlsx )"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Валідуйте файл"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "У разі виникнення помилок, весь імпорт скасовується. Ви можете запросити людей через розділ \"Клуб та доступ\"."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "Клуб організований"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " «Відповідь» %(value0)s"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Імпортувати"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Завантажити %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Фінансовий менеджмент"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "Договори SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Література та експорт"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Пошук %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Пошук %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Статус фільтра"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Всі статути"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Пошук"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Скинути"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s учасник"
+msgstr[1] "%(counter)s учасники"
+msgstr[2] "%(counter)s учасників"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Вибір"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Дата і час"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Слот часу"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Писані за"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Кількість"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Річна плата"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Дії"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Виберіть плату за членство для %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "Файл SEPA експортовано"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Відкритий %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Сторінка %(current)s із %(pages)s · %(counter)s запис"
+msgstr[1] "Сторінка %(current)s із %(pages)s · %(counter)s записи"
+msgstr[2] "Сторінка %(current)s із %(pages)s · %(counter)s записів"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Назад"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Далі"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Не відповідає рекордам"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Почнемо тут"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Спробуйте інший пошук або скиньте фільтри."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Після того, як записи були створені, ви знайдете їх тут."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Ця особа негайно втрачає доступ до %(value0)sЇхній особистий обліковий запис, доступ до інших клубів та існуючі дані клубу зберігаються. Для відновлення доступу потрібен новий запрошення."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Ваш клуб"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Клібови управління"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Знайомий символ для вашого клубу – в навігації, виборі клубів та експорті PDF."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Нові листи з інформацією про членство використовують поточний логотип. Раніше створені листи зберігають свій оригінальний вигляд."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Зберегти логотип"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Видалити логотип"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Запрошення готове"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Цей посилання відображається тільки зараз. він діє протягом семи днів і може бути використаний один раз. Поділитися ним тільки з запрошеною особою."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Посилання на запрошення"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "QR-код для особистого запрошення"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Запросити доступ"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Нові облікові записи можна створити лише за особивою запрошенням."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Створити посилання на запрошення"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Очікуються запрошення"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · до %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Відкликати"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Жодної відправлених запрошень."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Доступ до клубу"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "Особа"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Доступ"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Завантажити %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Припинити доступ"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Журнал дій"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Останні 50 дій. Інформація, паролі та посилання на запрошення тут не зберігаються."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Активності ще немає."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Будь ласка, спробуйте знову пізніше. Ваш запит не може бути оброблений зараз."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Відкрийте перегляд або перезавантажуйте попередню сторінку."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Референт"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Повернення до Клубних фінансів"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Останні 100 листів та експорти. Знову завантажте збережені файли."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Листи щодо членських внесків"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Створено"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Документ"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "Електронна доставка"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "Завантажити PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Знову додати до черги на надсилання"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "Прийняття SMTP не підтверджує отримання. Якщо статус невизначений, спочатку перевірте поштову скриньку або сервер електронної пошти. Отримувач, повідомлення та PDF залишаються без змін."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Повідомлення знову; можливі подвійні електронні листи, якщо статус невідомий."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Досі не створено жодних листів."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "Експорт SEPA"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "Кількість прямих списань: %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Видалено в додатку"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "Завантажити XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Відмінити експорт в додатку"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Ця дія не скасовує прямого дебетування в банку. Ніколи не подавайте повторно файли, які вже передали банку."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Документ не був поданий або повністю відхилений банком."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "Експорт SEPA ще не створений."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "Пряме дебетування SEPA · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "ЛИСТИ про членство (Особисті)"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Валіднуйте, завантажте та подайте через своє банківське додаток."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Один особистий електронний лист для кожної плати за членство з відповідним PDF-файлом."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Один платіж за членство на один PDF-файл."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Банківські дані та шаблони"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Формат pain.008.001.08 · Євро · CORE · структуровані адреси. Підтвердіть терміни подання та прийняття формату з вашим банком. Попередні повідомлення повинні вже бути надіслані. Експорт не збирає гроші та не записує платіж."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Перед надсиланням перевірте адреси електронної пошти, тему й текст. Кожне повідомлення містить лише лист відповідного учасника. Наявні завдання на надсилання не створюються повторно."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Шаблон заповнюється даними учасника. Номери та зміст наявних листів зберігаються. Попереднє повідомлення не надсилається під час створення PDF."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Вибрати все"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Скинути вибір"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Перевірити одержувачів"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Я переглянув користувачів і хотів би відправити ці електронні листи з PDF-додатками."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Підтвердити експорт"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Показати попередній"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "Завантажити XML-файл SEPA"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "Електронні листи для відправлення"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Створити листи у форматі PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Готова до експорту"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Прямі списання"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Всього суми"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Кредитор"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "рахунок"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Дата списання"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Повноваження для прямого списання"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Файл валідовано за схемою DK. Це не підтверджує правила, специфічні для банку, або фактичну можливість доступу до рахунку."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "Письменна прогноза %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · термін оплати %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Попереднє повідомлення: %(value0)s буде зібрано на %(value1)s з рахунку %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Ідентифікатор кредитора: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Посилання на документ: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Перехід до %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Номер для оплати: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Повернутися до мандатів"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Деталі з погодженого запиту на безпосередній дебет SEPA."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Зберегти документ"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Банківські дані та дозволи на збору в захищеному місці."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Створити повноваження"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Неактивний"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Наразі немає жодних вимог"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Зареєструйте підписану згоду на пряме дебетування для стягнення членських внесків."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Один шаблон, один шаблон. особисті листи для вашого клубу."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Банківські дані використовуються для листів про оплату членських внесків та експорту SEPA."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "IBAN клубу збережено."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Шаблони місцезнаходження"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Дозволяється тільки текст і ці місцезнаходження. існуючі листи зберігають свій оригінальний шаблон."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Зберегти шаблон"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Вибрати мову"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Модуль світла"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Увімкнути темну тему"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Темний режим"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Створіть свій клуб"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Ваш обліковий запис готовий. Увімкніть двофакторну автентифікацію зараз."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Виберіть свій пароль. Потім захистіть свій обліковий запис за допомогою програми для аутентифікації."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Створення облікового запису"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Цей посилання на налаштування діє протягом години і може бути використаний один раз."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Увійти за допомогою ключа доступу"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Ключі доступу"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Ключ доступу дає змогу ввійти без пароля. Щоб скористатися YubiKey, виберіть у браузері «Ключ безпеки» та виконайте вказівки."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Перш ніж видаляти цей ключ доступу, налаштуйте інший ключ доступу або застосунок-автентифікатор."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Видалити «%(name)s»"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Підтвердити видалення"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Щоб керувати ключами доступу, вийдіть і знову ввійдіть за допомогою ключа доступу. Потім протягом п’яти хвилин відкрийте «Мій обліковий запис»."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Назва ключа доступу"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "Наприклад, YubiKey на моїй в’язці ключів"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Додати ключ доступу"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Цей браузер не може використовувати passkeys на цій сторінці. Відкрийте HTTPS-адресу в браузері, який підтримує passkeys."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Виконайте вказівки у браузері, щоб підтвердити ключ доступу."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Ключ доступу не підтверджено. Можете спробувати ще раз."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Цей ключ вже зареєстрований у вашому обліковому записі."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Це пристрій не підтримує запитуваний ключ. Спробуйте використовувати FIDO2-ключ з PIN-кодом або біометричною автентифікацією."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Щось не так. перезавантажити сторінку і спробувати знову."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Увімкніть JavaScript у вашому браузері, щоб використовувати passkeys."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Для вашої ролі потрібна двофакторна автентифікація. Налаштуйте ключ доступу або застосунок-автентифікатор, щоб отримати доступ до даних клубу."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Додаток для аутентифікації"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Ви можете увійти, використовуючи свій пароль та код з вашого додатку."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Вимкнути застосунок-автентифікатор"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Виберіть пароль. На наступному кроці захистіть обліковий запис ключем доступу або застосунком-автентифікатором."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Поточний пароль невірний."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Вхід за допомогою ключа"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Ключ доступу додано"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Ключ доступу збережено."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Ключ доступу видалено."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Код аутентифікації недійний. Будь ласка, використовуйте новий код."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Увійдіть знову за допомогою ключа доступу, щоб керувати своїми ключами безпеки."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Ви вже підписали."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Введіть ім'я до 80 символів."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Ключ доступу збережено. Увійдіть, використовуючи свій новий ключ доступу."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Ключ доступу видалено"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Ключ доступу видалено. Будь ласка, увійдіть ще раз."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "За цією адресою вхід за допомогою ключа доступу недоступний."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Не вдалося ввійти за допомогою ключа доступу. Почніть спочатку."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Не вдалося налаштувати ключ доступу. Спробуйте ще раз."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Спочатку налаштуйте інший ключ доступу або застосунок-автентифікатор."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Увійдіть знову за допомогою ключа доступу, щоб налаштувати застосунок-автентифікатор."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Підтвердити свій вхід"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Введіть поточний шестизначний код, отриманий з вашого додатку для аутентифікації."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Використовуйте інший обліковий запис"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Увійдіть до цього облікового запису за допомогою ключа доступу."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Ваш спроба входу закінчилася. Введіть свою електронну пошту та пароль ще раз."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "Клієнтський рахунок IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Введіть валютний код трьох букв, наприклад, EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Банківський експорт (CSV або CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Максимальна кількість транзакцій 5 Мб і 10 000 транзакцій. Рекомендований формат: CAMT V8 XML для бронюваних транзакцій"
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Файл повинен бути 5 Мб або меншим."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Децимальний сепаратор"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Кома: 1 234 56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Період: 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Не надано"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Карта колонки суми або обох дебітних і кредитних колон."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Кожен колонка CSV може бути маперований на тільки одне поле."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Замінити існуючі завдання, включаючи розділені суми"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Виберіть до 500 транзакцій одночасно."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Часткова сума зі знаком"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Збережіть як правило для майбутніх транзакцій"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Додатковий текст для відповідності (опціональний)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Наприклад, введіть \"електроенергія\", якщо такий же постачальник також стягує плату за воду. Правило передбачає створення категорії, яку ви повинні підтвердити."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Банківська декларація або доказ балансу"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Рахунок у виписці"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Дата проведення"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Дата цінності"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Відділені кредитні колони"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Відділені дебютні колонки"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Валюта"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Контрагент"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "IBAN контрагента"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Призначення платежу"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Опис транзакції"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Банківська референція"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Наскрізний ідентифікатор платежу"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Банківська категорія"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Перевірте децимальний розділятор і колонне малювання."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Некоректна сума."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Сума занадто велика."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Підтримуються формати: DD.MM.YYY, DD.MM-YY, YYY-MM-DD і DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Цей код символу CSV не підтримується."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Завантажити файл CSV або CAMT XML."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV має мати заголовковий ряд з не більше 80 колон."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "У рядах CSV є різні числа стовпів."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Поля CSV дуже довга."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Ви можете імпортувати до 10 000 транзакцій одночасно."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "Файл CSV є порожнім або недійсним."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "У CSV немає жодних транзакцій."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Світовий рахунок на заяві не відповідає вибраному рахунку клубу."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Валюта не відповідає рахунку клубу."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Депозит і кредитні суми повинні бути позитивними. тільки одна сторона може мати суму."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "Рядок CSV %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Недійсний або небезпечний XML. ДТД і зовнішні суб'єкти заборонені."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Виберіть CAMT.053 V2 або V8 XML експорт забронюваних транзакцій."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "У файлі CAMT не вказано суму."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "У заяві CAMT міститься інша валюта."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "Суми у файлі CAMT слід указувати без знака."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "Кредитний показник або дебетовий показник CAMT відсутній або недвосмісний."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "Файл CAMT не містить жодної банківської декларації."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "Файл CAMT містить інший обліковий запис. імпортувати кожен обліковий запит клубу окремо."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "Файл CAMT включає в себе незареєстровані транзакції. експорт зареєстрованих транзакцій тільки."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "У папері CAMT не вистачає окремих сумів. використовуйте елементарний експорт."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Елемент лінії CAMT використовує іншу валюту."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "У пункті лінії CAMT є негативне значення."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "Кредитний показник або дебетовий показник CAMT недійсний."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "Податок лінії CAMT не додає до забронюваної суми."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "Файл CAMT не містить забронюваних транзакцій."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Банківські транзакції · Річна звірка банківських рахунків"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Цей клубний рахунок вже існує."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Клубний рахунок створений"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Додати рахунок клубу"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Редагувати розділені транзакції на сторінці деталей транзакції."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Банківські операції, що класифікуються за допомогою швидкого призначення"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Загальна кількість операцій: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Загальна кількість учасників: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Файл порожній або занадто великий."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Банк імпорту ввезення попереднього перегляду"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Цей файл вже завантажений. Ви можете переглянути його існуючий імпорт."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Банківський експорт"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Виберіть CAMT V8 XML експорт забронюваних транзакцій, якщо доступні. Ви також можете імпортувати CSV-CAMT V2/V8 і CSV-MT940 шляхом малювання їх колони."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Цей файл вже імпортується."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Підтверджено відповідність стовпців для імпорту з банку"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Підтвердіть, що ви хочете імпортувати переглянуті транзакції."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Підтвердіть відповідність колонок CSV."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Попередній перегляд був змінений. Перегляньте його та підтвердіть ще раз."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Банківські операції імпортуються"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Імпортні транзакції: %(count)s.Можливі дуплітації перервані: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Рецензія на імпорт банку"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Оригінальна банківська експортна програма"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Ця категорія вже існує."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Зміни в категорії банків"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Банківська категорія створена"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Банківські категорії"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Правило потребує точно однієї категорії і IBAN або ідентифікатора кредитора контрагента."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Додатковий текст для правила повинен з'явитися в цій транзакції."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Банківська транзакція категоризована і правила створена"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Банківські операції в категорії"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Призначення збережено."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Категорія банківських операцій"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Правило категоризації банківських операцій увімкнено"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Правило категоризації банківських операцій вимкнено"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Річний баланс банківського примирення зафіксовано"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Річна звірка банківських рахунків · %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Правила відповідає IBAN або Кредитор ІД, напрямку транзакції та будь-якому зазначеному опису."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Кілька правил пропонують різні категорії.Виберіть категорію вручну."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Виберіть, чи імпортувати або перервати кожен можливий дуплект."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Призначати щонайменше одну категорію."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Ця категорія належить до іншого клубу."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Розділені суми повинні додати до точної суми банківської транзакції."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Роздільні суми повинні мати той же знак, що і банківська транзакція і не можуть бути нульовими."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Вартість членства для {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Вітаємо, {mitglied}!\n"
+"\n"
+"Просимо сплатити членський внесок за {jahr} рік у розмірі {betrag}.\n"
+"\n"
+"Вид внеску: {beitragsart}\n"
+"Номер учасника: {mitgliedsnummer}\n"
+"Кінцевий термін оплати: {faelligkeit}\n"
+"\n"
+"Дякуємо за підтримку нашого клубу."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"З добрим поглядом,\n"
+"Рада"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Назва рахунку"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Блакитний"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Зелений"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Теалі"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Пурпур"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Рожевий"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Оранжевий"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Червоний"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Грей"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "Колір"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Перехід між власними рахунками"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Списання"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Зарахування"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Кількість записів: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Початковий залишок"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Закриття балансу на заяві"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Задоволення"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Одержувач / посилання на оплату"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Присвоєння"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Клуб"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Дія"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Формат"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Транзакції"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "Модель"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "Важливі до"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Баланс"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Зауважимо"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Річна звірка банківських рахунків · %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Недопущені операції"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Відфільтрувати"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Повторний погляд %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Вибрані транзакції"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Виберіть категорію..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Визначити всі вибрані"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s Вибрані"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Заощаджувати завдання..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Не вдалося зберегти призначення."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Не вдалося підтвердити збереження. Оновіть сторінку та перевірте призначення."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Виберіть всі транзакції на цій сторінці"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Виберіть транзакцію, що датується %(booked_on)s для %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Невідомий контрагент"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Категорія для транзакції за датою %(booked_on)s за %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Розподілена операція"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Детальніше / розділення"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Ніяких транзакцій не відповідає цьому вибору."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Сторінка %(number)s з %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Правила присвоєння"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Правила передбачають категорії. існуючі завдання зберігаються."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· створено %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Увімкнути"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "При категоризації транзакції, ви можете зберегти правило для майбутніх транзакцій."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Фінансовий менеджмент"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Категорії для корисних послуг, донорства та інших клубних операцій."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Ваші категорії"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Кольори допомагають розпізнати завдання з одного погляду."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Доходи та витрати"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Створіть свою першу категорію"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Наприклад, додайте \"Електроенергія\" або \"Плата за членство\"."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Едді категорії"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Нова категорія"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Оновлення імені, кольору та мети."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Описний назва робить транзакції простішими для категорії."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Зберегти зміни"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Створення категорії"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Підготовка до перегляду"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Створення облікового запису"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Імпортні банківські декларації, категоріювання транзакцій і погодження балансів."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Банківські рахунки клубу"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Відкриті транзакції"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Спершу створюйте клубний рахунок за допомогою його IBAN. Ви можете завантажити банківські експортні кошти."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Нещодавні імпортні"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "На даний момент не завантажено жодного експорту банків."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Завантажити оригінальний файл"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Ввезення повністю"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Імпортні транзакції: %(imported_count)s.Можливі дуплітації перервані: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Переглянути транзакції"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "Карта CSV колонки"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Переглянути запропоновані колонки і децимальний розділятор. відсутні валюти дефолтуватимуть до %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Стіна і оригінальний перегляд"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Перегляньте та збережіть відображення стовпців."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Перевірка транзакцій"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Знайдено транзакцій: %(count)s. Попередній перегляд показує перші 200 транзакцій. Усі підтверджені транзакції будуть імпортовані."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Баланси з заяви CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Кінцевий залишок"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "на %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Ці баланси застосовуються до індивідуального звіту. записуйте річні баланси окремо в річному примирення."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Можливі дубли"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Транзакція з'являється кілька разів у файлі"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Загальна кількість: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Вирішити можливі дублікації"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Ці записи схожі на вже імпортовані транзакції. Вони також можуть бути справжніми повторними платежами."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Роль %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Вибирайте акцію"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Вже існує — пропустити"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Відділені операції — імпорт"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Я переглянув рахунок, суми, і прогноз і хочу імпортувати ці транзакції."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Імпортні транзакції"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Управління банківським рахунком"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Банківські транзакції"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Категорії"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "IBAN контрагента"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Дата цінності"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Оригінальна експортна система"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Категорія та розділені суми"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Ви можете розподілити транзакцію між категоріями. Загальна сума повинна дорівнювати %(amount)s %(currency)s. Щоб додати ще один розподіл, заповніть додаткову рядок і збережіть."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Загальна кількість запитів: %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Завантажити %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Зберегти призначення"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Створення нової категорії"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · за датою проведення"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Імпортні транзакції"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Надходження разом із переказами"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Видатки разом із переказами"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Невизначені транзакції"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Імпортні дати бронювання: від %(booked_on)s до %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Перевірка повноцінності, підтримуючи документи, інші рахунки, і невеликі гроші окремо."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Відкритий баланс: %(opening_balance)s %(currency)s · Розрахунковий закритий баланс - %(expected)s %(currency)s · Закритий балант за заявою: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Різниця: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Введіть баланси відкриття та закриття, щоб погодити рахунок."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Перевірка несанкціонованих операцій"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Всього за категорією"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Передача між власними рахунками — перегляд окремо"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Наразі жодних транзакцій не класифікується."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Баланс на банківській декларації"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Зберегти та узгодити баланси"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Системні налаштування"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Сорт за"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "дефолт"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Послідовність"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "За зростанням"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "За спаданням"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Сортувати"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Повідомлення про плату за членство %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Плата за членство"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Має бути сплачено до %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit попереднє повідомлення: Ми будемо збирати %(amount)s на %(date)s з рахунку %(iban)s, що тримається %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Будь ласка, перейдіть %(amount)s за %(date)s на:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Повідомлення про плату за членство. Не вказано суму ПДВ."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Членські внески"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Сторінка %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "експорт %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Запрошення"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Ключ доступу"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Банківський імпорт"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Річна звірка банківських рахунків"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Скидання багатофакторної автентифікації адміністратором сервера"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Завершена установка"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Приклади даних, створені"

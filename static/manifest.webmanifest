@@ -1,7 +1,6 @@
 {
   "name": "OpenClubManager",
   "short_name": "OpenClub",
-  "lang": "de",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

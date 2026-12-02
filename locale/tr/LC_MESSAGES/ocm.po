@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Bir değer girin."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Kontrol karakterleri olmadan tek bir satır girin."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Geçersiz konfigurasyon giriş."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Bir kurulum, yedekleme veya güncelleme zaten çalışıyor."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 veya daha sonraki sürümler gerekmektedir."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Docker, Compose ile birlikte kurun: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age kurun. Debian veya Ubuntu üzerinde %(command)s komutunu çalıştırın."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s kayıp. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose bulunamadı. Compose 2.24.4 veya daha yeni bir sürümünü yükleyin."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 veya daha sonraki işlemler gerekmektedir."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker'a ulaşamıyor. Docker'ı başlatın ve kullanıcı izinlerini kontrol edin."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Yapılandırma eksik veya geçersiz. %(install_command)s komutunu çalıştırın."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Günlük yedekleme için dizüstü (bir monte edilmiş yedeklilik sürücüsü de desteklenir)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Yedeklemeler için halihazırda bir genel age anahtarınız var mı?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Ana Ana Anahtarı (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Genel age anahtarı geçersiz."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Kurulumdan sonra kurtarma anahtarını ayrı bir cihazda saklayın."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Kurtarma kit için dizüstü ( Mevcut dosyalar korumaktadır)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Mevcut kurtarma anahtarının dosya izinleri güvenli değil. Hiçbir dosya değiştirilmedi."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Mevcut kurtarma anahtarını yeniden kullanın."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Kurtarma anahtarını oluşturamaz."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Halk anahtarını okumadım."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager kurtarma\n"
+"\n"
+"Tüm bu diziyi ayrı bir cihazda kopyalayın ve güvenli bir şekilde saklayın.\n"
+"Sonra özel anahtarı üretim sunucusundan çıkarın.\n"
+"Yedek kopyalarını çözmek için %(key_file)s ihtiyacınız var.\n"
+"\n"
+"Ayrıca, ayrı bir cihazda tam yedekleme dizinlerini kopyalayın.\n"
+"Proje dizisinin, çalıştırılan %(check_command)s\n"
+"Sunucu kaybolursa, bu yeni bir kurulumda çalıştırın: %(restore_command)s\n"
+"%(install_doc)s ve %(production_doc)s bakın.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Kurtarma Kit: %(folder)s\n"
+"Kamu yedek alıcısı: %(recipient)s\n"
+"Şimdi ayrı kaydet. Özel anahtar üretim yapılandırmasında saklanmaz."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Kulüp alanı (Ot %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP Sunucu Çıkış E-posta"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP portları"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Satıcıınız gelsiz TLS kullanıyor mu (genellikle port 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP kullanıcı adı (önerleştirilmiş bir relay için boş bırakın)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP şifre"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Gönderilen e-posta adresi"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Detayları kontrol edin ve tekrar deneyin."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Metadata serbest bırakılmamış."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s ile bir resim görüntüsü gerekmektedir."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Domain henüz DNS çözülmüyor. DNS kayıtlarını bu sunucuda yazın ve tekrar deneyin."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s zaten kullanılıyor. Kurulumdan önce mevcut web sunucusu kontrol edin."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "1 GiB'den az ücretsiz alan. Görüntüler ve veriler için yer oluşturun."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Kulüp Adı"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "İlk Adınız"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Yönetim"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Yönetici e-posta adresi"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Geçerli bir e-posta adresi ve kısa isimler girin."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Kurulum zaten tamamlanmıştır. yeni kurulum bağlantısı oluşturulmayacaktır."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Bir saat içinde bu tek kullanımlı bağlantıyı açın:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Şifrenizi seçin ve iki faktörlü kimlik doğrulamayı etkinleştirin. Sonra %(check_command)s çalıştırın."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Kurulum durumu okumadım."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Sihirbazı etkileşimli bir terminal gerektirir. %(command)s doğrudan çalıştırın."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager'ı Kurun\n"
+"Bu sunucuyu yönlendiren bir alanı ve internetten erişilebilir portları 80 ve 443 ihtiyacınız var."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Mevcut üretim yapılandırmasını yeniden kullanın."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Bu kurulumun üretim yapılandırması eksik. Yapılandırmayı yedekten geri yükleyin. Yeni anahtar oluşturulmadı."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker hacmi kontrol edemedi."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Üretim verileri zaten mevcuttur, ancak yapılandırma eksik. %(restore_command)s'i yeni bir sunucuda çalıştırın."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Mevcut kurulum farklı bir görüntü kullanır. sürümleri değiştirmek için %(update_command)s kullanın."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Yayın görüntüleri indirmek ve başlatma hizmetleri ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Kaynaktan kurulum: Uygulamayı inşa etmek ve hizmetleri başlatmak ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "HTTPS erişimini kontrol etmek..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "İlk şifrelenmiş yedekleme oluşturulmuş: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "03:15 saatlerinde otomatik günlük yedekleme planlamak (sudo gerektirir)"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Otomatik yedekleme henüz planlanmadı. Linux'ta %(schedule_command)s çalıştırın. Diğer sistemlerde görev planlamasındaki %(backup_command)s programlayın."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Bu kurulum zaten ayarlanmıştır: %(scheme)s%(domain)s\n"
+"%(check_command)s'te çalıştırın ve bunu doğrulayın."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Görev planlayıcısı için geçerli bir yol."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Otomatik zamanlama, systemd ile birlikte Linux gerektirir. Bu sistemin görev zamanlayıcısına %(backup_command)s komutunu ekleyin."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Servis hesabı systemd ile kullanılamaz."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Başka bir OpenClubManager yedekleme hizmetleri zaten yüklü. Mevcut programı kontrol edin."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Yedekleme süresi yüklemeyeceğim."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd yeniden yüklenemedi."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Yedekleme süresi kullanamıyor."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "Günlük yedekleme etkinleştirilir. Ayrıca ayrı depolama için tam yedeklere dizinlerini kopyalayın."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Bu sürüm resim zaten yapılandırılmıştır. Kurulumuzu doğrulamak için %(check_command)s çalıştırın."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Güncelleme öncesi yedekleme ve kurtarma testleri kontrol etmek ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Özel kurtarma anahtarına ayrı veya montajlı depolama"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Çıkış görüntüsü indirilemedi. çalıştırılan kurulum korudu."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Güncelleme başlatıldıktan sonra başarısız oldu. Yedekleme: %(snapshot)s. Önceki yapılandırma: %(config)s. Veritabanı göçleri zaten çalıştı olabilir. %(restore_command)s kullanarak yeni bir kurulumuna geri yükleyin."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Güncelleme tamamlandı. HTTPS, çok faktörlü kimlik doğrulama ve veriler kontrol edildi."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Kurtarma anahtarı 600 izinleri olan düzenli bir dosya olmalıdır."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Yedek yapılandırmayı şifrelememektedir."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Yedek yapılandırma çok büyük."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Geçersiz yedekleme yapılandırması."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Geçersiz veritabanı görüntüsü."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "E-posta işçisi zaten etkinleştirilmiştir."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Daha eski bir yedekleme, zaten gönderilmiş olsa bile faturaları sıralama olarak listelebilir. önce sıralama SMTP teslimat kayıtları ile karşılaştırın. %(doc)s bakınız."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Sırayı kontrol ettiniz ve e-posta işçisini şimdi etkinleştirmek ister misiniz?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Email işçi etkinleştirilmiştir."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Kurtarma, herhangi bir yapılandırma olmadan yeni bir kurulum dizinini gerektirir. Mevcut kurulumlar korumaktadır."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Üretim hacmi zaten mevcuttur. Yeni bir sunucuda kurtarın."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Geri yükleme için seçilen hedef veritabanı boş değil."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Tüm veritabanı geri yüklemedi."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Yedek alıcının belirlenmesi mümkün değil."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Kurtarma tamamlanmıştır. Bu sunucuyu DNS'i noktalayın. E-posta işçisi durduruldu. Sırayı SMTP teslimat kayıtları ile karşılaştırın, ardından %(mailer_command)s, %(check_command)s, ve %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Kurtarma başarısız oldu. Hedef durduruldu ve yedekleme korudu. Yeniden denemek için yeni bir sunucu kullanın."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager'ı kurun ve çalıştırın."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Rehberlik kurulumunu başlatın veya keskin bir kurulumun yeniden başlatın"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Yayınlanan yayın resim %(digest)s ile çizilmiş"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Hizmetleri, HTTPS ve yedeklemeyi kontrol edin"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Tüm üretim hazırlık kontrollerini çalıştırın"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "İlk kurulum tamamlanmadan önce sona ermiş bir kurulum bağlantısını değiştirin"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Şifrelenmiş yedek parça oluşturun"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux'ta günlük yedekleme süresi etkinleştirin"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Kurtarma ve teslimat doğrulamasından sonra e-posta işçisini yeniden başlatın"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Kendi inboxınıza bir test e-posta gönderin"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Yedekleme ve kurtarma testinden sonra bir sürüm görüntüsü yükleyin"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Yeni bir sunucuda kurtarmak"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Yedek kaynakları kullanarak yedekleme test edin"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP sunucusu test e-postasını kabul etti. iç kutunuzunuzu kontrol edin."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "E-posta işçisi kurtarıldıktan sonra durdurulur. Teslimatları doğrulduktan sonra, %(mailer_command)s çalıştırın."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "E-posta teslimatlarını kontrol edin ve e-posta işçisinin üretim hazırlık kontrolünü tamamlamasına izin verin."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Hizmetler, HTTPS ve yedekleme sağlıklıdır: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Günlük yedekleme süresi ayarlanmıştır."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Günlük yedekleme süresi henüz yapılandırılmamış."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Üretim hazırlık kontrolleri eksiktir. Yukarıdaki mesajları inceleyin."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "İşlem iptal edildi, aracı kullanılamaz veya dosya erişilemez. Durumu ve yapılandırmayı kontrol edin. Keskin bir kurulum yeniden başlatmak için %(install_command)s kullanın."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Değişik genişleme ve geçersiz not işaretleri izin verilmez."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Üretim yapılandırmasında geçersiz kaçış sırası."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Bu yapılandırma bilinmeyen, çift veya geçersiz girişler içerir."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Üretim yapılandırmasında değişken genişleme ve kontrol karakterleri izin verilmez."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Bir protokol, port veya yol olmadan geçerli bir alan girin."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Bir demo veya örnek alanı yerine gerçek üretim alanınızı girin."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Rastgele kurulum anahtarları gereklidir. %(script)s kullanın."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP host yapılandırılmamıştır."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "SMTP portları kullanılır."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Tam olarak bir SMTP şifreleme modunu etkinleştirin: STARTTLS veya SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP için geçerli bir gönderen adresi girin."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP kullanıcı adı ve şifre bir araya getirilir."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Kullanıcı görüntü referansları."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Üretim yapılandırması, mevcut kullanıcı tarafından 600 izinleri olan düzenli bir dosya olmalıdır."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "Üretim yapılandırma dosyası çok büyük."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Üretim yapılandırması eksik veya okunamaz. %(config)s ayrı oluşturun ve doldurun."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Yedekleme veya rapor dizisinin mevcut kullanıcı tarafından sahip olması ve 700 izinleri olması gerekir."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "%(project)s formunda özel bir üretim projesi adını kullanın."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker operasyonu %(command)s başarısız oldu. ayrıntılar için sunucuyu kontrol edin. yapılandırma değerleri basılı değildir."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Docker Compose yapılandırması geçersiz."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Beklenmedik üretim hizmetleri."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Debug modu veya zorunlu çok faktörli doğrulama güvenli bir şekilde yapılandırılır."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker farklı kurulum anahtarları ile yapılandırılır."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS ve domain ayarları eşleşmiyor."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Uygulama yalıtım, veritabanı yalıtım veya konteyner izinleri güvenli değildir."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "E-posta işçisi güvenli değildir veya yapılandırma eşleşmiyor."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Üretim veritabanı demo veya uygulama rolü kullanarak başlatılmamalıdır."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL, ağ kimlik doğrulama için SCRAM gerektirmelidir."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Üretim hacimleri dış demo hacmi kullanmamalıdır."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Bir yedekleme oluşturmak için uygulama ve veritabanı çalıştırılmalıdır."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Konteyner görüntüünü tanımlayamadım."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Resim referansları tanımlayamadım."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Kurulumun kurulumunun yapılandırılmasını doğrulamıyor."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Çalışma konteyner ve üretim yapılandırması farklı anahtarlar kullanır. Kullanılabilir yedekleme oluşturulamaz."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Ana makinede age kurulu olmalıdır."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Bir genel age alıcı anahtarı sağlayın."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Şifrelenmiş veritabanı yedekleme başarısız oldu."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Kurulum kurulumunu şifrelememektedir."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Şifrelenmiş yedekleme tamam: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Yedek kopyası eksik veya kontrol miktarları eşleşmiyor."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Yerel bir yedekleme görüntü eksik. kaydedilen görüntüleri %(command)s kullanılarak aktarın."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Yedek kopyasını indirebilirsiniz."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Yedekleme görüntü eşleşmez. Aynı sunucuyu ve kaydedilen görüntüleri kullanın."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "600 izin moduna sahip bir özel age anahtarı sağlayın."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Yedek yapılandırma çok büyük."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Yedek yapılandırmayı şifrelememektedir."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Kurtarma test başarısız oldu: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Geçici test projesi zaten kullanılıyor."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Geri yükleme hedefi boş değil."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Veritabanı kurtarma veya şifreleme başarısız oldu."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Kurtarma, göç, çok faktörli doğrulama ve şifreleme izole edilmiş test projesi içinde geçti."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "Dış HTTPS, sertifika veya sağlık kontrolü başarısız oldu."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "En az bir üretim konteynerinin eksik veya sağlıksız olması gerekir."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Tam şifrelenmiş yedek parça bulunamadı."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Yedekleme süresi geçersizdir."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Son tam yedekleme çok eski veya zamanlaması geçersizdir."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Geçersiz uyarı alıcı e-posta adresi."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: üretim sağlık kontrolü başarısız"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Bir konteyner, yedekleme veya HTTPS kontrol başarısız oldu. Yerel üretim günlükleri gözden geçirin. Bu mesaj üyelik verileri veya kimlikleri içermiyor."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP aracılığıyla uyarı gönderemedi. Yerel günlükleri kontrol edin."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager için üretim operasyonları."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Üretim yapılandırması kontrol edildi: özel hacimler, devre dışı bırakma modu, çok faktörlü doğrulama ve TLS ile SMTP. Hiçbir hizmet başlatılmadı."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "İzin verilen Compose işlemleri: %(commands)s. Veri birimleri otomatik olarak silinmez."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Bu kurulum anahtarı kullanarak başarılı bir kurtarma testi son yedi gün içinde gereklidir."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS, hesaplar, yedek kopyaları ve kurtarma doğrulama için geçmiş üretim kontrolleri. Ayrıca SMTP teslimatı kontrol edin ve dış güvenlik incelemesi alın."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Konteyner, yedek kopyalar ve HTTPS sağlıklıdır."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "İşlem aracı kullanılamaz veya bir dosya erişemeyebilir."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "Kullanım : "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "pozisyonal argümanlar"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Opsiyonel argümanlar"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "seçenekleri"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Subcommand"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "bu yardım mesajı gösterin ve çıkış"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "Konu: %(argument_name)s : %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Tanımlanmamış argümanlar: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Aşağıdaki argümanlar gerekli: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Beklenen bir argüman"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "Çözümlü seçenek: %(option)s eşleşebilir %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "Anasayfa » Haberler » %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "Geçersiz %(type)s değeri: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "seçenekleri: %(value)r (%(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "bilinmeyen parser %(parser_name)r ( Seçimler: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: hatası: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Evet"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Hayır"

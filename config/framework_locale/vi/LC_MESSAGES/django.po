@@ -1,0 +1,37 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s không thể được giải thích trong vùng thời gian %(current_timezone)s; nó có thể là không rõ ràng hoặc nó có thể không tồn tại."
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "“%(name)s” bị vi phạm"
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "Đảm bảo giá trị này là một số kích thước bước %(limit_value)s, bắt đầu từ %(offset)s, ví dụ: %(offset)s, %(valid_value1)s, %(valid_value2)s, vv."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "Đảm bảo giá trị này là một số kích thước bước %(limit_value)s."
+
+msgid "Null characters are not allowed."
+msgstr "Không được phép có chữ số zero."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "Mật khẩu này quá ngắn. Nó phải chứa ít nhất %d ký tự."
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” không phải là giá trị hợp lệ."

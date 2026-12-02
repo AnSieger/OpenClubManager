@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Írja be az értéket."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Írja be egy sorot, amely nem vezérlő karakterek."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Nem érvényes konfigurációs bejárati bejárati lehetőség."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "A telepítés, biztonsági másolat vagy frissítés már fut."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 vagy újabb verzió szükséges."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Docker telepítése Compose használatával: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age telepítése. Futtassa a %(command)s parancsot Debian vagy Ubuntu rendszeren."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s eltűnt. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "A Docker Compose hiányzik. Telepítse a Compose 2.24.4-es vagy újabb verzióját."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 vagy újabb szükséges."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Nem érhető el Docker. Indítsa el a Dockeret, és ellenőrizze a felhasználó engedélyeit."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "A konfiguráció hiányzik vagy érvénytelen. Futtassa a következőt: %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "A napi biztonsági mentések címkéje (a telepített biztonsági mentési meghajtó is támogatott)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Már rendelkezik nyilvános age kulccsal a mentésekhez?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Közös kulcs (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "A nyilvános age kulcs érvénytelen."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "A beállítás után tárolja a helyreállítási kulcsot külön eszközön."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "A helyreállítási készlet címkéje (meglévő fájlok megőrzése)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "A meglévő helyreállítási kulcs fájljogosultságai nem biztonságosak. Egyetlen fájl sem módosult."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "A meglévő visszaállítási kulcs újra használata."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Nem tudtam létrehozni a helyreállítási kulcsot."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Nem tudtam elolvasni a közkulcst."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager helyreállítása\n"
+"\n"
+"Másolja ezt a teljes címkét egy külön eszközre, és biztonságosan tárolja.\n"
+"Ezután távolítsa el a magánkulcsot a gyártási kiszolgálóról.\n"
+"%(key_file)s szükséges a biztonsági másolatok dekódolásához.\n"
+"\n"
+"Továbbá másolja a teljes biztonsági mentési címkéket egy külön eszközre.\n"
+"A projekt könyvtárából, fut %(check_command)s\n"
+"Ha a szerver elveszett, akkor futtatja ezt az új telepítéssel: %(restore_command)s\n"
+"Lásd %(install_doc)s és %(production_doc)s\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Visszaállítási kit: %(folder)s\n"
+"Közös biztonsági mentés címzettje: %(recipient)s\n"
+"A magánkulcsot nem tárolja a gyártási konfigurációban."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Klub domain (minte %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP szerver a kimenő e-mailekhez"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP port"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Használja-e a szolgáltató implicit TLS-t (általában 465) portján?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP felhasználónév (hagyjon üres a engedélyezett relé)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP jelszó"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "E-mail cím"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Ellenőrizze a részleteket, és próbálja meg újra."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Megfelelő metadata kiadását."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "A felvételt a %(digest)s-es képet kell készíteni."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "A domain még nem oldódik fel a DNS-ben. Jelölje meg DNS-rekordokat erre a szerverre, és próbáljon újra."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "A port %(port)s már használható. A telepítés előtt ellenőrizze a meglévő webszerveret."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Kevesebb, mint 1 GiB szabad helyet. Készítsen helyet a képek és az adatok számára."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Klub neve"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Az első nevét"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Adminisztráció"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Adminisztrátor e-mail cím"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Írja be egy érvényes e-mail címet és rövidebb neveket."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "A beállítás már teljes. Új beállítás link nem jön létre."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Nyissa meg ezt a linket egy órán belül:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Válassza ki a jelszót, és engedélyezze a kétfaktoros hitelesítés. majd futtatja %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Nem tudtam elolvasni a beállítás állapotát."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "A varázsló interaktív terminálra van szükség. futtatása %(command)s közvetlenül."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager telepítése\n"
+"Szükséged van egy domainre, amely erre a szerverre mutat, és 80 és 443 portokhoz érhető el az internetről."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "A meglévő gyártási konfiguráció újra használata."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Hiányzik a telepítés éles konfigurációja. Állítsa vissza biztonsági másolatból. Nem jöttek létre új kulcsok."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Nem tudtam megvizsgálni a Docker mennyiségét."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "A gyártási adatok már léteznek, de a konfiguráció hiányzik.Futassa a %(restore_command)s egy új szerveren."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "A meglévő telepítés más képet használ. A verziók módosításához használja a %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Letöltés a kiadási képek és a kezdeti szolgáltatások ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "A forrásból történő telepítés: az alkalmazás építése és a szolgáltatások indítása ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "A közhivatal HTTPS hozzáférésének ellenőrzése ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Az első titkosított biztonsági másolat létrehozott: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Ütemezett napi automatikus mentés 03:15 helyen (ehhez sudo szükséges)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Az automatikus biztonsági mentéseket még nem tervezik. Linuxon futtatja %(schedule_command)s. Más rendszerekben ütemezze %(backup_command)s a feladattervezőben."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"A telepítés már beállított: %(scheme)s%(domain)s\n"
+"futás %(check_command)s hogy ellenőrizze."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "A feladattervezéshez való érvénytelen útvonal."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Az automatikus ütemezéshez systemd Linux szükséges. Adja hozzá a %(backup_command)s parancsot a rendszer feladatidőzítőjéhez."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "A szolgáltatás fiókját nem lehet használni a Systemd-vel."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Egy másik OpenClubManager biztonsági mentési szolgáltatás már telepítve van. Ellenőrizze a meglévő ütemterv. Nem lesz túlzott."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Nem tudtam telepíteni a biztonsági mentési időt."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Nem sikerült újratöltni a systemd elemet."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Nem tudtam engedélyezni a biztonsági időzítőt."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "A napi biztonsági mentés engedélyezhető. Továbbá másolja a teljes biztonsági mentési címkéket egy külön tároláshoz."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "A kiadási kép már konfigurált.Futassa a %(check_command)s telepítés ellenőrzéséhez."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Ellenőrizze a biztonsági mentés és teszt helyreállítási frissítés előtt ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Út a magán helyreállítási kulcshoz egy külön vagy szerelt tárolóban"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Nem tudtam letölteni a kiadási képet. A futó telepítés megmaradt."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "A frissítés megkezdése után sikertelen volt. Backup: %(snapshot)s. Előző konfiguráció: %(config)s. Az adatbázis migrációk már futottak. Visszaállítása új telepítésre %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "A frissítés teljes. HTTPS, többfaktoros hitelesítés és az adatok ellenőrizése volt."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "A helyreállítási kulcsnak rendszeres fájlnak kell lennie 600 engedélyekkel."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Nem tudott dekódolni a biztonsági mentés konfigurációját."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "A biztonsági beállítás túl nagy."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Nem érvényes biztonsági beállítás."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Nem érvényes adatbázis kép."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "Az e-mail alkalmazó már engedélyezett."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Egy régebbi biztonsági másolat még mindig listázhat számlát, ha már elküldték. Összehasonlítsa a sorot SMTP szállítási rekordokkal. Lásd %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Megnézted a sorot és most szeretné engedélyezni az e-mail munkatársat?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "E-mail munkatárs engedélyezett."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "A helyreállítási egy új telepítési könyvtár szükséges, nincs konfiguráció. a meglévő telepítések megőrzése."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "A termelési mennyiség már létezik. Új szerverre helyreállítani."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "A helyreállítás céladatbázisa nem üres."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Nem tudtam visszaállítani az egész adatbázist."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Nem tudtam meghatározni a címzett biztonsági mentést."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "A helyreállítási teljes. DNS-t adjon erre a kiszolgálóra. Az e-mail munkavállaló szünetet tart. Összehasonlítsa a sorot SMTP szállítási rekordokkal, majd futtatja a %(mailer_command)s, %(check_command)s, és %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "A helyreállítási sikertelen volt. A cél megállt és a biztonsági mentést megőrizte. Használja egy új szerver, hogy újra próbáljon."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Az OpenClubManager telepítése és üzemeltetése."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Indítsa el az útmutató telepítését vagy állítsa meg a megszakított telepítés"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Megjelent megjelenés képet megkapta %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Ellenőrizze a szolgáltatásokat, HTTPS és biztonsági másolatokat"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Minden gyártási készség ellenőrzését végezzen"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Kicserélje lejáró telepítési linket, mielőtt a kezdeti beállítást végezné"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Hozzon létre titkosított biztonsági másolatot"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "A napi biztonsági mentési időzítés engedélyezése a Linuxon"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Az e-mail munkatársat a helyreállítás és a szállítási ellenőrzés után"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Küldd egy teszt e-mailt a saját bejegyződobozba"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "telepítése a kiadási képet a biztonsági másolat és a tesztelés helyreállítása után"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Új szerverre helyreállítva"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Tesztelje a biztonsági mentést izolált erőforrásokkal"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Az SMTP szerver elfogadta a teszt e-mailt. Ellenőrizze az inboxát."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "Az e-mail munkavállaló a helyreállítás után szünetet tart. A szállítás ellenőrzése után futtatja %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Ellenőrizze az e-mail szállításokat, és engedélyezze az e‐mail munkavállalót a gyártási készségellenőrzés elvégzésére."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Szolgáltatások, HTTPS és biztonsági mentés egészségesek: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "A napi biztonsági mentési időzítés beállítása."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "A napi biztonsági mentési időzítés még nem állítható be."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "A gyártási készség ellenőrzése nem teljes. Ellenőrizze a fenti üzeneteket."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "A művelet törlésre, az eszköz nem érhető el, vagy a fájl hozzáférhetetlennek tűnik. Ellenőrizze az állapotot és a konfigurációt. Használja a %(install_command)s abbahagyott telepítés folytatásához."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "A változó bővítés és a érvénytelen idézetjegyek nem engedélyezettek."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "A gyártási konfigurációban érvénytelen meneküléssorozat."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "A konfiguráció ismeretlen, duplikát vagy érvénytelen bejegyzéseket tartalmaz."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "A változó bővítés és vezérlő karakterek nem engedélyeztek a gyártási konfigurációban."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Jelölje be egy érvényes domain protokoll, port vagy útvonal nélkül."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Írja be a tényleges termelési domain helyett egy demo vagy példakép."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "A véletlenszerű telepítési kulcsok szükségesek. Használja a %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Az SMTP host nem konfigurálható."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Nem megfelelő SMTP port."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Egy SMTP titkosítási módot engedélyezzen: STARTTLS vagy SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Adja meg egy érvényes küldő címet az SMTP-hez."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Az SMTP felhasználónév és jelszó össze kell állítani."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Nem érvényes konténer kép referenciája."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "A gyártási konfigurációnak rendszeres fájlnak kell lennie, amelyet a jelenlegi felhasználó tulajdonában van 600 engedélyekkel."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "A gyártási konfigurációs fájl túl nagy."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "A gyártási konfiguráció hiányzik vagy olvasható. %(config)s külön létrehozása és kitöltése."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "A biztonsági másolat vagy jelentés-tárnak a jelenlegi felhasználó tulajdonában kell lennie, és 700 engedélyekkel kell rendelkeznie."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Használja a tervezett gyártási projekt nevét a %(project)s. űrlapban."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker művelet %(command)s sikertelen volt. Ellenőrizze a szerver részleteit. A konfigurációs értékek nem nyomtatók."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Invalid Docker Compose konfiguráció."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Váratlan termelési szolgáltatások."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "A debug mód vagy a kötelező többfaktoros hitelesítés biztonságos módon konfigurálható."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "A Docker különböző telepítési kulcsokkal konfigurálható."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "A HTTPS és a domain beállítások nem felelnek meg."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Alkalmazásszigetelés, adatbázisszigetelés vagy konténerengedélyek nem biztonságosak."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Az e-mail munkavállaló nem biztonságos, vagy konfigurációja nem felel meg."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "A gyártási adatbázis nem indítható meg a demo vagy az alkalmazás szerepe."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "A PostgreSQL-nek szüksége van SCRAM-ra a hálózati hitelesítéshez."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "A termelési mennyiségek nem használhatják külső demo mennyiségeket."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Az alkalmazást és az adatbázist futtatni kell a biztonsági másolat létrehozásához."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Nem tudták azonosítani a konténer képét."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Nem tudtam azonosítani a kiadványok képét."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Nem tudtam ellenőrizni a telepítési konfigurációját."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "A futó konténer és a gyártási konfiguráció különböző kulcsokat használ. Nem lehet létrehozni egy felhasználható biztonsági másolatot."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "A gazdagépre telepítve kell lennie a age programnak."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Adjon meg egy nyilvános age címzett kulcsot."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "A titkosított adatbázis biztonsági mentés nem sikerült."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Nem tudta titkosítani a telepítési konfigurációt."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Titkosított biztonsági másolat teljes: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "A biztonsági mentés nem teljes, vagy a csekszáma nem felel meg."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "A helyileg épített biztonsági mentés kép hiányzik. Importáljuk a mentett képeket %(command)s segítségével."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Nem tudtam letölteni a biztonsági mentést."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "A biztonsági mentés kép nem felel meg. Használja ugyanazt a szerver architektúráját és a mentett képeket."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Adjon meg egy 600 jogosultságú privát age kulcsot."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "A backup konfiguráció túl nagy."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Nem tudtam dekódolni a backup konfigurációt."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "A helyreállítási teszt sikertelen: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Az ideiglenes tesztelési projekt már működik."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "A helyreállítás célhelye nem üres."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Az adatbázis helyreállítása vagy dekódolás nem sikerült."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "A helyreállítási, migrációs, többfaktoros hitelesítés és dekódolás átadott egy izolált tesztprojektben."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "A külső HTTPS, tanúsítvány vagy egészségügyi ellenőrzés sikertelen volt."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Legalább egy termékeny tartály hiányzik vagy egészségtelen."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Nem találták meg a teljes titkosított biztonsági másolatot."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Nem érvényes biztonsági időzítés."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "A legújabb teljes biztonsági mentés túl régi, vagy az időzítés érvénytelen."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Értékesítés nem érvényes e-mail cím."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: a termelési egészségügyi ellenőrzés sikertelen"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "A tartály, biztonsági másolat vagy HTTPS ellenőrzés sikertelen. Ellenőrizze a helyi gyártási naplókat. Ez az üzenet nem tartalmaz tagsági adatokat vagy hitelesítést."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Nem tudtam elküldeni a riasztást SMTP-en keresztül. Ellenőrizze a helyi naplókat."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Az OpenClubManager gyártási műveletei."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "A gyártási konfiguráció ellenőrzése: dedikált mennyiségek, kiállítási mód, többfaktoros hitelesítés és SMTP TLS-vel."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Engedélyezett Compose-műveletek: %(commands)s. A kötetek nem törlődnek automatikusan."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "A telepítési kulcsot használó sikeres helyreállítási teszt szükséges az elmúlt hét napban."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Gyártási ellenőrzések átadták a HTTPS, fiókok, biztonsági másolatok és helyreállítási ellenőrzés. Is ellenőrizze az SMTP szállítás és külső biztonsági felülvizsgálatot."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "A tartályok, biztonsági másolatok és HTTPS egészségesek."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "A műveletek eszköze nem áll rendelkezésre, vagy a fájl nem érhető el."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "Használat: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Pozíciói érvek"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Opcionális érvek"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Opciók"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Alparancsolatok"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "megjelenítése a segítség üzenet és kilépés"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "Az érv %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Elismeretlen érvek: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "A következő érvekre van szükség: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Egy érv várható"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "kétértelmű lehetőség: %(option)s képes megfelelni %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "elhanyagolott kifejezett érv %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "érvénytelen %(type)s érték: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "érvénytelen választás: %(value)r (választott %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "ismeretlen parser %(parser_name)r (választás: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: Hiba: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Igen"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Nem"

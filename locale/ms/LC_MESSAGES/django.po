@@ -1,0 +1,3805 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Gambaran keseluruhan"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Ahli"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Keluarga"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Kumpulan"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Acara"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Berita kelab"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Tugasan"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Jadual bertugas"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Senarai minit mesyuarat"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Yuran dan kewangan"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Hari lahir"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Akses tidak tersedia"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Laman tidak dijumpai"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Tempoh tidak boleh didapati"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Hanya pemegang tempat yang disenaraikan dalam {courly braces} dibenarkan. Tiada pemformatan, sifat atau kod."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "Kelab IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Biarkan kosong untuk menyimpan IBAN yang disimpan."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Masukkan kod negara ISO dua huruf, contohnya DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Gunakan 1-10 huruf, angka atau hyphens."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN pemegang akaun"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Diperlukan untuk mandat baru. Biarkan kosong untuk menyimpan IBAN yang disimpan."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Masa pemberitahuan yang lebih pendek telah disetujui dengan pemegang akaun"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Hanya aktifkan ini jika terdapat mandat yang sah. Simpan mandat yang telah ditandatangani secara terpisah."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Masukkan tarikh pengajuan bank sebenar, termasuk koleksi yang ditolak atau dikembalikan. memuat turun XML tidak mengira sebagai pengajuan."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Masukkan kod negara ISO dua huruf."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Tarikh mandat tidak boleh di masa depan."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Masukkan tarikh pengajuan bank antara tarikh mandat dan hari ini."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Pastikan untuk perjanjian tempoh pemberitahuan yang lebih pendek."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Mandat ini sudah digunakan dalam surat atau pengeksportan. Perubahan kepada identinya memerlukan proses perubahan mandat yang berasing dan tidak boleh dilakukan di sini."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Pilih jenis-jenis biaya keanggotaan"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Pilih tidak lebih daripada 500 yuran keanggotaan."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Cara pembayaran dalam surat"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Pindahan bank"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA Debit Langsung / Notifikasi Pra-Penulis"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "Subjek e-mel"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Mesej Email Pendek"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Subjek tidak boleh mengandungi garis break."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Pilih tidak lebih daripada 100 yuran keanggotaan per batch e-mel."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Pengenal kredit yang sudah digunakan tidak boleh diganti. Mengubah pengenal kredit memerlukan mandat baru."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Templat Kewangan dikemas kini"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Butiran bank dan templat surat disimpan."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Maklumat Bank & Templat Surat"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "Arahan SEPA diperbaharui"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "Arahan SEPA direkod"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "Arahan SEPA disimpan."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Edit arahan SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Buat arahan SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "Biaya keanggotaan yang dipilih sudah memiliki surat dengan cara pembayaran yang berbeda. Pilih cara pembayaran yang asli."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Pratonton"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Surat-surat biaya keanggotaan telah dihasilkan"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Jana invois"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Bayaran keanggotaan Anda"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Halo,\n"
+"\n"
+"Sila lihat surat mengenai bayaran keanggotaan yang dilampirkan. Terima kasih atas sokongan anda kepada kelab kami.\n"
+"\n"
+"Salam hormat,\n"
+"Majlis Pengurus"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Bayaran keanggotaan tidak boleh dihantar melalui emel."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Sudah ada pengiriman email untuk biaya keanggotaan yang dipilih. Periksa statusnya dalam arsip surat."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Pastikan untuk menghantar kepada penerima yang dinyatakan."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Email mengenai yuran keanggotaan telah dipesan. Periksa statusnya dalam arkiva surat."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Tagihan melalui e-mel"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Penghantaran ini tidak boleh dikeluarkan lagi."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Sahkan penghantaran semula. Jika status penghantaran tidak pasti, penerima mungkin menerima e-mel pendua."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "Emel bayaran keanggotaan dikemas kini"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Penghantaran telah dikeluarkan lagi."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Surat dan eksport SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Surat-surat biaya keanggotaan telah di muat turun"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML yang diimport"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Jana fail XML SEPA"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML muat turun lagi"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Sahkan bahawa fail belum diserahkan kepada bank atau telah ditolak sepenuhnya oleh bank."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "Eksport SEPA dibuang dalam aplikasi"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Eksport telah dibuang dalam aplikasi. Arahan kepada bank tidak dibatalkan. Yuran boleh dieksport semula."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Keluarga"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Penjaga"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Ketua kumpulan"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Kumpulan"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "Peranan"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Ahli Kumpulan"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "Tarikh sebenar notis awal SEPA dihantar. Menjana PDF tidak menghantar notis itu."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Terkunci oleh surat bayaran keanggotaan yang sedia ada atau ekspor SEPA."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Akhirnya mesti selepas permulaan."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Tarikh lahir tidak boleh di masa depan."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Jumlah ini tidak boleh negatif."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Masukkan tahun yuran keanggotaan yang sah."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Tarikh penghantaran tidak boleh di masa depan."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Ahli yang tidak sah."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Nama pertama"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Nama keluarga"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Kata laluan"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Setidaknya 12 karakter. Gunakan kata sandi yang unik untuk aplikasi ini."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Konfirmasikan kata sandi"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Kata laluan tidak sama."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Ahli"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Logo Club"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG atau WebP, sehingga 2 MB dan 4 juta piksel."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Alamat e-mel yang sah hilang."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "Emel bayaran keanggotaan dikemas"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "Emel bayaran keanggotaan diterima oleh pelayan emel"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Penghantaran emel bayaran keanggotaan tidak pasti"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "Emel bayaran keanggotaan tidak dihantar"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Surat-surat biaya keanggotaan memerlukan jumlah positif."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Bayaran keanggotaan dan ahli mesti menjadi anggota kelab yang sama."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: Alamat pos hilang"
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Pertama, tambahkan pemegang akaun, alamat penghantar dan kelab IBAN ke tetapan surat."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Surat yang diselesaikan terlalu panjang. pendek teks atau pengulangan tempat."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: Mandat SEPA tidak ada."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Tidak ada mandat yang aktif."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Pengenal pemiutang tiada."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Logo tidak boleh lebih besar daripada 2 MB."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Logo tidak boleh mempunyai lebih daripada 4 juta piksel dan 8192 piksel setiap sisi."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Gunakan imej yang tetap sebagai logo kelab."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Muat naik fail PNG, JPEG atau WebP yang sah. SVG dan format fail lain tidak dibenarkan."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Nama Kelab"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Bandar / Lokasi"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Pentadbiran"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Lembaga pengurusan"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Bendahari"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Setiausaha"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Nama Keluarga"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "E-mel"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Telefon"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Alamat"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Tarikh lahir"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Tarikh menyertai kelab"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Nombor ahli"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Status"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Aktif"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Pasif"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Telah keluar daripada kelab"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Nama Kumpulan"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Penerangan"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "Penonton"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Semua ahli"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Tajuk"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Mulakan"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Tamat"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Kategori"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "Mesyuarat"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Latihan"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "Acara"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "lain"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "menerima"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Mungkin"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Tolak"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Berita"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Tugas"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Tarikh akhir bayaran"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "ditugaskan kepada"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Belum selesai"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "dalam kemajuan"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Selesai"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Keutamaan"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "Biasa"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "tinggi"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Dari minit mesyuarat"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Giliran tugas sukarela"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "ditugaskan kepada"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Tarikh"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Minit mesyuarat"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Draf"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Disahkan"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Telah diarkibkan"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Jenis bayaran"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Bayaran tahunan (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Amaun (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Tahun biaya keanggotaan"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Dibayar pada"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Pemberitahuan sebelum dihantar"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Pemegang akaun / Pemberi pinjaman"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Jalan"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "nombor rumah"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Kod Postal"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Kod negara"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (pilihan dalam EEA)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Pengenal pemiutang"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "nombor prefix"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Subjek templat"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Templat Surat"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Penutupan dan Penghantar"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Pengulangan (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Koleksi Pertama (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Satu-satunya (OOFF )"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Koleksi Akhir (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Pemegang akaun"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Rujukan izin"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "Ditandatangani pada"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Pengumpulan sekejap"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Jalan Pengurus Akaun"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Bandar Pemegang Akaun"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Tempoh pemberitahuan yang disetujui (hari kalendar)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Penghantaran terakhir kepada bank"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Izin ada dan aktif."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Dalam giliran penghantaran"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "Penghantaran"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "diterima oleh pelayan mail"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Tidak dihantar"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Penghantaran tidak pasti"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "Acara"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Bayaran keanggotaan"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Jenis-jenis bayaran"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Masukkan IBAN yang sah."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "Panjang IBAN yang tidak sah atau kod negara SEPA."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Bahagian akaun negara IBAN ini mesti mengandungi nombor sahaja."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "Jumlah cek IBAN tidak sah."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC mempunyai 8 atau 11 karakter dalam format ISO 9362."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Masukkan pengenalan pinjaman yang sah."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Pengenalan pinjaman Jerman mempunyai 18 karakter."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Pengenalan pengenalan pinjaman tidak sah."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Referensi memerlukan 1-35 watak SEPA yang dibenarkan (tanpa umlauts)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Referensi tidak boleh mempunyai ruang atau slashes yang memimpin atau melacak, atau mengandungi //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Sebuah teks SEPA berisi karakter yang tidak valid atau melebihi %(maximum)s nama, alamat, dan rujukan pembayaran. Periksa nama, alamat, dan rujukan pembayaran."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Alamat pinjaman memerlukan kod bandar dan ISO negara."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Profil eksport ini memerlukan BIC untuk akaun pemberi pinjaman."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Bayaran keanggotaan telah dipilih dua kali."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Bayaran keanggotaan atau salah satu rekod yang berkaitan milik sebuah klub lain."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Bayaran keanggotaan telah dibayarkan."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Bayaran keanggotaan telah dieksport. Muat turun fail yang ada sekali lagi."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": Jumlah debit langsung mesti antara € 0.01 dan €999,999.99."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Tarikh jatuh tempo mesti merupakan hari kerja TARGET yang akan datang."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Tidak ada peraturan SEPA yang berkuat kuasa."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Arahan ini milik klub lain."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Izin tersebut tidak aktif atau dibatalkan."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Mandat sekali ini/terakhir telah dieksport."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Alamat pemegang akaun memerlukan kod bandar dan ISO negara."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Profil eksport ini memerlukan BIC untuk akaun ini."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Tanggal izin adalah di masa depan."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Tarikh penghantaran terakhir bank tidak sah."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Izin belum digunakan selama setidaknya 36 bulan."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Perintah pengumpulan tidak sah."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "Tempoh pemberitahuan mesti menjadi 1-14 hari kalendar."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Tarikh penghantaran notis awal tidak dinyatakan atau tempoh notis yang diperlukan belum dipenuhi."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Satu arahan/surat akhir hanya boleh mengandungi satu bayaran keanggotaan untuk setiap pengeksportan."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Pilih setidaknya satu yuran keanggotaan yang terbuka."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Tidak lebih dari 500 bayaran keanggotaan per ekspor."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Skema validasi SEPA tidak ada atau tidak valid. Hubungi administrator server."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Fail tersebut tidak mematuhi skema validasi DK. Periksa butiran kreditur dan maklumat mandat."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Tidak ditugaskan"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s rekod"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Terlalu banyak percubaan masuk. Cuba lagi dalam 15 minit."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Masuk"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Gagal log masuk"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Masuk gagal. Periksa emel dan kata sandi anda."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Keluar"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Banyak usaha. cuba lagi nanti."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Undangan ini tidak sah, kedaluwarsa, atau telah digunakan sebelumnya."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Akun ini sudah ada untuk alamat email ini. Masuk dahulu, kemudian buka kembali undangan tersebut."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Akun ini sudah ada. Masuk terlebih dahulu."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Undangan diterima"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Selamat datang! Akses anda telah ditetapkan."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Telah dibayar"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Update"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Penciptaan"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s disimpan."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Pengeditan %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Mencipta %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Bayaran keanggotaan yang telah dieksport tidak boleh dihapus. Jika sesuai, hapus pengeksportan dalam aplikasi terlebih dahulu."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Ahli telah meninggalkan"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Dihapus"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Ubah yang disimpan."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Rekod ini masih digunakan untuk pembayaran keanggotaan dan tidak boleh dihapus."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Rekod Perjalanan"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Arkibkan"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Padam rekod"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Jawapan peristiwa"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Respons Anda telah disimpan."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Status Tugas dikemas kini"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Maklumat kenalan dikemas kini"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Butiran hubungan disimpan."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Maklumat Hubungi"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Kelab yang dibuat"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Masukkan nama kelab. Anda boleh mencipta sehingga tiga kelab sehari."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Kelab anda"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Kumpulan & akses"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Logo kumpulan telah dikeluarkan"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Logo kumpulan telah dikeluarkan."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Logo Club telah berubah"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Logo kumpulan telah disimpan."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Undangan telah dibuat"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Undangan dibatalkan"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Administrator terakhir mesti mengekalkan akses."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Peranan akses diperbaharui"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Peranan disimpan."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Akses kumpulan telah dibatalkan"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Akses ke kelab telah berakhir. Akun peribadi dan data kelab telah disimpan."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Tamatkan akses kelab"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Banyak usaha. cuba lagi dalam 15 minit."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Kata sandi telah diubah"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Kata sandi telah diubah. Sesi lain telah dibatalkan."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Kata sandi atau pengesahan dua faktor sudah diaktifkan."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Autentikasi dua faktor diaktifkan"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "Otentikasi dua faktor kini telah diaktifkan."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Kod tidak sah. cuba lagi."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Peranan Anda dalam klub memerlukan otentikasi dua faktor."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "Otentikasi dua faktor telah dinonaktifkan"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Kata laluan atau kod tidak sah."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Akaun saya"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "Hari lahir"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "umur"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Hari lahir pada usia gandaan sepuluh"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Ya"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Hari lahir %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "Eksport "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Tiada rekod yang tersedia."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Pertama, validasi satu fail untuk kelab semasa."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Data telah berubah. Pastikan fail tersebut sekali lagi."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "Import"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s ahli telah diimport."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Import dibatalkan. Tiada data yang diimport. Semak nombor ahli dan butiran lain lagi."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Pilih fail XLSX tidak lebih besar daripada 2 MB."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "File yang tidak dikemas terlalu besar."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Anda boleh mengimport sehingga 1,000 ahli pada satu masa."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Nama pertama, nama belakang dan kolom nombor ahli diperlukan."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Tidak lebih daripada 1,000 ahli perimport."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Rujukan %(line)s: nombor ahli ganda."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Rangkaian %(line)s : "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Fail tidak mengandungi ahli."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Fail tidak boleh dibaca. Gunakan fail XLSX yang sah."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Ahli Import"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Sila cuba lagi."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "Permintaan tidak dapat divalidasi dengan selamat. Muat semula halaman dan cuba sekali lagi."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Kembali ke Overview"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Rekod tidak boleh didapati."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Halaman ini tidak ada atau Anda tidak memiliki akses ke halaman tersebut."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Permohonan ini tidak tersedia pada masa ini."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Cuba lagi nanti."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Selamat Datang ke Kelab Anda"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Gembira dapat berjumpa anda."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Masuk ke OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "Alamat e-mel"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Kod aplikasi pengesah"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Log masuk"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Lupa kata laluan?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Perlu akses? Minta jemputan peribadi daripada pengurus kelab anda."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Kami akan mengirimkan pautan untuk mengatur semula jika terdapat akaun untuk emel anda."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Link Permohonan"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Kembali ke masuk"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Kata sandi telah disimpan."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Anda kini boleh masuk dengan kata laluan baharu anda."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Kata laluan baru"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Simpan kata sandi"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Link ini tidak sah atau berakhir."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Meminta link baru"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Semak inbox anda"
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Jika terdapat akaun untuk emel ini, anda akan menerima pautan untuk mengatur semula. Juga, periksa folder \"spam\" anda."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"Permintaan untuk mengatur semula kata laluan telah dibuat untuk akaun OpenClubManager anda.\n"
+"\n"
+"Klik pada pautan ini dalam masa satu jam:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Jika anda tidak meminta kata sandi baru, anda tidak perlu melakukan apa-apa."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Kembalikan kata sandi OpenClubManager Anda"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "AKSES PERIBADI ANDA"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Selamat datang ke kelab."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Gunakan undangan Anda untuk mengatur akses Anda."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Terima undangan"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Sudah ada akaun?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Masuk dahulu"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "dan kemudian buka kembali tautan undangan."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Skip ke kandungan"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "navigasi utama"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Menu yang ditutup"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "Kelab anda"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Kelab anda. data anda"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Sumber terbuka · Self-hosted"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Log keluar"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Menu terbuka"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Mencapai lebih bersama-sama."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Sumber terbuka. pada perkakasan anda. di tangan anda."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Peranan Anda dalam klub memerlukan otentikasi dua faktor. Siapkan untuk mengakses data klub."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Autentikasi dua faktor"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Belum diaktifkan"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Kod tambahan daripada aplikasi pengesahan anda melindungi akses anda."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Masukan Anda dilindungi oleh faktor kedua."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Nonaktifkan otentikasi dua faktor"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Kata sandi semasa"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Nyahaktifkan"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "Kode QR untuk pengatur"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Pindai kod dengan aplikasi pengautentikasi anda. Simpan kunci tetapan di tempat yang selamat."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Setup kunci"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "disalin"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Sila copy"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Kalinan"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Kod enam digit"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Konfirmasi aktivasi"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Sediakan aplikasi pengesah"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Tukar kata laluan"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Mengubah kata sandi anda akan membatalkan semua sesi yang anda buka."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Keanggotaan & Keluarga saya"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Edit butiran kenalan"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "Momen-momen kecil yang menghubungkan kita"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Laporan keseluruhan tahunan untuk %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "Tahun"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Filter Hari Lahir"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Semua hari lahir"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Hari lahir pada usia gandaan sepuluh"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Papar"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Miliun"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Umur %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Pengangkutan %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s hari lahir"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Tiada hari lahir yang disimpan"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Tambahkan tarikh lahir dalam pengurusan ahli."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Satu akaun. semua kelab anda."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Pilih Kelab"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Buka"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Anda belum ditetapkan ke sebuah klub. Terima undangan atau buatlah klub Anda sendiri."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Membina Kelab Baru"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Membina Kelab"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "Selamat Datang"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Salam, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Saya senang untuk anda di sini. Berikut adalah kelab anda di bawah pandangan."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Tambahkan ahli"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Keanggotaan saya"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s baru"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "dalam 30 hari terakhir"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "sebahagian daripada kelab bersama"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Peristiwa-peristiwa yang akan datang"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Peristiwa seterusnya pada %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Ruang untuk pengalaman berkongsi"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Tugas Terbuka"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Semua perkara penting di satu tempat"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Yuran keahlian tertunggak"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Menunggu pembayaran"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Bersama-sama"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Kumpulan anda"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Berpartisipasi. datang bersama"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Semua Peristiwa"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Tiada peristiwa yang masih"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Masa berkongsi anda seterusnya bermula di sini."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Mencipta acara"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Tugas dalam pandangan"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Semua tugas"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Mark %(value0)s seperti yang dilakukan"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Keutamaan yang tinggi"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Semua dilakukan"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Tugas seterusnya akan muncul di sini."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Berita daripada kelab anda"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Semua berita"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Tetap terhubung di sini"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Maklumat dan maklumat untuk kelab anda."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Penerbit berita"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Hari lahir yang akan datang"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Hari lahir muncul di sini selepas mereka telah direkam."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Kewangan Kelab"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Bayaran yang diterima telah dicatat"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Kelola jenis-jenis biaya keanggotaan"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Keluarga saya & saya"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Menguruskan butiran kenalan"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Ahli akan ditandai sebagai telah meninggalkan. data sedia ada akan disimpan."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Masa mesyuarat akan dipindahkan ke arkib."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Rekord ini akan dihapus secara permanen. Data yang terkait juga mungkin dihapus."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Batal"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Kemas kini terakhir pada %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Sunting"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Jawabannya"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s Pengikut"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s boleh"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s menolak undangan"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Akaun anda mesti dikaitkan dengan keahlian untuk menjawab."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Ubah status"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Simpan"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Ahli keluarga"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Aktiviti dari minit mesyuarat"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Mencipta tugas"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Belum ada tugas yang berkaitan dengan minit ini."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Mengubah Sejarah"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Kembali kepada ahli"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Import senarai ahli sedia ada dengan selamat."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Muat turun templat Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s anggota telah divalidasi"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Belum ada data yang diimpor. Periksa pratinjau dan konfirmasikan impor."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Nama"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "nombor"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Pengimport %(value0)s ahli"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Pilih fail Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Gunakan templat atau fail XLSX dengan lajur"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "dan"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". Gunakan tarikh YYYY-MM-DD. Tidak lebih daripada 1,000 ahli dan 2 MB per fail."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Senarai Ahli (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Validasi fail"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Jika terdapat kesalahan, seluruh import akan dibatalkan. Anda kemudian boleh mengundang orang di bawah \"Klub & akses\"."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "Kelab anda, baik dianjurkan"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " Untuk “%(value0)s”"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Import"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Mencipta %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Pengurusan Kewangan"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "Arahan SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Surat & Eksport"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Pencarian %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Perkhidmatan %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Filter Status"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Semua status"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Cari"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Reset"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s ahli"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Pilihan"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Tarikh & Masa"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Masa slot"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Ditulis oleh"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Amaun"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Bayaran tahunan"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "tindakan"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Pilih bayaran keanggotaan untuk %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "Sepa yang dikeksport"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Buka %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Halaman %(current)s daripada %(pages)s · %(counter)s rekod"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Sebelumnya"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Seterusnya"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Tiada rekod yang sesuai"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Mulakan di sini"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Cuba dengan pencarian yang berbeza atau kemaskan semula penapis."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Selepas rekod telah dibuat, anda akan menemukannya di sini."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Orang ini segera kehilangan akses ke %(value0)s. Akun peribadi mereka, akses ke persatuan lain dan data persatuan yang sedia ada akan disimpan. Undangan baharu diperlukan untuk memulihkan akses."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Kelab anda"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Pengurusan Kelab"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Simbol yang biasa untuk kelab anda - dalam navigasi, pilihan kelab dan eksport PDF."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Surat-surat keanggotaan baru menggunakan logo semasa. Surat-surat yang telah dihasilkan akan kekal dengan penampilan asalnya."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Simpan logo"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Alih keluar logo"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Undangan siap"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Link ini hanya ditunjukkan sekarang. ia sah selama tujuh hari dan boleh digunakan sekali. berkongsi hanya dengan orang yang dijemput."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Tautan undangan"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "Kode QR untuk undangan peribadi"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Mengundang akses"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Akaun baru hanya boleh dibuat melalui jemputan peribadi."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Buat tautan undangan"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Undangan yang belum diterima"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · sehingga %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Batalkan"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Tidak ada undangan yang belum diterima."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Akses kumpulan"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "orang"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Akses"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Peranan untuk %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Tamatkan akses"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Aktiviti Log"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "50 tindakan terakhir. Kandungan, kata sandi, dan tautan undangan tidak disimpan di sini."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Belum ada aktiviti."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Sila cuba lagi selepas ini. permintaan anda tidak boleh diproses sekarang."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Buka gambaran keseluruhan atau muat semula halaman sebelumnya."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Referensi"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Kembali ke Kewangan Kelab"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "100 surat dan pengeksportan terakhir. Muat turun fail yang disimpan sekali lagi."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Surat-surat biaya keanggotaan"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Penciptaan"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Dokumen"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "Penghantaran Email"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "Muat turun PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Penghantaran semula"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "Penerimaan oleh SMTP tidak mengesahkan bahawa penerima sudah mendapat e-mel. Jika status tidak pasti, semak peti mel atau pelayan mel dahulu. Penerima, mesej dan PDF kekal sama."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Hantar semula; e-mel duplikat mungkin jika status tidak pasti."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Belum ada surat yang dihasilkan."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "Eksport Sepa"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s debit langsung · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Dibuang dalam aplikasi"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "Download XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Batalkan ekspor dalam aplikasi"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Tindakan ini tidak membatalkan debit langsung di bank. Jangan serahkan semula fail yang telah dihantar."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Fail ini tidak diserahkan atau ditolak sepenuhnya oleh bank."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "Belum ada ekspor SEPA yang dibuat."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "Sepa DIBIT DIRECT · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "SURAT BAYARAN KEANGGOTAAN PERIBADI"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Sahkan, muat turun, dan kemudian hantar melalui aplikasi perbankan anda."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Satu alamat e-mel perhbatan dengan PDF yang dilampirkan."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Satu surat untuk setiap bayaran keanggotaan, digabungkan dalam satu fail PDF."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Maklumat Bank & Templat"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Format pain.008.001.08 · Euro · CORE · alamat terstruktur. Sila sahkan tarikh akhir pengajuan dan penerimaan format dengan bank anda. Pemberitahuan pra-pengajuan mesti telah dihantar. Eksport tidak mengumpul wang atau mencatat pembayaran."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Semak alamat e-mel, subjek dan mesej sebelum menghantar.Setiap e-mel hanya mengandungi surat ahli ini. penghantaran yang sedia ada tidak dicipta lagi."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Templat diisi dengan butiran ahli. Nombor dan kandungan surat sedia ada dikekalkan. Menjana PDF tidak menghantar notis awal."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Pilih semua"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Padam pilihan"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Ulasan penerima"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Saya telah meninjau penerima dan mahu menghantar e-mel ini dengan lampiran PDF."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Memastikan pengeksportan"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Tunjukkan Preview"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "Muat turun fail XML SEPA"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "E-mel yang boleh dihantar"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Jana surat dalam format PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Siap untuk eksport"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Debit langsung"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Jumlah keseluruhan"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Pemiutang"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "akaun"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Tarikh Kumpul"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Arahan pembayaran terus menerus"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Fail tersebut divalidasi terhadap skema DK. Ini tidak mengesahkan peraturan khusus bank atau akses sebenar kepada akaun."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "Surat Perbincangan · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · jatuh tempo pada %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Notifikasi pra: %(value0)s akan dikumpulkan pada %(value1)s daripada akaun %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Pengenal pemiutang: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Rujukan izin: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Pindah ke %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Rujukan pembayaran: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Kembali ke arahan"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Butiran daripada arahan bayaran automatik SEPA yang telah disahkan."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Simpan izin"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Maklumat bank dan kebenaran pengumpulan di tempat yang dilindungi."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Buat arahan"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Tidak aktif"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Tiada arahan lagi"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Catat mandat yang ditandatangani untuk menerima bayaran keanggotaan melalui pemotongan langsung."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Satu penghantar, satu templat. Surat peribadi untuk kelab anda."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Butiran bank digunakan untuk surat bayaran keanggotaan dan pengeksportan SEPA."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "IBAN kelab telah disimpan."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Template tempat pemegang"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Hanya teks dan pemegang tempat ini dibenarkan. huruf sedia ada mengekalkan templat asal mereka."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Simpan templat"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Pilih bahasa"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Membolehkan mod cahaya"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Membolehkan mod gelap"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Mode Gelap"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Menubuhkan Kelab anda"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Akun Anda sudah siap. Aktifkan autentikasi dua faktor sekarang."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Pilih kata sandi Anda. Kemudian, amankan akaun anda dengan aplikasi pengesahan."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Setup akaun"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Pautan setup ini boleh digunakan selama satu jam dan boleh digunakan sekali."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Log masuk dengan kunci laluan"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Kunci laluan"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Kunci laluan membolehkan anda log masuk tanpa kata laluan. Untuk menggunakan YubiKey, pilih “Kunci keselamatan” dalam pelayar dan ikut arahannya."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Sebelum mengalih keluar kunci laluan ini, sediakan kunci laluan lain atau aplikasi pengesah."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Alih keluar “%(name)s”"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Sahkan pengalihan keluar"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Untuk mengurus kunci laluan, log keluar dan log masuk semula dengan kunci laluan. Kemudian buka “Akaun saya” dalam masa lima minit."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Nama kunci laluan"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "e.g. YubiKey pada cincin kunci saya"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Tambah kunci laluan"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Pelayar ini tidak boleh menggunakan kunci laluan pada halaman ini. Buka alamat HTTPS dalam pelayar yang menyokong kunci laluan."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Ikut arahan pelayar untuk mengesahkan kunci laluan."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Kunci laluan belum disahkan. Anda boleh mencuba lagi."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Kunci laluan ini sudah didaftarkan pada akaun anda."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Peranti ini tidak menyokong kunci laluan yang diminta. Cuba kunci keselamatan FIDO2 dengan PIN atau pengesahan biometrik."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Ada yang salah. muat semula halaman dan cuba lagi."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Aktifkan JavaScript dalam pelayar anda untuk menggunakan kunci laluan."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Peranan anda dalam kelab memerlukan pengesahan dua faktor. Sediakan kunci laluan atau aplikasi pengesah untuk mengakses data kelab."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Aplikasi pengesahan"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Anda boleh masuk dengan kata sandi dan kod dari aplikasi Anda."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Nyahaktifkan aplikasi pengesah"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Pilih kata laluan anda. Seterusnya, lindungi akaun anda dengan kunci laluan atau aplikasi pengesah."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Kata sandi semasa tidak tepat."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Log masuk dengan kunci laluan"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Kunci laluan telah ditambah"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Kunci laluan telah disimpan."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Kunci laluan telah dialih keluar."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Kod pengesahan tidak sah. Sila gunakan kod baharu."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Log masuk semula dengan kunci laluan untuk mengurus kunci keselamatan anda."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Anda sudah ditandatangani."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Masukkan nama sehingga 80 karakter."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Kunci laluan telah disimpan. Log masuk dengan kunci laluan baharu anda."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Kunci laluan telah dialih keluar"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Kunci laluan telah dialih keluar. Sila log masuk semula."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Log masuk dengan kunci laluan tidak tersedia di alamat ini."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Log masuk dengan kunci laluan gagal. Sila mulakan semula."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Kunci laluan tidak dapat disediakan. Sila cuba lagi."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Sediakan kunci laluan lain atau aplikasi pengesah terlebih dahulu."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Log masuk semula dengan kunci laluan untuk menyediakan aplikasi pengesah."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Konfirmasi masuk anda"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Masukkan kod enam digit semasa dari aplikasi pengesahan anda."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Gunakan akaun yang berbeza"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Gunakan kunci laluan untuk log masuk ke akaun ini."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Upaya masuk anda telah tamat. Masukkan kembali alamat e-mel dan kata sandi anda."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "Akaun Club IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Masukkan kod mata wang tiga huruf, seperti EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Eksport Bank (CSV atau CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Maksimum 5 MB dan 10,000 transaksi. Format yang disyorkan: CAMT V8 XML untuk transaksi yang ditempah."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Fail mesti 5 MB atau lebih kecil."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Sepasang Decimal"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Jumlah : 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Perkara : 1,234,56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Tidak disediakan"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Peta lajur jumlah atau kedua-dua lajur debit dan kredit."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Setiap lajur CSV boleh dipaparkan ke hanya satu medan."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Menggantikan tugas sedia ada, termasuk jumlah yang dibahagikan"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Pilih sehingga 500 transaksi pada satu masa."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Jumlah Split dengan tanda"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Simpan sebagai peraturan untuk transaksi di masa depan"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Teks tambahan untuk memuatkan (opsional)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Sebagai contoh, masukkan \"listrik\" jika penyedia yang sama juga mengenakan biaya untuk air. Aturan ini menyarankan kategori untuk Anda konfirmasi."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Laporan Bank atau bukti baki"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Akaun pada pernyataan"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Tarikh catatan transaksi"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Tarikh Nilai"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Kolom kredit berasingan"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Kolom debit yang berasingan"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Mata wang"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Pihak satu lagi dalam transaksi"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "Kumpulan IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Rujukan pembayaran"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Penerangan Transaksi"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Rujukan bank"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Referensi End-to-End"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Kategori Bank"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Jumlah yang tidak sah. Semak pemisah desimal dan memapikan lajur."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Jumlah yang tidak sah."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Jumlahnya terlalu besar."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Format yang disokong ialah DD.MM.YYYY, DD.MM, YYY-MM-DD dan DD/MM/YYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Kod karakter CSV ini tidak disokong."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Muat naik fail CSV atau CAMT XML."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV mesti mempunyai baris tajuk dengan tidak lebih daripada 80 lajur."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "Barisan CSV mempunyai bilangan lajur yang berbeza."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Lapangan CSV terlalu panjang."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Anda boleh mengimport sehingga 10,000 transaksi pada satu masa."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "Fail CSV kosong atau tidak sah."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV tidak mengandungi transaksi."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Akaun di atas kenyataan tidak sesuai dengan akaun kelab yang dipilih."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Mata wang tidak sesuai dengan akaun kelab."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Jumlah debit dan kredit mesti positif. Hanya satu pihak boleh mempunyai jumlah."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "Barisan CSV %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "XML yang tidak sah atau tidak selamat. DTDs dan entiti luaran dilarang."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Pilih CAMT.053 V2 atau V8 XML eksport transaksi yang ditempah."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "Amaun tidak dinyatakan dalam fail CAMT."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "Pernyataan CAMT mengandungi mata wang yang berbeza."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "Amaun dalam fail CAMT mesti ditulis tanpa tanda tambah atau tolak."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "Indikator debit atau kredit CAMT hilang atau tidak jelas."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "File CAMT tidak mengandungi kenyataan bank."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "File CAMT mengandungi akaun lain. Import setiap akaun kelab secara berasingan."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "File CAMT termasuk transaksi yang tidak ditempah. Eksport transaksi yang ditempah sahaja."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "Batch CAMT kekurangan jumlah individu. Gunakan eksport itemized."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Satu item baris CAMT menggunakan mata wang yang berbeza."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "Satu item baris CAMT mempunyai jumlah negatif."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "Indikator debit atau kredit CAMT tidak sah."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "item baris CAMT tidak menambah jumlah yang tempahan."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "File CAMT tidak mengandungi transaksi yang telah ditempah."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Transaksi bank dan penyesuaian tahunan"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Akaun kelab ini sudah wujud."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Akaun Club yang dibuat"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Tambahkan akaun kelab"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Edit transaksi yang dibahagikan pada halaman butiran transaksi."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Transaksi Bank dikategorikan menggunakan tugas cepat"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Transaksi dikategorikan: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Peruntukan yang sedia ada disimpan: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Failnya kosong atau terlalu besar."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Bank Import Preview yang dibuat"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Fail ini telah diunggah. anda boleh meninjau import sedia ada."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Muat naik bank eksport"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Pilih CAMT V8 XML eksport transaksi yang ditempah jika tersedia. Anda juga boleh mengimport CSV-CAMT V2/V8 dan CSV-MT940 dengan memapetkan lajur mereka."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "File ini telah diimport."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Pemetaan kolom import bank telah dikonfirmasi"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Pastikan bahawa anda mahu mengimport transaksi yang telah ditinjau."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Pastikan pemetaan kolom CSV terlebih dahulu."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Tinjauan telah berubah. Semak dan sahkan sekali lagi."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Transaksi Bank yang diimport"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Transaksi yang diimport: %(count)s. Kemungkinan duplikat ditinggalkan: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Pertimbangan Import Bank"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Bank Eksport Original Download"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Kategori ini sudah wujud."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Kategori Bank berubah"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Kategori Bank yang dibuat"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Kategori Bank"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Peraturan memerlukan satu kategori dan IBAN atau ID kreditor."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Teks tambahan untuk peraturan mesti muncul dalam transaksi ini."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "transaksi bank dikategorikan dan peraturan yang dicipta"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Keseluruhan transaksi bank"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Penugasan disimpan."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Kategori transaksi bank"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Peraturan Penantasan Bank boleh"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Peraturan Penugas Bank Disabiliti"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Bilangan perdamaian bank tahunan"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Penyesuaian akaun bagi tahun %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "A peraturan yang sesuai dengan IBAN atau ID kreditor, arah transaksi, dan mana-mana penerangan yang ditentukan."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Beberapa peraturan mencadangkan kategori yang berbeza. Pilih kategori secara manual."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Pilih sama ada untuk mengimport atau melepaskan setiap duplikat yang mungkin."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Menentukan sekurang-kurangnya satu kategori."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Kumpulan ini merupakan sebahagian daripada kelab lain."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Jumlah yang dibahagikan mesti menambah jumlah transaksi bank yang tepat."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Jumlah split mesti mempunyai tanda yang sama dengan transaksi bank dan tidak boleh menjadi nol."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Bayaran keanggotaan untuk {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Kepada {mitglied},\n"
+"\n"
+"Sila bayar yuran keahlian bagi tahun {jahr} sebanyak {betrag}.\n"
+"\n"
+"Jenis yuran: {beitragsart}\n"
+"Nombor ahli: {mitgliedsnummer}\n"
+"Tarikh akhir pembayaran: {faelligkeit}\n"
+"\n"
+"Terima kasih atas sokongan anda kepada kelab kami."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"pandangan yang baik,\n"
+"Lembaga"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Nama akaun"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Biru"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Hijau"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Hijau kebiruan"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Purple"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Pink"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Orange"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Merah"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Kelabu"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "Warna"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Transfer antara akaun sendiri"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Debit"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Kredit"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Jumlah : %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Baki awal"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Penutupan keseimbangan pada kenyataan"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Kandungan"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Pihak satu lagi / rujukan pembayaran"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Penghantaran"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Kelab"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Tindakan"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Format"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Transaksi"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "Pembangunan"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "sah sehingga"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Baki"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Nota"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Penyesuaian akaun bagi tahun %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Transaksi yang tidak ditugaskan sahaja"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Tapis"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Penyelesaian %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Transaksi yang dipilih"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Pilih kategori ..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Tugaskan kepada semua yang dipilih"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s yang dipilih"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Menyelamatkan tugas..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Penugasan tidak dapat disimpan."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Proses penyimpanan tidak dapat dikesahkan. Muat semula halaman dan periksa penugasan."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Pilih semua transaksi di halaman ini"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Pilih transaksi yang tarikh %(booked_on)s untuk %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "rakan kongsi yang tidak diketahui"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Kategori untuk transaksi yang tarikh %(booked_on)s untuk %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Transaksi Split"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Maklumat / Sepasang"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Tiada transaksi yang sesuai dengan pilihan ini."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Laman %(number)s daripada %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Peraturan Penghantaran"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Peraturan mencadangkan kategori. tugas sedia ada dipanjangkan."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· dicipta %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Aktifkan"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Ketika mengkategorikan transaksi, Anda boleh menyimpan peraturan untuk transaksi di masa depan."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Pengurusan Kewangan"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Kategori untuk utiliti, sumbangan, dan transaksi kelab lain."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Kategori anda"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Warna membantu anda mengenali tugas dengan pandangan."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Pendapatan dan perbelanjaan"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Buat kategori pertama anda"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Contohnya, tambahkan \"Listrik\" atau \"Bayaran keanggotaan\"."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Edit Kategori"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Kategori baru"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Mengemas kini nama, warna dan tujuan."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Nama deskriptif menjadikan transaksi lebih mudah untuk dikategorikan."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Simpan perubahan"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Mencipta kategori"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Menyediakan Preview"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Mencipta akaun"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Laporan bank import, mengkategorikan transaksi, dan menyesuaikan baki."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Rekening bank kumpulan"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Transaksi Terbuka"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Pertama, buat akaun kelab menggunakan IBAN. Anda kemudian boleh memuat naik eksport bank."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Import baru-baru ini"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Tiada laporan bank yang telah diposkan."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Download fail asal"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Import lengkap"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Transaksi yang diimport: %(imported_count)s. Kemungkinan duplikat ditinggalkan: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Lihat transaksi"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. Peta lajur CSV"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Semak lajur yang disyorkan dan pemisah desimal. mata wang hilang akan lalai kepada %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Peta kolom dan preview asal"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Tinjau dan simpan pemetaan kolom"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Review transaksi"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Transaksi yang ditemui: %(count)s. Tinjauan menunjukkan 200 transaksi pertama. Semua transaksi yang telah dikonfirmasi akan diimpor."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Keseimbangan daripada pernyataan CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Baki akhir"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "pada %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Keseimbangan ini digunakan untuk kenyataan individu. Rekod keseimbangan tahunan secara berasingan dalam penyelesaian tahunan."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Kemungkinan duplikat"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Transaksi muncul beberapa kali dalam fail"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Jumlah : %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Penyelesaian kemungkinan duplikat"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Entri-entri ini menyerupai transaksi yang sudah diimpor. Mereka juga mungkin merupakan pembayaran berulang yang sah."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Rangkaian %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Pilih tindakan"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Sekarang hadir - Skip"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Transaksi berasingan - import"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Saya telah meninjau akaun, jumlah, dan pandangan preview dan mahu mengimport transaksi ini."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Transaksi Import"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Pengurusan akaun bank"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Transaksi bank"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Kategori"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "Kumpulan IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Tarikh Nilai"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Bank Eksport Asal"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Kategori dan jumlah yang dibagi"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Anda boleh membahagikan transaksi ke dalam beberapa kategori. Jumlah keseluruhan mesti sama dengan %(amount)s %(currency)s. Untuk menambahkan pembahagian lain, isi baris tambahan dan simpan."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Jumlah : %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Pengurusan %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Simpan penugasan"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Mencipta kategori baru"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · mengikut tarikh catatan"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Transaksi yang diimport"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Aliran masuk termasuk pindahan"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Aliran keluar termasuk pindahan"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Transaksi yang tidak ditugaskan"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Tarikh tempahan yang diimport: %(booked_on)s hingga %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Penyelesaian memeriksa sama ada angka-angka bersetuju. Semak kesempurnaan, dokumen sokongan, akaun lain, dan wang kecil secara berasingan."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Keseimbangan pembukaan: %(opening_balance)s %(currency)s · Keseimbalan penutupan yang dihitung: %(expected)s %(currency)s · Keseimbang penutupan pada kenyataan: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Perbezaan: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Masukkan baki pembukaan dan penutupan untuk memulihkan akaun."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Melihat transaksi yang tidak ditugaskan"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Jumlah mengikut kategori"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Pemindahan antara akaun sendiri - meninjau secara berasingan"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Tiada transaksi telah dikategorikan."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Keseimbangan dalam kenyataan bank"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Simpan dan selaraskan balanc"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Tetapan sistem"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Berbahagialah"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Default"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Susunan"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Peningkatan"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "turun"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Isih"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Notis pembayaran keanggotaan %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Bayaran keanggotaan"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Harus dibayarkan pada %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit Notice: Kami akan mengumpul %(amount)s pada %(date)s daripada akaun %(iban)s, yang dimiliki oleh %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Sila memindahkan %(amount)s oleh %(date)s ke:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Pemberitahuan biaya keanggotaan. Tidak ada PPN yang disenaraikan."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Bayaran keanggotaan"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Laman Utama %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "Pengeksport %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Undangan"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Kunci laluan"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Import Bank"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Penyesuaian akaun tahunan"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Pengesahan multi-faktor direset oleh administrator server"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Pembinaan selesai"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Data sampel yang dibuat"

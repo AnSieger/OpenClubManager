@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "கண்ணோட்டம்"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "உறுப்பினர்கள்"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "குடும்பங்கள்"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "குழுக்கள்"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "நிகழ்வுகள்"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "மன்றச் செய்திகள்"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "பணிகள்"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "பணி அட்டவணைகள்"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "கூட்டக் குறிப்புகளின் பட்டியல்"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "சந்தா மற்றும் நிதி"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "பிறந்தநாட்கள்"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "அணுக இயலவில்லை"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "பக்கம் கிடைக்கவில்லை"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "தற்காலிகமாகக் கிடைக்கவில்லை"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "பட்டியலில் உள்ள {சுருள் அடைப்புக்குறி} மாறிகளை மட்டுமே பயன்படுத்தலாம். வடிவமைப்பு, பண்புக்கூறுகள் அல்லது நிரல் குறியீட்டைப் பயன்படுத்தக் கூடாது."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "சங்கத்தின் IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "சேமித்த IBAN எண்ணைத் தக்கவைக்க இந்தப் புலத்தை காலியாக விடவும்."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "DE போன்ற இரண்டு எழுத்து ISO நாட்டுக் குறியீட்டை உள்ளிடவும்."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1 முதல் 10 வரை எழுத்துகள், இலக்கங்கள் அல்லது சிறுகோடுகளைப் பயன்படுத்தவும்."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "கணக்குதாரரின் IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "புதிய பற்று அங்கீகாரத்திற்கு இது தேவை. சேமித்த IBAN எண்ணைத் தக்கவைக்க இந்தப் புலத்தை காலியாக விடவும்."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "குறைந்த முன்னறிவிப்புக் காலத்திற்கு கணக்கு வைத்திருப்பவர் ஒப்புதல் அளித்துள்ளார்"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "செல்லுபடியாகும் பற்று அங்கீகாரம் இருந்தால் மட்டுமே இதை இயக்கவும். கையொப்பமிட்ட அங்கீகார ஆவணத்தைத் தனியாகப் பாதுகாக்கவும்."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "வசூல் நிராகரிக்கப்பட்டிருந்தாலும் திருப்பி அனுப்பப்பட்டிருந்தாலும் வங்கியில் உண்மையில் சமர்ப்பித்த தேதியை உள்ளிடவும். XML கோப்பைப் பதிவிறக்குவது சமர்ப்பிப்பாகக் கருதப்படாது."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "இரண்டு எழுத்து ISO நாட்டுக் குறியீட்டை உள்ளிடவும்."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "பற்று அங்கீகாரத் தேதி எதிர்காலத்தில் இருக்கக் கூடாது."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "பற்று அங்கீகாரம் வழங்கிய தேதிக்கும் இன்றைக்கும் இடைப்பட்ட வங்கிச் சமர்ப்பிப்புத் தேதியை உள்ளிடவும்."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "குறைந்த முன்னறிவிப்புக் காலத்திற்கான ஒப்புதலை உறுதிப்படுத்தவும்."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "இந்தப் பற்று அங்கீகாரம் ஏற்கெனவே கடிதங்களில் அல்லது ஏற்றுமதிகளில் பயன்படுத்தப்பட்டுள்ளது. அதன் அடையாள விவரங்களை மாற்றுவதற்கான தனி நடைமுறையைப் பின்பற்ற வேண்டும். அவற்றை இங்கே மாற்ற முடியாது."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "உறுப்பினர் கட்டணங்களைத் தேர்ந்தெடுக்கவும்"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "அதிகபட்சம் 500 உறுப்பினர் கட்டணங்களைத் தேர்ந்தெடுக்கவும்."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "கடிதத்தில் குறிப்பிடும் கட்டண முறை"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "வங்கிப் பரிமாற்றம்"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA நேரடிப் பற்று / முன்னறிவிப்பு"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "மின்னஞ்சல் பொருள்"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "சுருக்கமான மின்னஞ்சல் செய்தி"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "மின்னஞ்சல் பொருளில் வரி முறிவுகள் இருக்கக் கூடாது."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "ஒரு தொகுப்பில் மின்னஞ்சல் அனுப்ப அதிகபட்சம் 100 உறுப்பினர் கட்டணங்களைத் தேர்ந்தெடுக்கவும்."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "ஏற்கெனவே பயன்பாட்டிலுள்ள வசூலிப்பவர் அடையாள எண்ணை மாற்றி எழுத முடியாது. வசூலிப்பவரை மாற்றப் புதிய பற்று அங்கீகாரங்கள் தேவை."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "நிதி ஆவண வார்ப்புரு புதுப்பிக்கப்பட்டது"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "வங்கி விவரங்களும் கடித வார்ப்புருவும் சேமிக்கப்பட்டன."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "வங்கி விவரங்களும் கடித வார்ப்புருவும்"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA பற்று அங்கீகாரம் புதுப்பிக்கப்பட்டது"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA பற்று அங்கீகாரம் பதிவு செய்யப்பட்டது"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA பற்று அங்கீகாரம் சேமிக்கப்பட்டது."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA பற்று அங்கீகாரத்தைத் திருத்தவும்"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA பற்று அங்கீகாரத்தை உருவாக்கவும்"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "தேர்ந்தெடுக்கப்பட்ட கட்டணங்களில் ஒன்றுக்கு வேறொரு கட்டண முறையுடன் ஏற்கெனவே கடிதம் உள்ளது. அசல் கட்டண முறையைத் தேர்ந்தெடுக்கவும்."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "முன்னோட்டம்"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "உறுப்பினர் கட்டணக் கடிதங்கள் உருவாக்கப்பட்டன"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "கட்டணப் பட்டியலை உருவாக்குக"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "உங்கள் உறுப்பினர் கட்டணம்"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"வணக்கம்,\n"
+"\n"
+"உங்கள் உறுப்பினர் கட்டணக் கடிதத்தை இத்துடன் இணைத்துள்ளோம். எங்கள் சங்கத்திற்கு ஆதரவு அளிப்பதற்கு நன்றி.\n"
+"\n"
+"அன்புடன்,\n"
+"சங்க நிர்வாகக் குழு"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "செலுத்தப்பட்ட கட்டணங்களுக்கான கடிதங்களை மின்னஞ்சலில் அனுப்ப முடியாது."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "தேர்ந்தெடுக்கப்பட்ட கட்டணங்களில் ஒன்றுக்கு ஏற்கெனவே மின்னஞ்சல் அனுப்பும் பதிவு உள்ளது. கடிதக் காப்பகத்தில் அதன் நிலையைப் பார்க்கவும்."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "பட்டியலிலுள்ள பெறுநர்களுக்கு அனுப்புவதை உறுதிப்படுத்தவும்."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "உறுப்பினர் கட்டண மின்னஞ்சல்கள் அனுப்பும் வரிசையில் சேர்க்கப்பட்டன. அவற்றின் நிலையைக் கடிதக் காப்பகத்தில் பார்க்கவும்."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "மின்னஞ்சல் வழியாகக் கட்டணப் பட்டியல்கள்"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "இந்த மின்னஞ்சலை மீண்டும் அனுப்பும் வரிசையில் சேர்க்க முடியாது."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "மீண்டும் அனுப்புவதை உறுதிப்படுத்தவும். முந்தைய விநியோக நிலை உறுதியாகத் தெரியாவிட்டால் அதே மின்னஞ்சல் இருமுறை செல்லக்கூடும்."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "உறுப்பினர் கட்டண மின்னஞ்சல் மீண்டும் அனுப்பும் வரிசையில் சேர்க்கப்பட்டது"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "மின்னஞ்சல் மீண்டும் அனுப்பும் வரிசையில் சேர்க்கப்பட்டது."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "கடிதங்களும் SEPA ஏற்றுமதிகளும்"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "உறுப்பினர் கட்டணக் கடிதம் பதிவிறக்கப்பட்டது"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML ஏற்றுமதி செய்யப்பட்டது"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML கோப்பை உருவாக்கு"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML மீண்டும் பதிவிறக்கப்பட்டது"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "கோப்பு வங்கியில் சமர்ப்பிக்கப்படவில்லை அல்லது வங்கி அதை முழுமையாக நிராகரித்துவிட்டது என்பதை உறுதிப்படுத்தவும்."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "செயலியில் SEPA ஏற்றுமதி கைவிடப்பட்டது"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "செயலியில் ஏற்றுமதி கைவிடப்பட்டது. இதனால் வங்கிக்கு அனுப்பிய எந்த அறிவுறுத்தலும் ரத்தாகாது. உறுப்பினர் கட்டணங்களை மீண்டும் ஏற்றுமதி செய்யலாம்."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "குடும்பம்"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "பாதுகாவலர்கள்"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "குழுத் தலைவர்"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "குழு"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "பங்கு"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "குழு உறுப்பினர்கள்"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA முன்னறிவிப்பு உண்மையில் அனுப்பப்பட்ட தேதி. PDF உருவாக்குவது மட்டும் அதை அனுப்பாது."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "ஏற்கெனவே உள்ள உறுப்பினர் கட்டணக் கடிதம் அல்லது SEPA ஏற்றுமதி காரணமாக மாற்ற இயலாது."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "முடிவு நேரம் தொடக்க நேரத்திற்குப் பிறகு இருக்க வேண்டும்."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "பிறந்த தேதி எதிர்காலத்தில் இருக்கக் கூடாது."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "தொகை எதிர்மறையாக இருக்கக் கூடாது."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "சரியான உறுப்பினர் கட்டண ஆண்டை உள்ளிடவும்."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "அனுப்பிய தேதி எதிர்காலத்தில் இருக்கக் கூடாது."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "செல்லுபடியாகாத உறுப்பினர்."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "முதல் பெயர்"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "குடும்பப் பெயர்"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "கடவுச்சொல்"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "குறைந்தது 12 எழுத்துக்குறிகள் தேவை. இந்தச் செயலிக்கெனத் தனிக் கடவுச்சொல்லைப் பயன்படுத்தவும்."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "கடவுச்சொல்லை உறுதிப்படுத்தவும்"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "கடவுச்சொற்கள் பொருந்தவில்லை."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "உறுப்பினர்"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "சங்க இலச்சினை"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG அல்லது WebP வடிவில் அதிகபட்சம் 2 MB மற்றும் 40 இலட்சம் பிக்சல்கள். ஒளிபுகும் பகுதிகள் அப்படியே இருக்கும்."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: செல்லுபடியாகும் மின்னஞ்சல் முகவரி இல்லை."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "உறுப்பினர் கட்டண மின்னஞ்சல் அனுப்பும் வரிசையில் சேர்க்கப்பட்டது"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "மின்னஞ்சல் சேவையகம் உறுப்பினர் கட்டண மின்னஞ்சலை ஏற்றுக்கொண்டது"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "உறுப்பினர் கட்டண மின்னஞ்சல் சென்றடைந்ததா என்பது உறுதியாகவில்லை"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "உறுப்பினர் கட்டண மின்னஞ்சல் அனுப்பப்படவில்லை"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "உறுப்பினர் கட்டணக் கடிதத்தை உருவாக்கத் தொகை பூஜ்ஜியத்தை விட அதிகமாக இருக்க வேண்டும்."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "கட்டணமும் உறுப்பினரும் ஒரே சங்கத்தைச் சேர்ந்தவர்களாக இருக்க வேண்டும்."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: அஞ்சல் முகவரி இல்லை."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "முதலில் கடித அமைப்புகளில் கணக்கு வைத்திருப்பவர், அனுப்புநரின் முகவரி மற்றும் சங்கத்தின் IBAN ஆகியவற்றைச் சேர்க்கவும்."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "உருவாக்கிய கடிதம் மிக நீளமாக உள்ளது. உரையைச் சுருக்கவும் அல்லது மீண்டும் வரும் மாறிகளைக் குறைக்கவும்."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA பற்று அங்கீகாரம் இல்லை."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: நடைமுறையிலுள்ள பற்று அங்கீகாரம் இல்லை."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "வசூலிப்பவர் அடையாள எண் இல்லை."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "இலச்சினையின் கோப்பு அளவு 2 MB ஐத் தாண்டக் கூடாது."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "இலச்சினையில் 40 இலட்சத்திற்கும் மேற்பட்ட பிக்சல்கள் இருக்கக் கூடாது. எந்தப் பக்கமும் 8192 பிக்சல்களைத் தாண்டக் கூடாது."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "சங்க இலச்சினைக்கு அசைவில்லாத படத்தைப் பயன்படுத்தவும்."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "செல்லுபடியாகும் PNG, JPEG அல்லது WebP கோப்பைப் பதிவேற்றவும். SVG மற்றும் பிற கோப்பு வடிவங்கள் அனுமதிக்கப்படவில்லை."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "சங்கத்தின் பெயர்"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "ஊர் / இடம்"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "நிர்வாகம்"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "நிர்வாகக் குழு"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "பொருளாளர்"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "செயலாளர்"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "குடும்பப் பெயர்"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "மின்னஞ்சல்"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "தொலைபேசி"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "முகவரி"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "பிறந்த தேதி"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "இணைந்த தேதி"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "உறுப்பினர் எண்"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "நிலை"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "செயலில் உள்ளவர்"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "செயற்பாடுகளில் பங்கேற்காதவர்"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "விலகியவர்"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "குழுவின் பெயர்"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "விளக்கம்"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "இலக்கு வாசகர்கள்"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "அனைத்து உறுப்பினர்களும்"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "தலைப்பு"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "தொடக்கம்"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "முடிவு"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "வகை"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "கூட்டம்"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "பயிற்சி"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "நிகழ்வு"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "மற்றவை"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "ஏற்கவும்"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "ஒருவேளை"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "மறுக்கவும்"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "செய்திக் கட்டுரை"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "பணி"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "காலக்கெடு"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "ஒதுக்கப்பட்டவர்"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "நிலுவையில் உள்ளது"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "நடைபெறுகிறது"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "முடிந்தது"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "முன்னுரிமை"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "வழக்கமானது"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "உயர்ந்தது"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "கூட்டக் குறிப்புகளிலிருந்து"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "பொறுப்பு"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "ஒதுக்கப்பட்டவர்"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "தேதி"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "கூட்டக் குறிப்புகள்"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "வரைவு"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "ஒப்புதல் அளிக்கப்பட்டது"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "காப்பகத்தில் உள்ளது"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "கட்டண வகை"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "ஆண்டுக் கட்டணம் (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "தொகை (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "உறுப்பினர் கட்டண ஆண்டு"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "செலுத்திய தேதி"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "முன்னறிவிப்பு அனுப்பிய தேதி"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "கணக்கு வைத்திருப்பவர் / வசூலிப்பவர்"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "தெரு"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "வீட்டு எண்"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "அஞ்சல் குறியீடு"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "நாட்டுக் குறியீடு"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (ஐரோப்பிய பொருளாதாரப் பகுதியில் விருப்பத்தேர்வு)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "வசூலிப்பவர் அடையாள எண்"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "எண்ணின் முன்னொட்டு"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "வார்ப்புருவின் பொருள்"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "கடித வார்ப்புரு"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "முடிவுரையும் அனுப்புநரும்"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "தொடர் வசூல் (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "முதல் வசூல் (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "ஒருமுறை மட்டும் (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "இறுதி வசூல் (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "கணக்குதாரர்"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "பற்று அங்கீகாரக் குறிப்பு எண்"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "கையொப்பமிட்ட தேதி"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "வசூல் வரிசை வகை"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "கணக்கு வைத்திருப்பவரின் தெரு"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "கணக்கு வைத்திருப்பவரின் ஊர்"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "ஒப்புக்கொண்ட முன்னறிவிப்புக் காலம் (நாட்காட்டி நாட்களில்)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "வங்கியில் கடைசியாகச் சமர்ப்பித்த தேதி"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "பற்று அங்கீகாரம் உள்ளது, நடைமுறையில் உள்ளது"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "அனுப்பும் வரிசையில்"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "அனுப்பப்படுகிறது"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "மின்னஞ்சல் சேவையகம் ஏற்றுக்கொண்டது"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "அனுப்பப்படவில்லை"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "சென்றடைந்ததா என்பது உறுதியாகவில்லை"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "நிகழ்வு"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "உறுப்பினர் கட்டணம்"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "கட்டண வகைகள்"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "செல்லுபடியாகும் IBAN எண்ணை உள்ளிடவும்."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "IBAN நீளம் அல்லது SEPA நாட்டுக் குறியீடு தவறாக உள்ளது."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "இந்த IBAN எண்ணின் தேசியக் கணக்குப் பகுதியில் இலக்கங்கள் மட்டுமே இருக்க வேண்டும்."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN சரிபார்ப்பு இலக்கங்கள் பொருந்தவில்லை."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "ISO 9362 வடிவமைப்பின்படி BIC இல் 8 அல்லது 11 எழுத்துக்குறிகள் இருக்க வேண்டும்."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "செல்லுபடியாகும் வசூலிப்பவர் அடையாள எண்ணை உள்ளிடவும்."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "ஜெர்மானிய வசூலிப்பவர் அடையாள எண்ணில் 18 எழுத்துக்குறிகள் இருக்கும்."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "வசூலிப்பவர் அடையாள எண்ணின் சரிபார்ப்பு இலக்கங்கள் பொருந்தவில்லை."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "குறிப்பு எண்களில் SEPA அனுமதிக்கும் 1–35 எழுத்துக்குறிகள் இருக்க வேண்டும். உம்லாவுட் எழுத்துகளைப் பயன்படுத்த முடியாது."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "குறிப்பு எண்களின் தொடக்கத்திலும் முடிவிலும் இடைவெளியோ சாய்வுக்கோடோ இருக்கக் கூடாது. இரட்டைச் சாய்வுக்கோடும் (//) இருக்கக் கூடாது."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "SEPA உரையில் அனுமதிக்கப்படாத எழுத்துக்குறிகள் உள்ளன அல்லது அது %(maximum)s எழுத்துக்குறிகளைத் தாண்டியுள்ளது. பெயர்கள், முகவரிகள் மற்றும் கட்டணக் குறிப்புகளைச் சரிபார்க்கவும்."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "வசூலிப்பவரின் முகவரியில் ஊரும் ISO நாட்டுக் குறியீடும் தேவை."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "இந்த ஏற்றுமதி முறையில் வசூலிப்பவரின் கணக்குக்கு BIC தேவை."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": ஒரே உறுப்பினர் கட்டணம் இருமுறை தேர்ந்தெடுக்கப்பட்டுள்ளது."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "உறுப்பினர் கட்டணம் அல்லது அதனுடன் இணைந்த பதிவு வேறொரு சங்கத்திற்கு உரியது."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": உறுப்பினர் கட்டணம் ஏற்கெனவே செலுத்தப்பட்டது."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": உறுப்பினர் கட்டணம் ஏற்கெனவே ஏற்றுமதி செய்யப்பட்டது. ஏற்கெனவே உள்ள கோப்பை மீண்டும் பதிவிறக்கவும்."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": நேரடிப் பற்றுத் தொகை €0.01 முதல் €999,999,999.99 வரை இருக்க வேண்டும்."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": செலுத்த வேண்டிய தேதி எதிர்கால TARGET வங்கி வேலை நாளாக இருக்க வேண்டும்."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": SEPA பற்று அங்கீகாரம் இல்லை."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "பற்று அங்கீகாரம் வேறொரு சங்கத்திற்கு உரியது."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "பற்று அங்கீகாரம் செயலற்றுள்ளது அல்லது திரும்பப் பெறப்பட்டுள்ளது."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "இந்த ஒருமுறை வசூல் அல்லது இறுதி வசூலுக்கான அங்கீகாரம் ஏற்கெனவே ஏற்றுமதி செய்யப்பட்டுள்ளது."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "கணக்கு வைத்திருப்பவரின் முகவரியில் ஊரும் ISO நாட்டுக் குறியீடும் தேவை."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "இந்த ஏற்றுமதி முறையில் இந்தக் கணக்குக்கு BIC தேவை."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "பற்று அங்கீகாரத் தேதி எதிர்காலத்தில் உள்ளது."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "வங்கியில் கடைசியாகச் சமர்ப்பித்த தேதி செல்லுபடியாகவில்லை."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "குறைந்தது 36 மாதங்களாக இந்தப் பற்று அங்கீகாரம் பயன்படுத்தப்படவில்லை."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "வசூல் வரிசை வகை செல்லுபடியாகவில்லை."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "முன்னறிவிப்புக் காலம் 1 முதல் 14 நாட்காட்டி நாட்கள் வரை இருக்க வேண்டும்."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "முன்னறிவிப்பு அனுப்பிய தேதி இல்லை அல்லது தேவையான முன்னறிவிப்புக் காலம் நிறைவடையவில்லை."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "ஒருமுறை வசூல் அல்லது இறுதி வசூலுக்கான அங்கீகாரத்தில் ஓர் ஏற்றுமதிக்கு ஒரே ஒரு உறுப்பினர் கட்டணம் மட்டுமே இருக்கலாம்."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "நிலுவையில் உள்ள குறைந்தது ஓர் உறுப்பினர் கட்டணத்தையாவது தேர்ந்தெடுக்கவும்."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "ஓர் ஏற்றுமதியில் அதிகபட்சம் 500 உறுப்பினர் கட்டணங்களே இருக்கலாம்."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA சரிபார்ப்புக்கான கட்டமைப்பு இல்லை அல்லது செல்லுபடியாகவில்லை. சேவையக நிர்வாகியைத் தொடர்புகொள்ளவும்."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "கோப்பு DK சரிபார்ப்புக் கட்டமைப்புக்குப் பொருந்தவில்லை. வசூலிப்பவர் மற்றும் பற்று அங்கீகார விவரங்களைச் சரிபார்க்கவும்."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "ஒதுக்கப்படவில்லை"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s பதிவு"
+msgstr[1] "%(counter)s பதிவுகள்"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "உள்நுழைவு முயற்சிகள் மிக அதிகம். 15 நிமிடங்களுக்குப் பிறகு மீண்டும் முயலவும்."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "உள்நுழைவு"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "உள்நுழைய முடியவில்லை"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "உள்நுழைய முடியவில்லை. மின்னஞ்சல் முகவரியையும் கடவுச்சொல்லையும் சரிபார்க்கவும்."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "வெளியேற்றம்"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "முயற்சிகள் மிக அதிகம். பிறகு மீண்டும் முயலவும்."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "இந்த அழைப்பு செல்லுபடியாகவில்லை, காலாவதியாகிவிட்டது அல்லது ஏற்கெனவே பயன்படுத்தப்பட்டுள்ளது."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "இந்த மின்னஞ்சல் முகவரிக்கு ஏற்கெனவே கணக்கு உள்ளது. முதலில் உள்நுழைந்து பிறகு அழைப்பை மீண்டும் திறக்கவும்."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "இந்த மின்னஞ்சல் முகவரிக்கு ஏற்கெனவே கணக்கு உள்ளது. முதலில் உள்நுழையவும்."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "அழைப்பு ஏற்கப்பட்டது"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "நல்வரவு! உங்களுக்கான அணுகல் அமைக்கப்பட்டது."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "செலுத்தப்பட்டது"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "புதுப்பிக்கப்பட்டது"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "உருவாக்கப்பட்டது"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s சேமிக்கப்பட்டது."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "திருத்தவும் — %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "உருவாக்கவும் — %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "ஏற்றுமதி செய்த உறுப்பினர் கட்டணங்களை நீக்க முடியாது. தேவைப்பட்டால் முதலில் செயலியில் அந்த ஏற்றுமதியைக் கைவிடவும்."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "உறுப்பினர் சங்கத்திலிருந்து விலகினார்"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "நீக்கப்பட்டது"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "மாற்றம் சேமிக்கப்பட்டது."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "இந்தப் பதிவு இன்னமும் உறுப்பினர் கட்டணங்களில் பயன்படுத்தப்படுகிறது. அதை நீக்க முடியாது."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "விலகலைப் பதிவு செய்யவும்"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "காப்பகத்தில் சேர்"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "பதிவை நீக்கு"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "நிகழ்வுக்கான பதில்"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "உங்கள் பதில் சேமிக்கப்பட்டது."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "பணியின் நிலை புதுப்பிக்கப்பட்டது"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "தொடர்பு விவரங்கள் புதுப்பிக்கப்பட்டன"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "தொடர்பு விவரங்கள் சேமிக்கப்பட்டன."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · தொடர்பு விவரங்கள்"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "சங்கம் உருவாக்கப்பட்டது"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "சங்கத்தின் பெயரை உள்ளிடவும். ஒரு நாளில் அதிகபட்சம் மூன்று சங்கங்களை உருவாக்கலாம்."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "உங்கள் கழகங்கள்"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "சங்கமும் அணுகல் உரிமைகளும்"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "சங்க இலச்சினை அகற்றப்பட்டது"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "சங்க இலச்சினை அகற்றப்பட்டது."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "சங்க இலச்சினை மாற்றப்பட்டது"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "சங்க இலச்சினை சேமிக்கப்பட்டது."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "அழைப்பு உருவாக்கப்பட்டது"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "அழைப்பு திரும்பப் பெறப்பட்டது"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "மீதமுள்ள ஒரே நிர்வாகியின் அணுகலை நீக்க முடியாது."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "அணுகல் பங்கு புதுப்பிக்கப்பட்டது"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "பங்கு சேமிக்கப்பட்டது."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "சங்கத்திற்கான அணுகல் திரும்பப் பெறப்பட்டது"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "சங்கத்திற்கான அணுகல் முடிவடைந்தது. தனிப்பட்ட கணக்கும் சங்கத்தின் தரவுகளும் தக்கவைக்கப்பட்டுள்ளன."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "சங்கத்திற்கான அணுகலை முடிக்க"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "முயற்சிகள் மிக அதிகம். 15 நிமிடங்களுக்குப் பிறகு மீண்டும் முயலவும்."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "கடவுச்சொல் மாற்றப்பட்டது"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "கடவுச்சொல் மாற்றப்பட்டது. பிற அமர்வுகள் முடிக்கப்பட்டன."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "கடவுச்சொல் தவறானது அல்லது இரு காரணி அங்கீகாரம் ஏற்கெனவே இயக்கப்பட்டுள்ளது."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "இரு காரணி அங்கீகாரம் இயக்கப்பட்டது"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "இரு காரணி அங்கீகாரம் இப்போது இயக்கப்பட்டுள்ளது."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "குறியீடு தவறானது. மீண்டும் முயலவும்."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "சங்கத்தில் உங்களுக்குள்ள பங்கிற்கு இரு காரணி அங்கீகாரம் தேவை."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "இரு காரணி அங்கீகாரம் முடக்கப்பட்டது"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "கடவுச்சொல் அல்லது குறியீடு தவறானது."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "எனது கணக்கு"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "பிறந்தநாள்"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "வயது"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "சிறப்புப் பிறந்தநாள்"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "ஆம்"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "%(year)s ஆம் ஆண்டின் பிறந்தநாள்கள்"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "ஏற்றுமதி "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "பதிவுகள் இல்லை."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "முதலில் தற்போதைய சங்கத்திற்கான கோப்பைச் சரிபார்க்கவும்."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "தரவு மாறிவிட்டது. கோப்பை மீண்டும் சரிபார்க்கவும்."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "இறக்குமதி செய்யப்பட்டது"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s உறுப்பினர் இறக்குமதி செய்யப்பட்டார்."
+msgstr[1] "%(count)s உறுப்பினர்கள் இறக்குமதி செய்யப்பட்டனர்."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "இறக்குமதி ரத்து செய்யப்பட்டது. எந்தத் தரவும் இறக்குமதியாகவில்லை. உறுப்பினர் எண்களையும் பிற விவரங்களையும் மீண்டும் சரிபார்க்கவும்."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "2 MB ஐத் தாண்டாத XLSX கோப்பைத் தேர்ந்தெடுக்கவும்."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "பிரித்தெடுத்த கோப்பு மிகவும் பெரியது."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "ஒரே முறையில் அதிகபட்சம் 1,000 உறுப்பினர்களை இறக்குமதி செய்யலாம்."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "முதல் பெயர், கடைசிப் பெயர் மற்றும் உறுப்பினர் எண் நெடுவரிசைகள் தேவை."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "ஓர் இறக்குமதிக்கு அதிகபட்சம் 1,000 உறுப்பினர்கள் மட்டுமே அனுமதிக்கப்படுவர்."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "வரி %(line)s: உறுப்பினர் எண் ஏற்கெனவே உள்ளது."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "வரி %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "கோப்பில் உறுப்பினர்கள் இல்லை."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "கோப்பைப் படிக்க முடியவில்லை. செல்லுபடியாகும் XLSX கோப்பைப் பயன்படுத்தவும்."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "உறுப்பினர்களை இறக்குமதி செய்யவும்"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "மீண்டும் முயலவும்."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "கோரிக்கையைப் பாதுகாப்பாகச் சரிபார்க்க முடியவில்லை. பக்கத்தை மீண்டும் ஏற்றி முயலவும்."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "மேலோட்டத்திற்குத் திரும்பவும்"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "பதிவு கிடைக்கவில்லை."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "இந்தப் பக்கம் இல்லை அல்லது அதை அணுக உங்களுக்கு உரிமை இல்லை."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "செயலி இப்போது கிடைக்கவில்லை."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "பிறகு மீண்டும் முயலவும்."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "உங்கள் சங்கத்திற்கு நல்வரவு"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "உங்களைச் சந்திப்பதில் மகிழ்ச்சி."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManager இல் உள்நுழையவும்."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "மின்னஞ்சல் முகவரி"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "அங்கீகரிப்பு செயலியின் குறியீடு"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "உள்நுழைக"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "கடவுச்சொல் மறந்துவிட்டதா?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "அணுகல் தேவையா? உங்களுக்கெனத் தனி அழைப்பைச் சங்க நிர்வாகியிடம் கேட்கவும்."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "உங்கள் மின்னஞ்சல் முகவரிக்குக் கணக்கு இருந்தால் கடவுச்சொல்லை மீட்டமைப்பதற்கான இணைப்பை அனுப்புவோம்."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "இணைப்பைக் கோரவும்"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "உள்நுழைவுக்குத் திரும்பவும்"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "கடவுச்சொல் சேமிக்கப்பட்டது."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "இப்போது புதிய கடவுச்சொல்லுடன் உள்நுழையலாம்."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "புதிய கடவுச்சொல்"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "கடவுச்சொல்லைச் சேமிக்கவும்"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "இந்த இணைப்பு செல்லுபடியாகவில்லை அல்லது காலாவதியாகிவிட்டது."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "புதிய இணைப்பைக் கோரவும்"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "உங்கள் மின்னஞ்சல் பெட்டியைப் பார்க்கவும்."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "இந்த மின்னஞ்சல் முகவரிக்குக் கணக்கு இருந்தால் கடவுச்சொல்லை மீட்டமைப்பதற்கான இணைப்பைப் பெறுவீர்கள். தேவையற்ற அஞ்சல் கோப்புறையையும் பார்க்கவும்."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"உங்கள் OpenClubManager கணக்கிற்குக் கடவுச்சொல் மீட்டமைப்பு கோரப்பட்டது.\n"
+"\n"
+"இந்த இணைப்பை ஒரு மணி நேரத்திற்குள் திறக்கவும்:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "நீங்கள் புதிய கடவுச்சொல் கோரவில்லை என்றால் எதுவும் செய்யத் தேவையில்லை."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "உங்கள் OpenClubManager கடவுச்சொல்லை மீட்டமைக்கவும்"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "உங்கள் தனிப்பட்ட அணுகல்"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "மன்றத்திற்கு வரவேற்கிறோம்."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "உங்கள் அழைப்பைப் பயன்படுத்தி அணுகலை அமைக்கவும்."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "அழைப்பை ஏற்கவும்"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "ஏற்கெனவே கணக்கு உள்ளதா?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "முதலில் உள்நுழையவும்"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "பிறகு அழைப்பு இணைப்பை மீண்டும் திறக்கவும்."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "உள்ளடக்கத்திற்குச் செல்லவும்"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "முதன்மை வழிசெலுத்தல்"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "மெனுவை மூடவும்"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "உங்கள் சங்கம்"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "உங்கள் சங்கம். உங்கள் தரவு."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "திறந்த மூல மென்பொருள் · சொந்தச் சேவையகம்"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "வெளியேறு"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "மெனுவைத் திறக்கவும்"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "ஒன்றிணைந்து மேலும் சாதிப்போம்."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "திறந்த மூல மென்பொருள். உங்கள் சாதனத்தில். உங்கள் கட்டுப்பாட்டில்."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "சங்கத்தில் உங்களுக்குள்ள பங்கிற்கு இரு காரணி அங்கீகாரம் தேவை. சங்கத் தரவை அணுக அதை அமைக்கவும்."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "இரு காரணி அங்கீகாரம்"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "இன்னும் இயக்கப்படவில்லை"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "அங்கீகரிப்புச் செயலி வழங்கும் கூடுதல் குறியீடு உங்கள் கணக்கைப் பாதுகாக்கிறது."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "உங்கள் உள்நுழைவு இரண்டாவது காரணியால் பாதுகாக்கப்படுகிறது."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "இரு காரணி அங்கீகாரத்தை முடக்கவும்"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "தற்போதைய கடவுச்சொல்"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "முடக்கவும்"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "அங்கீகரிப்புச் செயலியை அமைப்பதற்கான QR குறியீடு"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "உங்கள் அங்கீகரிப்புச் செயலி மூலம் இந்தக் குறியீட்டை ஸ்கேன் செய்யவும். அமைப்புச் சாவியைப் பாதுகாப்பான இடத்தில் வைக்கவும்."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "அமைப்புச் சாவி"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "நகலெடுக்கப்பட்டது"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "நகலெடுக்கவும்"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "நகலெடு"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "ஆறு இலக்கக் குறியீடு"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "செயல்படுத்துவதை உறுதிப்படுத்தவும்"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "அங்கீகரிப்பு செயலியை அமை"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "கடவுச்சொல்லை மாற்றுக"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "கடவுச்சொல்லை மாற்றினால் உங்கள் பிற அமர்வுகள் முடிவடையும்."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "எனது உறுப்பினர் பதிவுகளும் குடும்பமும்"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "தொடர்பு விவரங்களைத் திருத்தவும்"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "நம்மை இணைக்கும் சிறு தருணங்கள்"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "%(value0)s ஆம் ஆண்டின் கண்ணோட்டம்."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "ஆண்டு"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "பிறந்தநாள்களை வடிகட்டவும்"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "அனைத்துப் பிறந்தநாள்களும்"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "சிறப்புப் பிறந்தநாள்கள்"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "காட்டவும்"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "சிறப்புப் பிறந்தநாள்"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "வயது %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "நிறைவடையும் வயது: %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "பிறந்தநாள்களின் எண்ணிக்கை: %(value0)s"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "பிறந்தநாள்கள் பதிவு செய்யப்படவில்லை"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "உறுப்பினர் நிர்வாகத்தில் பிறந்த தேதிகளைச் சேர்க்கவும்."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "உங்கள் எல்லாச் சங்கங்களுக்கும் ஒரே கணக்கு."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "சங்கத்தைத் தேர்ந்தெடுக்கவும்"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "திற"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "நீங்கள் இன்னும் எந்தச் சங்கத்திலும் சேர்க்கப்படவில்லை. அழைப்பை ஏற்கவும் அல்லது உங்கள் சங்கத்தை உருவாக்கவும்."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "புதிய சங்கத்தை உருவாக்கவும்"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "சங்கத்தை உருவாக்கவும்"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "நல்வரவு"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "வணக்கம், %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "உங்களை வரவேற்கிறோம். உங்கள் சங்கத்தின் செயல்பாடுகளை ஒரே பார்வையில் காணலாம்."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "உறுப்பினரைச் சேர்க்கவும்"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "எனது உறுப்பினர் பதிவுகள்"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "புதிதாக +%(value0)s"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "கடந்த 30 நாட்களில்"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "ஒன்றிணைந்து சங்கத்தின் ஓர் அங்கமாக"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "வரவிருக்கும் நிகழ்வுகள்"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "அடுத்த நிகழ்வு: %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "அனுபவங்களைப் பகிர்ந்துகொள்ள ஓர் இடம்"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "முடிவடையாத பணிகள்"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "முக்கியமானவை அனைத்தும் ஒரே இடத்தில்"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "நிலுவையில் உள்ள உறுப்பினர் கட்டணங்கள்"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "கட்டணத்தை எதிர்பார்க்கிறது"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "ஒன்றாக"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "உங்கள் குழுக்கள்"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "பங்கேற்போம். ஒன்றிணைவோம்."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "அனைத்து நிகழ்வுகளும்"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "இதுவரை நிகழ்வுகள் இல்லை"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "உங்கள் அடுத்த சந்திப்பு இங்கே தொடங்குகிறது."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "நிகழ்வை உருவாக்கவும்"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "பணிகள் ஒரே பார்வையில்"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "அனைத்துப் பணிகளும்"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "%(value0)s பணியை முடிந்ததாகக் குறிக்கவும்"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "உயர் முன்னுரிமை"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "எல்லாம் முடிந்தது"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "உங்கள் அடுத்த பணிகள் இங்கே தோன்றும்."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "உங்கள் சங்கத்தின் செய்திகள்"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "அனைத்துச் செய்திகளும்"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "இங்கே தொடர்பில் இருங்கள்"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "உங்கள் சங்கத்திற்கான செய்திகளும் தகவல்களும்."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "செய்தியை வெளியிடவும்"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "வரவிருக்கும் பிறந்தநாள்கள்"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "பிறந்தநாள்களைப் பதிவு செய்தவுடன் இங்கே காணலாம்."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "சங்க நிதி"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "பெறப்பட்டதாகப் பதிவுசெய்த கட்டணங்கள்"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "உறுப்பினர் கட்டணங்களை நிர்வகிக்கவும்"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "நானும் என் குடும்பமும்"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "தொடர்பு விவரங்களை நிர்வகிக்கவும்"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "இந்த உறுப்பினர் விலகியதாகக் குறிக்கப்படுவார். ஏற்கெனவே உள்ள தரவு தக்கவைக்கப்படும்."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "இந்தக் கூட்டக் குறிப்புகள் காப்பகத்திற்கு நகர்த்தப்படும்."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "இந்தப் பதிவு நிரந்தரமாக நீக்கப்படும். தொடர்புடைய தரவும் நீக்கப்படலாம்."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "ரத்துசெய்"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "கடைசியாகப் புதுப்பித்தது: %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "திருத்தவும்"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "பதில்கள்"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "பங்கேற்பவர்கள்: %(value0)s"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "பங்கேற்கக்கூடியவர்கள்: %(value0)s"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "மறுத்தவர்கள்: %(value0)s"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "பதிலளிக்க உங்கள் கணக்கு ஓர் உறுப்பினர் பதிவுடன் இணைக்கப்பட்டிருக்க வேண்டும்."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "நிலையை மாற்றவும்"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "சேமி"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "குடும்ப உறுப்பினர்கள்"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "கூட்டக் குறிப்புகளிலுள்ள பணிகள்"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "பணியை உருவாக்கவும்"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "இந்தக் கூட்டக் குறிப்புகளுடன் இதுவரை எந்தப் பணியும் இணைக்கப்படவில்லை."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "மாற்ற வரலாறு"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "உறுப்பினர்கள் பக்கத்திற்குத் திரும்பவும்"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "ஏற்கெனவே உள்ள உறுப்பினர் பட்டியல்களைப் பாதுகாப்பாக இறக்குமதி செய்யவும்."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel வார்ப்புருவைப் பதிவிறக்கு"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "சரிபார்க்கப்பட்ட உறுப்பினர்கள்: %(value0)s"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "இதுவரை எந்தத் தரவும் இறக்குமதியாகவில்லை. முன்னோட்டத்தைச் சரிபார்த்து இறக்குமதியை உறுதிப்படுத்தவும்."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "பெயர்"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "எண்"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "%(value0)s உறுப்பினர்களை இறக்குமதி செய்யவும்"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel கோப்பைத் தேர்ந்தெடு"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "வார்ப்புருவைப் பயன்படுத்தவும் அல்லது இந்த நெடுவரிசைகளைக் கொண்ட XLSX கோப்பைப் பயன்படுத்தவும்:"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "மற்றும்"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". தேதிகளை YYYY-MM-DD வடிவில் இடவும். ஒரு கோப்பில் அதிகபட்சம் 1,000 உறுப்பினர்கள் இருக்கலாம்; கோப்பின் அளவு 2 MB ஐத் தாண்டக் கூடாது."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "உறுப்பினர் பட்டியல் (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "கோப்பைச் சரிபார்க்கவும்"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "பிழை ஏற்பட்டால் முழு இறக்குமதியும் ரத்து செய்யப்படும். பின்னர் “சங்கமும் அணுகல் உரிமைகளும்” பகுதியில் நபர்களை அழைக்கலாம்."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "உங்கள் சங்கம், சீரான நிர்வாகம்"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " “%(value0)s” என்பதற்கு"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "இறக்குமதி"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "உருவாக்கவும் — %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "நிதி நிர்வாகம்"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA பற்று அங்கீகாரங்கள்"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "கடிதங்களும் ஏற்றுமதிகளும்"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "%(value0)s தேடல் …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "%(value0)s தேடல்"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "நிலையின்படி வடிகட்டவும்"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "அனைத்து நிலைகளும்"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "தேடவும்"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "மீட்டமைக்கவும்"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s உறுப்பினர்"
+msgstr[1] "%(counter)s உறுப்பினர்கள்"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "தேர்வு"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "தேதியும் நேரமும்"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "நேரப் பகுதி"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "எழுதியவர்"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "தொகை"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "ஆண்டுக் கட்டணம்"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "செயல்கள்"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s %(value1)s என்பவரின் உறுப்பினர் கட்டணத்தைத் தேர்ந்தெடுக்கவும்"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA ஏற்றுமதி செய்யப்பட்டது"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "திறக்கவும் — %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "மொத்தம் %(pages)s பக்கங்களில் பக்கம் %(current)s · %(counter)s பதிவு"
+msgstr[1] "மொத்தம் %(pages)s பக்கங்களில் பக்கம் %(current)s · %(counter)s பதிவுகள்"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "முந்தையது"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "அடுத்தது"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "பொருந்தும் பதிவுகள் இல்லை"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "இங்கே தொடங்கவும்"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "வேறு தேடலை முயலவும் அல்லது வடிகட்டிகளை மீட்டமைக்கவும்."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "பதிவுகளை உருவாக்கியதும் இங்கே காணலாம்."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "இவர் உடனடியாக %(value0)s சங்கத்திற்கான அணுகலை இழப்பார். இவருடைய தனிப்பட்ட கணக்கு, பிற சங்கங்களுக்கான அணுகல் மற்றும் ஏற்கெனவே உள்ள சங்கத் தரவு தக்கவைக்கப்படும். அணுகலை மீட்டெடுக்கப் புதிய அழைப்பு தேவை."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "உங்கள் சங்கம்"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "சங்கங்களை நிர்வகிக்கவும்"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "வழிசெலுத்தல், சங்கத் தேர்வு மற்றும் PDF ஏற்றுமதிகளில் உங்கள் சங்கத்தை அடையாளம் காட்டும் சின்னம்."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "புதிய உறுப்பினர் கட்டணக் கடிதங்களில் தற்போதைய இலச்சினை இடம்பெறும். ஏற்கெனவே உருவாக்கிய கடிதங்கள் அவற்றின் அசல் தோற்றத்தைத் தக்கவைக்கும்."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "இலச்சினையைச் சேமிக்கவும்"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "இலச்சினையை அகற்றுக"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "அழைப்பு தயார்"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "இந்த இணைப்பு இப்போது மட்டுமே காட்டப்படும். ஏழு நாட்களுக்குச் செல்லுபடியாகும்; ஒருமுறை மட்டுமே பயன்படுத்த முடியும். அழைக்கப்பட்ட நபருடன் மட்டுமே பகிரவும்."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "அழைப்பு இணைப்பு"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "தனிப்பட்ட அழைப்பிற்கான QR குறியீடு"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "அணுகலுக்கான அழைப்பை அனுப்பவும்"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "தனிப்பட்ட அழைப்பின் மூலம் மட்டுமே புதிய கணக்குகளை உருவாக்க முடியும்."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "அழைப்பு இணைப்பை உருவாக்கவும்"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "நிலுவையில் உள்ள அழைப்புகள்"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · %(value1)s வரை"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "திரும்பப் பெறுக"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "நிலுவையில் அழைப்புகள் இல்லை."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "சங்கத்திற்கான அணுகல்"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "நபர்"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "அணுகல்"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "%(value0)s என்பவரின் பங்கு"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "அணுகலை முடிக்க"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "செயல்பாட்டுப் பதிவு"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "கடைசி 50 செயல்கள். உள்ளடக்கம், கடவுச்சொற்கள் மற்றும் அழைப்பு இணைப்புகள் இங்கே சேமிக்கப்படுவதில்லை."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "இதுவரை செயல்பாடுகள் இல்லை."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "பிறகு மீண்டும் முயலவும். உங்கள் கோரிக்கையை இப்போது செயலாக்க முடியவில்லை."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "மேலோட்டத்தைத் திறக்கவும் அல்லது முந்தைய பக்கத்தை மீண்டும் ஏற்றவும்."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "குறிப்பு"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "சங்க நிதிப் பக்கத்திற்குத் திரும்பவும்"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "கடைசி 100 கடிதங்களும் ஏற்றுமதிகளும். சேமித்த கோப்புகளை மீண்டும் பதிவிறக்கலாம்."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "உறுப்பினர் கட்டணக் கடிதங்கள்"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "உருவாக்கப்பட்டது"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "ஆவணம்"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "மின்னஞ்சல் விநியோகம்"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF கோப்பைப் பதிவிறக்கு"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "மீண்டும் அனுப்பும் வரிசையில் சேர்க்கவும்"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP சேவையகம் ஏற்றுக்கொள்வதால் மின்னஞ்சல் பெறுநரைச் சென்றடைந்ததாக உறுதியாகாது. நிலை தெளிவாக இல்லாவிட்டால் முதலில் அஞ்சல் பெட்டி அல்லது அஞ்சல் சேவையகத்தைச் சரிபார்க்கவும். பெறுநர், செய்தி மற்றும் PDF மாறாது."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "மீண்டும் அனுப்பவும். விநியோக நிலை தெளிவாக இல்லாவிட்டால் அதே மின்னஞ்சல் இருமுறை செல்லக்கூடும்."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "இதுவரை கடிதங்கள் உருவாக்கப்படவில்லை."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA ஏற்றுமதிகள்"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "நேரடிப் பற்றுகள்: %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "செயலியில் கைவிடப்பட்டது"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML கோப்பைப் பதிவிறக்கவும்"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "செயலியில் ஏற்றுமதியைக் கைவிடவும்"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "இதனால் வங்கியிலுள்ள நேரடிப் பற்று ரத்தாகாது. ஏற்கெனவே சமர்ப்பித்த கோப்புகளை மீண்டும் சமர்ப்பிக்க வேண்டாம்."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "கோப்பு வங்கியில் சமர்ப்பிக்கப்படவில்லை அல்லது வங்கி அதை முழுமையாக நிராகரித்துவிட்டது."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "இதுவரை SEPA ஏற்றுமதிகள் உருவாக்கப்படவில்லை."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA நேரடிப் பற்று · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "தனிப்பட்ட உறுப்பினர் கட்டணக் கடிதங்கள்"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "சரிபார்த்துப் பதிவிறக்கிய பிறகு உங்கள் வங்கிச் செயலி வழியாகச் சமர்ப்பிக்கவும்."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "ஒவ்வோர் உறுப்பினர் கட்டணத்திற்கும் அதற்குரிய PDF இணைப்புடன் தனிப்பட்ட மின்னஞ்சல் அனுப்பப்படும்."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "ஒவ்வோர் உறுப்பினர் கட்டணத்திற்கும் ஒரு கடிதம் உருவாக்கப்படும். அனைத்தும் ஒரே PDF கோப்பில் தொகுக்கப்படும்."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "வங்கி விவரங்களும் வார்ப்புருவும்"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "வடிவம் pain.008.001.08 · யூரோ · CORE · கட்டமைக்கப்பட்ட முகவரிகள். சமர்ப்பிப்புக் காலக்கெடுவையும் இந்த வடிவம் ஏற்கப்படுமா என்பதையும் உங்கள் வங்கியிடம் உறுதிப்படுத்தவும். முன்னறிவிப்புகள் ஏற்கெனவே அனுப்பப்பட்டிருக்க வேண்டும். ஏற்றுமதி செய்வதால் பணம் வசூலிக்கப்படாது; கட்டணமும் செலுத்தப்பட்டதாகப் பதிவாகாது."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "அனுப்பும் முன் மின்னஞ்சல் முகவரிகள், பொருள் மற்றும் செய்தியைச் சரிபார்க்கவும். ஒவ்வொரு மின்னஞ்சலிலும் அந்த உறுப்பினருக்குரிய கடிதம் மட்டுமே இணைக்கப்படும். ஏற்கெனவே உள்ள அனுப்புதல் பதிவுகள் மீண்டும் உருவாக்கப்படாது."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "வார்ப்புருவில் உறுப்பினர் விவரங்கள் நிரப்பப்படும். ஏற்கெனவே உள்ள கடிதங்களின் எண்ணும் உள்ளடக்கமும் மாறாது. PDF உருவாக்குவது மட்டும் முன்னறிவிப்பை அனுப்பாது."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "அனைத்தையும் தேர்ந்தெடுக்கவும்"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "தேர்வை நீக்கவும்"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "பெறுநர்களைச் சரிபார்க்கவும்"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "பெறுநர்களைச் சரிபார்த்துவிட்டேன். PDF இணைப்புகளுடன் இந்த மின்னஞ்சல்களை அனுப்ப விரும்புகிறேன்."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "ஏற்றுமதியைச் சரிபார்க்கவும்"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "முன்னோட்டத்தைக் காட்டவும்"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML கோப்பைப் பதிவிறக்கு"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "மின்னஞ்சல்களை அனுப்பும் வரிசையில் சேர்க்கவும்"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "கடிதங்களை PDF ஆக உருவாக்கு"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "ஏற்றுமதிக்குத் தயார்"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "நேரடிப் பிடித்தங்கள்"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "மொத்தத் தொகை"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "வசூலிப்பவர்"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "கணக்கு"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "வசூல் தேதி"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "பற்று அங்கீகாரம்"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "கோப்பு DK கட்டமைப்பின்படி சரிபார்க்கப்படுகிறது. இது குறிப்பிட்ட வங்கியின் விதிகள் பின்பற்றப்பட்டதையோ கணக்கில் உண்மையில் வசூல் செய்ய முடியுமா என்பதையோ உறுதிப்படுத்தாது."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "கடித முன்னோட்டம் · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · செலுத்த வேண்டிய தேதி: %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "முன்னறிவிப்பு: %(value1)s அன்று %(value2)s (%(value3)s) கணக்கிலிருந்து %(value0)s வசூலிக்கப்படும்."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "வசூலிப்பவர் அடையாள எண்: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "பற்று அங்கீகாரக் குறிப்பு எண்: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "%(value0)s என்பவருக்குப் பணம் அனுப்பவும்"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "கட்டணக் குறிப்பு: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "பற்று அங்கீகாரங்களுக்குத் திரும்பவும்"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "உண்மையில் வழங்கப்பட்ட SEPA CORE நேரடிப் பற்று அங்கீகாரத்திலுள்ள விவரங்கள்."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "பற்று அங்கீகாரத்தைச் சேமிக்கவும்"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "வங்கி விவரங்களும் வசூல் அங்கீகாரங்களும் பாதுகாப்பான இடத்தில்."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "பற்று அங்கீகாரத்தை உருவாக்கவும்"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "செயலற்றது"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "இதுவரை பற்று அங்கீகாரங்கள் இல்லை"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "நேரடிப் பற்று முறையில் உறுப்பினர் கட்டணம் வசூலிக்கக் கையொப்பமிட்ட அங்கீகாரத்தைப் பதிவு செய்யவும்."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "ஒரே அனுப்புநர், ஒரே வார்ப்புரு. உங்கள் சங்கத்திற்கான தனிப்பட்ட கடிதங்கள்."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "வங்கி விவரங்கள் உறுப்பினர் கட்டணக் கடிதங்களுக்கும் SEPA ஏற்றுமதிகளுக்கும் பயன்படுத்தப்படும்."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "சங்கத்தின் IBAN சேமிக்கப்பட்டுள்ளது."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "வார்ப்புரு மாறிகள்"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "உரையும் இந்த மாறிகளும் மட்டுமே அனுமதிக்கப்படும். ஏற்கெனவே உள்ள கடிதங்கள் அவற்றின் அசல் வார்ப்புருவைத் தக்கவைக்கும்."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "வார்ப்புருவைச் சேமிக்கவும்"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "மொழியைத் தேர்ந்தெடுக்கவும்"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "வெளிர் தோற்றத்தை இயக்கவும்"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "இருண்ட தோற்றத்தை இயக்கவும்"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "இருண்ட தோற்றம்"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "உங்கள் சங்கத்தை அமைக்கவும்"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "உங்கள் கணக்கு தயார். இரு காரணி அங்கீகாரத்தை இப்போது இயக்கவும்."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "கடவுச்சொல்லைத் தேர்ந்தெடுக்கவும். அடுத்து அங்கீகரிப்புச் செயலி மூலம் உங்கள் கணக்கைப் பாதுகாக்கவும்."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "கணக்கை அமைக்கவும்"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "இந்த அமைப்பு இணைப்பு ஒரு மணி நேரத்திற்குச் செல்லுபடியாகும். இதை ஒருமுறை மட்டுமே பயன்படுத்த முடியும்."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "கடவுச்சாவி மூலம் உள்நுழைக"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "அணுகல் விசைகள்"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "அணுகல் சாவி மூலம் கடவுச்சொல் இல்லாமல் உள்நுழையலாம். YubiKey பயன்படுத்த உலாவியில் “பாதுகாப்புச் சாவி” என்பதைத் தேர்ந்தெடுத்து வழிமுறைகளைப் பின்பற்றவும்."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "இந்த அணுகல் சாவியை அகற்ற, முதலில் வேறோர் அணுகல் சாவி அல்லது அங்கீகரிப்புச் செயலியை அமைக்கவும்."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "“%(name)s” என்பதை அகற்று"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "அகற்றுவதை உறுதிப்படுத்துக"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "அணுகல் சாவிகளை நிர்வகிக்க, வெளியேறி அணுகல் சாவியுடன் மீண்டும் உள்நுழையவும். பிறகு ஐந்து நிமிடங்களுக்குள் “எனது கணக்கு” பகுதியைத் திறக்கவும்."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "அணுகல் சாவியின் பெயர்"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "எ.கா. எனது சாவிக்கொத்திலுள்ள YubiKey"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "அணுகல் சாவியைச் சேர்க்கவும்"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "இந்த உலாவியால் இப்பக்கத்தில் அணுகல் சாவிகளைப் பயன்படுத்த முடியாது. அணுகல் சாவிகளை ஆதரிக்கும் உலாவியில் HTTPS முகவரியைத் திறக்கவும்."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "அணுகல் சாவியை உறுதிப்படுத்த உலாவியின் வழிமுறைகளைப் பின்பற்றவும்."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "அணுகல் சாவி உறுதிப்படுத்தப்படவில்லை. மீண்டும் முயலலாம்."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "இந்த அணுகல் சாவி ஏற்கெனவே உங்கள் கணக்கில் பதிவாகியுள்ளது."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "கோரப்பட்ட அணுகல் சாவியை இந்தச் சாதனம் ஆதரிக்கவில்லை. PIN அல்லது உடலளவியல் அடையாளச் சரிபார்ப்பு வசதியுள்ள FIDO2 பாதுகாப்புச் சாவியை முயலவும்."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "ஏதோ தவறு ஏற்பட்டது. பக்கத்தை மீண்டும் ஏற்றி முயலவும்."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "அணுகல் சாவிகளைப் பயன்படுத்த உலாவியில் JavaScript ஐ இயக்கவும்."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "சங்கத்தில் உங்களுக்குள்ள பங்கிற்கு இரு காரணி அங்கீகாரம் தேவை. சங்கத் தரவை அணுக அணுகல் சாவி அல்லது அங்கீகரிப்புச் செயலியை அமைக்கவும்."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "அங்கீகரிப்புச் செயலி"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "கடவுச்சொல்லையும் செயலி வழங்கும் குறியீட்டையும் பயன்படுத்தி உள்நுழையலாம்."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "அங்கீகரிப்பு செயலியை முடக்கு"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "உங்கள் கடவுச்சொல்லைத் தேர்ந்தெடுக்கவும். அடுத்த படியில் அணுகல் சாவி அல்லது அங்கீகரிப்புச் செயலி மூலம் கணக்கைப் பாதுகாக்கவும்."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "தற்போதைய கடவுச்சொல் தவறானது."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "அணுகல் சாவி மூலம் உள்நுழைவு"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "அணுகல் சாவி சேர்க்கப்பட்டது"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "அணுகல் சாவி சேமிக்கப்பட்டது."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "அணுகல் சாவி அகற்றப்பட்டது."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "அங்கீகரிப்புச் செயலியின் குறியீடு தவறானது. புதிய குறியீட்டைப் பயன்படுத்தவும்."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "உங்கள் பாதுகாப்புச் சாவிகளை நிர்வகிக்க அணுகல் சாவியுடன் மீண்டும் உள்நுழையவும்."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "நீங்கள் ஏற்கெனவே உள்நுழைந்திருக்கிறீர்கள்."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "அதிகபட்சம் 80 எழுத்துக்குறிகள் கொண்ட பெயரை உள்ளிடவும்."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "அணுகல் சாவி சேமிக்கப்பட்டது. புதிய அணுகல் சாவியுடன் உள்நுழையவும்."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "அணுகல் சாவி அகற்றப்பட்டது"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "அணுகல் சாவி அகற்றப்பட்டது. மீண்டும் உள்நுழையவும்."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "இந்த முகவரியில் அணுகல் சாவி மூலம் உள்நுழைய முடியாது."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "அணுகல் சாவி மூலம் உள்நுழைய முடியவில்லை. மீண்டும் தொடங்கவும்."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "அணுகல் சாவியை அமைக்க முடியவில்லை. மீண்டும் முயலவும்."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "முதலில் வேறோர் அணுகல் சாவி அல்லது அங்கீகரிப்புச் செயலியை அமைக்கவும்."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "அங்கீகரிப்புச் செயலியை அமைக்க அணுகல் சாவியுடன் மீண்டும் உள்நுழையவும்."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "உங்கள் உள்நுழைவை உறுதிப்படுத்தவும்"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "அங்கீகரிப்புச் செயலியில் இப்போது காட்டப்படும் ஆறு இலக்கக் குறியீட்டை உள்ளிடவும்."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "வேறொரு கணக்கைப் பயன்படுத்தவும்"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "இந்தக் கணக்கில் உள்நுழைய அணுகல் சாவியைப் பயன்படுத்தவும்."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "உங்கள் உள்நுழைவு முயற்சி காலாவதியாகிவிட்டது. மின்னஞ்சல் முகவரியையும் கடவுச்சொல்லையும் மீண்டும் உள்ளிடவும்."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "சங்கக் கணக்கின் IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "EUR போன்ற மூன்று எழுத்து நாணயக் குறியீட்டை உள்ளிடவும்."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "வங்கியிலிருந்து ஏற்றுமதி செய்த கோப்பு (CSV அல்லது CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "அதிகபட்சம் 5 MB மற்றும் 10,000 பரிவர்த்தனைகள். கணக்கில் பதிவான பரிவர்த்தனைகளுக்குப் பரிந்துரைக்கப்படும் வடிவம் CAMT V8 XML."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "கோப்பின் அளவு 5 MB அல்லது அதற்கும் குறைவாக இருக்க வேண்டும்."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "தசமப் பிரிப்பான்"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "காற்புள்ளி: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "புள்ளி: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "வழங்கப்படவில்லை"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "தொகை நெடுவரிசையை அல்லது பற்று, வரவு ஆகிய இரு நெடுவரிசைகளையும் பொருத்தவும்."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "ஒவ்வொரு CSV நெடுவரிசையையும் ஒரு புலத்துடன் மட்டுமே பொருத்த முடியும்."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "பிரிக்கப்பட்ட தொகைகள் உட்பட ஏற்கெனவே உள்ள வகை ஒதுக்கீடுகளை மாற்றவும்"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "ஒரே முறையில் அதிகபட்சம் 500 பரிவர்த்தனைகளைத் தேர்ந்தெடுக்கவும்."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "குறியுடனான பிரிப்புத் தொகை"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "இனிவரும் பரிவர்த்தனைகளுக்கான விதியாகச் சேமிக்கவும்"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "பொருந்த வேண்டிய கூடுதல் உரை (விருப்பத்தேர்வு)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "எடுத்துக்காட்டாக, ஒரே நிறுவனம் தண்ணீருக்கும் மின்சாரத்திற்கும் கட்டணம் விதித்தால் “மின்சாரம்” என்று உள்ளிடலாம். இந்த விதி ஒரு வகையைப் பரிந்துரைக்கும்; அதை நீங்கள் உறுதிப்படுத்தலாம்."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "வங்கிக் கணக்கு அறிக்கை அல்லது இருப்புத் தொகைகளுக்கான சான்று"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "அறிக்கையில் உள்ள கணக்கு"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "கணக்கில் பதிவான தேதி"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "மதிப்புத் தேதி"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "தனி வரவு நெடுவரிசை"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "தனி பற்று நெடுவரிசை"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "நாணயம்"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "பரிவர்த்தனையின் மறுதரப்பு"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "மறுதரப்பின் IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "பணம் செலுத்தியதற்கான குறிப்பு"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "பரிவர்த்தனை விளக்கம்"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "வங்கிக் குறிப்பு எண்"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "முழுப் பரிவர்த்தனைக் குறிப்பு எண்"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "வங்கிப் பரிவர்த்தனை வகை"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "தொகை தவறானது. தசமப் பிரிப்பானையும் நெடுவரிசைப் பொருத்தத்தையும் சரிபார்க்கவும்."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "தொகை தவறானது."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "தொகை மிக அதிகமாக உள்ளது."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "தேதி தவறானது. DD.MM.YYYY, DD.MM.YY, YYYY-MM-DD மற்றும் DD/MM/YYYY வடிவங்கள் ஏற்கப்படும்."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "இந்த CSV எழுத்துக் குறியாக்கம் ஆதரிக்கப்படவில்லை."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "CSV அல்லது CAMT XML கோப்பைப் பதிவேற்றவும்."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV கோப்பின் தலைப்பு வரியில் அதிகபட்சம் 80 நெடுவரிசைகள் இருக்கலாம்."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV வரிகளில் நெடுவரிசைகளின் எண்ணிக்கை வேறுபடுகிறது."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "ஒரு CSV புலம் மிக நீளமாக உள்ளது."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "ஒரே முறையில் அதிகபட்சம் 10,000 பரிவர்த்தனைகளை இறக்குமதி செய்யலாம்."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV கோப்பு காலியாக உள்ளது அல்லது செல்லுபடியாகவில்லை."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV கோப்பில் பரிவர்த்தனைகள் இல்லை."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "அறிக்கையிலுள்ள கணக்கு தேர்ந்தெடுத்த சங்கக் கணக்குடன் பொருந்தவில்லை."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "நாணயம் சங்கக் கணக்கின் நாணயத்துடன் பொருந்தவில்லை."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "பற்று மற்றும் வரவுத் தொகைகள் நேர்மறையாக இருக்க வேண்டும். இரு பக்கங்களில் ஒன்றில் மட்டுமே தொகை இருக்கலாம்."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV வரி %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "XML செல்லுபடியாகவில்லை அல்லது பாதுகாப்பற்றது. DTD மற்றும் வெளிப்புற உருப்படிகள் அனுமதிக்கப்படவில்லை."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "கணக்கில் பதிவான பரிவர்த்தனைகளைக் கொண்ட CAMT.053 V2 அல்லது V8 XML ஏற்றுமதிக் கோப்பைத் தேர்ந்தெடுக்கவும்."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT கோப்பில் தொகை இல்லை."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT அறிக்கையில் வேறொரு நாணயம் உள்ளது."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT தொகைகளின் முன் கூட்டல் அல்லது கழித்தல் குறி இருக்கக் கூடாது."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMT பற்று அல்லது வரவுக் குறியீடு இல்லை அல்லது தெளிவாக இல்லை."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT கோப்பில் வங்கிக் கணக்கு அறிக்கை இல்லை."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT கோப்பில் வேறொரு கணக்கு உள்ளது. ஒவ்வொரு சங்கக் கணக்கையும் தனித்தனியாக இறக்குமதி செய்யவும்."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT கோப்பில் கணக்கில் பதிவாகாத பரிவர்த்தனைகள் உள்ளன. கணக்கில் பதிவானவற்றை மட்டும் ஏற்றுமதி செய்யவும்."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "CAMT தொகுப்பில் தனித்தனி தொகைகள் இல்லை. ஒவ்வொரு உருப்படியும் விவரிக்கப்பட்ட ஏற்றுமதியைப் பயன்படுத்தவும்."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "CAMT வரி உருப்படியில் வேறொரு நாணயம் பயன்படுத்தப்பட்டுள்ளது."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "CAMT வரி உருப்படியில் எதிர்மறைத் தொகை உள்ளது."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMT பற்று அல்லது வரவுக் குறியீடு செல்லுபடியாகவில்லை."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT வரி உருப்படிகளின் கூட்டுத்தொகை கணக்கில் பதிவான தொகைக்குச் சமமாக இல்லை."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT கோப்பில் கணக்கில் பதிவான பரிவர்த்தனைகள் இல்லை."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "வங்கிப் பரிவர்த்தனைகளும் ஆண்டுக் கணக்கு ஒப்பீடும்"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "இந்தச் சங்கக் கணக்கு ஏற்கெனவே உள்ளது."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "சங்கக் கணக்கு உருவாக்கப்பட்டது"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "சங்கக் கணக்கைச் சேர்க்கவும்"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "பிரிக்கப்பட்ட பரிவர்த்தனைகளைப் பரிவர்த்தனை விவரங்கள் பக்கத்தில் திருத்தவும்."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "விரைவு ஒதுக்கீட்டைப் பயன்படுத்தி வங்கிப் பரிவர்த்தனை வகைப்படுத்தப்பட்டது"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "வகைப்படுத்திய பரிவர்த்தனைகள்: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "தக்கவைத்த ஏற்கெனவே உள்ள ஒதுக்கீடுகள்: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "கோப்பு காலியாக உள்ளது அல்லது மிகப் பெரியதாக உள்ளது."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "வங்கி இறக்குமதி முன்னோட்டம் உருவாக்கப்பட்டது"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "இந்தக் கோப்பு ஏற்கெனவே பதிவேற்றப்பட்டுள்ளது. முந்தைய இறக்குமதியைப் பார்க்கலாம்."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "வங்கியிலிருந்து ஏற்றுமதி செய்த கோப்பைப் பதிவேற்றவும்"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "கிடைத்தால் கணக்கில் பதிவான பரிவர்த்தனைகளுக்கான CAMT V8 XML ஏற்றுமதியைத் தேர்ந்தெடுக்கவும். நெடுவரிசைகளைப் பொருத்தி CSV-CAMT V2/V8 மற்றும் CSV-MT940 கோப்புகளையும் இறக்குமதி செய்யலாம். எளிய உரை வடிவிலான MT940 ஆதரிக்கப்படவில்லை."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "இந்தக் கோப்பு ஏற்கெனவே இறக்குமதி செய்யப்பட்டது."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "வங்கி இறக்குமதிக்கான நெடுவரிசைப் பொருத்தம் உறுதிப்படுத்தப்பட்டது"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "முன்னோட்டத்தில் காட்டப்பட்ட பரிவர்த்தனைகளை இறக்குமதி செய்ய விரும்புவதை உறுதிப்படுத்தவும்."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "முதலில் CSV நெடுவரிசைப் பொருத்தத்தை உறுதிப்படுத்தவும்."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "முன்னோட்டம் மாறிவிட்டது. அதைச் சரிபார்த்து மீண்டும் உறுதிப்படுத்தவும்."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "வங்கிப் பரிவர்த்தனைகள் இறக்குமதி செய்யப்பட்டன"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "இறக்குமதியான பரிவர்த்தனைகள்: %(count)s. நகல்களாக இருக்கலாம் எனத் தவிர்க்கப்பட்டவை: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "வங்கி இறக்குமதியைச் சரிபார்க்கவும்"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "வங்கியின் அசல் ஏற்றுமதிக் கோப்பு பதிவிறக்கப்பட்டது"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "இந்த வகை ஏற்கெனவே உள்ளது."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "வங்கிப் பரிவர்த்தனை வகை மாற்றப்பட்டது"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "வங்கிப் பரிவர்த்தனை வகை உருவாக்கப்பட்டது"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "வங்கிப் பரிவர்த்தனை வகைகள்"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "ஒரு விதிக்கு ஒரே ஒரு வகையும் மறுதரப்பின் IBAN அல்லது வசூலிப்பவர் அடையாள எண்ணும் தேவை."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "விதிக்காகக் குறிப்பிடும் கூடுதல் உரை இந்தப் பரிவர்த்தனையில் இடம்பெற வேண்டும்."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "வங்கிப் பரிவர்த்தனை வகைப்படுத்தப்பட்டு விதி உருவாக்கப்பட்டது"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "வங்கிப் பரிவர்த்தனை வகைப்படுத்தப்பட்டது"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "வகை ஒதுக்கீடு சேமிக்கப்பட்டது."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "வங்கிப் பரிவர்த்தனையை வகைப்படுத்தவும்"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "வங்கிப் பரிவர்த்தனைக்கான வகை ஒதுக்கீட்டு விதி இயக்கப்பட்டது"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "வங்கிப் பரிவர்த்தனைக்கான வகை ஒதுக்கீட்டு விதி முடக்கப்பட்டது"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "ஆண்டுக் கணக்கு ஒப்பீட்டிற்கான வங்கி இருப்புத் தொகைகள் பதிவு செய்யப்பட்டன"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "%(year)s ஆம் ஆண்டின் கணக்கு ஒப்பீடு"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "விதியானது IBAN அல்லது வசூலிப்பவர் அடையாள எண், பரிவர்த்தனையின் திசை மற்றும் குறிப்பிடப்பட்ட விளக்கம் ஆகியவற்றைப் பொருத்திப் பார்க்கும்."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "பொருந்தும் விதிகள் பல்வேறு வகைகளைப் பரிந்துரைக்கின்றன. ஒரு வகையை நீங்களே தேர்ந்தெடுக்கவும்."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "நகலாக இருக்கக்கூடிய ஒவ்வொரு பரிவர்த்தனையையும் இறக்குமதி செய்ய வேண்டுமா அல்லது தவிர்க்க வேண்டுமா எனத் தேர்ந்தெடுக்கவும்."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "குறைந்தது ஒரு வகையையாவது ஒதுக்கவும்."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "இந்த வகை வேறொரு சங்கத்திற்கு உரியது."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "பிரிப்புத் தொகைகளின் கூட்டுத்தொகை வங்கிப் பரிவர்த்தனையின் தொகைக்குச் சரியாகச் சமமாக இருக்க வேண்டும்."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "பிரிப்புத் தொகைகளின் குறி வங்கிப் பரிவர்த்தனைத் தொகையின் குறியைப் போலவே இருக்க வேண்டும். அவை பூஜ்ஜியமாக இருக்கக் கூடாது."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} ஆம் ஆண்டிற்கான உறுப்பினர் கட்டணம்"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"அன்புள்ள {mitglied},\n"
+"\n"
+"{jahr} ஆம் ஆண்டிற்கான உங்கள் உறுப்பினர் கட்டணமான {betrag} தொகையைச் செலுத்தவும்.\n"
+"\n"
+"கட்டண வகை: {beitragsart}\n"
+"உறுப்பினர் எண்: {mitgliedsnummer}\n"
+"செலுத்த வேண்டிய தேதி: {faelligkeit}\n"
+"\n"
+"எங்கள் சங்கத்திற்கு ஆதரவு அளிப்பதற்கு நன்றி."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"அன்புடன்,\n"
+"சங்க நிர்வாகக் குழு"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "கணக்கின் பெயர்"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "நீலம்"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "பச்சை"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "நீலப்பச்சை"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "ஊதா"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "இளஞ்சிவப்பு"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "ஆரஞ்சு"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "சிவப்பு"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "சாம்பல்"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "நிறம்"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "சொந்தக் கணக்குகளுக்கிடையிலான பணப் பரிமாற்றம்"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "பற்று"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "வரவு"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "உரை: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "தொடக்க இருப்பு"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "வங்கி அறிக்கையின்படி இறுதி இருப்பு"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "உள்ளடக்கம்"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "மறுதரப்பு / கட்டணக் குறிப்பு"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "வகை ஒதுக்கீடு"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "மன்றம்"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "செயல்"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "வடிவம்"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "பரிவர்த்தனைகள்"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "பொருத்த முறை"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "செல்லுபடியாகும் இறுதித் தேதி"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "இருப்பு"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "குறிப்பு"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "%(current_year)s ஆம் ஆண்டின் கணக்கு ஒப்பீடு"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "வகை ஒதுக்கப்படாத பரிவர்த்தனைகள் மட்டும்"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "வடிகட்டவும்"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "%(year)s ஆம் ஆண்டின் கணக்கை ஒப்பிடவும்"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "தேர்ந்தெடுக்கப்பட்ட பரிவர்த்தனைகள்"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "ஒரு வகையைத் தேர்ந்தெடுக்கவும் …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "தேர்ந்தெடுத்த அனைத்திற்கும் ஒதுக்கவும்"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "தேர்ந்தெடுத்தவை: %(count)s"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "வகை ஒதுக்கீடு சேமிக்கப்படுகிறது …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "வகை ஒதுக்கீட்டைச் சேமிக்க முடியவில்லை."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "சேமித்ததை உறுதிப்படுத்த முடியவில்லை. பக்கத்தை மீண்டும் ஏற்றி வகை ஒதுக்கீட்டைச் சரிபார்க்கவும்."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "இந்தப் பக்கத்திலுள்ள அனைத்துப் பரிவர்த்தனைகளையும் தேர்ந்தெடுக்கவும்"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "%(booked_on)s தேதியிட்ட %(amount)s பரிவர்த்தனையைத் தேர்ந்தெடுக்கவும்"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "மறுதரப்பு தெரியவில்லை"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "%(booked_on)s தேதியிட்ட %(amount)s பரிவர்த்தனையின் வகை"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "பிரிக்கப்பட்ட பரிவர்த்தனை"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "விவரங்கள் / பிரிப்பு"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "இந்தத் தேர்வுக்குப் பொருந்தும் பரிவர்த்தனைகள் இல்லை."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "மொத்தம் %(num_pages)s பக்கங்களில் இது %(number)s ஆம் பக்கம்"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "வகை ஒதுக்கீட்டு விதிகள்"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "விதிகள் வகைகளைப் பரிந்துரைக்கும். ஏற்கெனவே உள்ள ஒதுக்கீடுகள் தக்கவைக்கப்படும்."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· உருவாக்கிய நேரம்: %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "இயக்கவும்"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "ஒரு பரிவர்த்தனையை வகைப்படுத்தும்போது எதிர்காலப் பரிவர்த்தனைகளுக்கான விதியைச் சேமிக்கலாம்."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "நிதி நிர்வாகம்"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "மின்சாரம், தண்ணீர் போன்ற சேவைகள், நன்கொடைகள் மற்றும் பிற சங்கப் பரிவர்த்தனைகளுக்கான வகைகள்."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "உங்கள் வகைகள்"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "வகை ஒதுக்கீடுகளை ஒரே பார்வையில் அடையாளம் காண நிறங்கள் உதவும்."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "வரவு மற்றும் செலவு"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "உங்கள் முதல் வகையை உருவாக்கவும்"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "எடுத்துக்காட்டாக, “மின்சாரம்” அல்லது “உறுப்பினர் கட்டணங்கள்” என்ற வகையைச் சேர்க்கலாம்."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "வகையைத் திருத்தவும்"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "புதிய வகை"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "பெயர், நிறம் மற்றும் பயன்பாட்டைப் புதுப்பிக்கவும்."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "பொருளை விளக்கும் பெயரைச் சூட்டினால் பரிவர்த்தனைகளை எளிதில் வகைப்படுத்தலாம்."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "மாற்றங்களைச் சேமிக்கவும்"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "வகையை உருவாக்கவும்"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "முன்னோட்டத்தைத் தயாரிக்கவும்"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "கணக்கை உருவாக்கவும்"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "வங்கிக் கணக்கு அறிக்கைகளை இறக்குமதி செய்யவும், பரிவர்த்தனைகளை வகைப்படுத்தவும், இருப்புத் தொகைகளை ஒப்பிட்டுச் சரிபார்க்கவும்."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "சங்கத்தின் வங்கிக் கணக்குகள்"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "பரிவர்த்தனைகளைத் திறக்கவும்"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "முதலில் சங்கக் கணக்கை அதன் IBAN மூலம் உருவாக்கவும். பிறகு வங்கியிலிருந்து ஏற்றுமதி செய்த கோப்புகளைப் பதிவேற்றலாம்."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "சமீபத்திய இறக்குமதிகள்"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "இதுவரை வங்கி ஏற்றுமதிக் கோப்புகள் எதுவும் பதிவேற்றப்படவில்லை."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "அசல் கோப்பைப் பதிவிறக்கவும்"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "இறக்குமதி முடிந்தது"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "இறக்குமதியான பரிவர்த்தனைகள்: %(imported_count)s. நகல்களாக இருக்கலாம் எனத் தவிர்க்கப்பட்டவை: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "பரிவர்த்தனைகளைப் பார்க்கவும்"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. CSV நெடுவரிசைகளைப் பொருத்தவும்"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "பரிந்துரைத்த நெடுவரிசைகளையும் தசமப் பிரிப்பானையும் சரிபார்க்கவும். நாணயம் குறிப்பிடப்படாத இடங்களில் %(currency)s பயன்படுத்தப்படும்."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "நெடுவரிசைப் பொருத்தமும் அசல் தரவின் முன்னோட்டமும்"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "நெடுவரிசைப் பொருத்தத்தைச் சரிபார்த்துச் சேமிக்கவும்"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "பரிவர்த்தனைகளைச் சரிபார்க்கவும்"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "கண்டறிந்த பரிவர்த்தனைகள்: %(count)s. முன்னோட்டம் முதல் 200 பரிவர்த்தனைகளைக் காட்டுகிறது. உறுதிப்படுத்திய அனைத்துப் பரிவர்த்தனைகளும் இறக்குமதியாகும்."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMT அறிக்கையிலுள்ள இருப்புத் தொகைகள்"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "இறுதி இருப்பு"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s அன்று: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "இந்த இருப்புகள் குறிப்பிட்ட அறிக்கைக்கு மட்டுமே பொருந்தும். ஆண்டிற்கான இருப்புத் தொகைகளை ஆண்டுக் கணக்கு ஒப்பீட்டில் தனியாகப் பதிவு செய்யவும்."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "நகலாக இருக்கலாம்"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "இந்தப் பரிவர்த்தனை கோப்பில் பலமுறை தோன்றுகிறது"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "பரிந்துரை: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "நகலாக இருக்கக்கூடியவற்றைப் பற்றித் தீர்மானிக்கவும்"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "இந்தப் பதிவுகள் ஏற்கெனவே இறக்குமதியான பரிவர்த்தனைகளை ஒத்திருக்கின்றன. அவை உண்மையிலேயே தனித்தனியாகச் செய்யப்பட்ட தொடர்ச்சியான கட்டணங்களாகவும் இருக்கலாம்."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "வரி %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "ஒரு செயலைத் தேர்ந்தெடுக்கவும்"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "ஏற்கெனவே உள்ளது — தவிர்க்கவும்"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "தனிப் பரிவர்த்தனை — இறக்குமதி செய்யவும்"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "கணக்கு, தொகைகள் மற்றும் முன்னோட்டத்தைச் சரிபார்த்துவிட்டேன். இந்தப் பரிவர்த்தனைகளை இறக்குமதி செய்ய விரும்புகிறேன்."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "பரிவர்த்தனைகளை இறக்குமதி செய்யவும்"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "வங்கிக் கணக்கு நிர்வாகம்"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "வங்கிப் பரிவர்த்தனைகள்"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "வகைகள்"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "மறுதரப்பின் IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "மதிப்புத் தேதி"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "வங்கியின் அசல் ஏற்றுமதிக் கோப்பு"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "வகையும் பிரிப்புத் தொகைகளும்"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "ஒரு பரிவர்த்தனையைப் பல வகைகளாகப் பிரிக்கலாம். மொத்தம் %(amount)s %(currency)s ஆக இருக்க வேண்டும். மற்றொரு பிரிப்பைச் சேர்க்கக் கூடுதல் வரியை நிரப்பிச் சேமிக்கவும்."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "பரிந்துரை: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "வகை ஒதுக்கீடு %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "வகை ஒதுக்கீட்டைச் சேமிக்கவும்"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "புதிய வகையை உருவாக்கவும்"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · கணக்கில் பதிவான தேதியின்படி"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "இறக்குமதி செய்த பரிவர்த்தனைகள்"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "பரிமாற்றங்கள் உட்பட மொத்த வரவு"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "பரிமாற்றங்கள் உட்பட மொத்தச் செலவு"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "வகை ஒதுக்கப்படாத பரிவர்த்தனைகள்"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "இறக்குமதி செய்த பதிவுகளின் தேதிகள்: %(booked_on)s முதல் %(other_booked_on)s வரை."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "கணக்கு ஒப்பீடு தொகைகள் பொருந்துகின்றனவா என்பதைச் சரிபார்க்கும். பதிவுகளின் முழுமை, ஆதார ஆவணங்கள், பிற கணக்குகள் மற்றும் சில்லறை ரொக்க இருப்பைத் தனியாகச் சரிபார்க்கவும்."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "தொடக்க இருப்பு: %(opening_balance)s %(currency)s · கணக்கிடப்பட்ட இறுதி இருப்பு: %(expected)s %(currency)s · வங்கி அறிக்கையின்படி இறுதி இருப்பு: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "வேறுபாடு: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "கணக்கை ஒப்பிட்டுச் சரிபார்க்கத் தொடக்க இருப்பையும் இறுதி இருப்பையும் உள்ளிடவும்."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "வகை ஒதுக்கப்படாத பரிவர்த்தனைகளைச் சரிபார்க்கவும்"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "வகை வாரியான மொத்தத் தொகைகள்"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "சொந்தக் கணக்குகளுக்கிடையிலான பணப் பரிமாற்றம் — தனியாகச் சரிபார்க்கவும்"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "இதுவரை எந்தப் பரிவர்த்தனையும் வகைப்படுத்தப்படவில்லை."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "வங்கி அறிக்கையிலுள்ள இருப்புத் தொகைகள்"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "இருப்புத் தொகைகளைச் சேமித்து ஒப்பிடவும்"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "சாதன அமைப்புகள்"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "வரிசைப்படுத்தும் அடிப்படை"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "இயல்புநிலை"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "வரிசை"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "ஏறுவரிசை"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "இறங்குவரிசை"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "வரிசைப்படுத்தவும்"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "உறுப்பினர் கட்டண அறிவிப்பு %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "உறுப்பினர் கட்டணம்"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "செலுத்த வேண்டிய தேதி: %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA நேரடிப் பற்று முன்னறிவிப்பு: %(debtor)s பெயரிலுள்ள %(iban)s கணக்கிலிருந்து %(date)s அன்று %(amount)s வசூலிப்போம்."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "%(date)s தேதிக்குள் %(amount)s தொகையைப் பின்வரும் கணக்கிற்கு அனுப்பவும்:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "உறுப்பினர் கட்டண அறிவிப்பு. மதிப்புக் கூட்டு வரி தனியாகக் குறிப்பிடப்படவில்லை."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · உறுப்பினர் கட்டணங்கள்"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "பக்கம் %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "%(format)s வடிவில் ஏற்றுமதி செய்யவும்"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "அழைப்பு"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "அணுகல் சாவி"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "வங்கித் தரவு இறக்குமதி"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "ஆண்டுக் கணக்கு ஒப்பீடு"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "சேவையக நிர்வாகி பல காரணி அங்கீகாரத்தை மீட்டமைத்தார்"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "நிறுவல் முடிந்தது"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "மாதிரித் தரவு உருவாக்கப்பட்டது"

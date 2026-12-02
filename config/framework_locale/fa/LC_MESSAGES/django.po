@@ -1,0 +1,27 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "در این مورد، «%(name)s» مورد تجاوز قرار گرفته است."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "اطمینان حاصل کنید که این مقدار یک عدد از اندازه گام %(limit_value)s است، شروع به %(offset)s، به عنوان مثال %(offset)s, %(valid_value1)s, %(valid_value2)s, و غیره."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "مطمئن شوید که این مقدار چند مرحله از اندازه %(limit_value)s است."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "این رمز عبور خیلی کوتاه است. باید حداقل %d کاراکتر داشته باشد."
+msgstr[1] "این رمز عبور خیلی کوتاه است. باید حداقل %d کاراکتر داشته باشد."

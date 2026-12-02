@@ -7,7 +7,20 @@ import pyotp
 from django.conf import settings
 from django.db import transaction
 from django.utils import timezone
-from .models import Audit, Throttle, TwoFactor
+from .models import Audit, Passkey, Throttle, TwoFactor
+
+
+def mfa_user_ids():
+    return TwoFactor.objects.filter(enabled=True).order_by().values_list('user_id', flat=True).union(
+        Passkey.objects.order_by().values_list('user_id', flat=True)
+    )
+
+
+def recent_passkey(request):
+    verified_at = request.session.get('passkey_verified_at', 0)
+    key_id = request.session.get('passkey_id')
+    return bool(key_id and 0 <= time.time() - verified_at <= 300
+                and Passkey.objects.filter(pk=key_id, user=request.user).exists())
 
 def cipher():
     return Fernet(base64.urlsafe_b64encode(hashlib.sha256(('mfa:' + settings.SECRET_KEY).encode()).digest()))

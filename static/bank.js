@@ -5,7 +5,7 @@ const bankBulkSave = document.getElementById('bank-bulk-save');
 const bankCount = document.getElementById('bank-selected-count');
 function updateBankSelection() {
   const count = bankChoices.filter(input => input.checked).length;
-  if (bankCount) bankCount.textContent = `${count} ausgewählt`;
+  if (bankCount) bankCount.textContent = bankCount.dataset.label.replace('__COUNT__', new Intl.NumberFormat(document.documentElement.lang).format(count));
   if (bankBulkSave) bankBulkSave.disabled = count === 0;
   if (bankAll) {
     bankAll.checked = count > 0 && count === bankChoices.length;
@@ -36,12 +36,12 @@ document.querySelectorAll('.bank-quick-form').forEach(form => {
     if (!select.value || select.disabled) return;
     const payload = new FormData(form);
     select.disabled = true;
-    status.textContent = 'Zuordnung wird gespeichert …';
+    status.textContent = status.dataset.saving;
     try {
       const response = await fetch(form.action, {method: 'POST', body: payload,
         headers: {'X-Requested-With': 'XMLHttpRequest'}, credentials: 'same-origin'});
       const result = await response.json();
-      if (!response.ok) throw new Error(result.error || 'Zuordnung konnte nicht gespeichert werden.');
+      if (!response.ok) throw new Error(result.error || status.dataset.failed);
       savedValue = select.value;
       const tags = form.closest('td').querySelector('.bank-tags');
       const tag = document.createElement('span');
@@ -54,7 +54,7 @@ document.querySelectorAll('.bank-quick-form').forEach(form => {
     } catch (error) {
       select.value = savedValue;
       status.textContent = error instanceof SyntaxError || error instanceof TypeError
-        ? 'Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen.' : error.message;
+        ? status.dataset.unconfirmed : error.message;
     } finally { select.disabled = false; }
   }
   select.addEventListener('change', save);

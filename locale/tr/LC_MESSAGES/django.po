@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Genel bakış"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Üyeler"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Aileler"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Gruplar"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Etkinlikler"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Kulüp haberleri"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Görevler"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Nöbet çizelgeleri"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Toplantı tutanakları"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Aidatlar ve mali işler"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Doğum günleri"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Erişim mevcut değil"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Sayfa bulunamadı"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Geçici olarak kullanılamaz"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Sadece {curly braces}'de listelenen yer tutucuları izin verilir. hiçbir biçimlendirme, özellik veya kod yoktur."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "Kulübün IBAN'ı"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Kaydedilen IBAN'ı korumak için boş bırakın."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "İki harfli bir ISO ülke kodu girin, örneğin DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1-10 harf, sayılar veya hipenler kullanın."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "Hesap sahibinin IBAN’ı"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Yeni bir yetki için gereklidir. Kaydedilen IBAN'ı korumak için boş bırakın."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Hesap sahibi ile daha kısa bildirim süresi anlaşılmıştır."
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Bu seçeneği yalnızca geçerli bir yetki belgesi varsa etkinleştirin. İmzalama belgesini ayrı olarak saklayın."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Gerçek banka sunum tarihi, reddedilen veya iade edilen koleksiyonlar da dahil olmak üzere girin. XML indirmek sunum olarak sayılmaz."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "İki harfli ISO ülke kodu girin."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Tahsilat yetkisinin tarihi gelecekte olamaz."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Mandat tarihi ile günümüz arasındaki bir banka ödeme tarihi girin."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Daha kısa bir bildirim süresi için anlaşmayı doğrulayın."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Bu yetki, zaten mektuplarda veya dışa aktarmalarda kullanılmıştır. Kimliğinin değiştirilmesi için ayrı bir yetki değişikliği işlemi gerekmektedir ve burada yapılamaz."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Üyelik ücretlerini seçin"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "En fazla 500 üyelik ücreti seçin."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Mektupta belirtilen ödeme yöntemi"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Banka havalesi"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA Doğrudan Borç / Ön bildirim"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "E-posta Konusu"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Kısa e-posta mesajı"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Konu çizgi boşlukları içermemelidir."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "E-posta grubu başına en fazla 100 üyelik ücreti seçin."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Zaten kullanılıyor olan bir borç veren kimliği üzerine yazılabilir değildir. Borç veren kimliğini değiştirmek için yeni yetkilendirmeler gereklidir."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Finansal Modeller Güncellenmiş"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Banka detayları ve şablon kaydedildi."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Bankalar ve Mektup Şablonu"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA talimatı güncellendi"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA talimatı kaydedildi"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA talimatı kaydedildi."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA talimatını düzenleyin"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA talimatı oluşturun"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "Seçilen üyelik ücreti için zaten farklı bir ödeme yöntemiyle ilgili bir e-posta bulunmaktadır. Orijinal ödeme yöntemini seçin."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Önizleme"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Üyelik ücreti mektupları oluşturuldu"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Fatura oluştur"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Üyelik ücretiniz"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Merhaba,\n"
+"\n"
+"Üyeliğiniz için ödeme talep mektubunu ekte bulabilirsiniz. Kulübümüze destek verdiğiniz için teşekkür ederiz.\n"
+"\n"
+"Saygılarımla,\n"
+"Yönetim Kurulu"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Üyelik ücretleri e-posta yoluyla ödeyilemez."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Seçilen üyelik ücreti için zaten bir e-posta gönderimi bulunmaktadır. E-posta arşivinde durumunu kontrol edin."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Belirtilen alıcılara gönderildiğini doğrulayın."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Üyelik ücreti e-postaları kuyruğa alındı. Durumlarını mektup arşivinde kontrol edin."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "faturalar e-posta yoluyla"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Bu teslimat tekrar yapılamaz."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Tekrar göndermeyi doğrulayın. Teslimat durumu belirsizse, yinelenen e-postalar mümkün olabilir."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "Üyelik ücreti e-posta tekrar kuyruğa alındı"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Teslimat yine yapıldı."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "SEPA ve SEPA İhracatları"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Üyelik ücreti mektubu indirildi"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML İhracat"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML dosyası oluştur"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML yeniden indirildi"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Bankanın dosyayı teslim ettiğini veya tamamen reddettiğini doğrulayın."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "SEPA verisi uygulamada silindi."
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Uygulamada boşa harcanan ödemeler dışa aktarılabilir. Bu, herhangi bir banka talimatını iptal etmez. Üyelik ücretleri tekrar dışa aktarılabilir."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Aile"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Muhafızlar"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Grup lideri"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Grup"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "rolü"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Grup üyeleri"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA ön bildiriminin fiilen gönderildiği tarih. PDF oluşturulduğunda bildirim gönderilmez."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Mevcut bir üyelik ücreti veya SEPA dışa aktarma nedeniyle kilitlenmiştir."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Başlangıçtan sonra bitmesi gerekir."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Doğum tarihi gelecekte olmayabilir."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Bu miktar olumsuz olamaz."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Geçerli bir üyelik ücret yılı girin."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Gönderme tarihi gelecekte olmayabilir."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Geçersiz üye."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Ad"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Soyadı"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Parola"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "En az 12 karakter. Bu uygulama için benzersiz bir şifre kullanın."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Şifreyi doğrulayın"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Parolalar eşleşmiyor."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Üye"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Kulüp Logo"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG veya WebP, 2 MB ve 4 milyon piksel kadar."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Geçerli bir e-posta adresi eksik."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "Üyelik ücreti e-postası kuyruğa alındı"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "Üyelik ücreti e-postası, posta sunucusu tarafından alındı"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Üyelik ücreti e-posta gönderimi belirsiz"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "Üyelik ücreti e-posta gönderilmedi"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Üyelik ücreti mektupları için pozitif bir miktar gereklidir."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Üyelik ücreti ve üye aynı kuluba ait olmalıdır."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s* Posta adresi eksik."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Önce mektup ayarlarına hesap sahibini, gönderenin adresini ve kulübün IBAN numarasını girin."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Yazı yazma süresi çok uzun. yazıyı kısaltın veya tekrarlayan yer tutucuları."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA yetkisi eksiktir."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Aktif bir yetki bulunmamaktadır."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Kredi kartı eksik kalıyor."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Logo 2 MB'dan daha büyük olmamalıdır."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Logo, 4 milyon piksel ve 8192 piksel sayfasında olmamalıdır."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Kulüp logosu olarak kalıcı bir görüntü kullanın."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Geçerli bir PNG, JPEG veya WebP dosyasını yüklemek. SVG ve diğer dosya biçimleri izin verilmez."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Kulüp Adı"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Şehir / Yer"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Yönetim"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Yönetim kurulu"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Sayman"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Sekreter"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "aile adı"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "E-posta"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Telefon"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Adres"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Doğum tarihi"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Katılım tarihi"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Üye numarası"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Durum"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Etkin"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Pasif"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Kulüpten ayrıldı"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Grup Adı"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Açıklama"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "Soruşturma"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Tüm Üyeler"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Başlık"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Başlangıç"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Sonuçlar"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Kategori"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "Toplantı"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Eğitim"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "etkinlik"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Diğerleri"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "kabul"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Belki de"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Reddet"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Haberler makale"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Görev"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Son ödeme tarihi"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "Gönderilen"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Açık"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "ilerlemede"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Tamamlandı"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Öncelik"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "Normal"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "Yüksek"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Toplantı tutanağından"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Gönüllü görevi"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "Gönderilen"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Tarih"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Toplantı tutanağı"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Tasarımı"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Onaylandı"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Arşiv"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Aidat türü"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Yıllık ücret (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Yük ( € )"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Üyelik ücreti yılı"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Ödenen tarih"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Ön bildirim gönderildi"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Hesap Sahibi / Borçlu"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Sokak"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Ev Numarası"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "posta kodu"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Ülke Kodu"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (EEA içinde seçmeli)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Kredi Kartı Kimliği"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Önceki: Prefix"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "temalı konu"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Yazı Şablonu"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Sürücü ve Sürücüsü"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Düzenli tahsilat (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "İlk tahsilat (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Tek seferlik tahsilat (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Son tahsilat (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Hesap sahibi"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Yetkili referansı"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "İmza"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Otomatik tahsilat türü"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Hesap Sahibi Sokak"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Hesap Sahibi Şehir"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "İletişim Bilgilendirme Süresi (Kalender Günleri)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Son Banka Gönderimi"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Yetkili kişi mevcut ve aktif durumdadır."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Sırada"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "Gönderme"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Mail Server tarafından kabul edilir"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Gönderilmedi"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Teslimat belirsiz"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "etkinlik"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Üyelik ücreti"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Ücret türleri"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Geçerli bir IBAN girin."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "IBAN uzunluğu veya SEPA ülke kodu geçersiz."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Bu IBAN'ın ulusal hesap kısmı yalnızca sayıları içermelidir."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN şekası geçersizdir."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "Bir BIC, ISO 9362 biçiminde 8 veya 11 karakter içerir."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Geçerli bir borçlunun kimliğini girin."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Alman borçlunun kimliği 18 karakterdir."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Kredi kartı kimlikleri geçersizdir."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Referanslar 1-35 izin verilen SEPA karakterleri gerektirir (sıkıntılar olmadan)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Referanslar, ileri veya izleyen alanları veya çarpışmaları içermez veya // içermez."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Bir SEPA metni, geçersiz karakterler içermekte veya uzunluğunu aşmaktadır. %(maximum)s Karakterleri kontrol edin. İsimleri, adresleri ve ödeme referanslarını doğrulayın."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Kredi kartı bir şehir ve ISO ülke kodu gerektirir."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Bu ihracat profili, borçlunun hesabı için bir BIC gerektirir."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr "Üyelik ücreti iki kez seçildi."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Bir üyelik ücreti veya bununla ilişkili bir kaydınız başka bir kuluba aittir."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr "Üyelik ücreti zaten ödenmiştir."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Üyelik ücreti zaten dışa aktarılmıştır. Mevcut dosyayı tekrar indirin."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": Doğrudan tahsilat miktarı 0.01 ve 999.999.999 arasındadır."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Vade tarihi, TARGET sisteminin açık olduğu ileri bir iş günü olmalıdır."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": SEPA otomatik tahsilat yetkisi bulunmuyor."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Talimat başka bir kuluba aittir."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Yetkili kişi geçersiz veya iptal edilmiştir."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Bu tek seferlik/son mandatı zaten dışa aktarılmıştır."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Hesap sahibi adresi bir şehir ve ISO ülke kodu gerektirir."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Bu ihracat profili bu hesap için bir BIC gerektirir."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Yetkili tarihi gelecektir."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Son banka başvuru tarihi geçersizdir."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Yetkili, en az 36 ay kullanılmamıştır."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Toplama sırası geçersizdir."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "İletişim süresi 1-14 takvim günü olmalıdır."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Ön bildirimin gönderildiği tarih eksik veya gerekli bildirim süresine uyulmamış."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Tek seferlik/son mandatı, yalnızca bir üyelik ücretini içerebilir."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "En az bir açık üyelik ücreti seçin."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Her bir ihracat için 500'den fazla üyelik ücreti alınamaz."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA doğrulama şeması eksik veya geçersiz. Sunucu yöneticisiyle iletişime geçin."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Dosya, DK doğrulama şemasına uymamaktadır. Borçlu ve yetki detaylarını kontrol edin."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Yükümlülük"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s kayıt"
+msgstr[1] "%(counter)s kayıt"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Çok fazla giriş denemesi. 15 dakika sonra tekrar deneyin."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Giriş"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Oturum açılamadı"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Giriş başarısız oldu. E-posta adresinizi ve şifrenizi kontrol edin."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Çıkış"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Çok fazla deneme yapın, daha sonra tekrar deneyin."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Bu davet geçersiz, süresi dolmuş veya zaten kullanılmış."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Bu e-posta için zaten bir hesap bulunmaktadır. Önce giriş yapın ve ardından daveti tekrar açın."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Bu e-posta adresi için zaten bir hesap bulunmaktadır. Önce giriş yapın."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Davet kabul edildi"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Hoş geldiniz! Erişiminiz kurulmuştur."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Ödendi"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Güncelleştirme"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Oluşturuldu"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s kaydedildi."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Edit %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Yaratıcı %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Dışa aktarılan üyelik ücretleri silinemez. Gerekirse, uygulamada dışa aktarma işlemini önce iptal edin."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "üye ayrıldı"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Silindi"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Kaydedildi."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Bu kayıt, üyelik ücretleri için hala kullanılmaktadır ve silinemez."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Üyelikten ayrılışı kaydet"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Arşivle"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Kaydı sil"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Etkinlik tepkisi"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Cevabınız kaydedildi."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Görev Durumu Güncellenmiş"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Güncellenmiş iletişim detayları"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "İletişim bilgileri kaydedildi."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · İletişim Bilgileri"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Kulüp oluşturuldu"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Bir kulüp adı girin. günde üç kulüp oluşturabilirsiniz."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Kulüpleriniz"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Kulüp ve erişim"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Kulüp logosu kaldırıldı"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Kulüp logosu kaldırıldı."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Kulüp logosu değişti"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Kulüp logosu kaydedildi."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Davet oluşturuldu"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Davet geri çekildi"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Son yönetici erişimi korumalıdır."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Erişim rolü güncellendi"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Rol kaydedildi."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Kulüp erişimi iptal edildi"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Kulüp erişimi sona erdi. Kişisel hesap ve kulüp verileri korunmuştur."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Kulübe erişimi sonlandır"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Çok fazla deneme yapın, 15 dakika içinde tekrar deneyin."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Şifre değiştirildi"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Şifre değiştirildi. Diğer oturumlar geçersiz hale getirildi."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Geçersiz şifre veya iki faktörlü kimlik doğrulama zaten etkinleştirilmiştir."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "İki faktörlü kimlik doğrulama etkinleştirildi"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "İki faktörlü kimlik doğrulama artık etkinleştirildi."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Kodu geçersizdir. tekrar deneyin."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Kulübünüzdeki rolünüz için iki faktörlü kimlik doğrulama gereklidir."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "İki faktörlü kimlik doğrulama devre dışı bırakıldı"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Parola veya kod geçersiz."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Hesabım"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "Doğum günü"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "Yaş"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Özel yaş günü"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Evet"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Doğum Günü %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "ihracat "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "kayıtlar mevcut değil."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Öncelikle mevcut kulüp için bir dosyayı doğrulayın."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Veriler değişmiş. Dosyayı tekrar doğrulayın."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "İthalat"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s üye içe aktarıldı."
+msgstr[1] "%(count)s üye içe aktarıldı."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "İthalat iptal edildi. veri ithal edilmedi. üye numaralarını ve diğer detayları tekrar kontrol edin."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "2 MB'dan daha büyük bir XLSX dosyası seçin."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Paketlenmemiş dosya çok büyük."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Aynı anda 1000 üyeden fazla üyeye ulaşabilirsiniz."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "İlk isim, son isim ve üye sayısı sütunları gerekli."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Her ithalat başına 1000 üyeden fazla değil."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Satır %(line)s: üye numarası yineleniyor."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Satır %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Dosya üyeleri içermez."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Dosya okunamaz. geçerli bir XLSX dosyası kullanın."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "İthalat Üyesi"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Lütfen tekrar deneyin."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "İstek güvenli bir şekilde doğrulanamadı. Sayfayı yenileyin ve tekrar deneyin."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Overview’e geri dön"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "kayıtlar mevcut değil."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Bu sayfa mevcut değil veya bu sayfaya erişiminiz yok."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Bu uygulama şu anda mevcut değildir."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Daha sonra tekrar deneyin."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Kulübünüzde hoşgeldiniz"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Sizi görmek güzel."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManager'a giriş yapın."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "E-posta adresi"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Kimlik doğrulama uygulaması kodu"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Oturum aç"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Parolanızı mı unuttunuz?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Erişime ihtiyacınız var mı? Kulüp yöneticinizden kişisel bir davet isteyin."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "E-postanız için bir hesap varsa, size bir sıfırlama bağlantısı göndereceğiz."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "İstek link"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Giriş sayfasına dönün"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Şifre kaydedildi."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Artık yeni şifrenizle giriş yapabilirsiniz."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Yeni parola"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Şifreyi kaydet"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Bu bağlantı geçersiz veya sona ermiştir."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Yeni bir bağlantı isteyin"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Inbox’unuzu kontrol edin."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Bu e-posta için bir hesap varsa, size bir sıfırlama bağlantısı gönderilecektir. Spam klasörünüzü de kontrol edin."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"OpenClubManager hesabınızın parolasını sıfırlamak için bir istek alındı.\n"
+"\n"
+"Bu bağlantıyı bir saat içinde açın:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Eğer yeni bir şifre talep etmediyseniz, herhangi bir işlem yapmanıza gerek yoktur."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "OpenClubManager şifrenizi sıfırlayın"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "KİŞİSEL ERIŞİM"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Kulübe hoş geldiniz."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Davet kodunuzu kullanarak erişiminizi ayarlayın."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Daveti kabul et"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Hesabınız var mı zaten?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Önce giriş yapın"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "Ardından davet bağlantısını yeniden açın."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "İçeriğe geç"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Ana Navigasyon"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "yakın menü"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "Kulübünüz"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Sizin kulübünüz, sizin verileriniz"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Açık Kaynak · Kendi Kendine Ev sahipliği"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Oturumu kapat"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "açık menü"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Birlikte daha fazlasını elde edin."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Açık kaynak. donanımınızda. ellerinizde."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Kulübünüzdeki rolünüz için iki faktörlü kimlik doğrulama gereklidir. Kulüp verilerine erişmek için ayarlayın."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "İki faktörlü kimlik doğrulama"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "henüz izin vermedi"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Uygulamanızdan elde ettiğiniz ek bir kod, erişiminizi güvence altına alır."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Girişiniz ikinci bir faktörle korunmaktadır."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "İki faktörlü kimlik doğrulamasını devre dışı bırakın"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Mevcut şifre"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Devre dışı bırak"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "Kimlik doğrulama kurulumu için QR kodu"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Kimlik doğrulama uygulamanızla kodu tarayın. Ayar anahtarını güvenli bir yerde saklayın."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Anahtarı Kurma"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "kopyalanmış"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "lütfen kopyalamak"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "kopyalan"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Altı haneli kod"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Aktivasyonu onaylayın"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Kimlik doğrulama uygulamasını kur"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Parolayı değiştir"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Şifrenizi değiştirmek, diğer oturumlarınızı geçersiz kılar."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Üyelerim ve Ailem"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Edit İletişim Detayları"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "Bizi Bağlayan Küçük Anlar"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Yıllık inceleme %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "Yıl"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Filtre Doğum Günü"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Tüm Doğum Günü"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Özel yaş günleri"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Göster"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Yıl dönümü"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Yaş %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "%(value0)s yaşına giriyor"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s Doğum günleri"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Doğum günleri kaydedilmemiştir"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Üye yönetimine doğum tarihlerini ekleyin."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Tüm kulüpleriniz için bir hesap."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Kulübü Seçin"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Aç"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Henüz herhangi bir kuluba üye değilsiniz. Bir davete katılın veya kendi kulbunuzu oluşturun."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Yeni bir kulüp kurmak"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Kulüp oluşturmak"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "hoşgeldin"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Merhaba %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "İyi ki buradayım.Burası kulübün bir bakış açısı."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Üye eklemek"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Üyeliklerim"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s yeni"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "Son 30 günde"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Kulübün bir parçası bir araya geldi"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Gelecek etkinlikler"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Sonraki YazıSonraki Yazılar %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Paylaşımlı deneyimler için oda"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Açık Görevler"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Her şey önemli bir yerde"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Ödenmemiş aidatlar"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Ödeme bekleniyor"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Birlikte"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Gruplarınız"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Birlikte Olun, Birlikte Olan"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Tüm Etkinlikler"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "henüz olay yok"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Bir sonraki paylaşım anınız burada başlıyor."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Evlilik Yapmak"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Görevler bir bakışta"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Tüm Görevler"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "%(value0)s öğesini tamamlandı olarak işaretle"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Yüksek öncelik"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Herşey yapıldı"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Bir sonraki görevleriniz burada ortaya çıkacak."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Kulübünüzden Haberler"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Tüm Haberler"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Burada bağlantı kurun"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Kulübünüz için haber ve bilgi."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Haberler Yayın"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Gelecek Doğum Günü"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Doğum günleri kaydedildikten sonra burada görünür."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Kulüp Finansları"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Alınan ödemeler kaydedildi"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Üyelik ücretlerini yönetin"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Ailem ve Ben"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "İletişim Detayları Yönetimi"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Üye, kalmış olarak işaretlenir. mevcut veriler saklanır."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Toplantı belgeleri arşivlere aktarılacaktır."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Bu kayıt kalıcı olarak silinecektir. İlişkili veriler de silinebilir."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "İptal"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Son güncelleme %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Düzenle"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Cevaplar"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s izlenme"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s Belki de"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s davete yanıt vermedi"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Hesabınız cevap vermek için bir üyelikle bağlantılı olmalıdır."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Durumu değiştir"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Kaydet"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Aile üyeleri"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Toplantı tutanağındaki görevler"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Görev oluşturmak"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Bu dakikalarla ilgili henüz bir görev yok."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Tarih Değişimi"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Üyelerine geri dön"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Mevcut üyelik listeleri güvenli bir şekilde ithal edilir."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel şablonunu indir"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s üye doğrulaması yapıldı"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Henüz herhangi bir veri içe aktarılmadı. Ön izlemeyi kontrol edin ve içe aktarımı onaylayın."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Adı"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "numara"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Üye sayısı %(value0)s"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel dosyası seç"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Şablonu veya sütunlarla birlikte bir XLSX dosyasını kullanın"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "ve"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "YYY-MM-DD tarihlerini kullanın. 1000 üyeden fazla ve dosya başına 2 MB'dan fazla değil."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Üye listesi (.xlsx )"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Dosyayı doğrulayın"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Hata durumunda, tüm içe aktarma işlemi iptal edilir. Ardından, \"Kulüp ve erişim\" bölümünden kişiler davet edilebilir."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "Kulübünüz organize edilmiştir"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " “%(value0)s” için"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "İçe aktar"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Yaratıcı %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Finansal Yönetim"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA talimatları"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Mektuplar & ihracat"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Arama %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Arama %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Filtre Durumu"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Tüm statü"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Ara"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Sıfırla"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s üye"
+msgstr[1] "%(counter)s üye"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Seçim"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Tarih & Zaman"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Zamanı slot"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "yazılmıştır"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "miktarı"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Yıllık ücret"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "eylemler"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s için %(value1)s üyelik ücretini seçin"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA İhracat"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Açık %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Sayfa %(current)s / %(pages)s · %(counter)s kayıt"
+msgstr[1] "Sayfa %(current)s / %(pages)s · %(counter)s kayıt"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Geri"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "İleri"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Rekorları Karşılaştırma Yok"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Buradan başlayın"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Farklı bir arama yapmayı veya filtreleri sıfırlamayı deneyin."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Kayıtlar oluşturulduğunda, bunları burada bulacaksınız."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Bu kişi, anında erişim hakkını kaybeder. %(value0)s. Kişisel hesapları, diğer kulüplere erişim ve mevcut kulüp verileri korunur. Erişimi yeniden sağlamak için yeni bir davet gereklidir."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Kulübün"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Kulüpleri Yönetmek"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Kulübünüz için tanıdık bir sembol - navigasyon, kulüp seçimi ve PDF ihracatlarında."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Yeni üyelik ücretlerinin yazıları mevcut logoyu kullanır. Daha önce oluşturulan yazılar, orijinal görünüşlerini korur."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Logoyu kaydedin"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Logoyu kaldır"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Davet hazır"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Bu bağlantı sadece şimdi gösteriliyor. 7 gün geçerlidir ve bir kez kullanılabilir. Sadece davet edilen kişiyle paylaşın."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Davet bağlantısı"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "Kişisel davet için QR kodu"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Erişimi davet et"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Yeni hesaplar yalnızca kişisel bir davet yoluyla oluşturulabilir."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Davet bağlantısı oluştur"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Bekleyen davetler"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · %(value1)s'e kadar"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "İptal et"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Bekleyen davetler yok."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Kulüp erişimi"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "Kişi"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Erişim"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Role için %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Erişimi sonlandır"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Etkinlik günlüğü"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Son 50 işlem. İçerik, şifreler ve davet bağlantıları burada saklanmaz."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Henüz hiçbir etkinlik yok."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Lütfen daha sonra tekrar deneyin. talep şu anda işlenemez."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Önceki sayfayı açın veya yeniden yükleme yapın."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Referans"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Kulüp Finanslarına Geri Dönüş"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Son 100 e-posta ve çıktı. Kaydedilen dosyaları tekrar indirin."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Aidat mektupları"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Oluşturuldu"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Belge"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "e-posta teslimat"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF dosyasını indir"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Yeniden gönderim sırasına al"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP onaylaması, mesajın alındığını doğrulamaz. Durum belirsizse, öncelikle posta kutunuzu veya posta sunucunuzu kontrol edin. Alıcı, mesaj ve PDF değişmeden kalır."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Yeniden gönderin; durum belirsiz ise e-posta kopyaları mümkündür."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Henüz üretilen mektuplar yok."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA İhracat"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "Otomatik tahsilat sayısı: %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Uygulamada silindi"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML İndirme"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Uygulamada içe aktarma işlemini iptal et"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Bu işlem bankadaki otomatik tahsilatı iptal etmez. Bankaya daha önce iletilmiş dosyaları asla tekrar göndermeyin."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Bu dosya banka tarafından tamamen reddedilmemiş veya sunulmamıştır."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "SEPA ihracatları henüz oluşturulmadı."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA Doğrudan Borç · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "KİŞİSEL Üyelik ücreti BELGELERİ"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Bankacılık uygulamanız üzerinden doğrulayın, indirin ve gönderin."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Her üyelik ücreti için ayrı bir e-posta adresi ve PDF eklenmiştir."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Her üyelik ücreti, tek bir PDF dosyası içinde yer almalıdır."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Bankalar ve Şablonlar"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Format: pain.008.001.08 · Euro · CORE · yapılandırılmış adresler. Bankanızla, teslimat son tarihlerini ve format kabulünü teyit edin. Ön bildirimler zaten gönderilmiş olmalıdır. Bir dışa aktarma, para toplamaz veya ödeme kaydını tutmaz."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Göndermeden önce e-posta adreslerini, konuyu ve metni kontrol edin. Her e-postada yalnızca ilgili üyenin mektubu bulunur. Mevcut gönderim kayıtları tekrar oluşturulmaz."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Şablon üyenin bilgileriyle doldurulur. Mevcut mektupların numarası ve içeriği korunur. PDF oluşturulduğunda ön bildirim gönderilmez."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Tümünü seç"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Seçimi temizle"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Alıcıları kontrol et"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Alıcıları inceledim ve bu e-postaları PDF eklentileri ile göndermek istiyorum."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Dışa aktarma işlemini doğrula"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Önizleme göster"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML dosyasını indir"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "E-posta göndermek için"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Mektupları PDF olarak oluştur"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "İhracat için hazır"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Otomatik tahsilatlar"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Toplam miktar"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Alacaklı"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "Hesap"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Tahsilat tarihi"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Doğrudan ödeme talimatı"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Dosya, DK şemasına göre doğrulanmıştır. Bu, banka özel kuralları veya gerçek hesap erişilebilirliğini doğrulamamaktadır."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "Yazı Öncesi %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · Ödeme tarihi: %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Ön bildirim: %(value0)s hesabından %(value2)s (%(value3)s) %(value1)s sayısında toplanır."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Kredi Kartı: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Yetkili referansı: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "%(value0)s'e aktarma"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Ödeme referansı: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Komutlara geri dön"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "SEPA CORE doğrudan ödeme talimatının gerçekten onaylandığı bilgiler."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Yetkiliyi kaydedin"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Banka detayları ve bir korunan yerde izin toplama."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Talimat oluşturun"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Etkin değil"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Henüz herhangi bir talep yok"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Aidatları otomatik tahsilatla almak için imzalı bir tahsilat yetkisi kaydedin."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Bir göndericisi, bir şablon. kulübünüz için kişisel mektuplar."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Banka detayları, üyelik ücretlerinin gönderilmesi ve SEPA işlemler için kullanılıyor."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "Bir kulüp IBAN kaydedilmiştir."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Template Yerleşim"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Sadece metin ve bu yer sahipleri izin verilir. mevcut harfler orijinal şablonlarını saklar."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Şablonu kaydet"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Dil seç"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Işık Modu Kullanımı"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Karanlık Modu Kullanımı"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Karanlık Mod"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Kulübünüzü kurun"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Hesapınız hazır. Şimdi iki faktörlü kimlik doğrulamayı etkinleştirin."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Şifrenizi seçin. Ardından, hesabınızı bir kimlik doğrulama uygulamasıyla güvence altına alın."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Hesap Kurmak"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Bu ayar bağlantısı bir saat geçerlidir ve bir kez kullanılabilir."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Geçiş anahtarıyla oturum aç"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Geçiş anahtarları"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Geçiş anahtarıyla parola kullanmadan oturum açabilirsiniz. YubiKey kullanmak için tarayıcınızda “Güvenlik anahtarı” seçeneğini belirleyin ve talimatları izleyin."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Bu geçiş anahtarını kaldırmadan önce başka bir geçiş anahtarı veya kimlik doğrulama uygulaması ayarlayın."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "“%(name)s” öğesini kaldır"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Kaldırmayı onayla"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Geçiş anahtarlarınızı yönetmek için oturumu kapatıp bir geçiş anahtarıyla yeniden oturum açın. Ardından beş dakika içinde “Hesabım” sayfasını açın."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Geçiş anahtarının adı"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "YubiKey benim anahtar yüzüğümde"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Geçici anahtar ekleyin"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Bu tarayıcı, bu sayfada passkey'leri kullanamaz. Passkey'leri destekleyen bir tarayıcıda HTTPS adresini açın."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Geçiş anahtarını doğrulamak için tarayıcınızdaki talimatları izleyin."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Geçiş anahtarı doğrulanmadı. Tekrar deneyebilirsiniz."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Bu anahtar zaten hesabınıza kaydedilmiştir."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Bu cihaz, istenen anahtarı desteklemiyor. PIN veya biyometrik doğrulama ile FIDO2 güvenlik anahtarı kullanmayı deneyin."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Bir şey yanlış oldu. sayfa yeniden yükleme ve tekrar deneyin."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Geçerli kimlikleri kullanmak için tarayıcınızda JavaScript'i etkinleştirin."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Kulüpteki rolünüz iki faktörlü kimlik doğrulama gerektiriyor. Kulüp verilerine erişmek için bir geçiş anahtarı veya kimlik doğrulama uygulaması ayarlayın."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Kimlik doğrulama uygulaması"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Şifreniz ve uygulamanızdan aldığınız bir kodla giriş yapabilirsiniz."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Kimlik doğrulama uygulamasını devre dışı bırak"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Parolanızı seçin. Sonraki adımda hesabınızı bir geçiş anahtarı veya kimlik doğrulama uygulamasıyla koruyun."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Mevcut şifre yanlış."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Geçerli anahtar ile giriş"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Geçici anahtar eklendi"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Geçici anahtar kaydedildi."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Geçici anahtar kaldırıldı."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Kimlik doğrulama kodu geçersiz. Lütfen yeni bir kod kullanın."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Güvenlik anahtarlarınızı yönetmek için bir geçiş anahtarıyla yeniden oturum açın."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Siz zaten imzalanmışsınız."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "80 karakterin bir isimini girin."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Geçici anahtar kaydedildi. Yeni geçici anahtarınızla giriş yapın."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Geçici anahtar kaldırıldı"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Geçici anahtar kaldırıldı. Lütfen tekrar giriş yapın."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Bu adreste geçiş anahtarıyla oturum açılamıyor."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Geçiş anahtarıyla oturum açılamadı. Lütfen baştan başlayın."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Geçiş anahtarı ayarlanamadı. Lütfen tekrar deneyin."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Önce başka bir geçiş anahtarı veya kimlik doğrulama uygulaması ayarlayın."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Kimlik doğrulama uygulamasını ayarlamak için bir geçiş anahtarıyla yeniden oturum açın."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Girişinizi onaylayın"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Authenticator uygulamanızdan mevcut altı haneli kodu girin."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Farklı bir hesap kullanın"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Bu hesapta bir geçiş anahtarıyla oturum açın."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Giriş deneminiz zaman aşımına uğradı. E-posta adresinizi ve şifrenizi tekrar girin."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "IBAN Kulüp Hesabı"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "EUR gibi üç harfli bir para birimi kodu girin."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Banka ihracatı (CSV veya CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "5 MB ve 10.000 işlem için maksimum. önerilen format: CAMT V8 XML rezervasyon işlemleri için."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Dosya 5 MB veya daha küçük olmalıdır."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Decimal ayrıştırıcı"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Yorumlar: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Süre: 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "sağlanmamış"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Toplam sütun veya hem de borç ve kredi sütunları haritalama."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Her CSV sütunu sadece bir alana haritalayabilir."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Mevcut görevleri, bölünmüş miktarları da dahil olmak üzere değiştirin"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Bir anda 500 işlem seçin."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "İşaretli kısmi tutar"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Gelecekteki işlemler için bir kural olarak kaydedin"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Ek metin eşleşmesi için (seçmeli)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Örneğin, aynı tedarikçi hem elektrik hem de su faturalandırması yapıyorsa, \"elektrik\" girin. Bu, size ait bir kategori seçmenize olanak tanır."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Banka raporu veya bilanço kanıtı"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Ekstredeki hesap"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Muhasebeleştirme tarihi"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "değer tarihi"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "ayrı kredi sütunları"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "ayrı borç sütunları"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Para birimi"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Karşı taraf"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "Karşı tarafın IBAN'ı"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Ödeme açıklaması"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Transaksiyon Açıklaması"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Banka Referansları"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Uçtan uca referans"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Banka kategorisi"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Sayıları: Decimal separator ve sütun haritalama kontrolü."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Geçersiz tutar."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Bu miktar çok büyük."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Desteklenen formatlar DD.MM.YYY, DD.MM-YY, YYY-MM-DD ve DD/MM/YYYY'dir."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Bu CSV karakter kodlama desteklenmiyor."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "CSV veya CAMT XML dosyasını yüklemek."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV'nin 80 sütundan fazla olmayan bir başlık satırı olması gerekir."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV satırları farklı sütun sayısına sahiptir."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Bir CSV alanı çok uzun."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Aynı anda 10.000 işlemin içine girebilirsiniz."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV dosyası boş veya geçersizdir."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV işlemleri içermez."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Açıklamada bulunan hesap, seçilen kulüp hesabına eşleşmiyor."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Para birimi kulüp hesabına uygun değildir."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Borç ve kredi miktarları olumlu olmalıdır. sadece bir taraf bir miktarı olabilir."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV satırı %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Geçersiz veya güvenli olmayan XML. DTD ve dış varlıklar yasaktır."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Bir CAMT.053 V2 veya V8 XML rezervasyon işlemleri ihraç seçin."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT dosyasında tutar eksik."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT raporu farklı bir para birimi içerir."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT tutarlarında artı veya eksi işareti bulunmamalıdır."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMT borç veya kredi göstergesi eksik veya çelişkili."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT dosyası banka raporu içermez."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT dosyası başka bir hesap içerir. her kulüp hesabı ayrı ithal eder."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT dosyası rezervasyon yapılmamış işlemleri içerir. sadece rezervasyon işlemleri ihraç edilir."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "Bir CAMT batch bireysel miktarlar eksik. bir itemli ihracat kullanın."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Bir CAMT hattı öğesi farklı bir para birimi kullanır."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "Bir CAMT çizgi öğesi olumsuz bir miktarı vardır."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMT borç veya kredi göstergesi geçersizdir."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT hattı öğeleri, rezervasyon miktarına ekleyemez."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT dosyası, rezervasyon işlemleri içermez."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Bankalar Transaksiyonları · Yıllık banka mutabakatı"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Bu kulüp hesabı zaten mevcut."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Kulüp Hesabı Oluşturuldu"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Kulüp Hesabı Ekleyin"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Transaksiyon detayları sayfasında bölünmüş işlemleri düzenleyin."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Hızlı Görevler Kullanarak Kategorize Bankalar"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Toplam işlemler: %(count)s"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Mevcut görevler tutuluyor: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Dosya boş veya çok büyük."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Bankalar İthalat Önizleme oluşturuldu"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Bu dosya zaten yüklendi. mevcut ithalatını inceleyebilirsiniz."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Bankalar ihracat"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Kullanılabilirse rezervasyon işlemlerinin bir CAMT V8 XML ihracatını seçin. CSV-CAMT V2/V8 ve CSV-MT940'ı da sütunlarını haritalayarak ithal edebilirsiniz."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Bu dosya zaten ithal edilmiştir."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Banka verilerini içe aktarma sütun eşlemesi onaylandı"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "İthal edilecek işlemleri önceden incelediğinizi doğrulayın."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "CSV sütun eşlemesini öncelikle doğrulayın."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Önizleme değişmiş. Kontrol edin ve tekrar onaylayın."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Banka işlemleri ithalat"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "İthalat edilen işlemler: %(count)s. Mümkün kopyalar kayboldu: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Banka İthalatı"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Orijinal banka ihracatı indirildi"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Bu kategorinin zaten var olması."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Banka kategorisi değişiyor"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Banka Kategorisi Yapılmış"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Bankalar Kategorileri"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Bir kural tam olarak bir kategoriye ve rakibin IBAN veya borçlunun kimliğine ihtiyaç duyar."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Kural için ek metin bu işlemde görünmelidir."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Bankalar kategorize edilmiş ve kural oluşturulmuş"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Bankacılık kategorize"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Atama kaydedildi."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Bankalar için işlem kategorisi"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Banka işlemlerini sınıflandırma kuralı etkinleştirildi"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Banka işlemlerini sınıflandırma kuralı devre dışı bırakıldı"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Banka Yıllık Karşılaştırma Değerleri"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Yıllık banka mutabakatı · %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Bir kural IBAN veya borçlu kimliği, işlem yönü ve herhangi bir açıklama ile eşleşir."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Birden fazla kural farklı kategorileri önerir. bir kategoriyi manuel olarak seçin."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Her iki olası kopyayı ithal etmek veya kaçırmak için seçin."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "En az bir kategoriyi belirleyin."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Bu kategoride başka bir kulübe aittir."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Bölünmüş miktarlar, tam banka işleminin miktarına eklenmelidir."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Paylaşım miktarları, banka işlemine benzer bir işaret olmalıdır ve sıfır olamaz."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} yılı için üyelik ücreti"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Sayın {mitglied},\n"
+"\n"
+"Lütfen {jahr} yılına ait {betrag} tutarındaki üyelik aidatınızı ödeyin.\n"
+"\n"
+"Aidat türü: {beitragsart}\n"
+"Üye numarası: {mitgliedsnummer}\n"
+"Son ödeme tarihi: {faelligkeit}\n"
+"\n"
+"Kulübümüze verdiğiniz destek için teşekkür ederiz."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Güzel bakışlar ,\n"
+"Yönetim Kurulu"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Hesap Adı"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Mavi"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "yeşil"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Teal"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Purple"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Pembe"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Orange için"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Kırmızı"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Gray"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "Renkler"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Kendi hesapları arasında transfer"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Hesaptan çıkan tutar"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Hesaba gelen tutar"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Yazı : %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Açılış bakiyesi"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Açıklama ile ilgili açıklama"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "içerik"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Alıcı / ödeme referansı"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Adaylık"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Kulüp"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Eylem"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Format"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Transaksiyonlar"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "Patronu"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "geçerli olanı"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Denge"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Notlar"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Yıllık banka mutabakatı · %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Sadece imzalanmamış işlemler"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Süz"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "İktidar %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Seçilen işlemler"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Bir kategoriyi seçin..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Seçilen herkese katılın"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s seçilmiş"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Tasarruf Görevleri..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Atama kaydedilemedi."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Kaydet işlemi doğrulanmadı. Sayfayı yenileyin ve atamayı kontrol edin."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Bu sayfada tüm işlemleri seçin"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "işlemin tarihini seçin %(booked_on)s için %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Bilinmeyen karşıtlık"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "işlem için Kategori tarihi %(booked_on)s için %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Bölünmüş işlem"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Detaylar / Bölünme"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Bu seçeneğe uygun işlemler yoktur."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Sayfa %(number)s sayfa %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Taraflandırma Kuralları"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Kurallar kategorileri önerir. mevcut görevler tutar."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· oluşturulmuştur %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Etkinleştir"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Bir işlemi kategorize ederken, gelecekteki işlemler için bir kural kaydedebilirsiniz."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Finansal Yönetim"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Kullanım, bağış ve diğer kulüp işlemleri için kategoriler."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "kategorileriniz"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Renkler bir bakışta görevleri tanımaya yardımcı olur."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Gelir ve giderler"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "İlk kategorinizi oluşturun"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Örneğin, \"Elektrik\" veya \"Üyelik ücretleri\" gibi ekleyin."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Edit Kategori"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Yeni Kategori"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Adını, renkini ve amacını güncelleme."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Açıklayıcı bir isim, işlemleri kategorize etmek için kolaylaştırır."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Değişiklikleri kaydedin"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Kategori oluşturma"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Önizleme hazırlayın"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Hesap oluşturma"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "İthalat banka açıklamaları, işlemleri kategorize etmek ve dengeleme bilançosu."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Kulüp banka hesapları"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Açık işlemler"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "İlk olarak kulüp hesabını IBAN'ı kullanarak oluşturun. sonra banka ihracatlarını yükleyebilirsiniz."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Son İthalat"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Banka ihracatları henüz kaldırılmadı."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Orijinal dosyayı indirin"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Tam İthalat"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "İthalat edilen işlemler: %(imported_count)s. Mümkün kopyalar kayboldu: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Transaksiyonları Gör"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. CSV Kolonları"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Önerilen sütunları ve ondalık ayrıştırıcıları inceleyin. eksik para birimleri %(currency)s'e geçecek."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Kolon Haritalama ve Orijinal Önizleme"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Sütun eşleme bilgilerini gözden geçirin ve kaydedin."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Transaksiyonları incelemek"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Bulunan işlemler: %(count)s. Önizleme, ilk 200 işlemi göstermektedir. Tüm onaylanmış işlemler içe aktarılacaktır."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMT'nin açıklamasından gelen dengeler"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Kapanış bakiyesi"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Bu bilançalar bireysel rapor için geçerlidir. yıllık bilançaları ayrı ayrı kaydedilir."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Mümkün duplikat"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "işlem dosyasında birkaç kez görünür"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "İpucu: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Mümkün olan çifte çözülmesi"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Bu kayıtlar, daha önce içe aktarılan işlemlerle benzerdir. Ayrıca, gerçek tekrar ödemeler de olabilir."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Çizgi %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Bir eylemi seçin"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Zaten mevcut — atla"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Özel işlemler - ithalat"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Hesabı, miktarları ve tahmini inceledim ve bu işlemleri ithal etmek istiyorum."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "İthalat işlemleri"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Banka hesabı yönetimi"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Bankalar Transaksiyonları"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Kategoriler"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "Karşı tarafın IBAN'ı"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "değer tarihi"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Orijinal banka ihracatı"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Kategoriler ve bölünmüş miktarlar"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Bir işlemi farklı kategorilere bölmek mümkündür. Toplam tutar %(amount)s %(currency)s olmalıdır. Başka bir bölünme eklemek için, ek satırı doldurun ve kaydedin."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "İpucu: %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "İhale %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Atamayı kaydet"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Yeni bir kategoriyi oluşturun"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · muhasebeleştirme tarihine göre"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "İthalat işlemleri"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Transferler dâhil para girişleri"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Transferler dâhil para çıkışları"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "-Kaynaklanmamış işlemler"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "İthalat rezervasyon tarihi: %(booked_on)s - %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Anlaşma rakamların aynı olup olmadığını kontrol eder. tam anlamı kontrol edin, destekleyici belgeler, diğer hesaplar ve küçük para ayrı."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Açılış bilançosu: %(opening_balance)s %(currency)s · Hesaplanan kapanış bilançosu : %(expected)s %(currency)s · Açılış bilanço: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Farklılık: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Hesabınızı birleştirmek için açılan ve kapatılan bilançaları girin."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Ödeme Yapılmamış İşlemler"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Toplam kategoriye göre"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Kendi hesapları arası transfer - ayrı inceleme"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Şu ana kadar hiçbir işlem kategorize edilmemiştir."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Banka raporu ile ilgili bilançalar"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Bakiye kaydedin ve dengeleyin"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Sistem ayarları"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Sırt"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Default İlanı"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Sıralama"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Artan"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Azalan"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Sırala"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Üyelik ücreti bildirimi %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Üyelik ücreti"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Ödeme tarihi: %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit Ön bildirim: %(date)s hesabından %(amount)s'i toplayacağız, %(debtor)s'un sahip olduğu %(iban)s hesabından."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Lütfen %(amount)s'i %(date)s'e aktarın:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Üyelik ücreti bildirimi. KDV ayrı ayrı gösterilmemektedir."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Üyelik ücretleri"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Sayfa %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "İhracat %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Davet"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Geçici anahtar"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Banka İthalatı"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Yıllık banka mutabakatı"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Sunucu yöneticisi tarafından çok faktörlü kimlik doğrulama sıfırlanır"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Yükleme tamamlandı"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "örnek verileri oluşturulmuş"

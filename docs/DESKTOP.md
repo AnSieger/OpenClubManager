@@ -17,7 +17,7 @@ Docker Desktop muss laufen. Die Daten bleiben beim Stoppen, beim Neustart der Co
 
 ## Erster Zugang und HTTPS
 
-Der Einrichtungslink liegt geschützt in `secrets/desktop/setup-link.txt`, gilt eine Stunde und kann einmal verwendet werden. Im Browser Passwort wählen und danach unter **Mein Konto** Zwei-Faktor-Anmeldung aktivieren. Erst danach sind die Vereinsbereiche freigeschaltet.
+Der Einrichtungslink liegt geschützt in `secrets/desktop/setup-link.txt`, gilt eine Stunde und kann einmal verwendet werden. Im Browser Passwort wählen und danach unter **Mein Konto** einen Passkey registrieren oder einen Authenticator-Code einrichten. Erst danach sind die Vereinsbereiche freigeschaltet. Für einen YubiKey im Browser **Sicherheitsschlüssel** wählen. Passkeys der Desktopinstallation sind an `localhost` gebunden. Für einen späteren Umzug auf eine Vereinsdomain dort einen eigenen Schlüsselzugang einrichten.
 
 Falls der Link vor Abschluss abläuft, mit der gewünschten eigenen Adresse und dem Vereinsnamen erneuern:
 

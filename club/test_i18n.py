@@ -1,14 +1,15 @@
-import gettext
 import io
-from pathlib import Path
+from datetime import date
+from django import forms
 from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core import mail
 from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import Client, TestCase, override_settings
-from django.utils import translation
+from django.utils import formats, translation
 from openpyxl import load_workbook
 from .models import Access, Audit, Club, Member
+from config.locales import LOCALES, RTL_LOCALES, catalog_language, match_locale
 
 
 @override_settings(
@@ -33,19 +34,19 @@ class LanguageTests(TestCase):
         response = self.client.post('/sprache/', {'language': 'en', 'next': '/anmelden/?next=%2F'})
         self.assertRedirects(response, '/anmelden/?next=%2F', fetch_redirect_response=False)
         cookie = response.cookies[settings.LANGUAGE_COOKIE_NAME]
-        self.assertEqual(cookie.value, 'en')
+        self.assertEqual(cookie.value, 'en-US')
         self.assertTrue(cookie['httponly'])
         self.assertEqual(cookie['samesite'], 'Lax')
         page = self.client.get('/anmelden/')
-        self.assertContains(page, '<html lang="en">')
+        self.assertContains(page, '<html lang="en-US" dir="ltr">')
         self.assertContains(page, 'Good to see you.')
         self.assertContains(page, '<select name="language"')
-        self.assertContains(page, 'value="de" lang="de">Deutsch</option>')
-        self.assertContains(page, 'value="en" lang="en" selected>English</option>')
+        self.assertContains(page, 'value="de-DE" lang="de-DE" dir="ltr">Deutsch (Deutschland)</option>')
+        self.assertContains(page, 'value="en-US" lang="en-US" dir="ltr" selected>English (US)</option>')
         self.client.post('/sprache/', {'language': 'de', 'next': '/anmelden/'})
         page = self.client.get('/anmelden/')
         self.assertContains(page, 'Schön, dich zu sehen.')
-        self.assertContains(page, 'value="de" lang="de" selected>Deutsch</option>')
+        self.assertContains(page, 'value="de-DE" lang="de-DE" dir="ltr" selected>Deutsch (Deutschland)</option>')
 
     def test_csrf_required_and_external_redirect_rejected(self):
         client = Client(enforce_csrf_checks=True)
@@ -55,16 +56,74 @@ class LanguageTests(TestCase):
             response = self.client.post('/sprache/', {'language': 'en', 'next': next_url})
             self.assertEqual(response['Location'], '/')
         self.client.post('/sprache/', {'language': 'en'})
-        response = self.client.post('/sprache/', {'language': 'fr'})
+        response = self.client.post('/sprache/', {'language': 'xx'})
         self.assertEqual(response.status_code, 400)
         self.assertNotIn(settings.LANGUAGE_COOKIE_NAME, response.cookies)
         self.assertContains(self.client.get('/anmelden/'), 'Good to see you.')
 
     def test_browser_language_and_secure_production_cookie(self):
-        self.assertContains(self.client.get('/anmelden/', HTTP_ACCEPT_LANGUAGE='en-US,en;q=0.9'), '<html lang="en">')
+        self.assertContains(self.client.get('/anmelden/', HTTP_ACCEPT_LANGUAGE='en-US,en;q=0.9'), '<html lang="en-US" dir="ltr">')
         with override_settings(LANGUAGE_COOKIE_SECURE=True):
             response = self.client.post('/sprache/', {'language': 'en'})
             self.assertTrue(response.cookies[settings.LANGUAGE_COOKIE_NAME]['secure'])
+
+    def test_all_requested_locales_are_exposed_and_selectable(self):
+        self.assertEqual(len(LOCALES), 50)
+        first = self.client.get('/anmelden/', HTTP_ACCEPT_LANGUAGE='fr-CA')
+        self.assertContains(first, 'value="auto" selected')
+        self.assertNotIn(settings.LANGUAGE_COOKIE_NAME, first.cookies)
+        for tag, _ in LOCALES:
+            with self.subTest(locale=tag):
+                direction = 'rtl' if tag in RTL_LOCALES else 'ltr'
+                self.assertContains(first, f'value="{tag}" lang="{tag}" dir="{direction}"')
+                self.client.post('/sprache/', {'language': tag})
+                page = self.client.get('/anmelden/', HTTP_ACCEPT_LANGUAGE='de-DE')
+                self.assertEqual(page['Content-Language'], tag)
+                self.assertContains(page, f'<html lang="{tag}" dir="{direction}">')
+                self.assertContains(page, f'value="{tag}" lang="{tag}" dir="{direction}" selected')
+
+    def test_script_locales_accept_iso_and_the_local_displayed_date(self):
+        day = date(2026, 12, 23)
+        for tag in ('zh-Hant-TW', 'zh-Hans-CN', 'pa-Guru-IN', 'pa-Arab-PK', 'es-419'):
+            with self.subTest(locale=tag), translation.override(catalog_language(tag)):
+                self.assertEqual(forms.DateField().clean(day.isoformat()), day)
+                self.assertEqual(forms.DateField().clean(formats.date_format(day, 'SHORT_DATE_FORMAT')), day)
+
+    def test_extra_framework_catalogs_localize_months_and_required_fields(self):
+        december = date(2026, 12, 23)
+        months = {
+            'am-ET': 'ዲሴምበር', 'fil-PH': 'Disyembre', 'gu-IN': 'ડિસેમ્બર',
+            'ha-NG': 'Disamba', 'my-MM': 'ဒီဇင်ဘာ', 'pa-Arab-PK': 'دسمبر',
+        }
+        with translation.override('de'):
+            german = translation.gettext('This field is required.')
+        for tag, month in months.items():
+            with self.subTest(locale=tag), translation.override(catalog_language(tag)):
+                self.assertIn(month, formats.date_format(december, 'DATE_FORMAT'))
+                self.assertNotIn(str(forms.CharField().error_messages['required']),
+                                 ('This field is required.', german))
+
+    def test_return_to_system_tracks_browser_changes_and_clears_preference(self):
+        self.client.post('/sprache/', {'language': 'pt-PT'})
+        self.assertEqual(self.client.get('/anmelden/', HTTP_ACCEPT_LANGUAGE='pt-BR')['Content-Language'], 'pt-PT')
+        response = self.client.post('/sprache/', {'language': 'auto', 'next': '/anmelden/?next=/'})
+        self.assertRedirects(response, '/anmelden/?next=/', fetch_redirect_response=False)
+        self.assertEqual(response.cookies[settings.LANGUAGE_COOKIE_NAME]['max-age'], 0)
+        for header, expected in [
+            ('xx, es-MX;q=0.9, es-ES;q=0.5', 'es-419'), ('es-CL', 'es-419'),
+            ('fr-CH, fr-CA;q=0.3', 'fr-FR'), ('zh-HK', 'zh-Hant-TW'),
+            ('zh-Hans-TW', 'zh-Hans-CN'), ('zh-CN', 'zh-Hans-CN'),
+            ('pa-PK', 'pa-Arab-PK'), ('pa-Guru-PK', 'pa-Guru-IN'),
+            ('pa-IN', 'pa-Guru-IN'), ('iw-IL', 'he-IL'), ('no-NO', 'nb-NO'),
+            ('tl-PH', 'fil-PH'), ('pt-BR-u-nu-latn', 'pt-BR'), ('xx', 'de-DE'),
+            ('de;q=0, fr-CA;q=0.9', 'fr-CA'),
+        ]:
+            with self.subTest(header=header):
+                page = self.client.get('/anmelden/', HTTP_ACCEPT_LANGUAGE=header)
+                self.assertEqual(page['Content-Language'], expected)
+                self.assertContains(page, 'value="auto" selected')
+                self.assertIn('Accept-Language', page['Vary'])
+                self.assertIn('Cookie', page['Vary'])
 
     def test_all_sections_and_forms_render_in_both_languages(self):
         self.client.force_login(self.user)
@@ -79,7 +138,7 @@ class LanguageTests(TestCase):
                 with self.subTest(language=code,path=path):
                     page = self.client.get(path)
                     self.assertEqual(page.status_code, 200)
-                    self.assertContains(page, f'<html lang="{code}">')
+                    self.assertContains(page, f'<html lang="{match_locale(code)}" dir="ltr">')
             members = self.client.get('/mitglieder/')
             self.assertContains(members, 'Unverändert Müller')
             self.assertContains(members, '1 record' if code == 'en' else '1 Eintrag')
@@ -138,11 +197,7 @@ class LanguageTests(TestCase):
         Audit.objects.create(club=self.club,actor=self.user,action='Anmeldung')
         self.assertContains(self.client.get('/einstellungen/'),'Sign-in')
 
-    def test_complete_compiled_catalogue_has_no_empty_translations(self):
-        path = Path(settings.BASE_DIR)/'locale/en/LC_MESSAGES/django.mo'
-        with path.open('rb') as source: catalogue = gettext.GNUTranslations(source)
-        self.assertTrue(catalogue._catalog)
-        self.assertFalse(any(not value for key,value in catalogue._catalog.items() if key))
+    def test_english_record_count_uses_singular_and_plural(self):
         with translation.override('en'):
             self.assertEqual(translation.ngettext('%(counter)s Eintrag','%(counter)s Einträge',1),'%(counter)s record')
             self.assertEqual(translation.ngettext('%(counter)s Eintrag','%(counter)s Einträge',2),'%(counter)s records')

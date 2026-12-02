@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "یک ارزش وارد کنید."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "یک خط بدون شخصیت کنترل وارد کنید."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "ورود به پیکربندی غیرقابل اجرا"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "نصب، پشتیبان گیری یا به روز رسانی در حال اجرا است."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 یا بالاتر مورد نیاز است."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "نصب Docker با Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "نصب age. در Debian یا Ubuntu، دستور %(command)s را اجرا کنید."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s ناپدید شده است. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose از دست رفته است. نصب Compose 2.24.4 یا بعد از آن."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 یا بعد از آن مورد نیاز است."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "نمی توان Docker را به دست آورد. شروع Docker و بررسی مجوز کاربر."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "نصب ناپدید شده یا نادرست است. Run %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "دایرکتوری برای پشتیبان گیری روزانه (درایو پشتیبان نصب شده نیز پشتیبانی می شود)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "آیا از قبل یک کلید age عمومی برای پشتیبان‌گیری دارید؟"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "کلید عمومی ( age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "کلید age عمومی نامعتبر است."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "پس از نصب، کلید بازیابی را روی یک دستگاه جداگانه ذخیره کنید."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "دایرکتوری برای مجموعه بازیابی (فایل موجود حفظ می شوند)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "کلید بازیابی موجود دارای مجوز امن نیست. هیچ فایل تغییر نکرده است."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "استفاده از کلید بازسازی موجود"
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "نمی توان کلید بازسازی را تولید کرد."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "نمی توانستم کلید عمومی را بخوانم."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"بازسازی OpenClubManager\n"
+"\n"
+"این دایرکتوری را به یک دستگاه جداگانه کپی کنید و آن را به طور ایمن ذخیره کنید.\n"
+"سپس کلید خصوصی را از سرور تولید حذف کنید.\n"
+"شما نیاز به %(key_file)s برای رمزگذاری پشتیبان خود را.\n"
+"\n"
+"همچنین کپی دایرکتوری های پشتیبان گیری کامل به یک دستگاه جداگانه.\n"
+"از دایرکتوری پروژه، اجرا %(check_command)s\n"
+"اگر سرور از دست رفته باشد، این را بر روی نصب جدید اجرا کنید: %(restore_command)s\n"
+"مشاهده %(install_doc)s و %(production_doc)s\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"مجموعه بازیابی: %(folder)s\n"
+"دریافت کننده پشتیبان عمومی: %(recipient)s\n"
+"اکنون آن را به صورت جداگانه ذخیره کنید. کلید خصوصی در پیکربندی تولید ذخیره نمی شود."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "دامنه باشگاه (از آنجا که %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "سرور SMTP برای ایمیل های خارج"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "پورت SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "آیا ارائه دهنده شما از TLS (معمولا در پورت 465) استفاده می کند؟"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "نام کاربری SMTP (به یک رلی مجاز خالی)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "رمز عبور SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "آدرس ایمیل ارسال کننده"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s اطلاعات را بررسی کنید و دوباره امتحان کنید."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "انتشار متا داده های غیرقابل اجرا"
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "یک تصویر منتشر شده با %(digest)s مورد نیاز است."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "دامنه هنوز در DNS حل نمی شود.برای این سرور، ثبت نام DNS خود را به این سرور و دوباره امتحان کنید."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "پورت %(port)s در حال حاضر در استفاده است. قبل از نصب، سرور وب موجود را بررسی کنید."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "کمتر از 1 GiB فضای خالی وجود دارد. برای تصاویر و داده‌ها فضا ایجاد کنید."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "نام باشگاه"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "نام اول شما"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "مدیریت"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "آدرس ایمیل مدیر"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "آدرس ایمیل معتبر و نام کوتاه تر را وارد کنید."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "نصب در حال حاضر تکمیل شده است. هیچ لینک نصب جدید ایجاد نخواهد شد."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"این لینک را در عرض یک ساعت باز کنید:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"رمز عبور خود را انتخاب کنید و اثبات اعتبار دو فاکتور را فعال کنید. سپس %(check_command)s اجرا کنید."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "نمی توانم وضعیت نصب را بخوانم."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "جادوگر نیاز به یک ترمینال تعاملی دارد. %(command)s را به طور مستقیم اجرا کنید."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"نصب OpenClubManager\n"
+"شما نیاز به یک دامنه ای که به این سرور اشاره می کند و پورت های 80 و 443 را از اینترنت قابل دسترسی است."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "استفاده از پیکربندی تولید موجود"
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "این نصب پیکربندی تولید ناپدید شده است. آن را از پشتیبان گیری بازگرداند. هیچ کلید جدید تولید نشده است."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "نمی توانم حجم Docker را بررسی کنم."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "داده های تولید در حال حاضر وجود دارد، اما پیکربندی آن از دست رفته است. %(restore_command)s را بر روی سرور جدید اجرا کنید."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "نصب موجود از تصویر متفاوت استفاده می کند. برای تغییر نسخه ها، از %(update_command)s استفاده کنید."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "دانلود تصاویر انتشار و خدمات شروع ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "نصب از منبع: ساخت برنامه و شروع خدمات ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "بررسی دسترسی عمومی HTTPS ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "اولین نسخه پشتیبان رمزگذاری شده ایجاد شده: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "برنامه‌ریزی برای پشتیبان‌گیری خودکار روزانه در 03:15 (نیازمند sudo)؟"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "هنوز پشتیبان‌گیری خودکار برنامه‌ریزی نشده است. در Linux، دستور %(schedule_command)s را اجرا کنید. در سایر سیستم‌ها، %(backup_command)s را در زمان‌بند وظایف (task scheduler) برنامه‌ریزی کنید."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"این نصب در حال حاضر نصب شده است: %(scheme)s%(domain)s\n"
+"رانندگی %(check_command)s برای بررسی آن."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "مسیر نادرست برای برنامه ریزی کار"
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "برنامه‌ریزی خودکار نیازمند Linux با systemd است. %(backup_command)s را به زمان‌بند وظایف این سیستم اضافه کنید."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "حساب کاربری سرویس (service account) با systemd قابل استفاده نیست."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "دیگر سرویس پشتیبان OpenClubManager در حال حاضر نصب شده است. برنامه موجود را بررسی کنید. آن را بیش از حد نوشته نخواهد شد."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "نمی توانم تایمر پشتیبان نصب کنم."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "امکان بارگذاری مجدد systemd وجود نداشت."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "نمی توانیم تایمر پشتیبان را فعال کنیم."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "پشتیبان گیری روزانه فعال است. همچنین کپی دایرکتوری های پشتیبان سازی کامل به ذخیره سازی جداگانه."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "این تصویر انتشار در حال حاضر پیکربندی شده است. %(check_command)s را اجرا کنید تا نصب را تایید کنید."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "بررسی پشتیبان گیری و آزمایش بازیابی قبل از به روز رسانی ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "راه به کلید بازگرداندن خصوصی در ذخیره سازی جداگانه یا نصب شده"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "نمی توانم تصویر انتشار را دانلود کنم. نصب اجرا حفظ شد."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "به روز رسانی پس از شروع آن شکست خورد. پشتیبان گیری: %(snapshot)s. پیکربندی قبلی: %(config)s. مهاجرت پایگاه داده ممکن است در حال حاضر اجرا شده است. بازگرداندن به نصب جدید با استفاده از %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "به روز رسانی کامل. HTTPS، صدور گواهینامه چند فاکتور و داده ها چک شده است."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "کلید بازیابی باید یک فایل منظم با اجازه 600 باشد."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "نمی توانیم پیکربندی Backup را رمزگذاری کنیم."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "پیکربندی پشتیبان گیری خیلی بزرگ است."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "پیکربندی پشتیبان گیری غیرقابل اجرا"
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "تصویر پایگاه داده نادرست"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "کارگر ایمیل در حال حاضر فعال است."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "ممکن است در یک نسخه پشتیبان قدیمی، فاکتورها حتی اگر ارسال شده باشند، همچنان در حالت queued نمایش داده شوند. ابتدا صف را با سوابق delivery SMTP مقایسه کنید. به %(doc)s مراجعه کنید."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "آیا شما ردیف را چک کرده اید و اکنون می خواهید کارگر ایمیل را فعال کنید؟"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "ایمیل کارگر فعال است."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "بازیابی نیاز به یک دایرکتوری نصب جدید بدون پیکربندی. نصب های موجود حفظ می شود."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "حجم تولید در حال حاضر وجود دارد.برای بازگرداندن بر روی سرور جدید."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "پایگاه داده هدف بازگرداندن خالی نیست."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "نمی توانیم کل پایگاه داده را بازگردانیم."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "نمی توانم دریافت کننده پشتیبان را مشخص کنم."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "بازیابی کامل. نقطه DNS به این سرور. کارگر ایمیل متوقف شده است. خط را با ثبت سفارش SMTP مقایسه کنید، سپس %(mailer_command)s, %(check_command)s, و %(schedule_command)s اجرا کنید."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "بازگرداندن شکست خورد. هدف متوقف شد و پشتیبان گیری حفظ شد. از سرور جدید برای دوباره تلاش کنید."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "نصب و راه اندازی OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "راه اندازی راهنمای نصب و راه اندازی یک نصب متوقف شده را آغاز کنید"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "تصویر منتشر شده با %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "خدمات، HTTPS و پشتیبان گیری را چک کنید"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "تمام چک های آماده سازی تولید را اجرا کنید"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "تعویض یک لینک نصب تا پایان قبل از اینکه نصب اولیه کامل شود"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "ایجاد یک نسخه پشتیبان رمزگذاری شده"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "فعال‌سازی تایمر نسخه پشتیبان روزانه در Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "بازگرداندن کارگر ایمیل پس از بازگرداند و تأیید تحویل"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "ارسال ایمیل تست به صندوق ایمیل خودتان"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "نصب یک تصویر از انتشار پس از پشتیبان گیری و تست بازیابی"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "بازگرداندن در یک سرور جدید"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "تست پشتیبان گیری با استفاده از منابع جداگانه"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "سرور SMTP ایمیل تست را پذیرفت."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "کارگر ایمیل پس از بازسازی متوقف می شود. پس از تایید تحویل، %(mailer_command)s اجرا کنید."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "تحویل ایمیل را بررسی کنید و به کارگر ایمیل اجازه دهید تا چک آماده سازی تولید را تکمیل کند."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "خدمات، HTTPS و پشتیبان گیری سالم هستند: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "تایمر پشتیبان گیری روزانه تنظیم شده است."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "زمان پشتیبان گیری روزانه هنوز تنظیم نشده است."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "چک های آماده سازی تولید نامناسب هستند.به پیام های بالا مراجعه کنید."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "عملیات لغو شده، ابزار در دسترس نیست، یا فایل غیر قابل دسترسی است. وضعیت و پیکربندی را بررسی کنید. از %(install_command)s برای بازگرداندن نصب متوقف استفاده کنید."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "نمرات گسترش متغیر و نشانه های نقل قول نادرست مجاز نیستند."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "عدم ناتوانی در ساختار تولید"
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "این تنظیم شامل ورودی ناشناخته، دوگانه یا نادرست است."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "شخصیت های توسعه و کنترل متغیر در پیکربندی تولید مجاز نیستند."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "یک دامنه معتبر بدون پروتکل، پورت یا مسیر وارد کنید."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "وارد دامنه تولید واقعی خود را به جای یک دامنه آزمایشی یا نمونه."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "کلید نصب تصادفی مورد نیاز است. استفاده از %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "میزبان SMTP تنظیم نشده است."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "پورت SMTP غیرفعال"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "یک حالت رمزگذاری SMTP را فعال کنید: STARTTLS یا SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "آدرس ارسال کننده معتبر برای SMTP وارد کنید."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "نام کاربری و رمز عبور SMTP باید با هم تنظیم شوند."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "مرجع تصویر حاوی نادرست"
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "پیکربندی تولید باید یک فایل منظم متعلق به کاربر فعلی با اجازه 600 باشد."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "فایل پیکربندی تولید خیلی بزرگ است."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "پیکربندی تولید ناپدید شده یا غیر قابل خواندن است. ایجاد و تکمیل %(config)s به صورت جداگانه."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "دایرکتوری پشتیبان گیری یا گزارش باید توسط کاربر فعلی باشد و دارای مجوز 700 باشد."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "از نام پروژه تولید اختصاصی در فرم %(project)s استفاده کنید."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "عملیات Docker %(command)s شکست خورد. سرور را برای جزئیات بررسی کنید. ارزش پیکربندی چاپ نشده است."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "پیکربندی Docker Compose نامعتبر است."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "خدمات تولید ناخوشایند"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "حالت Debug یا اعتبار چند فاکتور اجباری به طور غیر امن تنظیم می شود."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker با کلیدهای نصب مختلف تنظیم شده است."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS و دامنه ها هم با هم مطابقت ندارند."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "عایق برنامه، عایق پایگاه داده، یا اجازه های حاوی نا امن هستند."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "کارگر ایمیل ناامن است یا پیکربندی آن مطابقت ندارد."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "پایگاه داده تولید نباید با استفاده از نقش نمایشی یا کاربردی آغاز شود."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL باید SCRAM برای اعتباربخشی شبکه نیاز داشته باشد."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "حجم تولید نباید از حجم های نمایش داده خارجی استفاده کند."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "برنامه و پایگاه داده باید برای ایجاد پشتیبان گیری اجرا شود."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "نمی توانیم تصویر حاوی را شناسایی کنیم."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "نمی توانم مرجع تصویر انتشار را شناسایی کنم."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "نمی توانم تنظیمات نصب را بررسی کنم."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "ظرف اجرا و پیکربندی تولید از کلیدهای مختلف استفاده می کنند. یک پشتیبان قابل استفاده نمی تواند ایجاد شود."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "میزبانی باید age را نصب کرده باشد."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "یک age recipient key عمومی ارائه دهید."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "رمزگذاری پایگاه داده پشتیبان گیری شکست خورده است."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "نمی توانیم پیکربندی نصب را رمزگذاری کنیم."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "رمزگذاری شده پشتیبان کامل: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "پشتیبان گیری کامل نیست یا مقدار چک آن مطابقت ندارد."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "یک تصویر پشتیبان سازی محلی ساخته شده از دست رفته است. تصاویر ذخیره شده را با استفاده از %(command)s وارد کنید."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "نمی توانیم یک تصویر پشتیبان دانلود کنیم."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "تصویر پشتیبان گیری مطابقت ندارد. از همان معماری سرور و تصاویر ذخیره شده استفاده کنید."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "یک age key خصوصی با مجوزهای 600 ارائه دهید."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "پیکربندی پشتیبان گیری بیش از حد بزرگ است."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "نمی توانیم پیکربندی پشتیبانی را رمزگذاری کنیم."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "آزمایش بازسازی شکست خورده: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "پروژه آزمایشی موقت در حال اجرا است."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "مقصد بازیابی خالی نیست."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "بازیابی یا رمزگشایی پایگاه داده ناموفق بود."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "بازیابی، مهاجرت، اعتبار چند فاکتور و رمزگذاری در پروژه آزمایشی جداگانه گذراند."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "بررسی بیرونی HTTPS، گواهی یا سلامت سرویس ناموفق بود."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "حداقل یکی از کانتینرهای محیط عملیاتی وجود ندارد یا درست کار نمی‌کند."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "هیچ نسخهٔ پشتیبان کامل و رمزگذاری‌شده‌ای پیدا نشد."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "زمان ثبت‌شده برای نسخهٔ پشتیبان نامعتبر است."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "آخرین نسخهٔ پشتیبان کامل بیش از حد قدیمی است یا زمان ثبت آن معتبر نیست."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "نشانی ایمیل دریافت‌کنندهٔ هشدار نامعتبر است."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: بررسی سلامت محیط عملیاتی ناموفق بود"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "بررسی کانتینر، نسخهٔ پشتیبان یا HTTPS ناموفق بود. گزارش‌های محلی محیط عملیاتی را بررسی کنید. این پیام حاوی اطلاعات اعضا یا اطلاعات ورود نیست."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "ارسال هشدار از طریق SMTP ممکن نشد. گزارش‌های محلی را بررسی کنید."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "عملیات تولید OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "پیکربندی تولید چک شده: حجم اختصاصی، حالت دایبگ خاموش، اعتبار چند فاکتور در و SMTP با TLS. هیچ سرویس آغاز نشده است."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Compose actions مجاز: %(commands)s. Volumeها به‌طور خودکار حذف نمی‌شوند."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "باید در هفت روز گذشته یک آزمون بازیابی موفق با همین کلید نصب انجام شده باشد."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "چک های تولید برای HTTPS، حساب ها، پشتیبان گیری و تأیید بازگرداندن گذرنامه. همچنین بررسی تحویل SMTP و دریافت یک بررسی امنیتی خارجی."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "کانتینرها، نسخه‌های پشتیبان و HTTPS سالم‌اند."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "ابزار عملیات در دسترس نیست یا فایل نمی تواند به آن دسترسی پیدا کند."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "استفاده : "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "استدلالهای موقعیت"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "استدلال های اختیاری"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "گزینه ها"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "فرماندهی"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "این پیام کمک و خروج را نشان دهید"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "مقصود %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "تعداد متقاضیان: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "موارد زیر مورد نیاز است: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "انتظار یک دلیل"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "گزینه بی تفاوت: %(option)s می تواند %(matches)s مطابقت داشته باشد"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "بی توجهی به دلیل صریح %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "ارزش غیر قابل قبول %(type)s: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "انتخاب نامطلوب: %(value)r (انتخاب از %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "پارسر ناشناخته %(parser_name)r (انتخاب: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: خطا: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "بله"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "خیر"

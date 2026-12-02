@@ -53,6 +53,22 @@ class FinanceTests(TestCase):
         self.assertContains(self.client.get('/beitraege/'),'SEPA-XML')
         self.assertNotContains(self.client.get('/beitraege/mandate/'),'DE89370400440532013000')
 
+    def test_invoice_defaults_follow_language_and_custom_letters_are_preserved(self):
+        from django.utils.translation import override
+        from .invoices import create_invoice, snapshot
+
+        with override('en'):
+            form = FinanceSettingsForm(instance=self.settings)
+            self.assertEqual(form.initial['letter_subject'], 'Membership fee for {jahr}')
+            self.settings.letter_footer = 'Aus dem Vereinsvorstand'
+            invoice = create_invoice(self.settings, self.payments[0], 'transfer')
+        with override('de'):
+            saved = snapshot(invoice)
+            self.assertEqual(saved['language'], 'en')
+            self.assertIn('Membership fee for ', saved['subject'])
+            self.assertIn('Dear Anna Müller,', saved['body'])
+            self.assertEqual(saved['footer'], 'Aus dem Vereinsvorstand')
+
     def test_non_finance_roles_and_anonymous_are_denied(self):
         for role in ('member','secretary','trainer'):
             self.client.force_login(self.users[role])

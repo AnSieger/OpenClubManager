@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: fil\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 || n % 10 == 6 || n % 10 == 9);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Ipasok ang value."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Ipasok ang isang single line na walang mga character control."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Invalid ang configuration entry."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Ang isang pag-install, backup, o update ay tumatakbo."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 o mas mataas na kailangan."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "I-install ang Docker sa Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "I-install ang age. Sa Debian o Ubuntu, i-run ang %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s ay hindi nawawala. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose ay hindi nawala. i-install ang Compose 2.24.4 o mas mataas."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 o mas mataas ay kinakailangan."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Hindi maaaring maabot ang Docker. Simulan ang Docker at tingnan ang mga permiso ng user."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Ang pag-setup ay hindi nawala o hindi pa rin. Run %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Directory para sa araw-araw na backup (isang naka-mounted backup drive ay suportado din)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Mayroon ka bang isang public age key para sa backup?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Mga Key ng Public (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Ang public age key ay invalid."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Pagkatapos ng pag-setup, i-imbak ang recovery key sa isang separate device."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Directory para sa recovery kit (na may mga file ay nakapanatili)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Ang umiiral na pagbawi key ay hindi may ligtas na permiso. Walang mga file ay binago."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Paggamit ng mga recovery key."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Hindi ko alam kung ano ang recovery key."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Hindi ko alam kung ano ang public key."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager pag-update\n"
+"\n"
+"Kopyahin ang buong directory na ito sa isang kaparehistro na device at i-save ito sa ligtas.\n"
+"Pagkatapos ay i-alis ang pribadong key mula sa server ng produksyon.\n"
+"Kailangan mo ng %(key_file)s upang i-decrypt ang iyong backup.\n"
+"\n"
+"Gayundin, kopyahin ang buong directory ng backup sa isang separate device.\n"
+"Mula sa direktoryo ng proyekto, tumakbo %(check_command)s\n"
+"Kung ang server ay nawala, patakbuhin ito sa isang bagong pag-install: %(restore_command)s\n"
+"Tingnan ang %(install_doc)s at %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Mga Kagamitan ng Pagbawi: %(folder)s\n"
+"Mga tagagamit ng backup: %(recipient)s\n"
+"I-save ito nang magkakaiba ngayon. Ang pribadong key ay hindi naka-imbak sa produksyon configuration."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Mga Domain ng Club (sa pamamagitan ng %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP server para sa outgoing email"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "Mga port ng SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Gumagamit ba ang iyong provider ng implikadong TLS (karaniwan sa port 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP user name (leave blank para sa isang awtorisadong relay)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "Email sa SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Email address ng email"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Tingnan ang mga detalye at subukan ang muli."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Invalid ang metadata."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Ang isang pinanggalang na release ng larawan na may %(digest)s ay kinakailangan."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Ang domain ay hindi malutas sa DNS pa rin. Ipasok ang mga DNS records nito sa server na ito at subukan muli."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Ang port %(port)s ay nasa paggamit na. Tingnan ang umiiral na web server bago i-install."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Hindi bababa sa 1 GiB ng libreng espasyo. Gumawa ng room para sa mga larawan at data."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Pangalan ng club"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "ang iyong first name"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Pangangasiwa"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Email address ng administrator"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Ipasok ang isang valid email address at mas maikling mga pangalan."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Ang setup ay kumpletong na. Walang bagong link ng setup ay lumikha."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Buksan ang link na ito sa loob ng isang oras:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Piliin ang iyong password at i-activate ang dalawang-factor authentication. pagkatapos ay tumatakbo %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Hindi ko alam kung paano i-setup ang status."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Ang wizard ay nangangailangan ng isang interactive terminal. Run %(command)s nang direkta."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"I-install ang OpenClubManager\n"
+"Kailangan mo ng isang domain na nagpapahiwatig sa server na ito at port 80 at 443 na maabot mula sa internet."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Paggamit ng mga existing configuration ng produksyon."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Ang pag-configure ng produksyon ng instalarong ito ay wala. Ibalik ito mula sa isang backup. Walang bagong mga key ay binuo."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Hindi ko alam kung paano makita ang Docker Volume."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Ang data ng produksyon ay mayroon na, ngunit ang configuration nito ay wala. Run %(restore_command)s sa isang bagong server."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Ang umiiral na pag-install ay gumagamit ng iba't ibang imahe. Upang baguhin ang mga bersyon, gamitin ang %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "I-download ang mga larawan ng release at mga serbisyo ng simula ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Pag-install mula sa pinagmulan: bumuo ng application at nagsisimula ng mga serbisyo ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Pag-check ng public HTTPS access ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Ang unang encrypted backup na nilikha: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Mag-plano ng isang automatic daily backup sa 03:15 (kasama ng sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Ang mga awtomatikong backup ay hindi pa pinagana. Sa Linux, tumatakbo %(schedule_command)s. Sa iba pang mga sistema, pinalawak %(backup_command)s sa task schedule."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Ang pag-install na ito ay naka-set up: %(scheme)s%(domain)s\n"
+"I-play ang %(check_command)s upang i-verify ito."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Hindi pa rin nag-iisa ang task schedule."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Ang automatic na pag-planning ay nangangailangan ng Linux na may systemd. Add %(backup_command)s sa task schedule ng sistema na ito."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Hindi maaaring gamitin ang service account sa systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Ang isa pang OpenClubManager backup service ay naka-install na. Tingnan ang umiiral na schedule. Hindi ito ay nakuha."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Hindi ko maaaring i-install ang backup timer."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Hindi ma-reload ang systemd."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Hindi ko alam kung paano mag-backup timer."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "Ang Daily Backup ay pinagana. din kopyahin ang buong directory ng backup upang mag-iisa ng storage."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Ang larawan ng release na ito ay naka-configure na. Run %(check_command)s upang suriin ang pag-install."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Pag-check ng backup at pagsubok recovery bago ang update ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Ang paraan sa pribadong pagbawi key sa isang separado o naka-mounted storage"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Hindi maaaring i-download ang larawan ng release. Ang pag-install ay naka-save."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Ang update ay hindi nakuha pagkatapos ng nagsimula. Backup: %(snapshot)s. Nakaraang configuration: %(config)s. Ang mga migrasyon ng database ay maaaring na-take. Ibalik sa isang bagong pag-install gamit ang %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Ang pag-update ay kumpletong. HTTPS, multi-factor authentication, at data ay sinuri."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Ang key ng pagbawi ay dapat na isang regular na file na may mga permiso 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Hindi maaaring i-decrypt ang backup configuration."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Ang backup configuration ay napakalaking."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Hindi pa rin pinagana ang backup configuration."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Hindi pa rin malaman ang database."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "Ang email worker ay inactivated."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Ang isang mas matanda na backup ay maaaring pa rin ilista ang mga invoices bilang chewed kahit na kung sila ay na-padala. Ibahagi ang chew sa mga talaan ng paghahatid ng SMTP una. Tingnan %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Nakita mo ba ang mga ito at nais mong i-enable ang email worker ngayon?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Email ang mga manggagawa."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Recovery ay nangangailangan ng isang bagong directory ng pag-install na walang configuration. Ang mga umiiral na mga pag-install ay naka-save."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Ang volume ng produksyon ay mayroon na. Recover sa isang bagong server."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Ang data ng recovery target ay hindi empty."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Hindi ko maaaring i-restore ang buong database."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Hindi ko alam kung ano ang backup receiver."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Ang pag-recovery ay kumpletong. I-click ang DNS sa server na ito. Ang email worker ay pause. Ibahagi ang rule sa mga record ng paghahatid ng SMTP, pagkatapos ay tumatakbo %(mailer_command)s, %(check_command)s, at %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Ang pag-recovery ay hindi nakuha. Ang target ay nahinto at ang backup ay nakapanatili. Gamitin ang isang bagong server upang subukan muli."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "I-install at i-operate ang OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Simula ang guided setup o resume ang isang interrupted installation"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Imahe ng pag-aari ng pag-edit sa pamamagitan ng %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Tingnan ang mga serbisyo, HTTPS, at backup"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Pag-save ng lahat ng mga paghahanda ng produksyon"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Subalit ang isang expired setting link bago ang unang setup ay kumpletong"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Paggawa ng isang encrypted backup"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "I-activate ang araw-araw na backup timer sa Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "I-resume ang email worker pagkatapos ng pagbawi at paghahatid verification"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Ipadala ang isang test email sa iyong sariling inbox"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "I-install ang isang release image pagkatapos ng backup at pagsubok ng recovery"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "I-recover ang isang bagong server"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Subukan ang isang backup gamit ang mga isolat na resource"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Ang SMTP server ay tumatanggap ng test email. tingnan ang iyong inbox."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "Ang email worker ay pausa pagkatapos ng pagbawi. Pagkatapos ng pag-verify ng mga paghahatid, tumatakbo %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Suriin ang mga paghahatid ng email at pahintulot ang email worker upang kumpletuhin ang produksyon paghahanda check."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Mga serbisyo, HTTPS, at mga backup ay malusog: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Ang mga backup timer ay naka-configure."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Ang mga backup timer ay hindi pa naka-configure pa."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Ang mga pag-handa ng produksyon check ay hindi kumpletong. Tingnan ang mga mensahe sa itaas."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "Operasyon ay canceled, tool ay hindi magagamit, o file ay hindi ma-access. Tingnan ang status at configuration. Gamitin %(install_command)s upang muling i-renew ang isang pag-install."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Hindi pinapayagan ang mga variable expansion at invalid citation mark."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Invalid Escape sequence sa produksyon configuration."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Ang configuration ay naglalaman ng mga hindi kilala, duplicate, o invalid entry."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Ang mga variable expansion at control character ay hindi pinapayagan sa produksyon ng configuration."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Ipasok ang isang valid na domain nang walang protocol, port, o path."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Ipasok ang iyong tunay na domain ng produksyon sa halip ng isang demo o halimbawa domain."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Ang mga key ng pag-install ay kinakailangan. Gamitin %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Ang SMTP host ay hindi naka-configure."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Hindi na pinagana ang SMTP port."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "I-enable ang isang SMTP encryption mode: STARTTLS o SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Ipasok ang isang valid na address ng sender para sa SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Ang SMTP user name at password ay dapat na itakda."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Hindi na maaaring magkaroon ng container image reference."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Ang pag-configure ng produksyon ay dapat na isang regular na file na may kasalukuyang user na may mga permiso 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "Ang mga file ng configuration ng produksyon ay masyadong malaki."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Ang produksyon ng configuration ay nawala o hindi nabasa. lumikha at isumpleto %(config)s nang hiwalay."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Ang backup o report directory ay dapat na pagmamay-ari ng kasalukuyang user at may mga permiso ng 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Gamitin ang isang dedicated na pangalan ng proyekto ng produksyon sa form %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker operasyon %(command)s ay hindi nakumpirma. Tingnan ang server para sa mga detalye. Ang mga halaga ng configuration ay hindi naka-print."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Hindi wasto ang configuration ng Docker Compose."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Hindi na inaasahan ang produksyon."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Debug mode o obligatory multi-factor authentication ay naka-configure sa hindi ligtas."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker ay naka-configure sa iba't ibang mga key ng pag-install."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "Ang mga setting ng HTTPS at domain ay hindi matugma."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Ang pag-isolasyon ng application, pag-isolation ng database, o mga permiso ng container ay hindi ligtas."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Ang email worker ay insecure o ang configuration nito ay hindi matugma."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Ang database ng produksyon ay hindi dapat na inisyal gamit ang demo o papel ng application."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "Ang PostgreSQL ay dapat na kailangan ng SCRAM para sa network authentication."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Ang mga volume ng produksyon ay hindi dapat gamitin ang mga external demo volume."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Ang application at database ay dapat tumatakbo upang lumikha ng isang backup."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Hindi ko alam kung paano makuha ang container image."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Hindi ko alam kung ano ang release image references."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Hindi ko maaaring i-verify ang configuration ng pag-install."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Ang tumatakbo ng container at ang produksyon configuration ay gumagamit ng iba't ibang mga key. Ang isang gumagamit na backup ay hindi maaaring lumikha."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Dapat may nakainstall na age sa host."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Magbigay ng isang Public Age recipient key."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Ang mga encrypted database ay hindi nakuha."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Hindi maaaring i-encrypt ang configuration ng install."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Nakakakuha ng mga backup na pinagana: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Ang backup ay hindi kumpletong o ang mga checksum nito ay hindi matugma."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Ang isang lokal na binuo backup imahe ay nawala. I-import ang naka-save na mga imahe gamit ang %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Hindi ko maaaring i-download ang backup image."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Ang backup image ay hindi matugma. Gamitin ang parehong arkitektura ng server at ang naka-save na mga imahe."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Magbigay ng isang private age key na may permissions na 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Ang backed-up configuration ay napakalaking."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Hindi maaaring i-decrypt ang backed-up configuration."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Ang pag-recovery test ay hindi na nakamit: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Ang temporary test project ay nasa paggamit."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Hindi bakante ang destinasyon ng pagpapanumbalik."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Hindi nagtagumpay ang pagpapanumbalik o pag-decrypt ng database."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Recovery, migrations, multi-factor authentication, at decryption ay lumipat sa isang isolado na proyekto ng pagsubok."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "Hindi nagtagumpay ang panlabas na pagsusuri sa HTTPS, sertipiko o kalagayan ng serbisyo."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "May isa o higit pang production container na nawawala o hindi gumagana nang maayos."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Walang nakitang kumpleto at naka-encrypt na backup."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Hindi wasto ang timestamp ng backup."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Masyado nang luma ang pinakahuling kumpletong backup o hindi wasto ang timestamp nito."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Hindi wasto ang email address ng tatanggap ng babala."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: hindi matagumpay ang pagsusuri sa kalagayan ng production system"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Hindi nagtagumpay ang pagsusuri sa container, backup o HTTPS. Tingnan ang lokal na production logs. Walang datos ng miyembro o mga kredensiyal sa mensaheng ito."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Hindi naipadala ang babala sa pamamagitan ng SMTP. Tingnan ang mga lokal na log."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Mga operasyon ng produksyon para sa OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Ang produksyon ng configuration ay sinuri: mga nakatuon na mga volumes, debug mode off, multi-factor authentication sa, at SMTP na may TLS. Walang mga serbisyo ay nagsimula."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Pinapayagan na Compose Action: %(commands)s. Ang mga volumes ay hindi automatically na-delete."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Kailangang may matagumpay na pagsubok sa pagpapanumbalik gamit ang installation key na ito sa nakaraang pitong araw."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Pasado ang mga production check para sa HTTPS, mga account, backup, at recovery verification. Suriin din ang SMTP delivery at kumuha ng external security review."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Maayos ang mga container, backup at HTTPS."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Ang tool ng operasyon ay hindi magagamit o hindi maaaring ma-access ang isang file."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "ang paggamit: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Mga argumento ng posisyon"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Mga Opsiyonal na Argumento"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Mga Opsiyon"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Subcommand ang"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "Ipakita ang message ng tulong na ito at i-exit"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "Mga argumento %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Mga argumento na hindi nakilala: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Ang mga sumusunod na argumento ay kinakailangan: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Isang argument na"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "ang napili ng mga taga-hanga: %(option)s ay maaaring matugma %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "Hindi pa rin nag-iisip ng mga argumento %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "Walang halaga ng %(type)s: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "Walang pagpipilian: %(value)r (piliin mula sa %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "hindi kilala parser %(parser_name)r (piliin: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: may error: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Oo"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Hindi"

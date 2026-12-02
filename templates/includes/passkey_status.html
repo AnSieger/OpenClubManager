@@ -1,0 +1,10 @@
+{% load i18n static %}
+<p id="passkey-status" role="status" aria-live="polite"
+   data-unavailable="{% translate 'Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung.' %}"
+   data-prompt="{% translate 'Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen.' %}"
+   data-cancelled="{% translate 'Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen.' %}"
+   data-duplicate="{% translate 'Dieser Passkey ist bereits für dein Konto registriert.' %}"
+   data-unsupported="{% translate 'Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie.' %}"
+   data-failed="{% translate 'Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut.' %}"></p>
+<noscript><p>{% translate 'Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden.' %}</p></noscript>
+<script src="{% static 'passkeys.js' %}" defer></script>

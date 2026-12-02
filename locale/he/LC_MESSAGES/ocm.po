@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 2 ? 1 : 2);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "יש להזין ערך."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "יש להזין שורה אחת ללא תווי בקרה."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "כניסה לא חוקית של תצורה"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "התקנה, גיבוי או עדכון כבר פועלים."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "נדרש Python בגרסה 3.9 ומעלה."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "התקנת Docker באמצעות Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "התקנת age. ב- Debian או Ubuntu, הרץ %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s חסרים. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose לא נמצא. יש להתקין את Compose בגרסה 2.24.4 ומעלה."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "נדרש Docker Compose בגרסה 2.24.4 ומעלה."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "אי אפשר להתחבר אל Docker. יש להפעיל את Docker ולבדוק את הרשאות המשתמש."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "ההגדרות חסרות או לא נכונה. Run %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "תיקים גיבוי יומיים (כונן גיבוי מותקן נתמך גם)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "האם כבר יש לך מפתח age ציבורי עבור גיבויים?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "מפתח ציבורי ( Age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "מפתח ה- age הציבורי אינו תקין."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "לאחר ההגדרה יש לשמור את מפתח השחזור במכשיר נפרד."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "התיקייה לערכת השחזור (הקבצים הקיימים יישמרו)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "הרשאות הקובץ של מפתח השחזור הקיים אינן מאובטחות. אף קובץ לא שונה."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "ייעשה שימוש חוזר במפתח השחזור הקיים."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "לא היה אפשר ליצור את מפתח השחזור."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "לא יכולתי לקרוא את המפתח הציבורי."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"שחזור OpenClubManager\n"
+"\n"
+"יש להעתיק את כל התיקייה הזו למכשיר נפרד ולשמור אותה במקום בטוח.\n"
+"לאחר מכן יש להסיר את המפתח הפרטי משרת הייצור.\n"
+"כדי לפענח את הגיבויים נדרש הקובץ %(key_file)s.\n"
+"\n"
+"יש להעתיק גם את תיקיות הגיבוי בשלמותן למכשיר נפרד.\n"
+"מתוך תיקיית הפרויקט יש להריץ את %(check_command)s\n"
+"אם השרת אבד, יש להריץ בהתקנה חדשה את %(restore_command)s\n"
+"למידע נוסף ראו %(install_doc)s ו־%(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"ערכת השחזור: %(folder)s\n"
+"המפתח הציבורי של מקבל הגיבוי: %(recipient)s\n"
+"יש לשמור את הערכה כעת במקום נפרד. המפתח הפרטי אינו נשמר בתצורת הייצור."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "דומיין מועדון (מעט %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP Server עבור דואר אלקטרוני יוצא"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "פורט SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "האם הספק שלך משתמש ב- TLS משמע (בדרך כלל על פורט 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "שם משתמש SMTP (לשאיר ריק עבור רייל מורשה)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "סיסמה SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "כתובת דוא\"ל של"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s בדוק את הפרטים ולנסות שוב."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "פגיעה בלתי חוקית של מטאנתונים."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "דרושים תמונות שפורסמו עם %(digest)s"
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "הדומיין עדיין לא פותר ב- DNS.הדמיין את רשומות DNS שלה לשרת זה ונסו שוב."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "פורט %(port)s כבר בשימוש. בדוק את שרת האינטרנט הקיימים לפני ההתקנה."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "פחות מ- 1 GiB של שטח פנוי. פנה מקום עבור תמונות ונתונים."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "שם המועדון"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "שם הראשון שלך"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "ניהול"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "כתובת Email Administrator"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "הזן כתובת דוא\"ל ותקציב שמות קצרים יותר."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "ההגדרה כבר הושלמה. לא ייווצר קישור הגדרה חדש."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"פתח את הקישור הזה לשימוש יחיד בתוך שעה:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"בחר את הסיסמה שלך והפוך את האותיות דו-גורם. %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "לא יכולתי לקרוא את מצב ההתקנה."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "המכשף דורש טרמינל אינטראקטיבי. %(command)s ישירות"
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"הגדרת OpenClubManager\n"
+"אתה צריך דומיין שמצביע על שרת זה ואת הנמל 80 ו 443 נגיש מהאינטרנט."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "שימוש מחדש בהצגה הקיימת"
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "תצורה הייצור של התקנה זו חסרת. שחזור אותו מהגיבוי. לא נוצרו מפתחות חדשות."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "לא ניתן היה לבדוק את ה- Docker volumes."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "נתוני הייצור כבר קיימים, אבל ההצגה שלו חסרת. Run %(restore_command)s על שרת חדש."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "ההתקנה הקיימת משתמשת בתמונה שונה. כדי לשנות את גרסאות, השתמש %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "הורדה של תמונות שחרור ושירותי התחלה ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "התקנה מהמקורות: בניית היישום והתחלת שירותי ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "בדיקת גישה ל-HTTPS ציבורית"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "גיבוי מוצפן הראשון שנוצר: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "תזמון גיבוי יומי אוטומטי בשעה 03:15 (דורש sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "גיבויים אוטומטיים טרם תוכננו. ב- Linux, הרץ %(schedule_command)s. במערכות אחרות, תזמן את %(backup_command)s במתזמן המשימות."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"התקנה זו כבר הוקמה: %(scheme)s%(domain)s\n"
+"%(check_command)s כדי לבדוק את זה."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "דרך לא חוקית לתוכנית המשימה"
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "תזמון אוטומטי דורש Linux עם systemd. הוסף את %(backup_command)s למתזמן המשימות של מערכת זו."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "חשבון השירות אינו ניתן להשתמש בו עם Systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "שירות גיבוי נוסף של OpenClubManager כבר מותקן. בדוק את לוח הזמנים הקיימים."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "לא יכולתי להתקין את טיימר גיבוי."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "לא ניתן היה לטעון מחדש את systemd."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "לא יכולתי להפעיל את טיימר גיבוי."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "גיבוי יומי מופעל. כמו כן להעתיק את תיקי גיבוי מלאים לאחסון נפרד."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "התמונה השחרור הזו כבר מוגדרת. Run %(check_command)s כדי לאמת את ההתקנה."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "לבדוק את העתקה והבחן שחזור לפני העדכון ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "הנתיב למפתח השחזור הפרטי בהתקן אחסון נפרד או מעוגן"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "לא יכולתי להוריד את התמונה השחרור."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "העדכון נכשל לאחר שהתחיל. גיבוי: %(snapshot)s. תצורה קודמת: %(config)s. ייתכן שהעברות בסיס הנתונים כבר פעלו. שחזור להתקנה חדשה באמצעות %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "עדכון מלא.HTTPS, אימות רב-גורם, ונתונים נבדקו."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "מפתח השחזור חייב להיות קובץ רגיל בעל הרשאות 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "לא יכולתי לפענח את ההצגה הגבעה."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "הגדרות גיבוי היא גדולה מדי."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "תצורה גיבוי לא חוקית."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "אילו נתונים נתונים לא חוקיים"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "הדואר האלקטרוני כבר מופעל."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "גיבוי ישן עשוי עדיין לרשום חשבונות כמו שורות גם אם כבר נשלחו.שווה את שורה עם רשומות משלוח SMTP קודם. ראה %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "בדקת את הדף ואתה רוצה להפעיל את העובד בדוא\"ל עכשיו?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Email Manager מאפשר"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "שחזור דורש תיק התקנה חדש ללא תצורה. התקנים קיימים נשמרים."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "נפח הייצור כבר קיים.השחזור על שרת חדש."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "מסד הנתונים המיועד לשחזור אינו ריק."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "לא היה אפשר לשחזר את מסד הנתונים במלואו."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "לא ניתן לקבוע את הנמען."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "שיקום מלא. נקודת DNS לשרת זה. עובד הדוא\"ל הפסק. השווה את הסדר עם רשומות משלוח SMTP, ולאחר מכן להפעיל %(mailer_command)s, %(check_command)s, ו-%(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "השחזור נכשל. מערכת היעד נעצרה והגיבוי נשמר. יש לנסות שוב בשרת חדש."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "התקנת ופעול OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "התחל את ההתקנה המדוברת או להתחיל להתקין הפסקה"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "צילום שפורסם בוצע עם %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "בדוק את שירותי ה-HTTPS והגיבוי"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "פעל את כל בדיקות מוכנות הייצור"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "להחליף קישור ההתקנה שנמשיך לפני שההתקנה הראשונית תושלם"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "יצירת גיבוי מוצפן"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "הפעל את תיירים הגיבוי היומיים ב- Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "חידוש פעולת שירות הדוא״ל לאחר בדיקת השחזור ומצב המסירה"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "שלח הודעת דואר אלקטרוני לבדיקה לתיבת הדואר האלקטרוני שלך"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "התקנת תמונה שחרור לאחר גיבוי ובדיקה שחזור"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "שחזור על שרת חדש"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "מבחן גיבוי באמצעות משאבים מבודדים"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "השרת SMTP קיבל את הדואר האלקטרוני הבדיקה."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "עובד הדוא\"ל הפסק לאחר התאוששות. לאחר אימות משלוחים, להפעיל %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "בדוק משלוח דוא\"ל ומאפשר לעובד הדוא\"ל להשלים את בדיקה היכנות הייצור."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "שירותי, HTTPS וגיבוי הם בריאים: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "טיימר הגבעה היומית מוגדר."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "תאריך גיבוי יומי עדיין לא מוגדר."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "בדיקות מוכנות הייצור אינן מלאות."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "הפעולה בוטלה, כלי לא זמין או קובץ לא נגיש. בדוק את מצב ההצנה והצורה. השתמש %(install_command)s כדי להתחיל להתקין הפסק."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "אין מותר להתרחש שינוי וסימני ציטוט לא חוקיים."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "רצף בריחה לא חוקי בהצגת הייצור."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "ההצנה מכילה רשומות לא ידועות, כפפות או לא נכונות."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "אינם מורשים תווים הרחבה וניהול משתנים בהצגת הייצור."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "הזן דומיין תקף ללא פרוטוקול, נמל או נתיב."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "הזן את דומיין הייצור האמיתי שלך במקום דומיין דמו או דוגמה."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "מפתחות התקנה אקראית נדרשות. השתמש %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "ה- SMTP לא מוגדר."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "פורט SMTP לא חוקי"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "הפעל בדיוק מצב הצפנה SMTP אחד: STARTTLS או SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "הזן כתובת שלשול תקף עבור SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "שם המשתמש והסיסמה SMTP חייבים להיות מצוידים יחד."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "רשימת התמונה של מכשיר לא חוקית."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "תצורה הייצור חייבת להיות קובץ רגיל בבעלות המשתמש הנוכחי עם אישורים 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "קובץ ההצגה של הייצור הוא גדול מדי."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "תצורה הייצור חסרת או לא ניתן לקרוא. ליצור ולמלא %(config)s בנפרד."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "תיבת גיבוי או הדוח חייבת להיות בבעלות המשתמש הנוכחי ויש לו הרשאות 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "השתמשו בשם פרויקט ייצור מוקדש בטופס %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "פעולת Docker %(command)s נכשלת. בדוק את השרת לפרטים. ערכי ההצנה אינם מדפסים."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "תצורה לא חוקית Docker Compose"
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "שירותי ייצור בלתי צפויים"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "מצב דבק או אימות רב-גורם חובה מוגדר בצורה לא בטוחה."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker מוגדר עם מפתחות התקנה שונות."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "ההגדרות HTTPS והדומיין אינן מתאימות."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "בידוד יישומים, בידוד מסד נתונים או אישורים של מכסה הם לא בטוחים."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "עובד הדוא\"ל הוא לא בטוח או ההצנה שלו אינה מתאימה."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "לא צריך להתחיל את מסד הנתונים של ייצור באמצעות הדוגמא או תפקיד היישום."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL חייב לדרוש SCRAM לאמות רשת."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "נפח הייצור לא צריך להשתמש נפח דמו חיצוני."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "יישום ומסד נתונים חייבים להיות פועלים כדי ליצור גיבוי."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "לא ניתן היה לזהות את התמונה של המכולה."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "לא ניתן לזהות את הפניה של התמונה השחרור."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "לא ניתן לבדוק את ההצגה של המפעל."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "המכולה הפועלת והצורה הייצור משתמשים במפתחות שונות.לא ניתן ליצור גיבוי שימושי."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "על המארח (host) להיות עם age מותקן."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "ספק מפתח age ציבורי של הנמען."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "גיבוי מסד נתונים מוצפן נכשל."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "לא יכולתי להצפין את התצורה של התקנה."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "גיבוי מצפן מלא: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "העותק הגיבוי אינו מלא או סכום ההבדקה שלו אינו מתאים."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "התמונה הגיבוי שנבנת מקומית חסרת.הייבא את התמונות שנשמרו באמצעות %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "לא יכולתי להוריד תמונה גיבוי."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "התמונה הגיבוי אינה מתאימה. השתמש באותו ארכיטקטורת השרת ואת התמונות שנשמרו."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "ספק מפתח age פרטי עם הרשאות 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "תצורה התמיכה היא גדולה מדי."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "לא יכולתי לפענח את ההצגה של גיבוי."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "ניסיון ההחלמה נכשל: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "פרויקט הבדיקה הזמנית כבר בשימוש."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "המטרה של התאוששות אינה ריקה."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "שיקום מסד הנתונים או פיתוח נכשל."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "שחזור, הגירה, אימות רב-גורם, ופיתוח עברו בפרויקט הבדיקה בודדת."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "ה-HTTPS החיצוני, תעודה או בדיקה בריאות נכשלו."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "לפחות אחד מהכלים האלה חסרים או לא בריאים."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "לא נמצאה גיבוי מוצפן מלא."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "לא חוקי גיבוי Time Stamp"
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "העתודה האחרונה של הגיבוי מלאה היא זקנה מדי או תאריך הזמן שלה הוא לא חוקי."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "כתובת הדואר האלקטרוני של קבלן אזהרה לא חוקית."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: בדיקה בריאות הייצור נכשלת"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "חומר, גיבוי או בדיקת HTTPS נכשלת. סקירה של יומני הייצור המקומי. הודעה זו אינה מכילה נתוני חבר או אישור."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "לא ניתן לשלוח את ההודעה באמצעות SMTP. בדוק את היומן המקומי."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "פעולות הפקה עבור OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "תצורה ייצור בודקת: נפח מוקדש, מצב דפוק מבית, אימות רב-גורם ב- SMTP עם TLS."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "פעולות Compose מותרות: %(commands)s. Volumes אינם נמחקים באופן אוטומטי."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "ניסיון שיקום מוצלח באמצעות מפתח ההתקנה זה נדרש בתוך שבעת הימים האחרונים."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "בדיקות ייצור עברו עבור HTTPS, חשבונות, גיבוי ואמותה של שחזור. כמו כן בדוק את משלוח SMTP ולקבל סקירת אבטחה חיצונית."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "תגיות גיבוי, ה- HTTPS והאפליקציה הינם בריאים."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "כלי הפעולה אינו זמין או לא ניתן לגשת לקובץ."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "שימוש : "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "טיעונים עמוקה"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "ארגומנטים אופציונליים"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "אפשרויות"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "תת-פקודות"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "הצג הודעת עזרה זו ויציאה"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "תגית: %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "ארגונים לא מוכרים: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "הדרושים את הדברים הבאים: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "מצפה לטיעון אחד"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "אפשרות חד משמעי: %(option)s יכול להתאים %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "תנועת אובייקטים מפורשים %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "אינסופי %(type)s ערך: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "בחירה לא נכונה: %(value)r (בחרו מתוך %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "Parser לא ידוע %(parser_name)r (בחירות: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: שגיאה: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "כן"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "לא"

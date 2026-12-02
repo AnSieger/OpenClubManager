@@ -50,8 +50,3 @@ def club_logo_bytes(club):
         return bytes(club.logo.image)
     except ClubLogo.DoesNotExist:
         return b''
-
-
-def pdf_logo(image, size):
-    from reportlab.platypus import Image as PDFImage
-    return PDFImage(io.BytesIO(image), width=size, height=size, kind='bound', hAlign='CENTER')

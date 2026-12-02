@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "กรุณาป้อนค่า"
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "กรุณาป้อนข้อความบรรทัดเดียวโดยไม่มีอักขระควบคุม"
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "รายการในการตั้งค่าไม่ถูกต้อง"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "กำลังติดตั้ง สำรองข้อมูล หรืออัปเดตอยู่"
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "ต้องใช้ Python 3.9 ขึ้นไป"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "ติดตั้ง Docker พร้อม Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "ติดตั้ง age หากใช้ Debian หรือ Ubuntu ให้รัน %(command)s"
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "ไม่พบ %(name)s %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "ไม่พบ Docker Compose โปรดติดตั้ง Compose 2.24.4 ขึ้นไป"
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "ต้องใช้ Docker Compose 2.24.4 ขึ้นไป"
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "ไม่สามารถเชื่อมต่อกับ Docker ได้ โปรดเริ่ม Docker และตรวจสอบสิทธิ์ของผู้ใช้"
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "ไม่พบการตั้งค่าหรือการตั้งค่าไม่ถูกต้อง ให้รัน %(install_command)s"
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "ไดเรกทอรีสำหรับข้อมูลสำรองรายวัน (ใช้ไดรฟ์สำรองที่เมานต์ไว้ได้)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "คุณมีกุญแจสาธารณะของ age สำหรับสำรองข้อมูลแล้วหรือไม่"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "กุญแจสาธารณะ (age1…)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "กุญแจสาธารณะของ age ไม่ถูกต้อง"
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "หลังตั้งค่าเสร็จ ให้เก็บกุญแจกู้คืนไว้ในอุปกรณ์แยกต่างหาก"
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "ไดเรกทอรีสำหรับชุดกู้คืน (ไฟล์เดิมจะยังคงอยู่)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "สิทธิ์การเข้าถึงไฟล์กุญแจกู้คืนที่มีอยู่ไม่ปลอดภัย ยังไม่มีการเปลี่ยนแปลงไฟล์ใด"
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "กำลังใช้กุญแจกู้คืนเดิมอีกครั้ง"
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "ไม่สามารถสร้างกุญแจกู้คืนได้"
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "ไม่สามารถอ่านกุญแจสาธารณะได้"
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"การกู้คืน OpenClubManager\n"
+"\n"
+"คัดลอกไดเรกทอรีนี้ทั้งไดเรกทอรีไปยังอุปกรณ์แยกต่างหากและเก็บไว้อย่างปลอดภัย\n"
+"จากนั้นนำกุญแจส่วนตัวออกจากเซิร์ฟเวอร์ที่ใช้งานจริง\n"
+"คุณต้องใช้ %(key_file)s เพื่อถอดรหัสข้อมูลสำรอง\n"
+"\n"
+"คัดลอกไดเรกทอรีข้อมูลสำรองทั้งหมดไปยังอุปกรณ์แยกต่างหากด้วย\n"
+"จากไดเรกทอรีโครงการ ให้รัน %(check_command)s\n"
+"หากสูญเสียเซิร์ฟเวอร์ ให้รันคำสั่งนี้ในระบบที่ติดตั้งใหม่: %(restore_command)s\n"
+"ดู %(install_doc)s และ %(production_doc)s\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"ชุดกู้คืน: %(folder)s\n"
+"กุญแจสาธารณะของผู้รับข้อมูลสำรอง: %(recipient)s\n"
+"เก็บชุดกู้คืนแยกไว้ทันที กุญแจส่วนตัวจะไม่ถูกเก็บในการตั้งค่าระบบที่ใช้งานจริง"
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "โดเมนของชมรม (ไม่ต้องใส่ %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "เซิร์ฟเวอร์ SMTP สำหรับอีเมลขาออก"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "พอร์ต SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "ผู้ให้บริการใช้ TLS ตั้งแต่เริ่มการเชื่อมต่อหรือไม่ (โดยทั่วไปใช้พอร์ต 465)"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "ชื่อผู้ใช้ SMTP (เว้นว่างหากใช้รีเลย์ที่ได้รับอนุญาต)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "รหัสผ่าน SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "ที่อยู่อีเมลผู้ส่ง"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s ตรวจสอบรายละเอียดแล้วลองอีกครั้ง"
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "ข้อมูลกำกับรุ่นเผยแพร่ไม่ถูกต้อง"
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "ต้องใช้อิมเมจรุ่นเผยแพร่ที่ระบุเวอร์ชันแน่นอนด้วย %(digest)s"
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "DNS ยังแปลงชื่อโดเมนไม่ได้ ให้ตั้งค่าระเบียน DNS ให้ชี้มายังเซิร์ฟเวอร์นี้แล้วลองอีกครั้ง"
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "พอร์ต %(port)s ถูกใช้งานอยู่แล้ว โปรดตรวจสอบเว็บเซิร์ฟเวอร์ที่มีอยู่ก่อนติดตั้ง"
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "เหลือพื้นที่ว่างน้อยกว่า 1 GiB โปรดเพิ่มพื้นที่สำหรับอิมเมจและข้อมูล"
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "ชื่อชมรม"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "ชื่อจริงของคุณ"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "การดูแลระบบ"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "ที่อยู่อีเมลของผู้ดูแลระบบ"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "โปรดป้อนที่อยู่อีเมลที่ถูกต้องและใช้ชื่อที่สั้นลง"
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "ตั้งค่าเสร็จแล้ว ระบบจะไม่สร้างลิงก์ตั้งค่าใหม่"
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"เปิดลิงก์แบบใช้ครั้งเดียวนี้ภายในหนึ่งชั่วโมง:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"ตั้งรหัสผ่านและเปิดการยืนยันตัวตนแบบสองปัจจัย จากนั้นรัน %(check_command)s"
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "ไม่สามารถอ่านสถานะการตั้งค่าได้"
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "ตัวช่วยติดตั้งต้องใช้เทอร์มินัลที่โต้ตอบได้ ให้รัน %(command)s โดยตรง"
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"ตั้งค่า OpenClubManager\n"
+"ต้องมีโดเมนที่ชี้มายังเซิร์ฟเวอร์นี้ และต้องเข้าถึงพอร์ต 80 และ 443 ได้จากอินเทอร์เน็ต"
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "กำลังใช้การตั้งค่าระบบที่ใช้งานจริงชุดเดิม"
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "ไม่พบการตั้งค่าระบบที่ใช้งานจริงของการติดตั้งนี้ ให้กู้คืนจากข้อมูลสำรอง ระบบไม่ได้สร้างกุญแจใหม่"
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "ไม่สามารถตรวจสอบโวลุ่ม Docker ได้"
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "พบข้อมูลของระบบที่ใช้งานจริง แต่ไม่พบการตั้งค่า ให้รัน %(restore_command)s บนเซิร์ฟเวอร์ใหม่"
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "ระบบที่ติดตั้งอยู่ใช้อิมเมจอื่น หากต้องการเปลี่ยนรุ่น ให้ใช้ %(update_command)s"
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "กำลังดาวน์โหลดอิมเมจรุ่นเผยแพร่และเริ่มบริการ …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "กำลังติดตั้งจากซอร์สโค้ด โดยสร้างแอปพลิเคชันและเริ่มบริการ …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "กำลังตรวจสอบการเข้าถึงผ่าน HTTPS จากภายนอก …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "สร้างข้อมูลสำรองแบบเข้ารหัสชุดแรกแล้ว: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "ต้องการตั้งเวลาสำรองข้อมูลอัตโนมัติทุกวันเวลา 03:15 น. หรือไม่ (ต้องใช้ sudo)"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "ยังไม่ได้ตั้งเวลาสำรองข้อมูลอัตโนมัติ บน Linux ให้รัน %(schedule_command)s ส่วนระบบอื่นให้ตั้งเวลารัน %(backup_command)s ในตัวจัดกำหนดการของระบบ"
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"ติดตั้งและตั้งค่าระบบนี้เรียบร้อยแล้ว: %(scheme)s%(domain)s\n"
+"รัน %(check_command)s เพื่อตรวจสอบ"
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "พาธสำหรับตัวจัดกำหนดการไม่ถูกต้อง"
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "การตั้งเวลาอัตโนมัติต้องใช้ Linux ที่มี systemd โปรดเพิ่ม %(backup_command)s ในตัวจัดกำหนดการของระบบนี้"
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "บัญชีบริการนี้ใช้กับ systemd ไม่ได้"
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "มีบริการสำรองข้อมูล OpenClubManager อื่นติดตั้งอยู่แล้ว โปรดตรวจสอบกำหนดการเดิม ระบบจะไม่เขียนทับกำหนดการนั้น"
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "ไม่สามารถติดตั้งตัวตั้งเวลาสำรองข้อมูลได้"
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "ไม่สามารถโหลดการตั้งค่า systemd ใหม่ได้"
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "ไม่สามารถเปิดใช้ตัวตั้งเวลาสำรองข้อมูลได้"
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "เปิดการสำรองข้อมูลรายวันแล้ว ควรคัดลอกไดเรกทอรีข้อมูลสำรองทั้งชุดไปยังที่เก็บข้อมูลแยกด้วย"
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "ตั้งค่าอิมเมจรุ่นนี้ไว้แล้ว ให้รัน %(check_command)s เพื่อตรวจสอบการติดตั้ง"
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "กำลังตรวจสอบข้อมูลสำรองและทดสอบการกู้คืนก่อนอัปเดต …"
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "พาธของกุญแจกู้คืนส่วนตัวบนที่เก็บข้อมูลแยกหรือที่เมานต์ไว้"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "ไม่สามารถดาวน์โหลดอิมเมจรุ่นเผยแพร่ได้ ระบบที่กำลังทำงานยังคงอยู่ตามเดิม"
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "การอัปเดตล้มเหลวหลังจากเริ่มทำงานแล้ว ข้อมูลสำรอง: %(snapshot)s การตั้งค่าก่อนหน้า: %(config)s อาจมีการปรับโครงสร้างฐานข้อมูลไปแล้ว ให้กู้คืนในระบบที่ติดตั้งใหม่โดยใช้ %(restore_command)s"
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "อัปเดตเสร็จแล้ว ตรวจสอบ HTTPS การยืนยันตัวตนหลายปัจจัย และข้อมูลเรียบร้อยแล้ว"
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "กุญแจกู้คืนต้องเป็นไฟล์ปกติที่กำหนดสิทธิ์เป็น 600"
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "ไม่สามารถถอดรหัสการตั้งค่าของข้อมูลสำรองได้"
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "ไฟล์การตั้งค่าของข้อมูลสำรองมีขนาดใหญ่เกินไป"
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "การตั้งค่าของข้อมูลสำรองไม่ถูกต้อง"
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "อิมเมจฐานข้อมูลไม่ถูกต้อง"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "เปิดใช้บริการส่งอีเมลอยู่แล้ว"
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "ข้อมูลสำรองเก่าอาจระบุว่าใบแจ้งหนี้ยังอยู่ในคิว แม้ว่าส่งไปแล้วก็ตาม โปรดเปรียบเทียบคิวกับบันทึกการส่ง SMTP ก่อน ดู %(doc)s"
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "คุณตรวจสอบคิวแล้วและต้องการเปิดบริการส่งอีเมลตอนนี้หรือไม่"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "เปิดใช้บริการส่งอีเมลแล้ว"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "การกู้คืนต้องใช้ไดเรกทอรีติดตั้งใหม่ที่ยังไม่มีการตั้งค่า ระบบที่ติดตั้งอยู่เดิมจะยังคงอยู่"
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "มีโวลุ่มของระบบที่ใช้งานจริงอยู่แล้ว ให้กู้คืนบนเซิร์ฟเวอร์ใหม่"
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "ฐานข้อมูลปลายทางที่จะกู้คืนไม่ว่าง"
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "ไม่สามารถกู้คืนฐานข้อมูลทั้งหมดได้"
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "ไม่สามารถระบุผู้รับข้อมูลสำรองได้"
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "กู้คืนเสร็จแล้ว ให้ชี้ DNS มายังเซิร์ฟเวอร์นี้ บริการส่งอีเมลถูกพักไว้ ให้เปรียบเทียบคิวกับบันทึกการส่ง SMTP แล้วรัน %(mailer_command)s, %(check_command)s และ %(schedule_command)s"
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "การกู้คืนล้มเหลว ระบบปลายทางหยุดทำงานแล้วและข้อมูลสำรองยังคงอยู่ ให้ลองอีกครั้งบนเซิร์ฟเวอร์ใหม่"
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "ติดตั้งและดูแล OpenClubManager"
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "เริ่มติดตั้งโดยใช้ตัวช่วย หรือดำเนินการติดตั้งที่ค้างไว้ต่อ"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "อิมเมจรุ่นเผยแพร่ที่ตรึงรุ่นด้วย %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "ตรวจสอบบริการ HTTPS และข้อมูลสำรอง"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "เรียกใช้การตรวจสอบความพร้อมใช้งานจริงทั้งหมด"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "เปลี่ยนลิงก์ตั้งค่าที่หมดอายุก่อนการตั้งค่าครั้งแรกจะเสร็จ"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "สร้างข้อมูลสำรองแบบเข้ารหัส"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "เปิดตัวตั้งเวลาสำรองข้อมูลรายวันบน Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "เริ่มบริการส่งอีเมลอีกครั้งหลังจากกู้คืนระบบและตรวจสอบการส่งแล้ว"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "ส่งอีเมลทดสอบไปยังกล่องจดหมายของคุณ"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "ติดตั้งอิมเมจรุ่นเผยแพร่หลังสำรองข้อมูลและทดสอบการกู้คืน"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "กู้คืนระบบบนเซิร์ฟเวอร์ใหม่"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "ทดสอบข้อมูลสำรองโดยใช้ทรัพยากรแยกต่างหาก"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "เซิร์ฟเวอร์ SMTP รับอีเมลทดสอบแล้ว โปรดตรวจสอบกล่องจดหมายของคุณ"
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "บริการส่งอีเมลถูกพักไว้หลังการกู้คืน เมื่อตรวจสอบการส่งแล้ว ให้รัน %(mailer_command)s"
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "ตรวจสอบการส่งอีเมลและเปิดบริการส่งอีเมลเพื่อให้การตรวจสอบความพร้อมใช้งานจริงเสร็จสมบูรณ์"
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "บริการ HTTPS และข้อมูลสำรองอยู่ในสถานะปกติ: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "ตั้งเวลาสำรองข้อมูลรายวันแล้ว"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "ยังไม่ได้ตั้งเวลาสำรองข้อมูลรายวัน"
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "การตรวจสอบความพร้อมใช้งานจริงยังไม่ครบถ้วน โปรดอ่านข้อความข้างต้น"
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "การดำเนินการถูกยกเลิก เครื่องมือไม่พร้อมใช้งาน หรือเข้าถึงไฟล์ไม่ได้ ตรวจสอบสถานะและการตั้งค่า หากการติดตั้งหยุดกลางคัน ให้รัน %(install_command)s เพื่อดำเนินการต่อ"
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "ไม่อนุญาตให้ขยายค่าตัวแปรหรือใช้เครื่องหมายคำพูดที่ไม่ถูกต้อง"
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "พบลำดับอักขระหลีกที่ไม่ถูกต้องในการตั้งค่าระบบที่ใช้งานจริง"
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "การตั้งค่ามีรายการที่ไม่รู้จัก ซ้ำกัน หรือไม่ถูกต้อง"
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "ไม่อนุญาตให้ขยายค่าตัวแปรหรือใช้อักขระควบคุมในการตั้งค่าระบบที่ใช้งานจริง"
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "ป้อนโดเมนที่ถูกต้องโดยไม่ใส่โพรโทคอล พอร์ต หรือพาธ"
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "ป้อนโดเมนของระบบที่ใช้งานจริง ไม่ใช้โดเมนสาธิตหรือโดเมนตัวอย่าง"
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "ต้องใช้กุญแจติดตั้งที่สร้างแบบสุ่ม ให้ใช้ %(script)s"
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "ยังไม่ได้ตั้งค่าโฮสต์ SMTP"
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "พอร์ต SMTP ไม่ถูกต้อง"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "เปิดใช้โหมดเข้ารหัส SMTP เพียงโหมดเดียว คือ STARTTLS หรือ SSL"
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "ป้อนที่อยู่อีเมลผู้ส่งที่ถูกต้องสำหรับ SMTP"
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "ต้องกำหนดชื่อผู้ใช้และรหัสผ่าน SMTP คู่กัน"
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "การอ้างอิงอิมเมจคอนเทนเนอร์ไม่ถูกต้อง"
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "การตั้งค่าระบบที่ใช้งานจริงต้องเป็นไฟล์ปกติที่ผู้ใช้ปัจจุบันเป็นเจ้าของและมีสิทธิ์ 600"
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "ไฟล์การตั้งค่าระบบที่ใช้งานจริงมีขนาดใหญ่เกินไป"
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "ไม่พบหรือไม่สามารถอ่านการตั้งค่าระบบที่ใช้งานจริงได้ ให้สร้าง %(config)s แยกต่างหากและกรอกข้อมูลให้ครบ"
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "ไดเรกทอรีข้อมูลสำรองหรือรายงานต้องเป็นของผู้ใช้ปัจจุบันและมีสิทธิ์ 700"
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "ใช้ชื่อโครงการเฉพาะสำหรับระบบที่ใช้งานจริงในรูปแบบ %(project)s"
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "คำสั่ง Docker %(command)s ล้มเหลว โปรดดูรายละเอียดบนเซิร์ฟเวอร์ ระบบจะไม่แสดงค่าการตั้งค่า"
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "การตั้งค่า Docker Compose ไม่ถูกต้อง"
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "พบบริการที่ไม่ควรอยู่ในระบบที่ใช้งานจริง"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "การตั้งค่าโหมดดีบักหรือข้อกำหนดการยืนยันตัวตนหลายปัจจัยไม่ปลอดภัย"
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker ถูกตั้งค่าให้ใช้กุญแจติดตั้งคนละชุด"
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "การตั้งค่า HTTPS และโดเมนไม่ตรงกัน"
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "การแยกแอปพลิเคชัน การแยกฐานข้อมูล หรือสิทธิ์ของคอนเทนเนอร์ไม่ปลอดภัย"
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "บริการส่งอีเมลไม่ปลอดภัยหรือการตั้งค่าไม่ตรงกัน"
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "ห้ามเตรียมฐานข้อมูลสำหรับใช้งานจริงด้วยบทบาทสาธิตหรือบทบาทของแอปพลิเคชัน"
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL ต้องบังคับใช้ SCRAM สำหรับการยืนยันตัวตนผ่านเครือข่าย"
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "ห้ามใช้โวลุ่มสาธิตภายนอกเป็นโวลุ่มของระบบที่ใช้งานจริง"
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "ต้องเปิดใช้แอปพลิเคชันและฐานข้อมูลจึงจะสร้างข้อมูลสำรองได้"
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "ไม่สามารถระบุอิมเมจคอนเทนเนอร์ได้"
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "ไม่สามารถระบุการอ้างอิงอิมเมจรุ่นเผยแพร่ได้"
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "ไม่สามารถยืนยันการตั้งค่าของระบบที่กำลังทำงานได้"
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "คอนเทนเนอร์ที่กำลังทำงานใช้กุญแจคนละชุดกับการตั้งค่าระบบที่ใช้งานจริง จึงไม่สามารถสร้างข้อมูลสำรองที่ใช้งานได้"
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "ต้องติดตั้ง age บนโฮสต์"
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "ระบุกุญแจสาธารณะของผู้รับสำหรับ age"
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "การสำรองฐานข้อมูลแบบเข้ารหัสล้มเหลว"
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "ไม่สามารถเข้ารหัสการตั้งค่าของระบบที่ติดตั้งได้"
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "สำรองข้อมูลแบบเข้ารหัสเรียบร้อยแล้ว: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "ข้อมูลสำรองไม่ครบถ้วนหรือผลรวมตรวจสอบไม่ตรงกัน"
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "ไม่พบอิมเมจที่สร้างในเครื่องสำหรับข้อมูลสำรองนี้ ให้นำเข้าอิมเมจที่บันทึกไว้โดยใช้ %(command)s"
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "ไม่สามารถดาวน์โหลดอิมเมจจากข้อมูลสำรองได้"
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "อิมเมจจากข้อมูลสำรองไม่ตรงกัน ให้ใช้สถาปัตยกรรมเซิร์ฟเวอร์เดียวกันและใช้อิมเมจที่บันทึกไว้"
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "ระบุกุญแจส่วนตัวของ age ที่มีสิทธิ์ 600"
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "การตั้งค่าที่สำรองไว้มีขนาดใหญ่เกินไป"
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "ไม่สามารถถอดรหัสการตั้งค่าที่สำรองไว้ได้"
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "การทดสอบกู้คืนล้มเหลว: %(command)s"
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "มีการใช้งานโครงการทดสอบชั่วคราวนี้อยู่แล้ว"
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "ปลายทางที่จะกู้คืนไม่ว่าง"
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "การกู้คืนฐานข้อมูลหรือการถอดรหัสล้มเหลว"
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "การกู้คืน การปรับโครงสร้างฐานข้อมูล การยืนยันตัวตนหลายปัจจัย และการถอดรหัสผ่านการทดสอบในโครงการที่แยกไว้"
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "การตรวจสอบ HTTPS จากภายนอก การตรวจสอบใบรับรอง หรือการตรวจสอบสถานะระบบล้มเหลว"
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "ไม่พบคอนเทนเนอร์ที่ใช้งานจริงอย่างน้อยหนึ่งรายการ หรือมีคอนเทนเนอร์ที่ทำงานผิดปกติ"
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "ไม่พบข้อมูลสำรองแบบเข้ารหัสที่ครบถ้วน"
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "เวลาที่บันทึกไว้ในข้อมูลสำรองไม่ถูกต้อง"
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "ข้อมูลสำรองที่สมบูรณ์ชุดล่าสุดเก่าเกินไป หรือเวลาที่บันทึกไว้ไม่ถูกต้อง"
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "ที่อยู่อีเมลของผู้รับการแจ้งเตือนไม่ถูกต้อง"
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: การตรวจสอบสถานะระบบที่ใช้งานจริงล้มเหลว"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "การตรวจสอบคอนเทนเนอร์ ข้อมูลสำรอง หรือ HTTPS ล้มเหลว โปรดตรวจสอบบันทึกของระบบที่ใช้งานจริงในเครื่อง ข้อความนี้ไม่มีข้อมูลสมาชิกหรือข้อมูลรับรองการเข้าสู่ระบบ"
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "ไม่สามารถส่งการแจ้งเตือนผ่าน SMTP ได้ โปรดตรวจสอบบันทึกในเครื่อง"
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "เครื่องมือดูแล OpenClubManager สำหรับระบบที่ใช้งานจริง"
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "ตรวจสอบการตั้งค่าระบบที่ใช้งานจริงแล้ว: ใช้โวลุ่มเฉพาะ ปิดโหมดดีบัก เปิดการยืนยันตัวตนหลายปัจจัย และใช้ SMTP กับ TLS โดยยังไม่ได้เริ่มบริการใด"
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "การดำเนินการ Compose ที่อนุญาต: %(commands)s ระบบจะไม่ลบโวลุ่มโดยอัตโนมัติ"
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "ต้องมีผลทดสอบกู้คืนสำเร็จโดยใช้กุญแจติดตั้งชุดนี้ภายในเจ็ดวันที่ผ่านมา"
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "ระบบผ่านการตรวจสอบ HTTPS บัญชี ข้อมูลสำรอง และการทดสอบกู้คืนสำหรับการใช้งานจริงแล้ว โปรดตรวจสอบการส่ง SMTP เพิ่มเติม และให้ผู้เชี่ยวชาญภายนอกตรวจสอบความปลอดภัย"
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "คอนเทนเนอร์ ข้อมูลสำรอง และ HTTPS ทำงานปกติ"
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "เครื่องมือดูแลระบบไม่พร้อมใช้งานหรือไม่สามารถเข้าถึงไฟล์ได้"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "วิธีใช้: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "อาร์กิวเมนต์ตามตำแหน่ง"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "อาร์กิวเมนต์เสริม"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "ตัวเลือก"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "คำสั่งย่อย"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "แสดงข้อความช่วยเหลือนี้แล้วออก"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "อาร์กิวเมนต์ %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "ไม่รู้จักอาร์กิวเมนต์: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "ต้องระบุอาร์กิวเมนต์ต่อไปนี้: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "ต้องระบุอาร์กิวเมนต์หนึ่งตัว"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "ตัวเลือก %(option)s ไม่ชัดเจน อาจหมายถึง %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "ละเว้นอาร์กิวเมนต์ที่ระบุโดยตรง %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "ค่าไม่ถูกต้องสำหรับ %(type)s: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "ตัวเลือกไม่ถูกต้อง: %(value)r (เลือกจาก %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "ไม่รู้จักตัวแยกวิเคราะห์ %(parser_name)r (ตัวเลือก: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: ข้อผิดพลาด: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "ใช่"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "ไม่ใช่"

@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: pa_Arab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "کوئی قدر درج کرو۔"
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "کنٹرول حروف توں بغیر صرف اک سطر درج کرو۔"
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "ترتیبات دا اندراج درست نہیں اے۔"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "انسٹالیشن، بیک اپ یا اپ ڈیٹ دا کم پہلاں ای چل رہیا اے۔"
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 یا اوہدے توں نواں ورژن چاہیدا اے۔"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Compose سمیت Docker انسٹال کرو: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age انسٹال کرو۔ Debian یا Ubuntu تے %(command)s چلاؤ۔"
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s موجود نہیں۔ %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose موجود نہیں۔ Compose 2.24.4 یا نویں ورژن نوں انسٹال کرو۔"
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 یا نویں ورژن دی لوڑ اے۔"
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker نال رابطہ نہیں ہو سکیا۔ Docker چلاؤ تے ورتن والے دے اختیار ویکھو۔"
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "سیٹ اپ موجود نہیں یا غلط اے۔ %(install_command)s چلاؤ۔"
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "روز دے بیک اپاں لئی ڈائریکٹری (جوڑی ہوئی بیک اپ ڈرائیو وی ورت سکدے او)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "کی تہاڈے کول بیک اپاں لئی پہلاں ای age دی عوامی کُنجی اے؟"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "عوامی کُنجی (age1…)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "age دی عوامی کُنجی درست نہیں اے۔"
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "سیٹ اپ توں بعد بحالی دی کُنجی وکھرے آلے تے سانبھ کے رکھو۔"
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "بحالی دے سامان لئی ڈائریکٹری (پہلاں موجود فائیلاں سانبھیاں رہن گِیاں)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "پہلاں موجود بحالی دی کُنجی دے اختیار محفوظ نہیں۔ کوئی فائل نہیں بدلی گئی۔"
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "پہلاں موجود بحالی دی کُنجی فیر ورتی جا رہی اے۔"
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "بحالی دی کُنجی نہیں بنائی جا سکی۔"
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "عوامی کُنجی پڑھی نہیں جا سکی۔"
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager دی بحالی\n"
+"\n"
+"ایہہ پوری ڈائریکٹری کسے وکھرے آلے تے نقل کرو تے محفوظ تھاں تے رکھو۔\n"
+"فیر نجی کُنجی اصل سرور توں ہٹا دیو۔\n"
+"بیک اپاں دی رمز کھولھن لئی تہانوں %(key_file)s چاہیدی اے۔\n"
+"\n"
+"بیک اپ دیاں پوریاں ڈائریکٹریاں وی وکھرے آلے تے نقل کرو۔\n"
+"پروجیکٹ دی ڈائریکٹری وچوں %(check_command)s چلاؤ۔\n"
+"جے سرور گواچ جاوے تاں نویں انسٹالیشن تے ایہہ چلاؤ: %(restore_command)s\n"
+"%(install_doc)s تے %(production_doc)s ویکھو۔\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"بحالی دا سامان: %(folder)s\n"
+"بیک اپ وصول کرن والی عوامی کُنجی: %(recipient)s\n"
+"ہُن ای ایہنوں وکھرا سانبھ لو۔ نجی کُنجی اصل سرور دیاں ترتیبات وچ محفوظ نہیں ہوندی۔"
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "کلب دی ڈومین (%(scheme)s نہ لکھو)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "باہر بھیجیاں جان والیاں ای میلاں لئی SMTP سرور"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP پورٹ"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "کی تہاڈا فراہم کار شروع توں ای TLS ورتدا اے (عام طور تے پورٹ 465 تے)؟"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP دا ورتن والا ناں (اجازت یافتہ ریلے لئی خالی چھڈ دیو)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP پاس ورڈ"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "بھیجن والے دا ای میل پتہ"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s تفصیل ویکھ کے فیر کوشش کرو۔"
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "ریلیز دی اضافی جانکاری درست نہیں اے۔"
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s نال پکی کیتی ریلیز امیج چاہیدی اے۔"
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "DNS وچ ایہہ ڈومین ہالے نہیں لبھدی۔ ایس دے DNS ریکارڈ ایس سرور ول کرو تے فیر کوشش کرو۔"
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "پورٹ %(port)s پہلاں ای ورتی جا رہی اے۔ انسٹال کرن توں پہلاں موجود ویب سرور ویکھو۔"
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "خالی تھاں 1 GiB توں گھٹ اے۔ امیجاں تے ڈیٹے لئی تھاں خالی کرو۔"
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "کلب دا ناں"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "تہاڈا پہلا ناں"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "انتظامیہ"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "منتظم دا ای میل پتہ"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "درست ای میل پتہ تے چھوٹے ناں درج کرو۔"
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "سیٹ اپ پہلاں ای مکمل اے۔ سیٹ اپ دا نواں لنک نہیں بنے گا۔"
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"اک واری ورتن والا ایہہ لنک اک گھنٹے اندر کھولھو:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"اپنا پاس ورڈ چُنو تے دو مرحلیاں والی تصدیق چالو کرو۔ فیر %(check_command)s چلاؤ۔"
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "سیٹ اپ دی حالت پڑھی نہیں جا سکی۔"
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "سیٹ اپ مددگار نوں ایسا ٹرمینل چاہیدا اے جتھے تسیں جواب لکھ سکو۔ %(command)s سِدھا چلاؤ۔"
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager قائم کرو\n"
+"تہانوں ایس سرور ول اشارہ کردی ڈومین تے انٹرنیٹ توں کھلن والیاں پورٹاں 80 تے 443 چاہیدیاں نیں۔"
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "اصل سرور دیاں موجودہ ترتیبات فیر ورتیاں جا رہیاں نیں۔"
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "ایس انسٹالیشن دے اصل سرور دیاں ترتیبات موجود نہیں۔ بیک اپ توں بحال کرو۔ کوئی نویں کُنجی نہیں بنائی گئی۔"
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker دے والیوم جانچے نہیں جا سکے۔"
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "اصل ڈیٹا پہلاں ای موجود اے پر اوہدیاں ترتیبات نہیں لبھیاں۔ نویں سرور تے %(restore_command)s چلاؤ۔"
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "موجودہ انسٹالیشن ہور امیج ورتدی اے۔ ورژن بدلّن لئی %(update_command)s ورتو۔"
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "ریلیز امیجاں ڈاؤن لوڈ تے سیواواں شروع کیتیاں جا رہیاں نیں …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "سورس توں انسٹال کیتا جا رہیا اے: ایپ بنائی تے سیواواں شروع کیتیاں جا رہیاں نیں …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "باہروں HTTPS راہیں رسائی دی جانچ ہو رہی اے …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "پہلا رمز بند بیک اپ بن گیا اے: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "ہر روز 03:15 تے آپے بیک اپ چلاؤن دا ویلا رکھنا اے (sudo چاہیدا اے)؟"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "آپے بیک اپ چلاؤن دا ویلا ہالے نہیں رکھیا گیا۔ Linux تے %(schedule_command)s چلاؤ۔ ہور سسٹماں تے کم چلاؤن والے شیڈیولر وچ %(backup_command)s دا ویلا رکھو۔"
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"ایہہ انسٹالیشن پہلاں ای تیار اے: %(scheme)s%(domain)s\n"
+"تصدیق لئی %(check_command)s چلاؤ۔"
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "کم چلاؤن والے شیڈیولر لئی راہ ٹھیک نہیں اے۔"
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "آپے ویلا رکھن لئی systemd والا Linux چاہیدا اے۔ ایس سسٹم دے کم چلاؤن والے شیڈیولر وچ %(backup_command)s شامل کرو۔"
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "ایہہ سروس کھاتہ systemd نال نہیں ورتیا جا سکدا۔"
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "ہور OpenClubManager بیک اپ سروس پہلاں ای انسٹال اے۔ پہلے رکھے ویلے ویکھو۔ اوہناں دی تھاں کجھ نہیں لکھیا جاوے گا۔"
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "بیک اپ دا ٹائمر انسٹال نہیں ہو سکیا۔"
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd فیر لوڈ نہیں ہو سکیا۔"
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "بیک اپ دا ٹائمر چالو نہیں ہو سکیا۔"
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "ہر روز دا بیک اپ چالو اے۔ بیک اپ دیاں پوریاں ڈائریکٹریاں وکھری تھاں تے وی نقل کرو۔"
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "ایہہ ریلیز امیج پہلاں ای چُنی ہوئی اے۔ انسٹالیشن دی تصدیق لئی %(check_command)s چلاؤ۔"
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "اپ ڈیٹ توں پہلاں بیک اپ جانچیا تے بحالی آزمائی جا رہی اے …"
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "وکھری یا جوڑی ہوئی ڈرائیو تے بحالی دی نجی کُنجی دا راہ"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "ریلیز امیج ڈاؤن لوڈ نہیں ہو سکی۔ چل رہی انسٹالیشن سانبھ کے رکھی گئی اے۔"
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "اپ ڈیٹ شروع ہون توں بعد ناکام ہو گئی۔ بیک اپ: %(snapshot)s۔ پچھلیاں ترتیبات: %(config)s۔ ہو سکدا اے ڈیٹابیس دیاں تبدیلیاں پہلاں ای چل چکیاں ہون۔ %(restore_command)s نال نویں انسٹالیشن تے بحال کرو۔"
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "اپ ڈیٹ مکمل ہو گئی۔ HTTPS، کئی مرحلیاں والی تصدیق تے ڈیٹا جانچ لَئے گئے نیں۔"
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "بحالی دی کُنجی اک عام فائل ہونی چاہیدی اے جیہدے اختیار 600 ہون۔"
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "بیک اپ دیاں ترتیبات دی رمز نہیں کھُل سکی۔"
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "بیک اپ دیاں ترتیبات دا حجم بہُت وڈّا اے۔"
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "بیک اپ دیاں ترتیبات درست نہیں۔"
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "ڈیٹابیس دی امیج درست نہیں۔"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "ای میل بھیجن والی سروس پہلاں ای چالو اے۔"
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "پرانے بیک اپ وچ بھیجے جا چکے بل وی قطار وچ وکھائی دے سکدے نیں۔ پہلاں قطار دا SMTP دے ترسیلی ریکارڈ نال ملان کرو۔ %(doc)s ویکھو۔"
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "کی تسیں قطار جانچ لئی اے تے ہُن ای میل بھیجن والی سروس چالو کرنی اے؟"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "ای میل بھیجن والی سروس چالو ہو گئی اے۔"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "بحالی لئی نویں انسٹالیشن ڈائریکٹری چاہیدی اے جیہدے وچ کوئی ترتیبات نہ ہون۔ پہلاں موجود انسٹالیشناں سانبھیاں رہندیاں نیں۔"
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "اصل ڈیٹے دا والیوم پہلاں ای موجود اے۔ نویں سرور تے بحال کرو۔"
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "جس ڈیٹابیس وچ بحالی کرنی اے اوہ خالی نہیں۔"
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "پورا ڈیٹابیس بحال نہیں ہو سکیا۔"
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "بیک اپ وصول کرن والی کُنجی دا پتا نہیں لگ سکیا۔"
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "بحالی مکمل ہو گئی۔ DNS ایس سرور ول کرو۔ ای میل بھیجن والی سروس رُکی ہوئی اے۔ قطار دا SMTP دے ترسیلی ریکارڈ نال ملان کرو تے فیر %(mailer_command)s، %(check_command)s تے %(schedule_command)s چلاؤ۔"
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "بحالی ناکام ہو گئی۔ بحالی والی انسٹالیشن روک دِتی گئی تے بیک اپ سانبھ لیا گیا۔ فیر کوشش لئی نواں سرور ورتو۔"
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager انسٹال کرو تے چلاؤ۔"
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "مددگار نال سیٹ اپ شروع کرو یا ادھوری انسٹالیشن اتھوں ای جاری رکھو"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "%(digest)s نال پکی کیتی شائع شدہ ریلیز امیج"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "سیواواں، HTTPS تے بیک اپ جانچو"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "اصل ورتوں لئی تیاری دیاں ساریاں جانچاں چلاؤ"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "مُڈھلا سیٹ اپ پورا ہون توں پہلاں میعاد مُکے ہوئے لنک دی تھاں نواں بناؤ"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "رمز بند بیک اپ بناؤ"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux تے ہر روز دے بیک اپ دا ٹائمر چالو کرو"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "بحالی تے ترسیل دی تصدیق توں بعد ای میل بھیجن والی سروس فیر چلاؤ"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "اپنے اِن باکس نوں آزمائشی ای میل بھیجو"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "بیک اپ بنان تے بحالی آزمان توں بعد ریلیز امیج انسٹال کرو"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "نویں سرور تے بحال کرو"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "وکھرے وسائل ورت کے بیک اپ آزماؤ"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP سرور نے آزمائشی ای میل قبول کر لئی اے۔ اپنا اِن باکس ویکھو۔"
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "بحالی توں بعد ای میل بھیجن والی سروس رُکی ہوئی اے۔ ترسیلاں دی تصدیق توں بعد %(mailer_command)s چلاؤ۔"
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "اصل ورتوں لئی تیاری دی جانچ مکمل کرن واسطے ای میلاں دی ترسیل دی تصدیق کرو تے ای میل بھیجن والی سروس چالو کرو۔"
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "سیواواں، HTTPS تے بیک اپ ٹھیک نیں: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "ہر روز دے بیک اپ دا ٹائمر سیٹ ہو گیا اے۔"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "ہر روز دے بیک اپ دا ٹائمر ہالے سیٹ نہیں۔"
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "اصل ورتوں لئی تیاری دیاں جانچاں ادھوریاں نیں۔ اُتے دِتے سنیہے ویکھو۔"
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "کم رد ہو گیا، اوزار دستیاب نہیں یا فائل تیک رسائی نہیں۔ حالت تے ترتیبات ویکھو۔ ادھوری انسٹالیشن جاری رکھن لئی %(install_command)s ورتو۔"
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "متغیراں نوں کھولھن تے غلط واوین ورتن دی اجازت نہیں۔"
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "اصل سرور دیاں ترتیبات وچ ایسکیپ حروف دی ترتیب غلط اے۔"
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "ترتیبات وچ اَن پچھاتے، دُہرے یا غلط اندراج نیں۔"
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "اصل سرور دیاں ترتیبات وچ متغیراں نوں کھولھن یا کنٹرول حروف ورتن دی اجازت نہیں۔"
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "پروٹوکول، پورٹ یا راہ توں بغیر درست ڈومین درج کرو۔"
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "ڈیمو یا مثال والی ڈومین دی تھاں اپنا اصل ڈومین ناں درج کرو۔"
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "انسٹالیشن لئی بے ترتیب کُنجیاں چاہیدیاں نیں۔ %(script)s ورتو۔"
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP میزبان ہالے سیٹ نہیں کیتا گیا۔"
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "SMTP پورٹ درست نہیں۔"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "SMTP رمز بندی دا صرف اک طریقہ چالو کرو: STARTTLS یا SSL۔"
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP لئی بھیجن والے دا درست پتہ درج کرو۔"
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP دا ورتن والا ناں تے پاس ورڈ اکٹھے دِتے جانے چاہیدے نیں۔"
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "کنٹینر امیج دا حوالہ درست نہیں۔"
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "اصل ترتیبات دی فائل اک عام فائل ہونی چاہیدی اے، جیہدا مالک موجودہ ورتن والا ہووے تے جیہدے اختیار 600 ہون۔"
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "اصل ترتیبات دی فائل بہُت وڈّی اے۔"
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "اصل ترتیبات موجود نہیں یا پڑھیاں نہیں جا سکدیاں۔ %(config)s نوں وکھرا بناؤ تے اوہدی تفصیل بھرو۔"
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "بیک اپ یا رپورٹ دی ڈائریکٹری دا مالک موجودہ ورتن والا ہونا چاہیدا اے تے اختیار 700 ہونے چاہیدے نیں۔"
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "اصل ورتوں لئی %(project)s دے روپ وچ وکھرا پروجیکٹ ناں ورتو۔"
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker دا کم %(command)s ناکام ہو گیا۔ تفصیل لئی سرور ویکھو۔ ترتیبات دیاں قدراں نہیں وکھائیاں جاندیاں۔"
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Docker Compose دیاں ترتیبات درست نہیں۔"
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "اصل سرور تے غیر متوقع سیواواں موجود نیں۔"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "ڈی بگ موڈ یا لازمی کئی مرحلیاں والی تصدیق غیر محفوظ طریقے نال سیٹ اے۔"
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker وچ انسٹالیشن دیاں وکھریاں کُنجیاں سیٹ نیں۔"
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS تے ڈومین دیاں ترتیبات آپس وچ نہیں ملدیاں۔"
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "ایپ دی علیحدگی، ڈیٹابیس دی علیحدگی یا کنٹینر دے اختیار محفوظ نہیں۔"
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "ای میل بھیجن والی سروس غیر محفوظ اے یا اوہدیاں ترتیبات میل نہیں کھاندیاں۔"
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "اصل ڈیٹابیس نوں ڈیمو یا ایپ والے کردار نال شروع نہیں کرنا چاہیدا۔"
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "نیٹ ورک توں شناخت دی تصدیق لئی PostgreSQL وچ SCRAM لازمی ہونا چاہیدا اے۔"
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "اصل ورتوں دے والیوم باہروں ڈیمو والے والیوم نہ ورتن۔"
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "بیک اپ بنان لئی ایپ تے ڈیٹابیس چلدے ہونے چاہیدے نیں۔"
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "کنٹینر امیج دی پچھان نہیں ہو سکی۔"
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "ریلیز امیج دے حوالیاں دی پچھان نہیں ہو سکی۔"
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "چل رہی انسٹالیشن دیاں ترتیبات دی تصدیق نہیں ہو سکی۔"
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "چل رہیا کنٹینر تے اصل ترتیبات وکھ وکھ کُنجیاں ورتدے نیں۔ ورتن جوگا بیک اپ نہیں بنایا جا سکدا۔"
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "میزبان سسٹم تے age انسٹال ہونا چاہیدا اے۔"
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "وصول کرن والے دی عوامی age کُنجی دیو۔"
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "ڈیٹابیس دا رمز بند بیک اپ ناکام ہو گیا۔"
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "انسٹالیشن دیاں ترتیبات دی رمز بندی نہیں ہو سکی۔"
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "رمز بند بیک اپ مکمل اے: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "بیک اپ ادھورا اے یا اوہدے تصدیقی جوڑ میل نہیں کھاندے۔"
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "ایس کمپیوٹر تے بنائی بیک اپ امیج موجود نہیں۔ %(command)s نال سانبھیاں امیجاں درآمد کرو۔"
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "بیک اپ امیج ڈاؤن لوڈ نہیں ہو سکی۔"
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "بیک اپ امیج میل نہیں کھاندی۔ اوہی سرور بناوٹ تے سانبھیاں امیجاں ورتو۔"
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "600 اختیارات والی نجی age کُنجی دیو۔"
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "بیک اپ وچ سانبھیاں ترتیبات دا حجم بہُت وڈّا اے۔"
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "بیک اپ وچ سانبھیاں ترتیبات دی رمز نہیں کھُل سکی۔"
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "بحالی دی آزمائش ناکام ہوئی: %(command)s۔"
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "آرزی آزمائشی پروجیکٹ پہلاں ای ورتیا جا رہیا اے۔"
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "بحالی دی منزل خالی نہیں۔"
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "ڈیٹابیس دی بحالی یا رمز کھولھن دا کم ناکام ہو گیا۔"
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "وکھرے آزمائشی پروجیکٹ وچ بحالی، ڈیٹابیس دیاں تبدیلیاں، کئی مرحلیاں والی تصدیق تے رمز کھولھن دیاں جانچاں کامیاب رہیاں۔"
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "باہری HTTPS، سرٹیفکیٹ یا حالت دی جانچ ناکام ہوئی۔"
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "اصل ورتوں دا گھٹ توں گھٹ اک کنٹینر موجود نہیں یا ٹھیک نہیں چل رہیا۔"
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "کوئی مکمل رمز بند بیک اپ نہیں لبھیا۔"
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "بیک اپ دے ویلے دا نشان درست نہیں۔"
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "نواں مکمل بیک اپ بہُت پرانا اے یا اوہدے ویلے دا نشان ٹھیک نہیں۔"
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "انتباہ وصول کرن والے دا ای میل پتہ درست نہیں۔"
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: اصل سسٹم دی حالت دی جانچ ناکام ہوئی"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "کنٹینر، بیک اپ یا HTTPS دی جانچ ناکام ہوئی۔ اصل سسٹم دے مقامی لاگ ویکھو۔ ایس سنیہے وچ ممبراں دا ڈیٹا یا لاگ اِن تفصیل نہیں۔"
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP راہیں انتباہ نہیں بھیجیا جا سکیا۔ مقامی لاگ ویکھو۔"
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager دے اصل سسٹم دا بندوبست۔"
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "اصل ورتوں دیاں ترتیبات جانچ لئیاں نیں: وکھرے والیوم، ڈی بگ موڈ بند، کئی مرحلیاں والی تصدیق چالو، تے TLS نال SMTP۔ کوئی سروس شروع نہیں کیتی گئی۔"
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Compose دے منظورشدہ کم: %(commands)s۔ والیوم آپے نہیں مٹدے۔"
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "پچھلے ست دناں اندر ایس انسٹالیشن کُنجی نال بحالی دی کامیاب آزمائش ہونی چاہیدی اے۔"
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS، کھاتیاں، بیک اپاں تے بحالی دی تصدیق والیاں جانچاں کامیاب رہیاں۔ SMTP ترسیل وی جانچو تے کسے باہری ماہر کولوں سکیورٹی دی پڑتال کراؤ۔"
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "کنٹینر، بیک اپ تے HTTPS ٹھیک نیں۔"
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "انتظامی اوزار دستیاب نہیں یا فائل تیک رسائی نہیں ہو سکی۔"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "ورتوں: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "ترتیب نال دِتے آرگیومنٹ"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "مرضی نال دِتے آرگیومنٹ"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "چوناں"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "ذیلی کمانڈاں"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "ایہہ مدد دا سنیہا وکھاؤ تے باہر نکلو"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "آرگیومنٹ %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "اَن پچھاتے آرگیومنٹ: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "ایہہ آرگیومنٹ ضروری نیں: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "اک آرگیومنٹ چاہیدا سی"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "چُون صاف نہیں: %(option)s دا میل %(matches)s نال ہو سکدا اے"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "صاف طور تے دِتا آرگیومنٹ %r نظرانداز کیتا گیا"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "%(type)s دی قدر غلط اے: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "چُون غلط اے: %(value)r (ایہناں وچوں چُنو: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "پارسر %(parser_name)r دی پچھان نہیں ہوئی (چوناں: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: غلطی: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "ہاں"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "نہیں"

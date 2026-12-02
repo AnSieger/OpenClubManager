@@ -1,6 +1,6 @@
 from .sorting import render_sorted as render
 from .sorting import sort_rows, RESOURCE_COLUMNS, person
-from django.utils.translation import gettext_lazy, gettext_noop, ngettext
+from django.utils.translation import gettext_lazy, gettext_noop, ngettext, override
 import hashlib
 import base64
 import io
@@ -10,8 +10,7 @@ import uuid
 import zipfile
 from datetime import timedelta
 from decimal import Decimal
-from functools import wraps
-from xml.sax.saxutils import escape
+from functools import lru_cache, wraps
 import pyotp
 import qrcode
 from django import forms
@@ -28,12 +27,13 @@ from django.db.models import Q, Sum, Exists, OuterRef
 from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect
 from django.urls import reverse
-from django.utils import timezone
-from django.views.decorators.http import require_POST
+from django.utils import formats, timezone
+from django.views.decorators.debug import sensitive_post_parameters
+from django.views.decorators.http import require_http_methods, require_POST
 from .models import *
 from .forms import ScopedForm, FORM_FIELDS, SignupForm, InviteForm, ProfileForm, RELATED_LABELS, ClubLogoForm
 from .permissions import RESOURCES, MANAGERS, FINANCE, scoped, can_write, audience, own_members
-from .security import cipher, audit, throttle, clear_throttle, verify_totp
+from .security import cipher, audit, throttle, clear_throttle, recent_passkey, verify_totp
 from .birthdays import annual_birthdays
 
 def club_required(view):
@@ -67,13 +67,29 @@ def health(request):
         return JsonResponse({'status': 'unavailable'}, status=503)
     return JsonResponse({'status': 'ok'})
 
+def _finish_password_login(request, user, *, verified_totp):
+    request.session.pop('pending_totp', None)
+    login(request, user, backend='club.auth.EmailBackend')
+    request.session['login_time'] = int(time.time())
+    request.session['mfa_verified'] = verified_totp
+    clear_throttle('login-email', user.get_username())
+    audit(request, gettext_noop('Anmeldung'))
+    return redirect('dashboard')
+
+
+@sensitive_post_parameters('password')
+@require_http_methods(['GET', 'POST'])
 def signin(request):
     if request.user.is_authenticated: return redirect('dashboard')
+    # Returning to the password form starts a fresh attempt, including account switches.
+    request.session.pop('pending_totp', None)
     error = ''
+    focus_field = None
     # Keep failed input only in this response, never in the session or audit log.
     entered = {field: request.POST.get(field, '')[:limit] if request.method == 'POST' else ''
-        for field, limit in (('email', 254), ('password', 128), ('otp', 6))}
+        for field, limit in (('email', 254), ('password', 128))}
     if request.method == 'POST':
+        focus_field = 'email' if request.POST.get('focus_field') == 'email' else 'password'
         email = request.POST.get('email', '').strip().lower()[:254]
         blocked_account = throttle('login-email', email)
         blocked_ip = throttle('login-ip', request.META.get('REMOTE_ADDR', ''), limit=60)
@@ -81,16 +97,57 @@ def signin(request):
             error = gettext_lazy('Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut.')
         else:
             user = authenticate(request, username=email, password=request.POST.get('password', '')[:128])
-            if user and (not TwoFactor.objects.filter(user=user, enabled=True).exists() or verify_totp(user, request.POST.get('otp', '').strip())):
-                login(request, user)
-                request.session['login_time'] = int(time.time())
-                request.session['mfa_verified'] = TwoFactor.objects.filter(user=user, enabled=True).exists()
-                clear_throttle('login-email', email)
-                audit(request, gettext_noop('Anmeldung'))
-                return redirect('dashboard')
+            if user is not None:
+                factor_id = TwoFactor.objects.filter(user=user, enabled=True).values_list('pk', flat=True).first()
+                if factor_id is not None:
+                    request.session.cycle_key()
+                    request.session['pending_totp'] = {
+                        'user_id': user.pk, 'factor_id': factor_id, 'auth_hash': user.get_session_auth_hash(),
+                        'expires_at': int(time.time()) + 300,
+                    }
+                    return redirect('login_otp')
+                if not user.passkeys.exists():
+                    return _finish_password_login(request, user, verified_totp=False)
+                error = gettext_lazy('Verwende für dieses Konto die Anmeldung mit Passkey.')
+            else:
+                error = gettext_lazy('Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort.')
             audit(request, gettext_noop('Anmeldung fehlgeschlagen'))
-            error = gettext_lazy('Anmeldung fehlgeschlagen. Prüfe E-Mail, Passwort und gegebenenfalls deinen Authenticator-Code.')
-    return render(request, 'auth/login.html', {'error': error, 'entered': entered})
+    return render(request, 'auth/login.html', {'error': error, 'entered': entered, 'focus_field': focus_field})
+
+
+@sensitive_post_parameters('otp')
+@require_http_methods(['GET', 'POST'])
+@transaction.atomic
+def signin_otp(request):
+    if request.user.is_authenticated:
+        return redirect('dashboard')
+    pending = request.session.get('pending_totp')
+    if not pending:
+        return redirect('login')
+
+    users = get_user_model().objects.filter(pk=pending['user_id'], is_active=True,
+                                            twofactor__pk=pending['factor_id'], twofactor__enabled=True)
+    if request.method == 'POST':
+        users = users.select_for_update()
+    user = users.first()
+    if (user is None or time.time() >= pending['expires_at']
+            or not secrets.compare_digest(pending['auth_hash'], user.get_session_auth_hash())):
+        request.session.pop('pending_totp')
+        messages.error(request, gettext_lazy('Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein.'))
+        return redirect('login')
+
+    error = ''
+    if request.method == 'POST':
+        if throttle('login-otp', str(user.pk)):
+            request.session.pop('pending_totp')
+            messages.error(request, gettext_lazy('Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut.'))
+            return redirect('login')
+        if verify_totp(user, request.POST.get('otp', '').strip()):
+            clear_throttle('login-otp', str(user.pk))
+            return _finish_password_login(request, user, verified_totp=True)
+        audit(request, gettext_noop('Anmeldung fehlgeschlagen'))
+        error = gettext_lazy('Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code.')
+    return render(request, 'auth/login_otp.html', {'error': error})
 
 @login_required
 @require_POST
@@ -420,13 +477,26 @@ def revoke_access(request, pk):
 
 @login_required
 def account(request):
+    if request.method == 'POST':
+        with transaction.atomic():
+            # Serialize factor changes with passkey registration and revocation.
+            request.user = get_user_model().objects.select_for_update().get(pk=request.user.pk)
+            return _account(request)
+    return _account(request)
+
+
+def _account(request):
     mfa = TwoFactor.objects.filter(user=request.user).first()
+    passkeys = request.user.passkeys.order_by('created_at', 'pk')
+    fresh_key = recent_passkey(request)
     password_form = PasswordChangeForm(request.user, request.POST if request.method == 'POST' and request.POST.get('action') == 'password' else None)
     if request.method == 'POST':
         if throttle('account', str(request.user.pk), limit=15):
             messages.error(request, gettext_lazy('Zu viele Versuche. Bitte in 15 Minuten erneut versuchen.'))
         elif request.POST.get('action') == 'password' and password_form.is_valid():
             user = password_form.save(); update_session_auth_hash(request, user); audit(request, gettext_noop('Passwort geändert')); messages.success(request, gettext_lazy('Passwort geändert. Andere Sitzungen sind damit ungültig.')); return redirect('account')
+        elif request.POST.get('action') in ('start-mfa', 'confirm-mfa') and passkeys.exists() and not fresh_key:
+            messages.error(request, gettext_lazy('Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten.'))
         elif request.POST.get('action') == 'start-mfa':
             if request.user.check_password(request.POST.get('password', '')) and not (mfa and mfa.enabled):
                 secret = pyotp.random_base32()
@@ -441,19 +511,25 @@ def account(request):
                 code = request.POST.get('otp', '')
                 mfa.last_step = next(s for s in (step - 1, step, step + 1) if pyotp.utils.strings_equal(totp.at(s * 30), code))
                 mfa.save()
+                PasskeyChallenge.objects.filter(user=request.user).delete()
                 request.session.cycle_key()
                 request.session['mfa_verified'] = True
                 audit(request, gettext_noop('Zwei-Faktor-Anmeldung aktiviert')); messages.success(request, gettext_lazy('Zwei-Faktor-Anmeldung ist jetzt aktiv.')); return redirect('account')
             messages.error(request, gettext_lazy('Der Code ist ungültig. Bitte erneut versuchen.'))
         elif request.POST.get('action') == 'disable-mfa' and mfa and mfa.enabled:
             privileged = Access.objects.filter(user=request.user).exclude(role='member').exists()
-            if settings.REQUIRE_PRIVILEGED_MFA and privileged: messages.error(request, gettext_lazy('Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich.'))
+            if settings.REQUIRE_PRIVILEGED_MFA and privileged and not passkeys.exists(): messages.error(request, gettext_lazy('Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich.'))
             elif request.user.check_password(request.POST.get('password', '')) and verify_totp(request.user, request.POST.get('otp', '')):
-                mfa.delete(); audit(request, gettext_noop('Zwei-Faktor-Anmeldung deaktiviert')); return redirect('account')
+                mfa.delete()
+                PasskeyChallenge.objects.filter(user=request.user).delete()
+                if not request.session.get('passkey_id'):
+                    request.session['mfa_verified'] = False
+                audit(request, gettext_noop('Zwei-Faktor-Anmeldung deaktiviert'))
+                return redirect('account')
             else: messages.error(request, gettext_lazy('Passwort oder Code ungültig.'))
     secret = cipher().decrypt(bytes(mfa.secret)).decode() if mfa and not mfa.enabled else None
     provision_uri = pyotp.TOTP(secret).provisioning_uri(request.user.email, issuer_name='OpenClubManager') if secret else None
-    return render(request, 'club/account.html', {'title': gettext_lazy('Mein Konto'), 'active': 'account', 'mfa': mfa, 'mfa_secret': secret, 'provision_uri': provision_uri, 'password_form': password_form, 'mfa_required': settings.REQUIRE_PRIVILEGED_MFA and Access.objects.filter(user=request.user).exclude(role='member').exists(), 'profiles': own_members(request) if request.club else []})
+    return render(request, 'club/account.html', {'title': gettext_lazy('Mein Konto'), 'active': 'account', 'mfa': mfa, 'mfa_secret': secret, 'provision_uri': provision_uri, 'password_form': password_form, 'passkeys': passkeys, 'recent_passkey': fresh_key, 'mfa_required': settings.REQUIRE_PRIVILEGED_MFA and Access.objects.filter(user=request.user).exclude(role='member').exists(), 'profiles': own_members(request) if request.club else []})
 
 @login_required
 def mfa_qr(request):
@@ -469,7 +545,7 @@ def export(request, key, format):
     if key == 'geburtstage':
         year, entries = annual_birthdays(request)
         headers = [gettext_lazy('Mitglied'), gettext_lazy('Mitgliedsnummer'), gettext_lazy('Geburtstag'), gettext_lazy('Alter'), gettext_lazy('Runder Geburtstag')]
-        rows = [[str(e['member']), e['member'].number, e['date'].strftime('%d.%m.%Y'), str(e['age']), gettext_lazy('Ja') if e['milestone'] else ''] for e in entries[:5000]]
+        rows = [[str(e['member']), e['member'].number, formats.date_format(e['date'], 'SHORT_DATE_FORMAT'), str(e['age']), gettext_lazy('Ja') if e['milestone'] else ''] for e in entries[:5000]]
         return export_response(request, key, gettext_lazy('Geburtstage %(year)s') % {'year': year}, headers, rows, format)
     qs = scoped(request, key)
     fields = FORM_FIELDS[key]
@@ -480,13 +556,19 @@ def export(request, key, format):
             field = obj._meta.get_field(name)
             value = getattr(obj, 'get_' + name + '_display')() if field.choices else getattr(obj, name)
             if field.many_to_many: value = ', '.join(str(x) for x in value.all())
+            elif isinstance(field, models.DateTimeField) and value is not None:
+                value = formats.date_format(timezone.localtime(value), 'SHORT_DATETIME_FORMAT')
+            elif isinstance(field, models.DateField) and value is not None:
+                value = formats.date_format(value, 'SHORT_DATE_FORMAT')
+            elif isinstance(value, Decimal):
+                value = formats.number_format(value, decimal_pos=field.decimal_places)
             row.append(str(value) if value is not None else '')
         rows.append(row)
     headers = [str(RELATED_LABELS.get(f, RESOURCES[key][0]._meta.get_field(f).verbose_name)) for f in fields]
     return export_response(request, key, RESOURCES[key][1], headers, rows, format)
 
 def export_response(request, key, title, headers, rows, format):
-    audit(request, gettext_noop('Export ') + format, club=request.club)
+    audit(request, 'Export ' + format, club=request.club)
     title = str(title)
     headers = [str(header) for header in headers]
     rows = [[str(value) for value in row] for row in rows]
@@ -494,7 +576,7 @@ def export_response(request, key, title, headers, rows, format):
     if format == 'xlsx':
         from openpyxl import Workbook
         from openpyxl.styles import Font, PatternFill
-        wb = Workbook(); ws = wb.active; ws.title = title[:31]
+        wb = Workbook(); ws = wb.active; ws.title = ''.join(c if c not in '[]:*?/\\' else ' ' for c in title)[:31].strip() or 'OpenClub'
         ws.append(headers)
         for row in rows:
             ws.append(row)
@@ -506,23 +588,15 @@ def export_response(request, key, title, headers, rows, format):
         wb.save(buf)
         content_type = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
     else:
-        from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether
-        from reportlab.lib.styles import getSampleStyleSheet
-        from reportlab.lib.pagesizes import A4
-        styles = getSampleStyleSheet()
-        doc = SimpleDocTemplate(buf, pagesize=A4, title=title, author='OpenClubManager', leftMargin=40, rightMargin=40)
-        story = [Paragraph(escape(request.club.name), styles['Title']), Paragraph(escape(title), styles['Heading1']), Paragraph(timezone.localdate().strftime('%d.%m.%Y'), styles['Normal']), Spacer(1, 20)]
-        from .logos import club_logo_bytes, pdf_logo
+        from django.template.loader import render_to_string
+        from .logos import club_logo_bytes
+        from .pdf import render_pdf
         logo = club_logo_bytes(request.club)
-        if logo: story[0:0] = [pdf_logo(logo, 50), Spacer(1, 10)]
-        for row in rows:
-            for h, v in zip(headers, row):
-                # Split very long text into paragraphs to keep PDF pagination bounded.
-                text = escape(v).replace('\n', '<br/>')
-                story.append(Paragraph('<b>' + escape(h) + ':</b> ' + text, styles['Normal']))
-            story.append(Spacer(1, 14))
-        if not rows: story.append(Paragraph(str(gettext_lazy('Keine Einträge vorhanden.')), styles['Normal']))
-        doc.build(story)
+        html = render_to_string('pdf/list.html', {
+            'club': request.club.name, 'title': title, 'today': timezone.localdate(),
+            'rows': [zip(headers, row) for row in rows], 'has_logo': bool(logo),
+        })
+        buf.write(render_pdf([(html, logo, None)], title))
         content_type = 'application/pdf'
     response = HttpResponse(buf.getvalue(), content_type=content_type)
     response['Content-Disposition'] = f'attachment; filename="openclubmanager-{key}.{format}"'
@@ -533,6 +607,21 @@ def birthdays(request):
     year, entries = annual_birthdays(request)
     entries = sort_rows(request, entries, {'member': (gettext_lazy('Mitglied'), lambda o: (o['member'].last_name, o['member'].first_name)), 'number': (gettext_lazy('Mitgliedsnummer'), lambda o: o['member'].number), 'date': (gettext_lazy('Geburtstag'), lambda o: o['date']), 'age': (gettext_lazy('Alter'), lambda o: o['age']), 'milestone': (gettext_lazy('Jubiläum'), lambda o: o['age'] if o['milestone'] else None)})
     return render(request, 'club/birthdays.html', {'title': gettext_lazy('Geburtstage'), 'active': 'birthdays', 'year': year, 'entries': entries, 'milestone': request.GET.get('milestone') == '1'})
+
+MEMBER_IMPORT_FIELDS = ('first_name', 'last_name', 'number', 'email', 'phone', 'address', 'birthday', 'joined')
+
+
+@lru_cache(maxsize=1)
+def member_import_headers():
+    # A workbook may be uploaded by someone using a different interface language.
+    headers = {'email': 'email', 'join date': 'joined'}
+    for code, _name in settings.LANGUAGES:
+        with override(code):
+            for field in MEMBER_IMPORT_FIELDS:
+                label = str(Member._meta.get_field(field).verbose_name).strip().casefold()
+                headers[label] = field
+    return headers
+
 
 @club_required
 def import_members(request):
@@ -567,9 +656,8 @@ def import_members(request):
                 ws = wb.active
                 if ws.max_row and ws.max_row > 1001: raise ValueError(gettext_lazy('Pro Import sind maximal 1000 Mitglieder möglich.'))
                 iterator = ws.iter_rows(values_only=True)
-                headers = [str(x or '').strip().lower() for x in next(iterator)]
-                allowed = {'vorname': 'first_name', 'nachname': 'last_name', 'mitgliedsnummer': 'number', 'e-mail': 'email', 'telefon': 'phone', 'adresse': 'address', 'geburtsdatum': 'birthday', 'eintrittsdatum': 'joined'}
-                allowed.update({'first name':'first_name', 'last name':'last_name', 'member number':'number', 'email':'email', 'phone':'phone', 'address':'address', 'date of birth':'birthday', 'join date':'joined'})
+                headers = [str(x or '').strip().casefold() for x in next(iterator)]
+                allowed = member_import_headers()
                 if not {'first_name','last_name','number'} <= {allowed.get(header) for header in headers}: raise ValueError(gettext_lazy('Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich.'))
                 preview = []; seen = set()
                 for line, values in enumerate(iterator, start=2):
@@ -581,7 +669,7 @@ def import_members(request):
                     if row.get('number') in seen: raise ValueError(gettext_lazy('Zeile %(line)s: Mitgliedsnummer doppelt.') % {'line': line})
                     seen.add(row.get('number'))
                     form = forms.modelform_factory(Member, form=ScopedForm, fields=FORM_FIELDS['mitglieder'])(row, instance=Member(club=request.club), request=request)
-                    if not form.is_valid(): raise ValueError(gettext_lazy('Zeile %(line)s: ') % {'line': line} + '; '.join(f'{field}: {", ".join(errors)}' for field, errors in form.errors.items()))
+                    if not form.is_valid(): raise ValueError(gettext_lazy('Zeile %(line)s: ') % {'line': line} + '; '.join(f'{form.fields[field].label if field in form.fields else field}: {", ".join(errors)}' for field, errors in form.errors.items()))
                     preview.append(row)
                 wb.close()
                 if not preview: raise ValueError(gettext_lazy('Die Datei enthält keine Mitglieder.'))
@@ -597,7 +685,7 @@ def import_template(request):
     if request.role not in MANAGERS: raise Http404
     from openpyxl import Workbook
     wb = Workbook(); ws = wb.active
-    ws.append([str(gettext_lazy('Vorname')), str(gettext_lazy('Nachname')), str(gettext_lazy('Mitgliedsnummer')), 'E-Mail', str(gettext_lazy('Telefon')), str(gettext_lazy('Adresse')), str(gettext_lazy('Geburtsdatum')), str(gettext_lazy('Eintrittsdatum'))])
+    ws.append([str(Member._meta.get_field(field).verbose_name) for field in MEMBER_IMPORT_FIELDS])
     ws.append(['Erika', 'Mustermann', 'M-001', 'erika@example.org', '', '', '1990-05-12', timezone.localdate().isoformat()])
     buf = io.BytesIO(); wb.save(buf)
     response = HttpResponse(buf.getvalue(), content_type='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')

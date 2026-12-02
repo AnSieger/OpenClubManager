@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Masukkan nilai."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Masukkan baris tunggal tanpa karakter kontrol."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Invalid konfigurasi input."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Instalasi, backup, atau update sudah berjalan."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 atau lebih baru diperlukan."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Instal Docker dengan Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "Instal age. Pada Debian atau Ubuntu, jalankan %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s hilang. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose tidak ditemukan. Pasang Compose versi 2.24.4 atau yang lebih baru."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 atau lebih baru diperlukan."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Tidak bisa mencapai Docker. Mulai Docker dan periksa izin pengguna."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Konfigurasi tidak ditemukan atau tidak valid. Jalankan %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Direktori untuk backup harian (driv backup yang dipasang juga didukung)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Apakah Anda sudah memiliki kunci age publik untuk pencadangan?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Kunci publik (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Kunci age publik tidak valid."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Setelah penyiapan, simpan kunci pemulihan di perangkat terpisah."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Direktori untuk kit pemulihan (file yang ada disimpan)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Izin berkas kunci pemulihan yang ada tidak aman. Tidak ada berkas yang diubah."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Gunakan kembali kunci pemulihan yang ada."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Tidak bisa menghasilkan kunci pemulihan."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Tidak bisa membaca kunci publik."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager recovery\n"
+"\n"
+"Salin seluruh direktori ini ke perangkat terpisah dan simpan dengan aman.\n"
+"Kemudian hapus kunci privat dari server produksi.\n"
+"Anda memerlukan %(key_file)s untuk mendekripsi pencadangan Anda.\n"
+"\n"
+"Salin juga direktori pencadangan lengkap ke perangkat terpisah.\n"
+"Dari direktori proyek, jalankan %(check_command)s\n"
+"Jika server hilang, jalankan ini pada instalasi baru: %(restore_command)s\n"
+"Lihat %(install_doc)s dan %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Kits pemulihan: %(folder)s\n"
+"Penerima backup publik: %(recipient)s\n"
+"Simpan secara terpisah sekarang. Kunci pribadi tidak disimpan dalam konfigurasi produksi."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Domain Klub (omit %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "Server SMTP untuk email yang keluar"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "Port SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Apakah penyedia Anda menggunakan TLS implicit (biasanya pada port 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "Nama pengguna SMTP (leave blank for a authorized relay)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "Sandi SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Email Alamat Pengirim"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Periksa detail dan coba lagi."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Metadata yang tidak valid."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Gambar rilis yang dipindahkan dengan %(digest)s diperlukan."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Domain belum memecahkan DNS sampai sekarang.Tuliskan rekaman DNSnya ke server ini dan coba lagi."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s sudah digunakan. periksa server web yang ada sebelum instalasi."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Kurang dari 1 GiB ruang bebas. Buat ruang untuk gambar dan data."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Nama Klub"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Nama Pertama Anda"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Administrasi"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Alamat email administrator"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Masukkan alamat email yang valid dan nama yang lebih pendek."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Setup sudah selesai. tidak akan ada link setup baru yang akan dibuat."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Buka link satu-satu ini dalam waktu satu jam:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Pilih password Anda dan mengaktifkan autentikasi dua faktor. Kemudian jalankan %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Tidak bisa membaca status setup."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Pengembara membutuhkan terminal interaktif. Run %(command)s langsung."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"Mengatur OpenClubManager\n"
+"Anda membutuhkan domain yang menunjuk ke server ini dan port 80 dan 443 yang dapat diakses dari internet."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Menggunakan kembali konfigurasi produksi yang ada."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Konfigurasi produksi instalasi ini tidak ditemukan. Pulihkan dari cadangan. Tidak ada kunci baru yang dibuat."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Tidak bisa memeriksa volume Docker."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Data produksi sudah ada, tetapi konfigurasinya hilang. Run %(restore_command)s pada server baru."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Instalasi yang ada menggunakan gambar yang berbeda. Untuk mengubah versi, gunakan %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Men-download gambar rilis dan layanan memulai ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Instalasi dari sumber: membangun aplikasi dan memulai layanan ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Memeriksa akses HTTPS publik ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Backup yang terenkripsi pertama dibuat: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Jadwal cadangan harian otomatis pada 03:15 (minta sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Backup otomatis belum direncanakan. Pada Linux, menjalankan %(schedule_command)s. Pada sistem lain, jadwal %(backup_command)s dalam jadwal tugas."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Instalasi ini sudah diatur: %(scheme)s%(domain)s\n"
+"Gunakan %(check_command)s untuk memverifikasi."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Jalan yang tidak valid untuk jadwal tugas."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Jadwal otomatis memerlukan Linux dengan systemd. Tambahkan %(backup_command)s ke jadwal tugas sistem ini."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Akun layanan tidak dapat digunakan dengan systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Layanan backup OpenClubManager lainnya sudah diinstal. Periksa jadwal yang ada."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Tidak bisa menginstal backup timer."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Tidak dapat memuat ulang systemd."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Tidak bisa memungkinkan backup timer."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "Backup harian diaktifkan. Juga salinan direktori cadangan lengkap untuk penyimpanan terpisah."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Gambar rilis ini sudah dikonfigurasi. Run %(check_command)s untuk memverifikasi instalasi."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Memeriksa cadangan dan pengujian pemulihan sebelum update ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Jalan ke kunci pemulihan pribadi pada penyimpanan terpisah atau dipasang"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Tidak bisa mengunduh gambar rilis. instalasi berjalan disimpan."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Update gagal setelah dimulai. Backup: %(snapshot)sKonfigurasi sebelumnya : %(config)s. migrasi database mungkin sudah berjalan. memulihkan ke instalasi baru menggunakan %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Update lengkap. HTTPS, autentikasi multi-faktor, dan data diperiksa."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Kunci pemulihan harus menjadi file biasa dengan izin 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Tidak bisa mendekripsi konfigurasi backup."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Konfigurasi backup terlalu besar."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Konfigurasi Backup yang tidak valid."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Gambar database tidak valid."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "Email karyawan sudah diaktifkan."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Backup yang lebih tua masih dapat daftar tagihan seperti yang telah dikirimkan bahkan jika mereka sudah dikirim. Bandingkan tagihan dengan catatan pengiriman SMTP pertama. Lihat %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Apakah Anda sudah memeriksa baris dan ingin mengaktifkan pekerja email sekarang?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Email karyawan diizinkan."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Pemulihan membutuhkan direktori instalasi baru tanpa konfigurasi. instalasi yang ada disimpan."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Volume produksi sudah ada. memulihkan pada server baru."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Basis data tujuan pemulihan tidak kosong."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Tidak bisa memulihkan seluruh database."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Tidak bisa menentukan penerima backup."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Pemulihan lengkap. Tentukan DNS ke server ini. Pekerja email ditangguhkan. Bandingkan baris dengan catatan pengiriman SMTP, kemudian menjalankan %(mailer_command)s, %(check_command)s, dan %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Pemulihan gagal. Target dihentikan dan cadangan disimpan. Gunakan server baru untuk mencoba lagi."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Instal dan menjalankan OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Mulai pengaturan panduan atau ulang instalasi yang terganggu"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Gambar rilis yang dipublikasikan dengan %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Periksa layanan, HTTPS, dan backup"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Lakukan semua pemeriksaan siap produksi"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Mengganti link setup yang telah berakhir sebelum setup awal selesai"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Buat backup yang disulitkan"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Menggunakan backup timer harian di Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Kembali karyawan email setelah pemulihan dan verifikasi pengiriman"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Kirim email tes ke inbox Anda sendiri"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Instal gambar rilis setelah backup dan pengujian pemulihan"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Memulihkan pada server baru"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Uji backup menggunakan sumber daya terisolasi"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Server SMTP menerima email uji. periksa inbox Anda."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "Pekerja email ditutup setelah pemulihan. Setelah memverifikasi pengiriman, menjalankan %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Periksa pengiriman email dan memungkinkan pekerja email untuk menyelesaikan pemeriksaan siap pakai produksi."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Layanan, HTTPS, dan cadangan sehat: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Timer backup harian dikonfigurasi."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Timer backup harian belum dikonfigurasi."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Pemeriksaan persiapan produksi tidak lengkap. periksa pesan di atas."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "Operasi dibatalkan, alat tidak tersedia, atau file tidak dapat diakses. Periksa status dan konfigurasi. Gunakan %(install_command)s untuk memulihkan instalasi yang terganggu."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Variabel ekspansi dan tanda kuota yang tidak diizinkan."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Urutan keluar yang tidak valid dalam konfigurasi produksi."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Konfigurasi berisi entri yang tidak diketahui, duplikat, atau tidak valid."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Variabel ekspansi dan karakter kontrol tidak diizinkan dalam konfigurasi produksi."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Masukkan domain yang valid tanpa protokol, port, atau jalur."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Masukkan domain produksi Anda sebenarnya bukan domain demo atau contoh."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Kunci instalasi acak diperlukan. Gunakan %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Host SMTP tidak dikonfigurasi."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Tidak valid port SMTP."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Aktifkan satu mode enkripsi SMTP: STARTTLS atau SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Masukkan alamat pengirim yang valid untuk SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Nama pengguna dan password SMTP harus dikumpulkan bersama."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Referensi gambar kontainer yang tidak valid."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Konfigurasi produksi harus menjadi file biasa yang dimiliki oleh pengguna saat ini dengan izin 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "File konfigurasi produksi terlalu besar."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Konfigurasi produksi hilang atau tidak dapat dibaca. Buat dan isi %(config)s secara terpisah."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Daftar cadangan atau direktori laporan harus dimiliki oleh pengguna saat ini dan memiliki izin 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Gunakan nama proyek produksi khusus dalam bentuk %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Operasi Docker %(command)s gagal. Periksa server untuk detail. Nilai konfigurasi tidak dicetak."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Konfigurasi Docker Compose tidak valid."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Layanan produksi yang tidak terduga."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Modus debug atau autentikasi multi-faktor wajib dikonfigurasi dengan tidak aman."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker dikonfigurasi dengan kunci instalasi yang berbeda."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "Pengaturan HTTPS dan domain tidak cocok."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Isolasi aplikasi, isolasi database, atau izin container tidak aman."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Pekerja email tidak aman atau konfigurasi tidak cocok."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Database produksi tidak harus dimulai menggunakan peran demo atau aplikasi."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL harus memerlukan SCRAM untuk autentikasi jaringan."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Volume produksi tidak harus menggunakan volume demo eksternal."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Aplikasi dan database harus berjalan untuk membuat backup."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Tidak bisa mengidentifikasi gambar container."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Tidak bisa mengidentifikasi referensi gambar rilis."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Tidak bisa memverifikasi konfigurasi instalasi yang berjalan."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Kontainer berjalan dan konfigurasi produksi menggunakan kunci yang berbeda. cadangan yang dapat digunakan tidak dapat dibuat."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Host harus memiliki age yang terinstal."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Berikan kunci penerima age publik."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Backup database yang disulitkan gagal."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Tidak bisa mengenkripsi konfigurasi instalasi."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Penyimpanan yang disulitkan lengkap: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Backup tidak lengkap atau jumlah ceknya tidak cocok."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Gambar cadangan yang dibangun lokal hilang.Import gambar yang disimpan menggunakan %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Tidak bisa download backup gambar."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Gambar cadangan tidak cocok. Gunakan arsitektur server yang sama dan gambar yang disimpan."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Berikan kunci age privat dengan izin 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Konfigurasi backup terlalu besar."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Tidak bisa mendekripsi konfigurasi backup."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Uji pemulihan gagal: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Proyek tes sementara sudah dioperasikan."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Lokasi tujuan pemulihan tidak kosong."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Pemulihan database atau decryption gagal."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Pemulihan, migrasi, autentikasi multi-faktor, dan dekripsi lulus dalam proyek tes terisolasi."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "HTTPS eksternal, sertifikat, atau kontrol kesehatan gagal."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Setidaknya satu wadah produksi yang hilang atau tidak sehat."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Tidak ada backup enkripsi lengkap yang ditemukan."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Tidak valid backup timestamp."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Backup lengkap terbaru terlalu tua atau timestamp tidak valid."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Alamat email penerima alarm yang tidak valid."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: Pemeriksaan kesehatan produksi gagal"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Sebuah container, cadangan, atau cek HTTPS gagal. Memperiksa log produksi lokal. pesan ini tidak mengandung data keanggotaan atau kredensi."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Tidak bisa mengirim peringatan melalui SMTP. periksa log lokal."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Operasi produksi untuk OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Konfigurasi produksi diperiksa: volume khusus, mode debug off, otentikasi multi-faktor di, dan SMTP dengan TLS. Tidak ada layanan dimulai."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Tindakan Compose yang diizinkan: %(commands)s. Volume tidak dihapus secara otomatis."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Pengujian pemulihan yang berjaya menggunakan kunci instalasi ini diperlukan dalam tempoh tujuh hari terakhir."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Pemeriksaan produksi lulus untuk HTTPS, akun, cadangan, dan verifikasi pemulihan. Juga periksa pengiriman SMTP dan dapatkan ulasan keamanan eksternal."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Konten, backup, dan HTTPS sehat."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Alat operasi tidak tersedia atau file tidak dapat diakses."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "Penggunaan : "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Argumen Posisial"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Argumen optional"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Opsi"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Subkomandasi"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "Menampilkan pesan bantuan ini dan keluar"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "argumen %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Argumen yang tidak diakui: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Hal ini diperlukan: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Satu argumen yang diharapkan"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "pilihan ambiguous: %(option)s bisa cocok dengan %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "Tidak ada argumen yang jelas %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "Nilai yang tidak bernilai %(type)s: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "pilihan yang tidak sah: %(value)r (pilih dari %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "Parser yang tidak diketahui %(parser_name)r (pilihan: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: kesalahan: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Ya"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Tidak"

@@ -1,25 +1,25 @@
-{% extends 'base.html' %}{% load club_tags %}
+{% extends 'base.html' %}{% load i18n %}{% load club_tags %}
 {% block content %}
-<div class="page-heading"><div><div class="eyebrow">FINANZVERWALTUNG</div><h1>{{ title }}</h1><p>Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen.</p></div></div>
+<div class="page-heading"><div><div class="eyebrow">{% translate 'FINANZVERWALTUNG' %}</div><h1>{{ title }}</h1><p>{% translate 'Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen.' %}</p></div></div>
 {% include 'bank/nav.html' %}
 <div class="category-workspace">
 <section class="panel category-library" aria-labelledby="category-list-title">
-  <div class="category-section-heading"><div><h2 id="category-list-title">Deine Kategorien</h2><p>Farben machen Zuordnungen auf einen Blick erkennbar.</p></div><span class="category-count">{{ categories|length }}</span></div>
+  <div class="category-section-heading"><div><h2 id="category-list-title">{% translate 'Deine Kategorien' %}</h2><p>{% translate 'Farben machen Zuordnungen auf einen Blick erkennbar.' %}</p></div><span class="category-count">{{ categories|length }}</span></div>
   {% sort_controls 'category_' %}
   <ul class="category-list">
   {% for category in categories %}
     <li class="category-row {% if editing.pk == category.pk %}is-editing{% endif %}">
-      <div class="category-row-info"><span class="bank-tag bank-tag--{{ category.color }}">{{ category.name }}</span><small>{% if category.is_transfer %}Eigener Kontoübertrag{% else %}Einnahmen & Ausgaben{% endif %}</small></div>
-      <a class="button secondary category-edit" href="{% url 'bank_category_edit' category.pk %}" {% if editing.pk == category.pk %}aria-current="page"{% endif %}>Bearbeiten</a>
+      <div class="category-row-info"><span class="bank-tag bank-tag--{{ category.color }}">{{ category.name }}</span><small>{% if category.is_transfer %}{% translate 'Eigener Kontoübertrag' %}{% else %}{% translate 'Einnahmen & Ausgaben' %}{% endif %}</small></div>
+      <a class="button secondary category-edit" href="{% url 'bank_category_edit' category.pk %}" {% if editing.pk == category.pk %}aria-current="page"{% endif %}>{% translate 'Bearbeiten' %}</a>
     </li>
-  {% empty %}<li class="category-empty"><strong>Platz für deine erste Kategorie</strong><p>Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an.</p></li>{% endfor %}
+  {% empty %}<li class="category-empty"><strong>{% translate 'Platz für deine erste Kategorie' %}</strong><p>{% translate 'Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an.' %}</p></li>{% endfor %}
   </ul>
 </section>
 <section class="panel category-editor" aria-labelledby="category-editor-title">
-  <div class="category-section-heading"><div><h2 id="category-editor-title">{% if editing %}Kategorie bearbeiten{% else %}Neue Kategorie{% endif %}</h2><p>{% if editing %}Name, Farbe und Verwendung anpassen.{% else %}Ein klarer Name hilft beim schnellen Zuordnen.{% endif %}</p></div></div>
+  <div class="category-section-heading"><div><h2 id="category-editor-title">{% if editing %}{% translate 'Kategorie bearbeiten' %}{% else %}{% translate 'Neue Kategorie' %}{% endif %}</h2><p>{% if editing %}{% translate 'Name, Farbe und Verwendung anpassen.' %}{% else %}{% translate 'Ein klarer Name hilft beim schnellen Zuordnen.' %}{% endif %}</p></div></div>
   <form method="post" class="record-form category-form">{% csrf_token %}
     {% include 'includes/form_fields.html' %}
-    <div class="form-actions"><button class="button primary">{% if editing %}Änderungen speichern{% else %}Kategorie anlegen{% endif %}</button>{% if editing %}<a class="button secondary" href="{% url 'bank_categories' %}">Abbrechen</a>{% endif %}</div>
+    <div class="form-actions"><button class="button primary">{% if editing %}{% translate 'Änderungen speichern' %}{% else %}{% translate 'Kategorie anlegen' %}{% endif %}</button>{% if editing %}<a class="button secondary" href="{% url 'bank_categories' %}">{% translate 'Abbrechen' %}</a>{% endif %}</div>
   </form>
 </section>
 </div>

@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Kuingia kwa thamani."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Ingiza mstari mmoja bila wahusika wa kudhibiti."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Uingizaji wa usambazaji usiopungua."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Ufungaji, backup, au update tayari unaendeshwa."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 au baadaye inahitajika."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Sakinisha Docker kwa kutumia Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "Sakinisha age. Kwenye Debian au Ubuntu, endesha %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s ni kutokuwepo. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose ni kutokuwepo. kufunga Compose 2.24.4 au baadaye."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 au baadaye inahitajika."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Haiwezi kufikia Docker. Kuanza Docker na angalia ruhusa ya mtumiaji."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Uwekezaji ni kutokuwepo au isiyo na maana. Run %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Directory kwa backups ya kila siku (kuunganishwa backup drive pia inasaidiwa)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Je, tayari unayo funguo ya umma ya age kwa ajili ya nakala za akiba?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Mwisho wa umma (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Funguo ya umma ya age si sahihi."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Baada ya kuanzisha, kuhifadhi ufunguo wa kurejesha kwenye kifaa tofauti."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Directory kwa ajili ya kit ya kurejesha (faili zilizopo zimehifadhiwa)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Kifungo cha kurejesha kina haiwezi kuwa na idhini salama. Hakuna faili iliyopita."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Kutumia tena ufunguo wa kurejesha."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Hakuweza kuunda ufunguo wa kurejesha."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Hakuweza kusoma ufunguo wa umma."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager kurejesha\n"
+"\n"
+"Nakala hii directory nzima kwenye kifaa tofauti na kuhifadhi kwa usalama.\n"
+"Kisha kuondoa ufunguo wa kibinafsi kutoka kwa seva ya uzalishaji.\n"
+"Unahitaji %(key_file)s kuzuia backups yako.\n"
+"\n"
+"Pia nakala kamili ya kuhifadhi directory kwa kifaa tofauti.\n"
+"Kutoka kwa directory ya mradi, kukimbia %(check_command)s\n"
+"Ikiwa seva imepotea, kuendesha hii kwenye ufungaji mpya: %(restore_command)s\n"
+"Angalia %(install_doc)s na %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Kit ya kurejesha: %(folder)s\n"
+"Mmiliki wa Kodi ya Umma: %(recipient)s\n"
+"Kuokoa ni tofauti sasa. muhimu ya kibinafsi haihifadhiwa katika usanidi wa uzalishaji."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Kikoa cha klabu (mita %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "Server ya SMTP kwa barua pepe ya nje"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "Uwanja wa SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Je, mtoa huduma wako hutumia TLS implicit (kwa kawaida kwenye bandari ya 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "Jina la mtumiaji wa SMTP (kuondoka tupu kwa relay iliyotolewa)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "Msimbo wa SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Anwani ya barua pepe"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Angalia maelezo na jaribu tena."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Kutolewa kwa metadata."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Picha ya kutolewa ya picha ya kuvutia na %(digest)s inahitajika."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Uwanja hauwezi kutatua katika DNS bado. Kuonyesha rekodi zake za DNS kwenye seva hii na jaribu tena."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s tayari inatumiwa. Angalia seva ya mtandao iliyopo kabla ya ufungaji."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Chini ya 1 GiB ya nafasi ya bure. Fanya nafasi kwa picha na data."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Jina la klabu"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Jina lako la kwanza"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Usimamizi"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Anwani ya barua pepe ya msimamizi"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Ingiza anwani ya barua pepe halali na majina fupi."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Uwekezaji tayari umekamilika. Hakuna kiungo kipya cha kuanzisha itakuwa imeundwa."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Fungua kiungo hiki cha matumizi ya moja ndani ya saa moja:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Chagua password yako na kuwezesha uthibitisho wa mambo mawili. Kisha kukimbia %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Hakuweza kusoma hali ya kuanzisha."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Mchawi inahitaji terminal ya mwingiliano. Kwenda %(command)s moja kwa moja."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"Ujenzi wa OpenClubManager\n"
+"Unahitaji kikoa kinachoonyesha seva hii na bandari 80 na 443 zinazopatikana kutoka kwenye mtandao."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Kutumia tena mfumo wa uzalishaji wa sasa."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Ujenzi wa uzalishaji wa ufungaji huu ni kutopo. Kurejesha kutoka backup. Hakuna funguo mpya zilianzishwa."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Hawakuweza kuangalia kiasi cha Docker."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Data ya uzalishaji tayari ipo, lakini usanidi wake ni kutokuwepo. Kwenda %(restore_command)s kwenye seva mpya."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Ufungaji wa sasa unatumia picha tofauti. Ili kubadilisha matoleo, tumia %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Pakua picha ya kutolewa na huduma za kuanza ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Kufunga kutoka chanzo: kujenga programu na kuanza huduma ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Kuchunguza upatikanaji wa umma HTTPS ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Kwanza encrypted backup iliyoundwa: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Kupanga moja kwa moja backup kila siku saa 03:15 (hitaji sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Backups ya moja kwa moja bado hazipangwa. kwenye Linux, kukimbia %(schedule_command)s. Katika mifumo mingine, mpango %(backup_command)s katika programu ya kazi."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Ufungaji huu tayari imewekwa: %(scheme)s%(domain)s\n"
+"Kwenda %(check_command)s kuangalia."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Njia ya kutosha kwa ajili ya programu ya kazi."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Ratiba ya kiotomatiki inahitaji Linux ikiwa na systemd. Ongeza %(backup_command)s kwenye ratiba ya kazi ya mfumo huu."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Akaunti ya huduma haiwezi kutumika na systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Jingine OpenClubManager huduma ya backup tayari imewekwa. Angalia ratiba iliyopo. haitakuwa imeandikwa."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Hakuweza kufunga backup timer."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Imeshindikana kuwasha upya systemd."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Hakuweza kuwezesha backup timer."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "Kila siku backups ni kuwezeshwa. Pia nakala kamili ya kumbukumbu ya kuhifadhi tofauti."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Picha hii ya kutolewa tayari imewekwa. Kwenda %(check_command)s kuthibitisha ufungaji."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Kuchunguza backup na mtihani upya kabla ya update ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Njia ya kufufua ufunguo wa kibinafsi juu ya kuhifadhi tofauti au zilizounganishwa"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Haiwezi kushusha picha ya kutolewa. ufungaji wa kukimbia ulifungwa."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Sasa kufungwa kushindwa baada ya kuanza. Backup: %(snapshot)s. Muundo uliopita: %(config)s. Uhamiaji wa database unaweza tayari kuwa na kazi. Kurejesha kwa ufungaji mpya kutumia %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Update kamili. HTTPS, idhini ya mambo mbalimbali, na data walikuwa kuangalia."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Kuanzisha muhimu lazima iwe faili ya kawaida na idhini ya 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Haiwezi kufungua backup configuration."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Ufafanuzi wa backup ni mkubwa sana."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Ufafanuzi wa Backup."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Picha ya database isiyo sahihi."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "Mteja wa barua pepe tayari umefungwa."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Backup ya zamani bado inaweza kuorodhesha fomu kama zilizochukuliwa hata kama tayari zimepelekwa. Kulinganisha fomu na kumbukumbu za usambazaji wa SMTP kwanza. Angalia %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Je, umekuwa ukipata barua pepe na unataka kuwezesha mfanyakazi wa barua pepo sasa?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Mtumishi wa barua pepe anaweza kuwezeshwa."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Recovery inahitaji directory mpya ya ufungaji bila usanidi. ufungaji zilizopo ni kuhifadhiwa."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Kiasi cha uzalishaji tayari ipo. kurejesha kwenye seva mpya."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Data ya kuokoa lengo la data si tupu."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Hakuweza kurejesha database nzima."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Hawakuweza kuamua mpokeaji wa backup."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Kugavi kamili. Point DNS kwa seva hii. mfanyakazi wa barua pepe ni kusimamishwa. Kulinganisha mstari na kumbukumbu za usambazaji wa SMTP, kisha kukimbia %(mailer_command)s, %(check_command)s, na %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Kupona kushindwa. lengo lilikuwa imeacha na backup iliheshimiwa. Tumia seva mpya kujaribu tena."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Kufungua na kufanya kazi OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Kuanza kuanzisha kuongozwa au upya ufungaji uliopigwa"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Picha ya kutolewa imechapishwa na %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Angalia huduma, HTTPS, na backups"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Kwenda kuangalia yote ya ujasiri wa uzalishaji"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Badilisha kiungo cha kuanzisha kabla ya kuanzisha awali ni kamili"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Kuunda Backup ya Encryption"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Kurejesha kila siku ya backup timer kwenye Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Kurejesha mfanyakazi wa barua pepe baada ya kupona na utoaji ukaguzi"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Tuma barua pepe ya mtihani kwa sanduku lako mwenyewe"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Kufunga picha ya kutolewa baada ya kuhifadhi na mtihani wa upya"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Kuokoa kwenye server mpya"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Mtihani wa Backup kwa kutumia rasilimali tofauti"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Server ya SMTP ilikubali barua pepe ya mtihani. Angalia sanduku lako la kuingia."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "mfanyakazi wa barua pepe huacha baada ya kurejesha. Baada ya kuthibitisha utoaji, kukimbia %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Angalia utoaji wa barua pepe na kuruhusu mfanyakazi wa barua ya barua pepei kukamilisha ukaguzi wa ujasiri wa uzalishaji."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Huduma, HTTPS, na backups ni afya: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Kila siku ya backup timer imewekwa."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Mchakato wa kila siku bado haujaanzishwa."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Uwekezaji wa ujasiri wa kuangalia ni kamili. Angalia ujumbe hapo juu."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "Uendeshaji kufutwa, chombo haipatikani, au faili haipatikiki. Angalia hali na usanidi. Tumia %(install_command)s ili kurejesha ufungaji uliopigwa."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Upanuzi wa variable na alama zisizofaa za quote haziruhusiwi."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Ufuatiliaji wa kutoroka isiyofaa katika usanidi wa uzalishaji."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Ufafanuzi una maelekezo yasiyojulikana, duplicate, au isiyo na maana."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Upanuzi wa kubadilika na tabia za kudhibiti haziruhusiwi katika usanidi wa uzalishaji."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Ingiza uwanja halali bila ya protocol, bandari au njia."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Ingiza uwanja wako halisi wa uzalishaji badala ya demo au mfano uwanja."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Funguo za ufungaji wa random zinahitajika. Tumia %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Msimamizi wa SMTP hauwezi kuunda."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Usajili wa port ya SMTP."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Kuwezesha moja ya njia ya encryption ya SMTP: STARTTLS au SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Ingiza anwani halali ya mtoa kwa SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Jina la mtumiaji na password ya SMTP lazima iwe pamoja."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Tumia kesi kwa kundi la Container Engine"
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Ujenzi wa uzalishaji lazima uwe faili ya kawaida inayomilikiwa na mtumiaji wa sasa na ruhusa ya 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "Faili ya usambazaji wa uzalishaji ni kubwa sana."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Ujenzi wa uzalishaji ni kutokuwepo au isiyoweza kusoma. Kujenga na kujaza %(config)s tofauti."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Nakala ya backup au ripoti ya directory inapaswa kuwa na mtumiaji wa sasa na kuwa na ruhusa 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Tumia jina la mradi wa uzalishaji wa kujitolea katika fomu %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Operesheni ya Docker %(command)s ilishindwa. Angalia server kwa maelezo. Maadili ya usanidi hayakupatikana."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Usimamizi wa Docker Compose."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Huduma za uzalishaji zisizotarajiwa."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Modu ya Debug au lazima multi-factor uthibitisho ni imewekwa salama."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker imewekwa na vigezo tofauti vya ufungaji."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS na mipangilio ya kikoa hawana sawa."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Matumizi ya kutengwa, kutengwa kwa database, au ruhusa ya chombo ni salama."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Mwandishi wa barua pepe ni salama au usanidi wake haina mechi."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Database ya uzalishaji haipaswi kuanza kwa kutumia demo au jukumu la programu."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL inahitaji SCRAM kwa uthibitisho wa mtandao."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Vitu vya uzalishaji haviwezi kutumia vingi vya nje vya demo."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Programu na database lazima iwe kazi ili kuunda backup."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Ndoa ya Usalama Hatari ya Sharps Container"
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Hakuweza kutambua picha ya kurekebisha kumbukumbu."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Haiwezi kuangalia usanidi wa ufungaji wa kazi."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Chombo cha kukimbia na usanidi wa uzalishaji hutumia funguo tofauti. Backup inaweza kutumika haiwezi kuundwa."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Host lazima iwe na age iliyosakinishwa."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Toa funguo ya umma ya mtoaji age."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Usalama wa database ya kibinafsi ulishindwa."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Haiwezi kurekebisha usanidi wa ufungaji."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Nakala ya kuhifadhi imefungwa kamili: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Backup ni kamili au kiasi cha checks yake haina mechi."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Picha ya backup iliyojengwa ndani ni kukosa. Kuingia picha zilizokolewa kwa kutumia %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Hakuweza kupakua picha ya backup."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Picha ya backup haifanani. Tumia usanifu huo wa seva na picha zilizokolewa."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Toa funguo ya siri ya age yenye ruhusa za 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Ujenzi wa msimamo wa upanuzi ni mkubwa sana."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Hakuweza kurekebisha usanidi wa backed-up."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Mtihani wa kurejesha ulishindwa: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Mradi wa mtihani wa muda umefanyika tayari."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Malengo ya kurejesha sio tupu."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Data Recovery au decryption imefanikiwa."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Kupona, uhamiaji, idhini ya mambo mbalimbali, na decryption kupita katika mradi wa mtihani wa kujitenga."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "HTTPS ya nje, vyeti, au ukaguzi wa afya haukuwa na kushindwa."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Chombo cha uzalishaji cha chini cha moja ni kutokuwepo au haifai."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Hakuna chanjo kamili ya encrypted iliyopatikana."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Usalama wa Backup Time Stamp."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Msimamo wa mwisho kamili wa backup ni zamani sana au wakati wake ni halali."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Anwani ya barua pepe ya mtumiaji wa kutosha."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: Utafiti wa afya wa uzalishaji ulishindwa"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Chombo, chelezo, au HTTPS kuangalia kushindwa. Angalia rekodi za uzalishaji wa ndani. ujumbe huu haina data ya mwanachama au idhini."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Huwezi kutuma alama kupitia SMTP. Angalia kumbukumbu za ndani."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Uendeshaji wa uzalishaji kwa OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Ujenzi wa uzalishaji ulichunguza: kiasi maalum, mode ya debug off, idhini ya mambo mengi juu, na SMTP na TLS. Hakuna huduma ilizinduliwa."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Vitendo vya Compose vinavyoruhusiwa: %(commands)s. Volyum zinafutawezekani kufutwa kiotomatiki."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Mtihani wa kurejesha mafanikio kwa kutumia ufungaji huu unahitajika ndani ya siku saba zilizopita."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Uwekezaji wa kuangalia kupita kwa HTTPS, akaunti, backups, na ukaguzi wa upya. Pia angalia utoaji wa SMTP na kupata nje ya usalama ukaguzi."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Vifaa vya kuhifadhi, chombo cha habari na HTTPS ni salama."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Chombo cha operesheni haipatikani au faili haiwezi kupatikana."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "matumizi ya: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Msimamo wa"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "hoja ya chaguo"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "chaguzi"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Maelekezo ya chini"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "kuonyesha ujumbe huu wa msaada na kuondoka"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "Mwishowe %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Ujumbe wa kutambuliwa: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Hapa kuna mambo yafuatayo: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Kwa upande mmoja, kuna hoja moja"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "chaguo la kutofautiana: %(option)s inaweza kukutana na %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "Ufuatiliaji wa wazi %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "thamani ya kutosha %(type)s: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "Uchaguzi wa kutokuwa na uwezo: %(value)r (chagua kutoka %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "Parser haijulikani %(parser_name)r (chaguo: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: makosa ya: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Ndiyo"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Hapana"

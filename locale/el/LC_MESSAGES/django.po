@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Επισκόπηση"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Μέλη"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Οικογένειες"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Ομάδες"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Εκδηλώσεις"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Νέα του συλλόγου"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Εργασίες"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Πρόγραμμα βαρδιών"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Πρακτικά συνεδριάσεων"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Συνδρομές και οικονομικά"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Γενέθλια"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Η πρόσβαση δεν είναι διαθέσιμη"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Η σελίδα δεν βρέθηκε"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Προσωρινά μη διαθέσιμο"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Μόνο οι καταχωρισμένοι κάτοχοι τοποθεσιών σε {curly braces} επιτρέπονται. Δεν υπάρχει μορφοποίηση, χαρακτηριστικά ή κώδικα."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "Κλαμπ IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Αφήστε το κενό για να διατηρήσετε τον αποθηκευμένο IBAN."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Εισάγετε έναν κωδικό χώρας ISO δύο γράμματα, π.χ. DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Χρησιμοποιήστε 1-10 γράμματα, αριθμούς ή hyphens."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN δικαιούχου λογαριασμού"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Απαραίτητο για ένα νέο έγγραφο. Αφήστε το κενό για να διατηρήσετε τον αποθηκευμένο αριθμό IBAN."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Συμφωνήθηκε με τον κάτοχο του λογαριασμού μια μικρότερη περίοδο κοινοποίησης"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Ενεργοποιήστε μόνο εάν υπάρχει έγκυρη εξουσιοδότηση. Διατηρήστε το υπογεγραμμένο έγγραφο ξεχωριστά."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Πληκτρολογήστε την πραγματική ημερομηνία υποβολής της τράπεζας, συμπεριλαμβανομένων των απορριφθέντων ή επιστρέφονται συλλέξεων. Η λήψη XML δεν υπολογίζεται ως υποβολή."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Εισάγετε έναν κωδικό χώρας ISO με δύο γράμματα."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Η ημερομηνία της εξουσιοδότησης δεν μπορεί να είναι μελλοντική."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Εισάγετε μια ημερομηνία υποβολής στην τράπεζα μεταξύ της ημερομηνίας έκδοσης της εντολής και της σημερινής ημερομηνίας."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Επιβεβαιώστε τη συμφωνία για μικρότερο χρονικό διάστημα ειδοποίησης."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Αυτό το έγγραφο έχει ήδη χρησιμοποιηθεί σε επιστολές ή εξαγωγές. Οποιεσδήποτε αλλαγές στην ταυτότητά του απαιτούν ξεχωριστή διαδικασία αλλαγής και δεν μπορούν να γίνουν εδώ."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Επιλέξτε συνδρομές"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Επιλέξτε έως και 500 χρεώσεις συνδρομής."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Μέθοδος πληρωμής στο γράμμα"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Τραπεζική μεταφορά"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA άμεση χρέωση / προ-ενημέρωση"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "ΕΡΓΑΣΙΑ ΕΡΓΑΜΟΥ"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Σύντομο μήνυμα email"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Το θέμα δεν πρέπει να περιέχει γραμμικές διακοπές."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Επιλέξτε έως και 100 χρεώσεις συνδρομής ανά ομάδα email."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Ένα ήδη υπάρχον αναγνωριστικό οφειλέτη δεν μπορεί να αντικατασταθεί. Η αλλαγή του οφειλέτη απαιτεί νέες οδηγίες."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Ενημερωμένο πρότυπο χρηματοδότησης"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Αποθηκευμένα στοιχεία τραπεζικού λογαριασμού και πρότυπο επιστολής."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Τραπεζικά στοιχεία & πρότυπο επιστολής"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "Η SEPA εντολή ενημερώθηκε"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "Η SEPA εντολή καταγεγραμμένη"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "Η SEPA εντολή αποθηκευμένη"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Επεξεργασία SEPA εντολής"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Δημιουργία SEPA εντολής"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "Έχει ήδη επιλεγεί μια συνδρομητική χρέωση με μια διαφορετική μέθοδο πληρωμής. Επιλέξτε την αρχική μέθοδο πληρωμής."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Προεπισκόπηση"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Γραφεία συνδρομών δημιουργήθηκαν"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Έκδοση τιμολογίου"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Η συνδρομητική σας χρέωση"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Αγαπητοί/ες,\n"
+"\n"
+"Παρακαλούμε να βρείτε την επιστολή σχετικά με τη συνδρομή σας, η οποία είναι επισυναμμένη. Σας ευχαριστούμε για την υποστήριξή σας στον σύλλογο μας.\n"
+"\n"
+"Με εκτίμηση,\n"
+"Η διοικητική επιτροπή"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Οι συνδρομητικές χρεώσεις δεν μπορούν να αποσταλούν μέσω email."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Υπάρχει ήδη μια αποστολή email για μια επιλεγμένη συνδρομητική χρέωση. Ελέγξτε την κατάστασή της στο αρχείο των επιστολών."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Επιβεβαιώστε την αποστολή στους αναφερόμενους παραλήπτες."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Τα μηνύματα σχετικά με την συνδρομή έχουν τοποθετηθεί στην ουρά. Ελέγξτε την κατάστασή τους στο αρχείο επιστολών."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Φορολογίες μέσω email"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Αυτή η παράδοση δεν μπορεί να γίνει ξανά."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Επιβεβαιώστε την επαναποστολή. Αν η κατάσταση παράδοσης είναι αβέβαιη, ο παραλήπτης ενδέχεται να λάβει το ίδιο email δύο φορές."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "Το email για το τέλος συνδρομής έχει προγραμματιστεί ξανά"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Η παράδοση έγινε ξανά."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Εξαγωγές Εισαγωγών και SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Γραφείο συνδρομής κατεβασμένο"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "Εξαγωγή SEPA XML"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Δημιουργία αρχείου XML SEPA"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "Επαναλάβετε το SEPA XML"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Επιβεβαιώστε ότι το αρχείο δεν έχει υποβληθεί ή έχει απορριφθεί πλήρως από την τράπεζα."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "Η εξαγωγή SEPA διαγράφηκε στην εφαρμογή"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Εξαγωγή δεδομένων στην εφαρμογή. Αυτό δεν ακυρώνει καμία τραπεζική εντολή. Τα τέλη συνδρομής μπορούν να εξαχθούν ξανά."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Οικογένεια"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Φρουράς"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Υπεύθυνος ομάδας"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Ομάδα"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "Ρόλος"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Μέλη της ομάδας"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "Η ημερομηνία κατά την οποία στάλθηκε η προειδοποίηση SEPA. Η δημιουργία PDF δεν αποστέλλει την προειδοποίηση."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Κλειδωμένο λόγω υπαρχόντων πληρωμών ή εξαγωγής SEPA."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Το τέλος πρέπει να είναι μετά την έναρξη."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Η ημερομηνία γέννησης δεν μπορεί να είναι στο μέλλον."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Το ποσό δεν μπορεί να είναι αρνητικό."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Εισάγετε μια έγκυρη χρονιά συνδρομής."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Η ημερομηνία αποστολής δεν μπορεί να είναι στο μέλλον."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Μη έγκυρο μέλος."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Όνομα"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Επώνυμο"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Κωδικός πρόσβασης"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Τουλάχιστον 12 χαρακτήρες. Χρησιμοποιήστε έναν μοναδικό κωδικό πρόσβασης για αυτήν την εφαρμογή."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Επιβεβαιώστε τον κωδικό πρόσβασης"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Οι κωδικοί πρόσβασης δεν ταιριάζουν."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Μέλος"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Λόγο Λόγο"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG ή WebP, έως 2 MB και 4 εκατομμύρια pixels. Διατηρείται διαφάνεια."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Έλλειψη έγκυρης διεύθυνσης ηλεκτρονικού ταχυδρομείου."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "Το email για το τέλος συνδρομής έχει προγραμματιστεί"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "Το email για το τέλος συνδρομής έχει δεχτεί από τον διακομιστή email"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Η αποστολή email για το τέλος συνδρομής είναι αβέβαιη"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "Το email για το τέλος συνδρομής δεν αποστάλη"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Τα γραφεία συνδρομών απαιτούν θετικό ποσό."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Το τέλος συνδρομής και τα μέλη πρέπει να ανήκουν στο ίδιο κλαμπ."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: Η ταχυδρομική διεύθυνση δεν έχει λείψει."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Συμπληρώστε πρώτα στις ρυθμίσεις επιστολών τον δικαιούχο του λογαριασμού, τη διεύθυνση του αποστολέα και το IBAN του συλλόγου."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Η επιστολή που ολοκληρώνεται είναι πολύ μεγάλη. Σύντοτε το κείμενο ή επαναλαμβανόμενα κάτοικοι."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: Έλλειψη έγγραφου πληρωμής SEPA."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Δεν υπάρχει ενεργό έγγραφο πληρωμής."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Έχει λείψει ο πιστωτικός αριθμός."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Το λογότυπο δεν πρέπει να είναι μεγαλύτερο από 2 MB."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Το λογότυπο δεν πρέπει να έχει περισσότερα από 4 εκατομμύρια pixels και 8192 pixels ανά σελίδα."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Χρησιμοποιήστε μια σταθερή εικόνα ως λογότυπο του club."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Φορταστείτε ένα έγκυρο αρχείο PNG, JPEG ή WebP. SVG και άλλες μορφές αρχείων δεν επιτρέπονται."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Ονομασία Club"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Πόλη / τοποθεσία"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Διαχείριση"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Διοικητικό συμβούλιο"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Ταμίας"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Γραμματέας"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Ονομασία οικογένειας"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "Email"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Τηλέφωνο"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Διεύθυνση"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Ημερομηνία γέννησης"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Ημερομηνία εγγραφής"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Αριθμός μέλους"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Κατάσταση"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Ενεργό"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Παθητικό"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Αποχώρησε από τον σύλλογο"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Ονομασία Ομίλου"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Περιγραφή"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "ΑΚΟΜΗ"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Όλοι οι μελών"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Τίτλος"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Ξεκινήστε"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Τέλος"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Κατηγορία"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "Συνάντηση"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Εκπαίδευση"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "εκδήλωση"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Άλλοι"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "Αποδέχεται"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Ίσως"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Απόρριψη"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Ετικέτες"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Εργασία"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Προθεσμία πληρωμής"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "Ανατίθεται σε"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Σε εκκρεμότητα"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "Στην πρόοδο"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Ολοκληρώθηκε"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Προτεραιότητα"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "φυσιολογικά"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "Υψηλή"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Από τα πρακτικά της συνεδρίασης"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Βάρδια εθελοντή"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "Ανατίθεται σε"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Ημερομηνία"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Πρακτικά συνεδρίασης"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Πρόταση"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Εγκρίθηκε"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Αρχείο"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Τύπος συνδρομής"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Ετήσιο τέλος (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Ποσό (€ )"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Έτος συνδρομής"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Ημερομηνία πληρωμής"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Προβλητική ειδοποίηση αποστέλλονται"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Ο Χορηγός λογαριασμού / πιστωτής"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Οδός"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Αριθμός Σπιτιών"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Ταχυδρομείο Κώδικας"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Κωδικός χώρας"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (προαιρετικά εντός του ΕΟΧ)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Ο πιστωτής αναγνωρίζει"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Αριθμός Προφίλ"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Θέμα του Template"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Ετικέτες Ετικέτα"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Κλείσιμο και αποστολή"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Επαναλαμβανόμενη χρέωση (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Πρώτη χρέωση (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Εφάπαξ χρέωση (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Τελική χρέωση (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Δικαιούχος λογαριασμού"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Αναφορά εξουσιοδότησης"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "Υπογράφεται στο"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Τύπος άμεσης χρέωσης"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Ο δρόμος του λογαριασμού"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Η πόλη του κάτοχου λογαριασμού"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Περίοδος κοινοποίησης (ημερομηνία ημερολογίου)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Τελευταία υποβολή στην Τράπεζα"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Η εξουσιοδότηση υπάρχει και είναι ενεργή."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Σε αναμονή αποστολής"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "ΣΤΗΝ ΕΔΩΡΕΙΑ"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Αποδεκτή από το Mail Server"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Δεν εστάλη"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Παράδοση αβεβαιών"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "εκδήλωση"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Τέλος συνδρομής"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Τύποι συνδρομών"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Εισάγετε ένα έγκυρο IBAN."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "Ακυρόδεκτη μήκος IBAN ή κωδικός χώρας SEPA."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Το εθνικό μέρος του λογαριασμού αυτού IBAN πρέπει να περιέχει μόνο αριθμούς."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "Το ποσό επιταγής IBAN είναι άκυρο."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "Ένα BIC έχει 8 ή 11 χαρακτήρες σε μορφή ISO 9362."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Εισάγετε ένα έγκυρο πιστωτικό αναγνωριστικό."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Ένα γερμανικό πιστωτικό δελτίο έχει 18 χαρακτήρες."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Το ποσό επιθεώρησης πιστωτή είναι άκυρο."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Οι αναφορές απαιτούν 1 έως 35 επιτρεπόμενα χαρακτήρες SEPA (χωρίς αναρτήσεις)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Οι αναφορές δεν μπορούν να έχουν οδηγούς ή διαδρομές χώρους ή σλάσας ή να περιέχουν //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Ένα κείμενο SEPA περιέχει μη έγκυρα χαρακτήρες ή υπερβαίνει το όριο. %(maximum)s ονμά, διευθύνσεις και στοιχεία πληρωμής. Ελέγξτε τα ονόματα, τις διευθύνσεις και τα στοιχεία αναφοράς πληρωμών."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Η διεύθυνση του πιστωτή απαιτεί κωδικό πόλης και ISO χώρας."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Αυτό το προφίλ εξαγωγής απαιτεί ένα BIC για τον λογαριασμό του πιστωτή."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Η χρέωση μελών επιλέχθηκε δύο φορές."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Μια συνδρομή ή ένα από τα σχετιζόμενα αρχεία ανήκει σε άλλο σύλλογο."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Η χρέωση μελών έχει ήδη καταβληθεί."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Η χρέωση μελών έχει ήδη εξαχθεί. Κατεβάστε ξανά το υπάρχον αρχείο."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": Το άμεσο χρέωση πρέπει να είναι μεταξύ € 0,01 και € 999,999,999.99."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Η ημερομηνία λήξης πρέπει να είναι μια μελλοντική εργάσιμη ημέρα της TARGET."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Δεν υπάρχει εξουσιοδότηση άμεσης χρέωσης SEPA."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Ο οδηγός ανήκει σε άλλο σύλλογο."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Η εξουσιοδότηση είναι μη ενεργή ή έχει ακυρωθεί."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Αυτή η μοναδική/τελική εντολή έχει ήδη εξαχθεί."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Η διεύθυνση του κάτοχου λογαριασμού απαιτεί κωδικό πόλης και ISO χώρας."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Αυτό το προφίλ εξαγωγής απαιτεί ένα BIC για αυτόν τον λογαριασμό."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Η ημερομηνία της εξουσιοδότησης είναι στο μέλλον."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Η τελευταία ημερομηνία υποβολής της τράπεζας είναι άκυρη."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Η εξουσιοδότηση δεν έχει χρησιμοποιηθεί για τουλάχιστον 36 μήνες."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Η σειρά συλλογής είναι άκυρη."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "Η περίοδος κοινοποίησης πρέπει να είναι 1-14 ημερολογιακές ημέρες."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Λείπει η ημερομηνία αποστολής της προειδοποίησης ή δεν τηρήθηκε η απαιτούμενη προθεσμία ειδοποίησης."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Μία μοναδική/τελική ένδειξη μπορεί να περιέχει μόνο μία συνδρομή ανά εξαγωγή."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Επιλέξτε τουλάχιστον μία ανοιχτή χρέωση συνδρομής."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Μέγιστος αριθμός συνδρομητικών τελών ανά εξαγωγή: 500."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Το σχήμα επικύρωσης SEPA λείπει ή είναι άκυρο. Επικοινωνήστε με τον διαχειριστή του διακομιστή."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Το αρχείο δεν συμμορφώνεται με το πρότυπο επικύρωσης DK. Ελέγξτε τις λεπτομέρειες του πιστωτή και της εντολής."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Απαγορεύεται"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s εγγραφή"
+msgstr[1] "%(counter)s εγγραφές"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Υπερβολικός αριθμός προσπαθειών σύνδεσης. Δοκιμάστε ξανά σε 15 λεπτά."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Εισαγωγή"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Η σύνδεση απέτυχε"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Η εισαγωγή απέτυχε. Ελέγξτε το email και τον κωδικό πρόσβασής σας."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Έξοδος"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Πολλές προσπάθειες. δοκιμάστε ξανά αργότερα."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Αυτή η πρόσκληση είναι άκυρη, λήγει ή έχει ήδη χρησιμοποιηθεί."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Υπάρχει ήδη ένα λογαριασμός με αυτόν τον email. Συνδεθείτε πρώτα και στη συνέχεια ανοίξτε ξανά την πρόσκληση."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Ένας λογαριασμός υπάρχει ήδη για αυτόν τον λογαριασμό email. Συνδεθείτε πρώτα."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Προσκλήση αποδεκτή"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Καλώς ήρθατε! Η πρόσβασή σας έχει ρυθμιστεί."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Εξοφλημένο"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Ενημερωθεί"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Δημιουργήθηκε"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s αποθηκεύτηκε."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Ετικέτες %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Δημιουργία %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Τα εξαγόμενα τέλη συνδρομής δεν μπορούν να διαγραφούν. Αν είναι απαραίτητο, διαγράψτε την εξαγωγή στην εφαρμογή."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Έφυγε μέλος"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Διαγράφηκε"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Αποθηκεύστε."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Αυτό το αρχείο εξακολουθεί να χρησιμοποιείται για τις συνδρομές και δεν μπορεί να διαγραφεί."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Καταχώριση αποχώρησης μέλους"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Αρχειοθέτηση"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Διαγραφή εγγραφής"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Η απάντηση του γεγονότος"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Η απάντησή σας έχει αποθηκευτεί."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Ενημερωμένη κατάσταση εργασίας"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Ενημερωθείτε λεπτομέρειες επικοινωνίας"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Αποθηκευμένα στοιχεία επικοινωνίας."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Λεπτομέρειες επικοινωνίας"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "ΚΛΕΦΑΡΜΟ"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Μπορείτε να δημιουργήσετε μέχρι και 3 κλαμπ την ημέρα."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Οι σύλλογοί σας"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Σύνδεση και πρόσβαση"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Αφαίρεση λογότυπου συλλόγου"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Αφαίρεση λογότυπου συλλόγου."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Το λογότυπο του Club Changes"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Αποθήκευση λογότυπου συλλόγου."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Δημιουργία πρόσκλησης"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Άκυψη πρόσκλησης"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Ο τελευταίος διαχειριστής πρέπει να διατηρήσει την πρόσβαση."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Ρόλος πρόσβασης ενημερώθηκε"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Ρόλος αποθηκευμένος."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Ακύρωση πρόσβασης στον σύλλογο"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Η πρόσβαση στο σύλλογο έχει λήξει. Τα προσωπικά στοιχεία και τα δεδομένα του συλλόγου έχουν διατηρηθεί."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Τερματισμός πρόσβασης στον σύλλογο"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Πολλές προσπάθειες. δοκιμάστε ξανά σε 15 λεπτά."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Αλλαγή κωδικού πρόσβασης"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Αλλάξατε τον κωδικό πρόσβασης. Όλες οι προηγούμενες συνεδρίες έχουν ακυρωθεί."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Μη έγκυρος κωδικός ή η διπλή ταυτοποίηση έχει ήδη ενεργοποιηθεί."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Διπλή επαλήθευση ενεργοποιημένη"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "Η επαλήθευση δύο παραγόντων είναι τώρα ενεργοποιημένη."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Ο κωδικός είναι άκυρος. δοκιμάστε ξανά."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Ο ρόλος σας στο σύλλογο απαιτεί έλεγχο ταυτότητας δύο παραμέτρων."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "Η επαλήθευση δύο παραγόντων έχει απενεργοποιηθεί"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Ο κωδικός πρόσβασης ή ο κωδικός επαλήθευσης είναι λανθασμένος."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Ο λογαριασμός μου"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "ΓΕΝΝΤΡΟΦΟΡΙΑ"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "ΕΡΓΑΣΙΑ"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Γενέθλια που σηματοδοτούν δεκαετία"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Ναι"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Γέννηση %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "Εξαγωγή "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Δεν υπάρχουν διαθέσιμα αρχεία."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Ελέγξτε πρώτα ένα αρχείο για τον τρέχοντα σύλλογο."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Τα δεδομένα έχουν αλλάξει. Ελέγξτε ξανά το αρχείο."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "εισαγωγή"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "Εισήχθη %(count)s μέλος."
+msgstr[1] "Εισήχθησαν %(count)s μέλη."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Ακυρώθηκε η εισαγωγή. Δεν εισήχθησαν δεδομένα. Ελέγξτε ξανά τους αριθμούς μέλους και άλλες λεπτομέρειες."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Επιλέξτε ένα αρχείο XLSX όχι μεγαλύτερο από 2 MB."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Το μη συσκευασμένο αρχείο είναι πολύ μεγάλο."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Μπορείτε να εισαγάγετε έως και 1000 μέλη ταυτόχρονα."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Απαιτούνται στήλες First Name, First Name και Number Member."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Δεν υπερβαίνει τα 1000 μέλη ανά εισαγωγή."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Γραμμή %(line)s: διπλός αριθμός μέλους."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Γραμμή %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Το αρχείο δεν περιέχει μέλη."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Το αρχείο δεν μπορεί να διαβάζεται. Χρησιμοποιήστε ένα έγκυρο αρχείο XLSX."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Εισαγωγή μελών"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Παρακαλώ δοκιμάστε ξανά."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "Η αίτηση δεν μπόρεσε να επαληθευτεί με ασφάλεια. Ανανεώστε τη σελίδα και προσπαθήστε ξανά."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Επιστροφή στην επισκόπηση"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Αναγραφή μη διαθέσιμη."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Αυτή η σελίδα δεν υπάρχει ή δεν έχετε πρόσβαση σε αυτήν."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Η εφαρμογή δεν είναι διαθέσιμη επί του παρόντος."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Δοκιμάστε ξανά αργότερα."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Καλώς ήρθατε στο Club σας"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Χαιρόμαστε που σας βλέπουμε."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Συνδεθείτε στο OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "Διεύθυνση email"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Κωδικός εφαρμογής ελέγχου ταυτότητας"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Σύνδεση"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Ξεχάσατε τον κωδικό σας;"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Χρειάζεστε πρόσβαση; Ζητήστε μια προσωπική προσκλήση από τον διαχειριστή του συλλόγου σας."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Θα σας στείλουμε έναν σύνδεσμο επαναφοράς εάν υπάρχει λογαριασμός για το email σας."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Ζητήστε link"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Επιστροφή στην είσοδο"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Ο κωδικός πρόσβασης αποθηκεύτηκε."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Τώρα μπορείτε να συνδεθείτε με το νέο σας κωδικό πρόσβασης."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Νέο συνθηματικό"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Αποθηκεύστε τον κωδικό πρόσβασης"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Ο σύνδεσμος αυτός είναι ακυρώντος ή λήγει."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Ζητήστε νέο σύνδεσμο"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Ελέγξτε το inbox σας."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Εάν υπάρχει λογαριασμός για αυτό το email, θα λάβετε έναν σύνδεσμο επαναφοράς. Ελέγξτε και τον φάκελο \"Spam\"."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"Ζητήθηκε επαναφορά κωδικού πρόσβασης για τον λογαριασμό σας στο OpenClubManager.\n"
+"\n"
+"Ανοίξτε αυτόν τον σύνδεσμο εντός μίας ώρας:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Εάν δεν ζητήσατε νέο κωδικό πρόσβασης, δεν χρειάζεται να κάνετε τίποτα."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Επαναφέρετε τον κωδικό πρόσβασης του OpenClubManager"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "ΠΡΟΣΩΠΙΚΕΣ ΠΛΑΤΦΟΡΜΕΣ ΠΑΡΟΥΣΑΙΩΝ"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Καλώς ήρθατε στον σύλλογο."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Χρησιμοποιήστε τον κωδικό προσκλήσης για να ρυθμίσετε την πρόσβασή σας."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Αποδοχή προσκλήσης"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Έχετε ήδη λογαριασμό;"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Συνδεθείτε πρώτα"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "και στη συνέχεια ανοίξτε ξανά τον σύνδεσμο προσκλήσης."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Μετάβαση στο περιεχόμενο"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Κεντρική πλοήγηση"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Κλειστό μενού"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "Ο ΚΛΕΦΟΣ ΣΟΥ"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Η ομάδα σας. τα δεδομένα σας."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Ανοιχτή πηγή · Self-hosted"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Αποσύνδεση"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Ανοιχτό μενού"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Να πετύχεις περισσότερα μαζί."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Ανοιχτή πηγή. στο υλικό σας. στα χέρια σας."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Ο ρόλος σας στο σύλλογο απαιτεί έλεγχο ταυτότητας δύο παραμέτρων. Ρυθμίστε το για να έχετε πρόσβαση στα δεδομένα του συλλόγου."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Διπλή επαλήθευση"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Δεν ενεργοποιείται ακόμα"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Ένας επιπλέον κωδικός από την εφαρμογή αυθεντικοποίησής σας προστατεύει την πρόσβασή σας."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Η σύνδεσή σας προστατεύεται από έναν δεύτερο παράγοντα."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Απενεργοποιήστε την επαλήθευση δύο παραγόντων"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Τρέχον κωδικός πρόσβασης"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Απενεργοποίηση"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "Κωδικός QR για τη ρύθμιση του αυθεντικού"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Σκανάρετε τον κωδικό με την εφαρμογή αυθεντικοποίησής σας. Κρατήστε το κλειδί ρύθμισης σε ασφαλές μέρος."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Εισαγωγή κλειδιών"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "Αντιγραφή"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Παρακαλώ αντιγράφω"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Αντίγραφο"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Εξαψήφιος κωδικός"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Επιβεβαίωση ενεργοποίησης"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Ρύθμιση εφαρμογής επαλήθευσης"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Αλλαγή κωδικού πρόσβασης"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Η αλλαγή του κωδικού πρόσβασης ακυρώνει όλες τις προηγούμενες συνεδρίες."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Μέλος μου & οικογένεια"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Επεξεργασία λεπτομέρειων επικοινωνίας"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "Μικρές στιγμές που μας συνδέουν"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Ετήσια επισκόπηση για το %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "ΕΤΑΙΡΙΑ"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Φιλτράρισμα γενεθλίων"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Όλα τα γενέθλια"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Γενέθλια που σηματοδοτούν δεκαετία"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Εμφάνιση"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Επέτειος"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Ελικία %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Γίνεται %(value0)s ετών"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s γενέθλια"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Δεν καταγράφονται γενέθλια"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Προσθέστε ημερομηνίες γέννησης στην διοίκηση μέλους."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Ένα λογαριασμό.Όλοι οι σύλλογοι σας."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Επιλέξτε κλαμπ"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Άνοιγμα"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Δεν είστε ακόμα μέλος σε κάποιο σύλλογο. Αποδεχτείτε μια πρόσκληση ή δημιουργήστε το δικό σας σύλλογο."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Δημιουργία νέου κλαμπ"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Δημιουργία Club"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "Καλώς ήρθατε"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Γεια σας, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Είναι πολύ καλό να σε βλέπω εδώ.Εδώ είναι το σύλλογό σου."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Προσθέστε μέλος"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Μέλος μου"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s νέα"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "τις τελευταίες 30 ημέρες"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Μέρος του κλαμπ μαζί"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Επόμενες εκδηλώσεις"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Επόμενο επεισόδιο %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Δωμάτιο για κοινές εμπειρίες"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Ανοιχτά καθήκοντα"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Όλα τα σημαντικά σε ένα μέρος"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Ανεξόφλητες συνδρομές"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Αναμένεται πληρωμή"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Μαζί"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Ομάδες σας"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Ελάτε μαζί. ελάτε μαζί"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Όλα τα γεγονότα"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Κανένα γεγονός ακόμα"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Η επόμενη κοινή σας στιγμή αρχίζει εδώ."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Δημιουργία εκδήλωσης"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Εργασίες με μια ματιά"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Όλα τα καθήκοντα"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Σήμανση του «%(value0)s» ως ολοκληρωμένου"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Υψηλή προτεραιότητα"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Όλα γίνονται"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Οι επόμενες εργασίες σας θα εμφανιστούν εδώ."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Ειδήσεις από το club σας"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Όλα τα νέα"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Μείνετε συνδεδεμένοι εδώ"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Ειδήσεις και πληροφορίες για το σύλλογό σας."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Δημοσιεύστε νέα"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Επόμενες γενεθλίες"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Τα γενέθλια εμφανίζονται εδώ μόλις έχουν καταγραφεί."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Χρηματοοικονομικά Κλαμπ"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Καταχωρημένες πληρωμές που έχουν ληφθεί"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Διαχειριστείτε τις συνδρομές"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Η οικογένεια μου & εμένα"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Διαχείριση λεπτομέρειων επικοινωνίας"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Το μέλος θα επισημαίνεται ως έχει αφήσει. Τα υπάρχοντα δεδομένα θα διατηρηθούν."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Τα λεπτά της συνάντησης θα μεταφερθούν στο αρχείο."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Αυτή η εγγραφή θα διαγραφεί μόνιμα. Μπορεί επίσης να διαγραφούν οι συσχετισμένες πληροφορίες."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Ακύρωση"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Τελευταία ενημέρωση στο %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Επεξεργασία"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Απάντηση"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s ΠΡΟΣΤΗΧΗ"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s ίσως"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s απέρριψε την πρόσκληση."
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Ο λογαριασμός σας πρέπει να συνδέεται με μια μέλος για να απαντήσετε."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Αλλαγή κατάστασης"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Αποθήκευση"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Μέλη της οικογένειας"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Εργασίες από τα πρακτικά της συνεδρίασης"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Δημιουργία καθήκοντος"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Δεν υπάρχουν ακόμα εργασίες που σχετίζονται με αυτά τα λεπτά."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Αλλαγή Ιστορίας"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Επιστροφή στα μέλη"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Οι εισαγωγές των υφιστάμενων μελών καταχωρούν με ασφάλεια."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Λήψη προτύπου Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s μέλη επιβεβαιώθηκαν."
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Δεν έχουν γίνει ακόμα εισαγωγές δεδομένων. Ελέγξτε την προεπισκόπηση και επιβεβαιώστε την εισαγωγή."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Όνομα"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "Αριθμός"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Εισαγωγή %(value0)s Μέλη"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Επιλογή αρχείου Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Χρησιμοποιήστε το πρότυπο ή ένα αρχείο XLSX με τις στήλες"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "και"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "Χρησιμοποιήστε YYYY-MM-DD ημερομηνίες. Δεν είναι περισσότερα από 1000 μέλη και 2 MB ανά αρχείο."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Λίστα μελών (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Επικυρώστε το αρχείο"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Εάν εμφανιστούν σφάλματα, ολόκληρη η εισαγωγή ακυρώνεται. Στη συνέχεια, μπορείτε να προσκαλέσετε άτομα μέσω της επιλογής \"Σύλλογος & πρόσβαση\"."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "Ο ΚΛΕΦΟΣ ΣΟΥ, ΚΑΛΟ ΟΡΓΑΝΙΣΜΟΣ"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " Για το «%(value0)s»"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Εισαγωγή"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Δημιουργία %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Οικονομική διαχείριση"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA εντολές"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Εισαγωγές & Εξαγωγές"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Αναζήτηση %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Αναζήτηση %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Φιλτράρισμα κατάσταση"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Όλα τα καταστάσεις"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Αναζήτηση"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Επαναφορά"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s μέλος"
+msgstr[1] "%(counter)s μέλη"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Επιλογή"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Ημερομηνία & ώρα"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Χρόνος Slot"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Γράφτηκε από"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Ποσό"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Ετήσιο τέλος"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Δράσεις"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Επιλέξτε το τέλος συνδρομής για %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "Εξαγωγή SEPA"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Ανοιχτό %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Σελίδα %(current)s από %(pages)s · %(counter)s εγγραφή"
+msgstr[1] "Σελίδα %(current)s από %(pages)s · %(counter)s εγγραφές"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Προηγούμενο"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Επόμενο"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Δεν ταιριάζουν ρεκόρ"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Ξεκινήστε εδώ"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Δοκιμάστε μια διαφορετική αναζήτηση ή επαναφέρετε τα φίλτρα."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Μόλις δημιουργήσετε τα αρχεία, θα τα βρείτε εδώ."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Αυτός ο χρήστης χάνει αμέσως την πρόσβαση σε %(value0)s· Το προσωπικό τους λογαριασμό, την πρόσβαση σε άλλα συλλόους και τα υπάρχοντα δεδομένα του συλλόου παραμένουν διαθέσιμα. Απαιτείται μια νέα προσκατάσταση για να αποκατασταθεί η πρόσβαση."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Ο ΚΛΟΒΟΣ ΣΟΥ"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Διαχείριση Κλαμπ"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Ένα γνωστό σύμβολο για το σύλλογό σας – στην πλοήγηση, την επιλογή του σύλλογου και τις εξαγωγές PDF."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Νέα επιστολές μελών χρησιμοποιούν το τρέχον λογότυπο. Οι προηγούμενες επιστολές διατηρούν την αρχική τους μορφή."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Αποθήκευση λογότυπου"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Αφαίρεση λογοτύπου"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Πρόσκληση έτοιμη"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Αυτή η σύνδεση εμφανίζεται μόνο τώρα. ισχύει για επτά ημέρες και μπορεί να χρησιμοποιηθεί μία φορά. Μοιραστείτε το μόνο με το προσκλημένο άτομο."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Σύνδεσμος πρόσκλησης"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "Κωδικός QR για την προσωπική προσκλήση"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Προσκαλέστε πρόσβαση"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Νέοι λογαριασμοί μπορούν να δημιουργηθούν μόνο μέσω προσωπικής προσκλήσης."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Δημιουργία συνδέσμου πρόσκλησης"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Εκκρεμείς προσκλήσεις"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · μέχρι %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Ανάκληση"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Δεν υπάρχουν εκκρεμείς προσκλήσεις."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Πρόσβαση στον σύλλογο"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "Άνθρωποι"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Πρόσβαση"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Ρόλος για %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Τερματισμός πρόσβασης"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Αρχείο καταγραφής δραστηριότητας"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Οι τελευταίες 50 ενέργειες. Το περιεχόμενο, οι κωδικοί πρόσβασης και οι σύνδεσμοι προσκλήσεων δεν αποθηκεύονται εδώ."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Δεν υπάρχει δραστηριότητα ακόμα."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Παρακαλώ δοκιμάστε ξανά αργότερα.Η αίτησή σας δεν μπορεί να επεξεργαστεί αυτή τη στιγμή."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Ανοίξτε την επισκόπηση ή επαναφορτώστε την προηγούμενη σελίδα."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Αναφοράς"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Επιστροφή στην οικονομία του κλαμπ"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Οι 100 τελευταίες επιστολές και εξαγωγές. Κατεβάστε ξανά τα αποθηκευμένα αρχεία."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Επιστολές συνδρομών"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Δημιουργήθηκε"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Εγγράφηση"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "ΕΡΓΑΣΙΑΣ E-MAIL"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "Λήψη PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Εκ νέου προσθήκη στην ουρά αποστολής"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "Η αποδοχή μέσω SMTP δεν επιβεβαιώνει την παραλαβή. Εάν η κατάσταση είναι ασαφής, ελέγξτε πρώτα το ταχυδρομικό σας κουτί ή τον διακομιστή email. Ο παραλήπτης, το μήνυμα και το PDF παραμένουν ανέπαφα."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Επαναλάβετε: Μπορούν να υποβάλλουν διπλά μηνύματα ηλεκτρονικού ταχυδρομείου εάν η κατάσταση είναι αβέβαιη."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Δεν έχουν δημιουργηθεί ακόμα γράμματα."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "Εξαγωγές SEPA"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "Άμεσες χρεώσεις: %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Διαγραφή στην εφαρμογή"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "Λήψη XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Ακύρωση εξαγωγής στην εφαρμογή"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Αυτή η ενέργεια δεν ακυρώνει την άμεση χρέωση στην τράπεζα. Μην υποβάλλετε ποτέ ξανά αρχεία που έχετε ήδη υποβάλει."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Το αρχείο δεν έχει υποβληθεί ή απορρίφθηκε πλήρως από την τράπεζα."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "Δεν έχει δημιουργηθεί ακόμη η έκδοση SEPA."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "ΑΜΕΣΗ ΧΡΕΩΣΗ SEPA · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "Γραπτές ΕΝΕΡΓΑΙΕΣ συνδρομές"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Επικοινωνήστε με την τράπεζά σας μέσω της εφαρμογής σας."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Μία προσωπική διεύθυνση email ανά χρέωση με την αντίστοιχη PDF που επισυνάπτεται."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Μία ένδειξη ανά συνδρομή, σε ένα ενιαίο αρχείο PDF."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Τράπεζα Λεπτομέρειες & πρότυπο"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Μορφή: pain.008.001.08 · Ευρώ · CORE · Δομημένες διευθύνσεις. Επιβεβαιώστε τις προθεσμίες υποβολής και την αποδοχή της μορφής με την τράπεζά σας. Οι προ-ειδοποιήσεις πρέπει να έχουν ήδη αποσταλεί. Μια εξαγωγή δεν συλλέγει χρήματα ούτε καταγράφει πληρωμή."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Πριν από την αποστολή ελέγξτε τις διευθύνσεις email, το θέμα και το κείμενο. Κάθε μήνυμα περιέχει μόνο την επιστολή του συγκεκριμένου μέλους. Οι υπάρχουσες εντολές αποστολής δεν δημιουργούνται ξανά."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Το πρότυπο συμπληρώνεται με τα στοιχεία του μέλους. Οι υπάρχουσες επιστολές διατηρούν τον αριθμό και το περιεχόμενό τους. Η δημιουργία PDF δεν αποστέλλει προειδοποίηση."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Επιλογή όλων"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Καθαρισμός επιλογής"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Έλεγχος παραληπτών"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Έχω αναθεωρήσει τους παραλήπτες και θέλω να στείλω αυτά τα μηνύματα ηλεκτρονικού ταχυδρομείου με συνημμένα PDF."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Επαλήθευση εξαγωγής"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Εμφάνιση προβολής"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "Λήψη αρχείου XML SEPA"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "E-mail για την αποστολή"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Δημιουργία επιστολών σε PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Ετοιμασμένοι για εξαγωγή"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Άμεσες χρεώσεις"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Συνολικό ποσό"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Πιστωτής"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "Λογισμοί"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Ημερομηνία είσπραξης"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Οδηγός για απευθείας χρεώσιμη πληρωμή"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Το αρχείο έχει επικυρωθεί σύμφωνα με το πρότυπο DK. Αυτό δεν επιβεβαιώνει τους κανόνες συγκεκριμένου τραπεζικού ιδρύματος ή την πραγματική δυνατότητα πρόσβασης στον λογαριασμό."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "ΕΝΑ ΠΡΟΒΛΗΜΑΤΑ · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · λήγει στις %(value1)s."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Προκαταρκτική ειδοποίηση: %(value0)s θα συλλέγονται στο %(value1)s από τον λογαριασμό %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Αναγνώριση πιστωτή: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Αναφορά εξουσιοδότησης: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Μεταφορά σε %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Αναφορά πληρωμής: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Επιστροφή στις οδηγίες"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Λεπτομέρειες από την έγκυρη εντολή άμεσης χρέωσης μέσω SEPA."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Αποθηκεύστε την εξουσιοδότηση."
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Τραπεζικά στοιχεία και άδειες συλλογής σε προστατευμένο μέρος."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Δημιουργία οδηγού"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Ανενεργό"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Δεν υπάρχουν ακόμη απαιτήσεις"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Καταχωρίστε την υπογεγραμμένη εξουσιοδότηση για την είσπραξη συνδρομών με άμεση χρέωση."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Ένα αποστολέα, ένα πρότυπο. Προσωπικές επιστολές για το σύλλογό σας."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Τα στοιχεία τραπεζικού λογαριασμού χρησιμοποιούνται για τα γράμματα σχετικά με την συνδρομή και τις εξαγωγές SEPA."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "Ένα IBAN του συλλόγου έχει αποθηκευτεί."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "ΟΙ ΕΡΓΑΣΙΕΣ ΤΗΣ ΕΠΙΤΡΟΠΗΣ"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Μόνο κείμενο και αυτοί οι κάτοχοι τοποθεσίας επιτρέπονται.Τα υπάρχοντα γράμματα διατηρούν το αρχικό πρότυπο τους."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Αποθήκευση πρότυπου"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Επιλογή γλώσσας"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Ενεργοποιήστε τη λειτουργία Light"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Ενεργοποιήστε το σκοτεινό mode"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Σκούρο mode"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Δημιουργήστε το club σας"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Ο λογαριασμός σας είναι έτοιμος. Ενεργοποιήστε την επαλήθευση δύο παραγόντων τώρα."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Επιλέξτε τον κωδικό πρόσβασής σας. Στη συνέχεια, προστατέψτε τον λογαριασμό σας με μια εφαρμογή επαλήθευσης."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Ετοιμάστε λογαριασμό"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Αυτή η σύνδεση εγκατάστασης ισχύει για μία ώρα και μπορεί να χρησιμοποιηθεί μία φορά."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Σύνδεση με κλειδί πρόσβασης"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Κλειδιά πρόσβασης"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Το κλειδί πρόσβασης επιτρέπει τη σύνδεση χωρίς κωδικό πρόσβασης. Για να χρησιμοποιήσετε YubiKey, επιλέξτε «Κλειδί ασφαλείας» στο πρόγραμμα περιήγησης και ακολουθήστε τις οδηγίες."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Πριν αφαιρέσετε αυτό το κλειδί πρόσβασης, ρυθμίστε άλλο κλειδί πρόσβασης ή εφαρμογή ελέγχου ταυτότητας."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Κατάργηση του «%(name)s»"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Επιβεβαίωση αφαίρεσης"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Για να διαχειριστείτε τα κλειδιά πρόσβασης, αποσυνδεθείτε και συνδεθείτε ξανά με κλειδί πρόσβασης. Έπειτα ανοίξτε την ενότητα «Ο λογαριασμός μου» εντός πέντε λεπτών."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Όνομα κωδικού πρόσβασης"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "Για παράδειγμα, YubiKey στο κλειδί μου δαχτυλίδι"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Προσθέστε έναν κωδικό πρόσβασης"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Αυτός ο πρόγραμμα περιήγησης δεν μπορεί να χρησιμοποιήσει κλειδιά πρόσβασης σε αυτή τη σελίδα. Ανοίξτε τη διεύθυνση HTTPS σε ένα πρόγραμμα περιήγησης που υποστηρίζει κλειδιά πρόσβασης."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Ακολουθήστε τις οδηγίες του προγράμματος περιήγησης για να επιβεβαιώσετε το κλειδί πρόσβασης."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Το κλειδί πρόσβασης δεν επιβεβαιώθηκε. Μπορείτε να δοκιμάσετε ξανά."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Αυτός ο κωδικός πρόσβασης έχει ήδη καταχωρηθεί στον λογαριασμό σας."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Αυτή η συσκευή δεν υποστηρίζει τον ζητούμενο κωδικό πρόσβασης. Δοκιμάστε ένα κλειδί ασφαλείας FIDO2 με κωδικό PIN ή βιομετρική επαλήθευση."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Κάτι πήγε λάθος.Ανακαλύψτε τη σελίδα και δοκιμάστε ξανά."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Ενεργοποιήστε την JavaScript στο πρόγραμμά σας για να χρησιμοποιήσετε τα passkeys."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Ο ρόλος σας απαιτεί έλεγχο ταυτότητας δύο παραγόντων. Ρυθμίστε ένα κλειδί πρόσβασης ή μια εφαρμογή ελέγχου ταυτότητας για πρόσβαση στα δεδομένα του συλλόγου."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Εφαρμογή επαλήθευσης"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Μπορείτε να συνδεθείτε με τον κωδικό πρόσβασής σας και έναν κωδικό από την εφαρμογή σας."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Απενεργοποίηση εφαρμογής επαλήθευσης"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Επιλέξτε κωδικό πρόσβασης. Στο επόμενο βήμα ασφαλίστε τον λογαριασμό σας με κλειδί πρόσβασης ή εφαρμογή ελέγχου ταυτότητας."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Ο τρέχων κωδικός πρόσβασης είναι λανθασμένος."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Εισαγωγή με κλειδί"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Προστέθηκε κωδικός πρόσβασης"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Αποθηκευμένος κωδικός πρόσβασης."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Αφαίρεση κωδικού πρόσβασης."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Ο κωδικός επαλήθευσης είναι άκυρος. Παρακαλούμε χρησιμοποιήστε έναν νέο κωδικό."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Συνδεθείτε ξανά με κλειδί πρόσβασης για να διαχειριστείτε τα κλειδιά ασφαλείας σας."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Είσαι ήδη υπογράφηκε."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Εισάγετε ένα όνομα μέχρι 80 χαρακτήρων."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Αποθηκευμένος κωδικός πρόσβασης. Συνδεθείτε με τον νέο κωδικό πρόσβασής σας."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Αφαίρεση κωδικού πρόσβασης"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Αφαίρεση κωδικού πρόσβασης. Παρακαλούμε, συνδεθείτε ξανά."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Η σύνδεση με κλειδί πρόσβασης δεν είναι διαθέσιμη σε αυτή τη διεύθυνση."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Η σύνδεση με κλειδί πρόσβασης απέτυχε. Ξεκινήστε ξανά."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Η ρύθμιση του κλειδιού πρόσβασης απέτυχε. Δοκιμάστε ξανά."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Ρυθμίστε πρώτα άλλο κλειδί πρόσβασης ή εφαρμογή ελέγχου ταυτότητας."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Συνδεθείτε ξανά με κλειδί πρόσβασης για να ρυθμίσετε μια εφαρμογή ελέγχου ταυτότητας."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Επιβεβαιώστε την εισαγωγή σας"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Εισάγετε τον τρέχοντα έξι ψηφιακό κωδικό από την εφαρμογή επαλήθευσης."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Χρησιμοποιήστε διαφορετικό λογαριασμό"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Συνδεθείτε σε αυτόν τον λογαριασμό με κλειδί πρόσβασης."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Η προσπάθειά σας για σύνδεση έχει λήξει. Εισάγετε ξανά τη διεύθυνση ηλεκτρονικού ταχυδρομείου και τον κωδικό πρόσβασης."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "Λογισμικό IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Εισάγετε έναν κωδικό νομίσματος με τρεις γράμματα, όπως το EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Εξαγωγή τραπεζών (CSV ή CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Μέγιστο 5 MB και 10.000 συναλλαγές. Συνιστώμενη μορφή: CAMT V8 XML για κρατούμενες συναλλαγές"
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Το αρχείο πρέπει να είναι 5 MB ή μικρότερο."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Δεκατηριακός διαχωριστής"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Σημείωση: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Περίοδος: 1,234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Δεν παρέχεται"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Χάρτης της στήλης ποσού ή και τις δύο στήλες χρέωσης και πιστώσεων."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Κάθε στήλη CSV μπορεί να χαρτογράφηκε σε ένα μόνο πεδίο."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Αντικατάσταση των υφιστάμενων καθηκόντων, συμπεριλαμβανομένων των χωρισμένων ποσών"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Επιλέξτε μέχρι 500 συναλλαγές ταυτόχρονα."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Επιμέρους ποσό με πρόσημο"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Αποθηκεύστε ως κανόνα για μελλοντικές συναλλαγές"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Επιπλέον κείμενο για να ταιριάζει (προαιρετικά)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Για παράδειγμα, εισάγετε \"ηλεκτρικό ρεύμα\" εάν ο ίδιος προμηθευτής χρεώνει και για το νερό. Ο κανόνας προτείνει μια κατηγορία για να επιβεβαιώσετε."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Τραπεζική δήλωση ή αποδεικτικά στοιχεία ισολογισμού"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Λογαριασμός του τραπεζικού αντιγράφου"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Ημερομηνία λογιστικής καταχώρισης"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Ημερομηνία Αξίας"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Διαχωριστή πιστωτική στήλη"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Διαχωριστή στήλη χρέωσης"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Νόμισμα"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Αντισυμβαλλόμενος"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "Αντιμετωπίζοντας IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Αιτιολογία πληρωμής"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Περιγραφή συναλλαγών"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Τράπεζα αναφοράς"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Αναγνωριστικό συναλλαγής από άκρο σε άκρο"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Τράπεζα Κατηγορία"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Ακυρώθηκε ποσό. Ελέγξτε τον δεξαμενό διαχωριστή και τη χάρτη στήλης."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Μη έγκυρο ποσό."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Το ποσό είναι πολύ μεγάλο."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Η ημερομηνία άκυρη. Οι υποστηριζόμενες μορφές είναι DD.MM.YYY, DD.MM-YY, YYY-MM-DD και DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Αυτή η κωδικοποίηση χαρακτήρων CSV δεν υποστηρίζεται."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Κατεβάστε ένα αρχείο CSV ή CAMT XML."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "Το CSV πρέπει να έχει μια γραμμή επικεφαλής με όχι περισσότερες από 80 στήλες."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "Οι γραμμές CSV έχουν διαφορετικούς αριθμούς στήλες."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Ένα πεδίο CSV είναι πολύ μεγάλο."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Μπορείτε να εισαγάγετε έως και 10.000 συναλλαγές ταυτόχρονα."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "Το αρχείο CSV είναι άδειο ή ακυρώσιμο."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "Το CSV δεν περιέχει συναλλαγές."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Ο λογαριασμός στην δήλωση δεν αντιστοιχεί στον επιλεγμένο λογαριασμό του club."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Το νόμισμα δεν αντιστοιχεί στον λογαριασμό του club."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Τα ποσά χρέους και πιστώσεων πρέπει να είναι θετικά. Μόνο μία πλευρά μπορεί να έχει ένα ποσό."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "Σημείωση: CSV γραμμή %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Ακυρόδεκτη ή ανασφαλής XML. Οι DTD και οι εξωτερικές οντότητες απαγορεύονται."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Επιλέξτε μια CAMT.053 V2 ή V8 XML εξαγωγή κρατημένων συναλλαγών."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "Λείπει το ποσό από το αρχείο CAMT."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "Η δήλωση CAMT περιέχει ένα διαφορετικό νόμισμα."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "Τα ποσά στο αρχείο CAMT πρέπει να αναγράφονται χωρίς πρόσημο."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "Ο δείκτης χρέωσης ή πιστωτικής πίστωσης CAMT είναι λείπει ή αμφίβολος."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "Το αρχείο CAMT δεν περιέχει τραπεζική δήλωση."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "Το αρχείο CAMT περιέχει έναν άλλο λογαριασμό. Εισαγωγή κάθε λογαριασμού club ξεχωριστά."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "Το αρχείο CAMT περιλαμβάνει μη κρατημένες συναλλαγές. Εξαγωγή μόνο κρατημένες."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "Ένα πακέτο CAMT λείπει μεμονωμένα ποσά. Χρησιμοποιήστε μια εξαγωγή στοιχείων."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Ένα στοιχείο γραμμής CAMT χρησιμοποιεί ένα διαφορετικό νόμισμα."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "Ένα στοιχείο γραμμής CAMT έχει αρνητικό ποσό."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "Ο δείκτης χρέωσης ή πιστωτικής αξίας CAMT είναι άκυρος."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "Τα στοιχεία της γραμμής CAMT δεν προσθέτουν το ποσό που έχει κράτηθεί."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "Το αρχείο CAMT δεν περιέχει κρατούμενες συναλλαγές."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Τραπεζικές συναλλαγές · Ετήσια τραπεζική συμφωνία"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Ο λογαριασμός του club υπάρχει ήδη."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Λογαριασμός Club δημιουργήθηκε"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Προσθήκη λογαριασμού club"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Επεξεργασία διαιρετικών συναλλαγών στη σελίδα λεπτομέρειες συναλλαγής."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Τραπεζικές συναλλαγές κατηγοριοποιούνται χρησιμοποιώντας γρήγορη ανάθεση"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Συγκεντρώσεις που κατατάσσονται σε κατηγορία: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Υπάρχουν αναζητήσεις που διατηρούνται: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Το αρχείο είναι άδειο ή πολύ μεγάλο."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Εισαγωγή Προβλέψεις Τράπεζας δημιουργήθηκε"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Αυτό το αρχείο έχει ήδη ανεβάσει. Μπορείτε να ελέγξετε την υπάρχουσα εισαγωγή του."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Εξαγωγή τραπεζών"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Επιλέξτε μια CAMT V8 XML εξαγωγή κρατημένων συναλλαγών εάν είναι διαθέσιμη. Μπορείτε επίσης να εισάγετε CSV-CAMT V2/V8 και CSV-MT940 χαρτογράφοντας τις στήλες τους."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Το αρχείο αυτό έχει ήδη εισαχθεί."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Επιβεβαίωση αντιστοίχισης στη στήλη \"Τράπεζα\""
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Επιβεβαιώστε ότι επιθυμείτε να εισάγετε τις συναλλαγές που έχουν προβάλει."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Επιβεβαιώστε την αντιστοίχιση των στηλών CSV πρώτα."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Η προεπισκόπηση έχει αλλάξει. Ελέγξτε την ξανά και επιβεβαιώστε."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Εισαγωγές τραπεζικών συναλλαγών"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Εισαγωγές συναλλαγών: %(count)s. Πιθανές διπλωματικές παραλείψεις: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Εισαγωγή τραπεζών"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Αρχική έκδοση τραπεζικής εξαγωγής"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Αυτή η κατηγορία υπάρχει ήδη."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Αλλαγή κατηγορία τραπεζών"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Τράπεζα κατηγορία δημιουργήθηκε"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Τράπεζες Κατηγορίες"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Ένας κανόνας χρειάζεται ακριβώς μία κατηγορία και το IBAN ή το ID πιστωτή του αντιμέτωπου."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Το πρόσθετο κείμενο για τον κανόνα πρέπει να εμφανίζεται σε αυτή τη συναλλαγή."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Τραπεζικές συναλλαγές κατηγοριοποιούνται και δημιουργούνται κανόνες"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Τραπεζικές συναλλαγές κατηγοριοποιούνται"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Η αντιστοίχιση αποθηκεύτηκε."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Κατηγορία τραπεζικών συναλλαγών"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Ενεργοποιήθηκε ο κανόνας κατηγοριοποίησης τραπεζικών συναλλαγών"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Απενεργοποιήθηκε ο κανόνας κατηγοριοποίησης τραπεζικών συναλλαγών"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Ετήσια τραπεζική συμφιλίωση καταγράφεται"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Ετήσια τραπεζική συμφωνία · %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Ένας κανόνας αντιστοιχεί στο IBAN ή το ID του πιστωτή, την κατεύθυνση της συναλλαγής και οποιαδήποτε καθορισμένη περιγραφή."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Πολλαπλοί κανόνες προτείνουν διαφορετικές κατηγορίες. Επιλέξτε μια κατηγορία με μη αυτόματο τρόπο."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Επιλέξτε αν να εισαγάγετε ή να παρακάμπετε κάθε πιθανή διπλή."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Να αναθέσετε τουλάχιστον μία κατηγορία."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Η κατηγορία ανήκει σε άλλο κλαμπ."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Τα ποσά που διαιρούνται πρέπει να προστίθενται στο ακριβές ποσό της τραπεζικής συναλλαγής."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Τα ποσά που χωρίζονται πρέπει να έχουν το ίδιο σημάδι με τη συναλλαγή τραπεζών και δεν μπορούν να είναι μηδενικά."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Τέλος συνδρομής για το {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Αγαπητέ/ή {mitglied},\n"
+"\n"
+"Παρακαλούμε να πληρώσετε την συνδρομή σας, ύψους {betrag}, για το έτος {jahr}.\n"
+"\n"
+"Τύπος συνδρομής: {beitragsart}\n"
+"Αριθμός μέλους: {mitgliedsnummer}\n"
+"Ημερομηνία λήξης: {faelligkeit}\n"
+"\n"
+"Σας ευχαριστούμε που υποστηρίζετε τον σύλλογό μας."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Φανταστείτε καλά,\n"
+"Το συμβούλιο"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Ονομασία λογαριασμού"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Μπλε"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Πράσινο"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "ΤΕΑΛ"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Πύργος"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Ροζ"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "ΟΡΓΑΝΙΣΜΟΣ"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Ρόδο"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Γκρέι"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "Χρώμα"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Μεταφορά μεταξύ των δικών μας λογαριασμών"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Χρέωση"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Πίστωση"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Κείμενο: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Αρχικό υπόλοιπο"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Κλείσιμο ισορροπίας στην δήλωση"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Περιεχόμενο"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Πληρωτής / Αναφορά πληρωμής"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Αναχώρηση"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Σύλλογος"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Ενέργεια"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "ΦΟΡΜΑΤΟΣ"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "συναλλαγές"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "ΜΑΡΤΡΟ"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "Εξυγίαν μέχρι"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "ισορροπία"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Σημείωση"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Ετήσια τραπεζική συμφωνία · %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Μόνο μη αναθέσιμες συναλλαγές"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Φίλτρο"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Συμφωνία %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Επιλεγμένες συναλλαγές"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Επιλέξτε μια κατηγορία..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Αναθέτουμε σε όλες τις επιλεγμένες"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s Επιλεγμένη"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Αποζημίωση..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της αντιστοίχισης."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Η αποθήκευση δεν επιβεβαιώθηκε. Ανανεώστε τη σελίδα και ελέγξτε την κατανομή."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Επιλέξτε όλες τις συναλλαγές σε αυτή τη σελίδα"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Επιλέξτε τη συναλλαγή που έχει ημερομηνία %(booked_on)s για %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Αγνωστό Αντιμετωπίζομαι"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Κατηγορία για τη συναλλαγή που ημερομηνία %(booked_on)s για %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Επιμερισμένη συναλλαγή"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Λεπτομέρειες / Split"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Καμία συναλλαγή δεν ταιριάζει με αυτή την επιλογή."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Σελίδα %(number)s από %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Κανόνες ανάθεσης"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Κανόνες προτείνουν κατηγορίες. Υπάρχουν καθήκοντα διατηρούνται."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· Δημιουργήθηκε %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Ενεργοποίηση"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Όταν κατηγοριοποιείτε μια συναλλαγή, μπορείτε να αποθηκεύσετε έναν κανόνα για μελλοντικές συναλλαγές."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Οικονομική Διαχείριση"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Κατηγορίες για υπηρεσίες χρήσης, δωρεές και άλλες συναλλαγές σύλλογου."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Κατηγορίες σας"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Τα χρώματα σας βοηθούν να αναγνωρίσετε τις εργασίες με μια ματιά."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Έσοδα και έξοδα"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Δημιουργία της πρώτης κατηγορίας σας"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Για παράδειγμα, προσθέστε \"Ηλεκτρικό ρεύμα\" ή \"Τέλη συνδρομής\"."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Ετικέτες Ετικέτα"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Νέα Κατηγορία"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Ενημερώστε το όνομα, το χρώμα και το σκοπό."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Ένα περιγραφικό όνομα κάνει τις συναλλαγές πιο εύκολο να κατηγοριοποιηθεί."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Αποθηκεύστε τις αλλαγές"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Δημιουργία Κατηγορία"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Προετοιμάστε την προβολή"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Δημιουργία λογαριασμού"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Εισαγωγή τραπεζικών δηλώσεων, κατηγοριοποίηση συναλλαγών και συμφιλίωση των ισολογιών."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Τραπεζικοί λογαριασμοί του συλλόγου"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Ανοιχτές συναλλαγές"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Αρχικά δημιουργήστε τον λογαριασμό του λέσχου χρησιμοποιώντας το IBAN του. Στη συνέχεια μπορείτε να ανεβάσετε τις εξαγωγές τραπεζών."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Πρόσφατες εισαγωγές"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Δεν έχει ακόμη μεταφερθεί σε τράπεζες."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Κατεβάστε το αρχικό αρχείο"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Εισαγωγή πλήρης"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Εισαγωγές συναλλαγών: %(imported_count)s. Πιθανές διπλωματικές παραλείψεις: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Δείτε τις συναλλαγές"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. χάρτη στήλες CSV"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Εξετάστε τις προτεινόμενες στήλες και το δεξαμενόχωρο διαχωριστή. Τα λείπουν νομίσματα θα είναι προεπιλογή %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Χάρτηση στήλης και πρωτότυπη προβολή"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Ελέγξτε και αποθηκεύστε τον χαρτογράφημα στηλών."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Εξετάστε τις συναλλαγές"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Βρέθηκαν συναλλαγές: %(count)s. Η προεπισκόπηση εμφανίζει τις πρώτες 200 συναλλαγές. Όλες οι επιβεβαιωμένες συναλλαγές θα εισαχθούν."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Εισορροπίες από τη δήλωση CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Τελικό υπόλοιπο"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "σε %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Αυτά τα ισολογισμούς ισχύουν για την ατομική δήλωση. Καταχωρίστε τα ετήσια ισολογικά ξεχωριστά στην ετήσια συμφιλίωση."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Πιθανή διπλή"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Η συναλλαγή εμφανίζεται πολλές φορές στο αρχείο"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Σημείωση: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Επεξεργασία πιθανών διπλωμάτων"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Αυτές οι εγγραφές μοιάζουν με συναλλαγές που έχουν ήδη εισαχθεί. Μπορεί επίσης να είναι έγκυρες επαναλαμβανόμενες πληρωμές."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Ρόου %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Επιλέξτε μια δράση"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Υπάρχει ήδη — παράλειψη"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Διαχωριστή συναλλαγή - εισαγωγή"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Έχω αναθεωρήσει τον λογαριασμό, τα ποσά και την προβολή και θέλω να εισαγάγω αυτές τις συναλλαγές."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Εισαγωγές συναλλαγών"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Διαχείριση τραπεζικών λογαριασμών"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Τραπεζικές συναλλαγές"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Κατηγορίες"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "Αντιμετωπίζοντας IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Ημερομηνία Αξίας"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Αρχική εξαγωγή τραπεζών"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Κατηγορία και χωριστά ποσά"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Μπορείτε να διαχωρίσετε μια συναλλαγή σε κατηγορίες. Το συνολικό ποσό πρέπει να είναι %(amount)s %(currency)s. Για να προσθέσετε ένα επιπλέον διαχωρισμό, συμπληρώστε την επιπλέον γραμμή και αποθηκεύστε."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Σημείωση: %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Αναχώρηση %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Αποθήκευση αντιστοίχισης"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Δημιουργία νέας κατηγορίας"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · κατά ημερομηνία λογιστικής καταχώρισης"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Εισαγωγές συναλλαγών"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Εισροές μαζί με τις μεταφορές"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Εκροές μαζί με τις μεταφορές"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Απαγορευμένες συναλλαγές"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Ημερομηνίες κράτησης εισαγωγής: %(booked_on)s έως %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Η συμφιλίωση ελέγχει αν τα στοιχεία συμφωνούν.Ελέγξτε την πληρότητα, τα έγγραφα υποστήριξης, άλλους λογαριασμούς και μικρά μετρητά ξεχωριστά."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Ανοίγοντας ισοζύγιο: %(opening_balance)s %(currency)s · Υπολογισμένο ισοζυγό κλείσιμο: %(expected)s %(currency)s · ισοζυστικό κλείσιμο στην δήλωση: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Διαφορά: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Πληκτρολογήστε το ισοζύγιο άνοιξης και κλείματος για να συμφιλιωθεί ο λογαριασμός."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Εξετάστε τις μη ανατεθείσες συναλλαγές"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Συνολικά ανά κατηγορία"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Μεταφορά μεταξύ των δικών τους λογαριασμούς — αναθεώρηση ξεχωριστά"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Δεν έχουν καταχωριστεί ακόμη συναλλαγές."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Ισολογίες στην έκθεση της τραπεζικής"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Αποθηκεύστε και συγκρίνετε τα υπόλοιπα"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Ρυθμίσεις συστήματος"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Μαύρο από"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Προεπιλογή"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Ταξινόμηση"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Αύξουσα"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Φθίνουσα"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Ταξινόμηση"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Ειδοποίηση για την συνδρομή: %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Τέλος συνδρομής"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Πληρωμή μέχρι %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "Ενημέρωση προκαταβολής SEPA Direct Debit: Θα συλλέξουμε %(amount)s σε %(date)s από τον λογαριασμό %(iban)s, που κατέχει %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Παρακαλούμε μεταφέρετε %(amount)s από %(date)s σε:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Ειδοποίηση για την συνδρομή. Δεν αναγράφεται το ΦΠΑ."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Συνδρομές"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Σελίδα %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "Εξαγωγή %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Προσκλήση"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Κωδικός πρόσβασης"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Εισαγωγή Τράπεζας"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Ετήσια τραπεζική συμφωνία"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Επαναφορά της ταυτότητας πολλαπλών παραγόντων από τον διαχειριστή του διακομιστή"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Ολοκληρωμένη εγκατάσταση"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Δείγματα δεδομένων που δημιουργήθηκαν"

@@ -998,8 +998,8 @@ msgid "Anmeldung fehlgeschlagen"
 msgstr "Sign-in failed"
 
 #: club/views.py:87
-msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail, Passwort und gegebenenfalls deinen Authenticator-Code."
-msgstr "Sign-in failed. Check your email, password and, if enabled, your authenticator code."
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Sign-in failed. Check your email and password."
 
 #: club/views.py:93
 msgid "Abmeldung"
@@ -1360,13 +1360,9 @@ msgstr "Sign in to OpenClubManager."
 msgid "E-Mail-Adresse"
 msgstr "Email address"
 
-#: templates/auth/login.html:1 templates/club/account.html:2
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
 msgid "Authenticator-Code"
 msgstr "Authenticator code"
-
-#: templates/auth/login.html:1
-msgid "(wenn aktiviert)"
-msgstr "(if enabled)"
 
 #: templates/auth/login.html:1 templates/auth/reset_complete.html:1
 msgid "Anmelden"
@@ -2570,3 +2566,1254 @@ msgstr "Set up account"
 #: templates/auth/installation.html
 msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
 msgstr "This setup link is valid for one hour and can be used once."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Sign in with a passkey"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Passkeys"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "A passkey lets you sign in without a password. To use a YubiKey, choose “Security key” in your browser and follow the prompts."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "To remove this passkey, first set up another passkey or an authenticator app."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Remove “%(name)s”"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Confirm removal"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "To manage your passkeys, sign out and sign back in with a passkey. Then open “My account” within five minutes."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Passkey name"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "e.g. YubiKey on my key ring"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Add a passkey"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "This browser cannot use passkeys on this page. Open the HTTPS address in a browser that supports passkeys."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Follow your browser’s prompts to confirm the passkey."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "The passkey was not confirmed. You can try again."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "This passkey is already registered to your account."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "This device does not support the requested passkey. Try a FIDO2 security key with a PIN or biometric verification."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Something went wrong. Reload the page and try again."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Enable JavaScript in your browser to use passkeys."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Your club role requires two-factor authentication. Set up a passkey or an authenticator app to access club data."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Authenticator app"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "You can sign in with your password and a code from your app."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Disable authenticator app"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Choose your password. In the next step, secure your account with a passkey or an authenticator app."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "The current password is incorrect."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Passkey sign-in"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Passkey added"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Passkey saved."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Passkey removed."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "The authenticator code is invalid. Please use a new code."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Sign in again with a passkey to manage your security keys."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "You are already signed in."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Enter a name of up to 80 characters."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Passkey saved. Sign in with your new passkey."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Passkey removed"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Passkey removed. Please sign in again."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Passkey sign-in is unavailable at this address."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Passkey sign-in failed. Please start again."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Could not set up the passkey. Please try again."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Set up another passkey or an authenticator app first."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Sign in again with a passkey to set up an authenticator app."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Confirm your sign-in"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Enter the current six-digit code from your authenticator app."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Use a different account"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Use a passkey to sign in to this account."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Your sign-in attempt has expired. Enter your email and password again."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "Club account IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Enter a three-letter currency code, such as EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Bank export (CSV or CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Maximum 5 MB and 10,000 transactions. Recommended format: CAMT V8 XML for booked transactions."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "The file must be 5 MB or smaller."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Decimal separator"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Comma: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Period: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Not provided"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Map the amount column or both the debit and credit columns."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Each CSV column can be mapped to only one field."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Replace existing assignments, including split amounts"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Select up to 500 transactions at a time."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Split amount with sign"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Save as a rule for future transactions"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Additional text to match (optional)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "For example, enter “electricity” if the same supplier also bills for water. The rule suggests a category for you to confirm."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Bank statement or evidence of balances"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Account on the statement"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Booking date"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Value date"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Separate credit column"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Separate debit column"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Currency"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Counterparty"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "Counterparty IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Payment reference"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Transaction description"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Bank reference"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "End-to-end reference"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Bank category"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Invalid amount. Check the decimal separator and column mapping."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Invalid amount."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "The amount is too large."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Invalid date. Supported formats are DD.MM.YYYY, DD.MM.YY, YYYY-MM-DD and DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "This CSV character encoding is unsupported."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Upload a CSV or CAMT XML file."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "The CSV must have a header row with no more than 80 columns."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "The CSV rows have different numbers of columns."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "A CSV field is too long."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "You can import up to 10,000 transactions at a time."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "The CSV file is empty or invalid."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "The CSV contains no transactions."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "The account on the statement does not match the selected club account."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "The currency does not match the club account."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Debit and credit amounts must be positive. Only one side can have an amount."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV row %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Invalid or unsafe XML. DTDs and external entities are prohibited."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Choose a CAMT.053 V2 or V8 XML export of booked transactions."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "The CAMT amount is missing."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "The CAMT statement contains a different currency."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT amounts must be unsigned."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "The CAMT debit or credit indicator is missing or ambiguous."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "The CAMT file contains no bank statement."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "The CAMT file contains another account. Import each club account separately."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "The CAMT file includes unbooked transactions. Export booked transactions only."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "A CAMT batch lacks individual amounts. Use an itemized export."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "A CAMT line item uses a different currency."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "A CAMT line item has a negative amount."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "The CAMT debit or credit indicator is invalid."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "The CAMT line items do not add up to the booked amount."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "The CAMT file contains no booked transactions."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Bank transactions & annual reconciliation"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "This club account already exists."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Club account created"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Add club account"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Edit split transactions on the transaction details page."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Bank transaction categorized using quick assignment"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Transactions categorized: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Existing assignments kept: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "The file is empty or too large."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Bank import preview created"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "This file has already been uploaded. You can review its existing import."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Upload bank export"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Choose a CAMT V8 XML export of booked transactions if available. You can also import CSV-CAMT V2/V8 and CSV-MT940 by mapping their columns. Plain-text MT940 is unsupported."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "This file has already been imported."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Bank import column mapping confirmed"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Confirm that you want to import the previewed transactions."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Confirm the CSV column mapping first."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "The preview has changed. Review it and confirm again."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Bank transactions imported"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Transactions imported: %(count)s. Possible duplicates skipped: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Review bank import"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Original bank export downloaded"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "This category already exists."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Bank category changed"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Bank category created"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Bank categories"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "A rule needs exactly one category and the counterparty’s IBAN or creditor ID."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "The additional text for the rule must appear in this transaction."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Bank transaction categorized and rule created"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Bank transaction categorized"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Assignment saved."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Categorize bank transaction"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Bank assignment rule enabled"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Bank assignment rule disabled"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Annual bank reconciliation balances recorded"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Annual reconciliation for %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "A rule matches the IBAN or creditor ID, transaction direction, and any specified description."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Several rules suggest different categories. Choose a category manually."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Choose whether to import or skip each possible duplicate."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Assign at least one category."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "The category belongs to another club."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "The split amounts must add up to the exact bank transaction amount."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Split amounts must have the same sign as the bank transaction and cannot be zero."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Membership fee for {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr "Dear {mitglied},\n\nPlease pay your membership fee of {betrag} for {jahr}.\n\nFee type: {beitragsart}\nMember number: {mitgliedsnummer}\nDue date: {faelligkeit}\n\nThank you for supporting our club."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr "Kind regards,\nThe board"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Account name"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Blue"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Green"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Teal"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Purple"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Pink"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Orange"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Red"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Gray"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "Color"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Transfer between own accounts"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Debit"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Credit"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Text: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Opening balance"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Closing balance on statement"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Content"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Counterparty / payment reference"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Assignment"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Club"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12
+#: templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Action"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Format"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Transactions"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "Pattern"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "Valid until"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Balance"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Note"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Annual reconciliation for %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Unassigned transactions only"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Filter"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Reconcile %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Selected transactions"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Choose a category …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Assign to all selected"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s selected"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Saving assignment …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "The assignment could not be saved."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "The save could not be confirmed. Reload the page and check the assignment."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Select all transactions on this page"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Select the transaction dated %(booked_on)s for %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Unknown counterparty"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Category for the transaction dated %(booked_on)s for %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Split transaction"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Details / split"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "No transactions match this selection."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Page %(number)s of %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Assignment rules"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Rules suggest categories. Existing assignments are kept."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· created %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Enable"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "When categorizing a transaction, you can save a rule for future transactions."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "FINANCIAL MANAGEMENT"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Categories for utilities, donations, and other club transactions."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Your categories"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Colors help you recognize assignments at a glance."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Income & expenses"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Create your first category"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "For example, add “Electricity” or “Membership fees”."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Edit category"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "New category"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Update the name, color, and purpose."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "A descriptive name makes transactions easier to categorize."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Save changes"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Create category"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Prepare preview"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Create account"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Import bank statements, categorize transactions, and reconcile balances."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Club bank accounts"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Open transactions"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "First create the club account using its IBAN. You can then upload bank exports."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Recent imports"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "No bank exports have been uploaded yet."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Download original file"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Import complete"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Transactions imported: %(imported_count)s. Possible duplicates skipped: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "View transactions"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. Map CSV columns"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Review the proposed columns and decimal separator. Missing currencies will default to %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Column mapping and original preview"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Review and save column mapping"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Review transactions"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Transactions found: %(count)s. The preview shows the first 200 transactions. All confirmed transactions will be imported."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Balances from the CAMT statement"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Closing balance"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "on %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "These balances apply to the individual statement. Record annual balances separately in the annual reconciliation."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Possible duplicate"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Transaction appears several times in the file"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Suggestion: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Resolve possible duplicates"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "These entries resemble transactions already imported. They may also be genuine repeat payments."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Row %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Choose an action"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Already present — skip"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Separate transaction — import"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "I have reviewed the account, amounts, and preview and want to import these transactions."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Import transactions"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Bank account management"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Bank transactions"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Categories"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "Counterparty IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Value date"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Original bank export"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Category and split amounts"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "You can split a transaction across categories. The total must equal %(amount)s %(currency)s. To add another split, fill in the extra row and save."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Suggestion: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Assignment %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Save assignment"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Create a new category"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · by booking date"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Imported transactions"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Inflows including transfers"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Outflows including transfers"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Unassigned transactions"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Imported booking dates: %(booked_on)s to %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Reconciliation checks whether the figures agree. Check completeness, supporting documents, other accounts, and petty cash separately."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Opening balance: %(opening_balance)s %(currency)s · Calculated closing balance: %(expected)s %(currency)s · Closing balance on statement: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Difference: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Enter the opening and closing balances to reconcile the account."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Review unassigned transactions"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Totals by category"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Transfer between own accounts — review separately"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "No transactions have been categorized yet."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Balances on bank statement"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Save and reconcile balances"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "System setting"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Sort by"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Default"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Order"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Ascending"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Descending"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Sort"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Membership fee notice %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Membership fee"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Due on %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit advance notice: We will collect %(amount)s on %(date)s from account %(iban)s, held by %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Please transfer %(amount)s by %(date)s to:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Membership fee notice. No VAT is itemized."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Membership fees"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Page %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "Export %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Invitation"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Passkey"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Bank import"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Annual reconciliation"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Multi-factor authentication reset by the server administrator"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Installation completed"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Sample data created"

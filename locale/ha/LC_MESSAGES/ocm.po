@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ha\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Shigar da ƙima."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Shigar da layi guda ba tare da haruffan sarrafawa ba."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Akwai saitin da ba daidai ba."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Ana kan girkawa, yin kwafin ajiya ko sabuntawa."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Ana buƙatar Python 3.9 ko wanda ya fi shi sabo."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Girka Docker tare da Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "Girka age. A Debian ko Ubuntu gudu da %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "Babu %(name)s. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Babu Docker Compose. Girka Compose 2.24.4 ko wanda ya fi shi sabo."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Ana buƙatar Docker Compose 2.24.4 ko wanda ya fi shi sabo."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Ba a iya haɗuwa da Docker ba. Fara Docker ka duba izinin mai amfani."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Babu saitin girkawa mai inganci. Gudu da %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Kundin da za a adana kwafin ajiya na kullum (ana iya amfani da rumbun ajiya da aka haɗa)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Kana da makullin age na jama’a don kwafin ajiya?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Makullin jama’a (age1…)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Makullin age na jama’a ba daidai ba ne."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Bayan saitawa, adana makullin maidowa a wata na’ura dabam."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Kundin kayan aikin maidowa (za a kiyaye fayilolin da suke akwai)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Izinonin makullin maidowa da yake akwai ba su da tsaro. Ba a canza wani fayil ba."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Ana sake amfani da makullin maidowa da aka riga aka tanada."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Ba a iya ƙirƙirar makullin maidowa ba."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Ba a iya karanta makullin jama’a ba."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"Maidowa da OpenClubManager\n"
+"\n"
+"Kwafi kundin nan gaba ɗaya zuwa wata na’ura dabam ka adana shi cikin tsaro.\n"
+"Sannan cire makullin sirri daga sabar da ke aiki.\n"
+"Ana buƙatar %(key_file)s don warware ɓoyayyun kwafin ajiyarka.\n"
+"\n"
+"A kwafi cikakkun kundin kwafin ajiya ma zuwa wata na’ura dabam.\n"
+"Daga kundin aikin, gudu da %(check_command)s\n"
+"Idan an rasa sabar, a sabuwar na’urar da aka girka manhajar a kai a gudu da: %(restore_command)s\n"
+"Duba %(install_doc)s da %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Kayan aikin maidowa: %(folder)s\n"
+"Makullin jama’a na mai karɓar kwafin ajiya: %(recipient)s\n"
+"Adana shi a wani wuri dabam yanzu. Ba a adana makullin sirri cikin saitunan sabar da ke aiki."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Sunan yankin ƙungiya (kada a haɗa %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "Sabar SMTP don aika imel"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "Tashar SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Mai ba ku sabis yana amfani da TLS tun daga farkon haɗuwa (yawanci tashar 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "Sunan mai amfani da SMTP (bar shi babu komai idan an ba da damar relay)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "Kalmar sirri ta SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Adireshin imel na mai aikawa"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Duba bayanan sannan a sake gwadawa."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Bayanan siga ba su da inganci."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Ana buƙatar hoton sigar da aka kulle da %(digest)s."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Ba a sami adireshin wannan yanki a DNS ba tukuna. Saita rubutun DNS su nuna wannan sabar sannan a sake gwadawa."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "An riga ana amfani da tashar %(port)s. Duba sabar yanar gizo da ke aiki kafin girkawa."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Sararin da ya rage bai kai 1 GiB ba. Samar da sarari don hotunan kwantena da bayanai."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Sunan ƙungiya"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Sunanka"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Gudanarwa"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Adireshin imel na mai gudanarwa"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Shigar da ingantaccen adireshin imel da gajerun sunaye."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "An riga an kammala saitawa. Ba za a ƙirƙiri sabuwar hanyar saitawa ba."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Buɗe wannan hanyar mai amfani sau ɗaya cikin awa ɗaya:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Zaɓi kalmar sirri sannan ka kunna tabbatar da shaida ta matakai biyu. Daga nan sai ka gudu da %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Ba a iya karanta matsayin saitawa ba."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Mayen saitawa yana buƙatar tashar umarni mai karɓar amsa. Gudu da %(command)s kai tsaye."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"Saita OpenClubManager\n"
+"Ana buƙatar sunan yanki da yake nuna wannan sabar da tashoshi 80 da 443 waɗanda ake iya isa gare su daga intanet."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Ana amfani da saitunan sabar da aka riga aka tanada."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Ba a sami saitunan wannan sabar da ke aiki ba. Maido da su daga kwafin ajiya. Ba a ƙirƙiri sabbin makullai ba."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Ba a iya duba ma’ajiyar Docker ba."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Akwai bayanan sabar da ke aiki amma babu saitunanta. Gudu da %(restore_command)s a sabuwar na’urar sabar."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Tsarin da aka girka yana amfani da wani hoton kwantena. Don canza sigar, yi amfani da %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Ana sauke hotunan sigar kuma ana fara ayyukan sabar …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Ana girkawa daga lambar tushe: ana gina manhaja kuma ana fara ayyukanta …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Ana duba damar shiga ta HTTPS daga intanet …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "An ƙirƙiri kwafin ajiya na farko mai ɓoyewa: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "A saita kwafin ajiya ta atomatik kowace rana da 03:15 (yana buƙatar sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Ba a tsara kwafin ajiya ta atomatik ba tukuna. A Linux, gudu da %(schedule_command)s. A sauran na’urori, tsara %(backup_command)s a manhajar tsara ayyukan na’urar."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"An riga an saita wannan tsarin: %(scheme)s%(domain)s\n"
+"Gudu da %(check_command)s don tantance shi."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Hanyar zuwa mai tsara ayyuka ba daidai ba ce."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Tsara lokaci ta atomatik yana buƙatar Linux da systemd. Ƙara %(backup_command)s ga mai tsara ayyukan wannan na’urar."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Ba za a iya amfani da asusun sabis ɗin da systemd ba."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "An riga an girka wani sabis na kwafin ajiyar OpenClubManager. Duba jadawalin da yake akwai. Ba za a maye gurbinsa ba."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Ba a iya girka na’urar ƙidayar lokacin kwafin ajiya ba."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Ba a iya sake loda systemd ba."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Ba a iya kunna mai ƙidayar lokacin kwafin ajiya ba."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "An kunna kwafin ajiya na kowace rana. Har ila yau a kwafi cikakkun kundin kwafin ajiya zuwa wata ma’ajiya dabam."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "An riga an saita wannan hoton sigar. Gudu da %(check_command)s don tantance tsarin."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Ana duba kwafin ajiya kuma ana gwada maidowa kafin sabuntawa …"
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Hanyar zuwa makullin sirri na maidowa a wata ma’ajiya dabam ko wadda aka haɗa"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Ba a iya sauke hoton sigar ba. An kiyaye tsarin da ke aiki."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Sabuntawar ta gaza bayan farawa. Kwafin ajiya: %(snapshot)s. Saitunan baya: %(config)s. Mai yiwuwa an riga an aiwatar da sauye-sauyen tsarin ma’ajiyar bayanai. Yi amfani da %(restore_command)s don maidowa a sabuwar manhajar da aka girka."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "An kammala sabuntawa. An duba HTTPS, tabbatar da shaida ta matakai da dama da bayanai."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Makullin maidowa dole ya kasance fayil na yau da kullum mai izini 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Ba a iya buɗe ɓoyayyun saitunan kwafin ajiya ba."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Saitunan kwafin ajiya sun yi girma sosai."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Saitunan kwafin ajiya ba su da inganci."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Hoton ma’ajiyar bayanai ba shi da inganci."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "An riga an kunna sabis ɗin aika imel."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Tsohon kwafin ajiya yana iya nuna takardun biyan kuɗi suna jiran aikawa alhali an riga an aika su. Da farko gwama jerin jiran aikawa da bayanan isarwa na SMTP. Duba %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Ka duba jerin jiran aikawa kuma kana son kunna sabis ɗin aika imel yanzu?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "An kunna sabis ɗin aika imel."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Maidowa yana buƙatar sabon kundin girkawa marar saituna. Za a kiyaye tsare-tsaren da suke akwai."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Ma’ajiyar bayanan sabar da ke aiki tana nan tuni. Yi maidowa a sabuwar na’urar sabar."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Ma’ajiyar bayanan da za a yi maidowa cikinta ba ta da fanko."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Ba a iya maido da ma’ajiyar bayanai gaba ɗaya ba."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Ba a iya gano mai karɓar kwafin ajiya ba."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "An kammala maidowa. Saita DNS ya nuna wannan sabar. An dakatar da sabis ɗin aika imel. Gwama jerin jiran aikawa da bayanan isarwa na SMTP sannan ka gudu da %(mailer_command)s, %(check_command)s da %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Maidowa ya gaza. An tsayar da tsarin da ake maidowa cikinsa kuma an kiyaye kwafin ajiya. Yi amfani da sabuwar na’urar sabar don sake gwadawa."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Girka OpenClubManager ka gudanar da shi."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Fara saitawa da jagora ko ci gaba da girkawar da ta katse"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Hoton sigar da aka wallafa kuma aka kulle da %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Duba ayyukan sabar, HTTPS da kwafin ajiya"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Gudanar da duk binciken shirin sabar don amfani da ita a hukumance"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Maye gurbin hanyar saitawa da wa’adinta ya ƙare kafin a kammala saitawar farko"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Ƙirƙiri kwafin ajiya mai ɓoyewa"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Kunna kwafin ajiya na kullum mai bin lokaci a Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Ci gaba da sabis ɗin aika imel bayan maidowa da tabbatar da isar saƙonni"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Aika imel na gwaji zuwa akwatin imel naka"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Girka hoton sabuwar siga bayan yin kwafin ajiya da gwada maidowa"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Yi maidowa a sabuwar na’urar sabar"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Gwada kwafin ajiya da albarkatun da aka ware"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Sabar SMTP ta karɓi imel na gwaji. Duba akwatin imel ɗinka."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "Bayan maidowa an dakatar da sabis ɗin aika imel. Bayan tabbatar da isar saƙonni gudu da %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Tabbatar da isar saƙonnin imel sannan ka kunna sabis ɗin aika imel don kammala binciken shirin amfani da sabar."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Ayyukan sabar, HTTPS da kwafin ajiya suna aiki lafiya: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "An saita jadawalin kwafin ajiya na kullum."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Ba a saita jadawalin kwafin ajiya na kullum ba tukuna."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Ba a kammala binciken shirin sabar don amfani da ita ba. Duba saƙonnin da ke sama."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "An soke aikin, kayan aikin ba sa samuwa ko kuma ba a iya isa ga fayil ba. Duba matsayi da saituna. Yi amfani da %(install_command)s don ci gaba da girkawar da ta katse."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Ba a yarda da faɗaɗa sunayen masu canji zuwa ƙimominsu ko alamomin zance marasa inganci ba."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "An sami jerin haruffan tsallakewa marasa inganci a saitunan sabar da ke aiki."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Saitunan sun ƙunshi abubuwan da ba a sani ba ko da suka maimaitu ko kuma marasa inganci."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Ba a yarda da faɗaɗa ƙimar masu canji ko haruffan sarrafawa a saitunan sabar da ke aiki ba."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Shigar da ingantaccen sunan yanki ba tare da yarjejeniyar haɗi, tashar ko hanya ba."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Shigar da ainihin sunan yankin da kuke amfani da shi a hukumance maimakon sunan gwaji ko misali."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Ana buƙatar makullan girkawa da aka samar ta bazata. Yi amfani da %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Ba a saita sabar SMTP ba."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Tashar SMTP ba daidai ba ce."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Zaɓi hanyar ɓoye saƙonnin SMTP ɗaya tak: STARTTLS ko SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Shigar da ingantaccen adireshin mai aikawa na SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Dole a saita sunan mai amfani da SMTP da kalmar sirrinsa tare."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Bayanin hoton kwantena ba daidai ba ne."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Saitunan sabar da ke aiki dole su kasance fayil na yau da kullum na mai amfani na yanzu mai izini 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "Fayil ɗin saitunan sabar da ke aiki ya yi girma sosai."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Ba a sami saitunan sabar da ke aiki ba ko ba a iya karanta su ba. Ƙirƙiri %(config)s ka cika shi dabam."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Dole kundin kwafin ajiya ko rahoto ya kasance na mai amfani na yanzu kuma a ba shi izini 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Yi amfani da suna na musamman ga aikin sabar da ke aiki a tsarin %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Aikin Docker %(command)s ya gaza. Duba sabar don cikakkun bayanai. Ba a nuna ƙimomin saituna."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Saitunan Docker Compose ba daidai ba ne."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Akwai ayyukan da ba a zata ba a sabar da ke aiki."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Yanayin gano matsala ko tilasta tabbatar da shaida ta matakai da dama yana da saitin da ba shi da tsaro."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "An saita Docker da wasu makullan girkawa dabam."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "Saitunan HTTPS da sunan yanki ba su yi daidai ba."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Ware manhaja, ware ma’ajiyar bayanai ko izinin kwantena ba shi da tsaro."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Sabis ɗin aika imel ba shi da tsaro ko saitunansa ba su yi daidai ba."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Kada a fara gina ma’ajiyar bayanan da za a yi amfani da ita a hukumance da matsayin mai amfani na demo ko na manhaja."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "Dole PostgreSQL ya buƙaci SCRAM don tantance masu haɗuwa ta hanyar sadarwa."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Kada wuraren ma’ajiyar sabar da ke aiki su yi amfani da ma’ajiyar demo ta waje."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Dole manhaja da ma’ajiyar bayanai su kasance suna aiki don yin kwafin ajiya."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Ba a iya gane hoton kwantena ba."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Ba a iya gane bayanan hotunan sigar da aka fitar ba."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Ba a iya tantance saitunan tsarin da ke aiki ba."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Kwantena da ke aiki da saitunan sabar suna amfani da makullai daban-daban. Ba za a iya ƙirƙirar kwafin ajiya da zai yi amfani ba."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Dole a girka age a sabar."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Ba da makullin age na jama’a na mai karɓa."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Yin kwafin ajiya mai ɓoyewa na ma’ajiyar bayanai ya gaza."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Ba a iya ɓoye saitunan girkawa ba."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "An kammala kwafin ajiya mai ɓoyewa: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Kwafin ajiya bai cika ba ko kuma jimillar tantance sahihancin fayilolinsa ba ta yi daidai ba."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Ba a sami wani hoton kwafin ajiya da aka gina a wannan na’urar ba. Shigo da hotunan da aka adana ta amfani da %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Ba a iya sauke hoton kwafin ajiya ba."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Hoton kwafin ajiya bai yi daidai ba. Yi amfani da irin tsarin kayan aikin sabar na da da kuma hotunan da aka adana."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Ba da makullin age na sirri mai izini 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Saitunan da ke cikin kwafin ajiya sun yi girma sosai."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Ba a iya buɗe ɓoyayyun saitunan da ke cikin kwafin ajiya ba."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Gwajin maidowa ya gaza: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "An riga ana amfani da aikin gwaji na wucin gadi."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Wurin da ake son maidowa cikinsa ba shi da fanko."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Maido da ma’ajiyar bayanai ko warware ɓoyewarta ya gaza."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Maidowa, sauye-sauyen tsarin ma’ajiyar bayanai, tabbatar da shaida ta matakai da dama da warware ɓoyewa duk sun yi nasara a aikin gwaji da aka ware."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "Gwajin HTTPS daga waje, takardar shaidar TLS ko lafiyar sabis ya gaza."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Aƙalla kwantena ɗaya na sabar da ke aiki ya ɓace ko kuma ba ya aiki yadda ya kamata."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Ba a sami cikakken kwafin ajiya mai ɓoyewa ba."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Lokacin da aka rubuta a kwafin ajiya ba daidai ba ne."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Cikakken kwafin ajiya na ƙarshe ya daɗe sosai ko lokacin da aka rubuta a kansa ba daidai ba ne."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Adireshin imel na mai karɓar faɗakarwa ba daidai ba ne."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: binciken lafiyar sabar da ke aiki ya gaza"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Gwajin kwantena, kwafin ajiya ko HTTPS ya gaza. Duba rajistar abubuwan sabar a na’urar. Wannan saƙo ba ya ƙunshe da bayanan mambobi ko bayanan shiga."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Ba a iya aika faɗakarwar ta SMTP ba. Duba rajistar abubuwan da suka faru a na’urar."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Ayyukan kula da OpenClubManager a sabar da ke aiki."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "An duba saitunan sabar: tana da ma’ajiyarta ta musamman, yanayin gano matsala a kashe, tabbatar da shaida ta matakai da dama a kunne, da SMTP mai amfani da TLS. Ba a fara wani sabis ba."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Ayyukan Compose da ake yarda da su: %(commands)s. Ba a goge ma’ajiyar bayanai ta atomatik."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Ana buƙatar gwajin maidowa da ya yi nasara da wannan makullin girkawa cikin kwanaki bakwai da suka gabata."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Gwaje-gwajen HTTPS, asusu, kwafin ajiya da tabbatar da maidowa sun yi nasara. A duba isar saƙonnin SMTP kuma a nemi ƙwararru daga waje su tantance tsaro."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Kwantena, kwafin ajiya da HTTPS suna aiki lafiya."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Kayan aikin kula da sabar ba ya samuwa ko kuma ba a iya buɗe wani fayil ba."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "yadda ake amfani: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "hujjojin umarni masu dogaro da matsayinsu"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "hujjojin umarni na zaɓi"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "zaɓuɓɓuka"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "ƙananan umarni"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "nuna wannan saƙon taimako sannan a fita"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "hujjar umarni %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "hujjojin umarni da ba a gane su ba: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "dole a bayar da waɗannan hujjojin umarni: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "ana buƙatar hujjar umarni guda ɗaya"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "zaɓin bai fito fili ba: %(option)s yana iya nufin %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "an yi watsi da hujjar umarni da aka bayar kai tsaye: %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "ƙimar %(type)s marar inganci: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "zaɓi marar inganci: %(value)r (zaɓi daga %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "mai fassara umarnin %(parser_name)r ba a san shi ba (zaɓuɓɓuka: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: kuskure: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "I"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "A’a"

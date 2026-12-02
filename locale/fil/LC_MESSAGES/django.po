@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: fil\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 || n % 10 == 6 || n % 10 == 9);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Pangkalahatang-ideya"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Mga miyembro"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Mga pamilya"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Mga grupo"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Mga kaganapan"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Balita ng samahan"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Mga gawain"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Iskedyul ng tungkulin"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Mga katitikan ng pulong"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Mga bayarin at pananalapi"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Mga kaarawan"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Hindi magamit ang access"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Hindi nakita ang pahina"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Pansamantalang hindi magamit"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Ang mga nakalistang placeholder sa {curly braces} lamang ang pinapayagan. Bawal ang pag-format, mga attribute o code."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "IBAN ng club"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Iwang blangko upang panatilihin ang naka-save na IBAN."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Maglagay ng dalawang titik na ISO country code, gaya ng DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Gumamit ng 1–10 titik, numero o gitling."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN ng may-ari ng account"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Kailangan ito para sa bagong mandato. Iwang blangko upang panatilihin ang naka-save na IBAN."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Napagkasunduan ng may-ari ng account ang mas maikling panahon ng paunang abiso"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "I-enable lamang kung may wastong mandato. Itago nang hiwalay ang pinirmahang mandato."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Ilagay ang tunay na petsa ng pagsusumite sa bangko, pati para sa mga tinanggihan o ibinalik na singil. Hindi itinuturing na pagsusumite ang pag-download ng XML."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Maglagay ng dalawang titik na ISO country code."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Hindi maaaring nasa hinaharap ang petsa ng mandato."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Maglagay ng petsa ng pagsusumite sa bangko mula sa petsa ng mandato hanggang ngayon."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Kumpirmahin ang kasunduan sa mas maikling panahon ng paunang abiso."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Ginagamit na ang mandato sa mga liham o export. Kailangan ng hiwalay na proseso upang baguhin ang pagkakakilanlan nito."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Pumili ng mga bayarin"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Pumili ng hanggang 500 bayarin."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Paraan ng pagbabayad sa liham"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Paglilipat ng pera sa bangko"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "Direktang debit ng SEPA / paunang abiso"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "Paksa ng email"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Maikling mensahe sa email"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Hindi dapat maglaman ng bagong linya ang paksa."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Pumili ng hanggang 100 bayarin sa bawat pangkat ng email."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Hindi mapapalitan ang creditor identifier na ginagamit na. Kailangan ng mga bagong mandato kung magbabago ang pinagkakautangan."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Na-update ang template ng pananalapi"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Na-save ang mga detalye ng bangko at template ng liham."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Mga detalye ng bangko at template ng liham"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "Na-update ang mandato ng SEPA"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "Naitala ang mandato ng SEPA"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "Na-save ang mandato ng SEPA."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "I-edit ang mandato ng SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Gumawa ng mandato ng SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "May liham na para sa isang napiling bayarin na gumagamit ng ibang paraan ng pagbabayad. Piliin ang orihinal na paraan."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Paunang tingin"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Nagawa ang mga liham tungkol sa bayarin"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Gumawa ng invoice"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Ang iyong bayad sa pagiging miyembro"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Kumusta,\n"
+"\n"
+"Kalakip nito ang iyong liham tungkol sa bayarin. Salamat sa pagsuporta sa aming club.\n"
+"\n"
+"Lubos na gumagalang,\n"
+"Ang lupon"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Hindi maaaring magpadala ng email para sa bayaring nabayaran na."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "May naitalang pagpapadala ng email para sa isang napiling bayarin. Tingnan ang katayuan sa archive ng liham."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Kumpirmahin ang pagpapadala sa mga nakalistang tatanggap."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Nakapila na ang mga email ng bayarin. Tingnan ang katayuan sa archive ng liham."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Mga invoice sa email"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Hindi na maaaring ipilang muli ang pagpapadalang ito."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Kumpirmahin ang muling pagpapadala. Kung hindi tiyak ang naunang paghahatid, maaaring dalawang beses matanggap ang email."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "Muling inilagay sa pila ang email tungkol sa bayarin"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Muling inilagay sa pila ang pagpapadala."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Mga liham at SEPA export"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Na-download ang liham tungkol sa bayarin"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "Na-export ang SEPA XML"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Bumuo ng SEPA XML file"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "Muling na-download ang SEPA XML"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Kumpirmahing hindi pa naisumite ang file o ganap itong tinanggihan ng bangko."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "Itinapon sa app ang SEPA export"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Itinapon sa app ang export. Wala itong kinakanselang utos sa bangko. Maaaring i-export muli ang mga bayarin."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Pamilya"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Mga tagapag-alaga"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Pinuno ng grupo"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Grupo"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "Tungkulin"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Mga miyembro ng grupo"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "Aktuwal na petsa ng pagpapadala ng paunang abiso ng SEPA. Hindi ito ipinadadala sa pagbuo ng PDF."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Naka-lock dahil may liham ng bayarin o SEPA export na."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Dapat kasunod ng simula ang pagtatapos."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Hindi maaaring nasa hinaharap ang petsa ng kapanganakan."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Hindi maaaring negatibo ang halaga."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Maglagay ng wastong taon ng bayarin."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Hindi maaaring nasa hinaharap ang petsa ng pagpapadala."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Hindi wastong miyembro."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Pangalan"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Apelyido"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Password"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Hindi bababa sa 12 character. Gumamit ng password na natatangi sa app na ito."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Kumpirmahin ang password"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Hindi magkatugma ang mga password."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Miyembro"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Logo ng club"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG o WebP na hanggang 2 MB at 4 na milyong pixel. Mapapanatili ang transparent na bahagi."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Walang wastong email address."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "Nakapila ang email tungkol sa bayarin"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "Tinanggap ng mail server ang email tungkol sa bayarin"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Hindi tiyak kung naihatid ang email tungkol sa bayarin"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "Hindi naipadala ang email tungkol sa bayarin"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Dapat mas mataas sa sero ang halaga sa liham ng bayarin."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Dapat kabilang sa iisang club ang bayarin at ang miyembro."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: Walang adres para sa koreo."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Idagdag muna ang may-ari ng account, adres ng nagpapadala at IBAN ng club sa mga setting ng liham."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Masyadong mahaba ang liham. Paikliin ang teksto o bawasan ang inuulit na placeholder."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: Walang mandato ng SEPA."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Walang aktibong mandato."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Walang pangkilalang numero ng pinagkakautangan."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Hindi dapat lumampas sa 2 MB ang logo."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Hanggang 4 na milyong pixel ang logo at hanggang 8192 pixel sa bawat gilid."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Gumamit ng larawang hindi gumagalaw bilang logo ng club."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Mag-upload ng wastong PNG, JPEG o WebP file. Hindi pinapayagan ang SVG at ibang format."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Pangalan ng club"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Lungsod / bayan"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Pangangasiwa"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Lupon ng mga direktor"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Ingat-yaman"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Kalihim"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Pangalan ng pamilya"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "Email"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Telepono"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Address"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Petsa ng kapanganakan"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Petsa ng pagsali"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Numero ng miyembro"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Katayuan"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Aktibo"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Pasibo"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Umalis na"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Pangalan ng grupo"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Paglalarawan"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "Para kanino"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Lahat ng miyembro"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Pamagat"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Simulan"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Wakas"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Kategorya"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "Pulong"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Pagsasanay"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "Kaganapan"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Iba pa"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "Tanggapin"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Hindi pa tiyak"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Tanggihan"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Balita"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Gawain"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Takdang petsa"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "Nakatalaga kay"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Nakabinbin"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "Isinasagawa"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Tapos na"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Priyoridad"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "Karaniwan"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "Mataas"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Mula sa katitikan ng pulong"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Tungkulin"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "Nakatalaga kay"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Petsa"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Katitikan ng pulong"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Burador"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Inaprubahan"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Naka-archive"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Uri ng bayarin"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Taunang bayarin (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Halaga (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Taon ng bayarin"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Petsa ng pagbabayad"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Petsa ng pagpapadala ng paunang abiso"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "May-ari ng account / pinagkakautangan"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Kalye"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Numero ng bahay"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Postal code"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Country code"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (opsyonal sa loob ng EEA)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Pangkilalang numero ng pinagkakautangan"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Unlapi ng numero"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Paksa ng template"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Template ng liham"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Pangwakas na bati at nagpadala"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Paulit-ulit (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Unang paniningil (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Minsanan (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Panghuling paniningil (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "May-ari ng account"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Reperensiya ng mandato"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "Petsa ng paglagda"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Pagkakasunod-sunod ng paniningil"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Kalye ng may-ari ng account"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Lungsod o bayan ng may-ari ng account"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Napagkasunduang panahon ng abiso (mga araw sa kalendaryo)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Huling pagsusumite sa bangko"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "May mandato at aktibo ito"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Nakapila"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "Pagpapadala"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Tinanggap ng mail server"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Hindi naipadala"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Hindi tiyak ang paghahatid"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "Kaganapan"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Bayarin"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Mga uri ng bayarin"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Maglagay ng wastong IBAN."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "Hindi wasto ang haba ng IBAN o ang country code ng SEPA."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Mga digit lang ang dapat nasa pambansang bahagi ng account sa IBAN na ito."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "Hindi wasto ang checksum ng IBAN."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "May 8 o 11 character ang BIC sa format na ISO 9362."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Maglagay ng wastong creditor identifier."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "May 18 character ang creditor identifier na Aleman."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Hindi wasto ang checksum ng creditor identifier."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Dapat may 1–35 character na pinapayagan ng SEPA ang reperensiya. Hindi maaaring gumamit ng umlaut."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Hindi maaaring magsimula o magtapos sa espasyo o slash ang reperensiya, o maglaman ng //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "May hindi pinapayagang character sa teksto ng SEPA o lampas ito sa %(maximum)s character. Suriin ang mga pangalan, adres at reperensiya ng bayad."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Kailangan ang lungsod at ISO country code sa adres ng pinagkakautangan."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Kailangan ng BIC ng account ng pinagkakautangan para sa export profile na ito."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Dalawang beses napili ang bayarin."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "May bayarin o kaugnay na tala na kabilang sa ibang club."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Bayad na ang bayarin."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Na-export na ang bayarin. I-download muli ang kasalukuyang file."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": Dapat nasa pagitan ng €0.01 at €999,999,999.99 ang halagang direktang ide-debit."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Dapat isang paparating na araw ng operasyon ng TARGET ang takdang petsa."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Walang mandato ng SEPA."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Kabilang sa ibang club ang mandato."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Hindi aktibo o binawi na ang mandato."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Na-export na ang minsanan o panghuling mandatong ito."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Kailangan ang lungsod at ISO country code sa adres ng may-ari ng account."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Kailangan ng BIC ng account na ito para sa export profile."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Nasa hinaharap ang petsa ng mandato."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Hindi wasto ang huling petsa ng pagsusumite sa bangko."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Hindi nagamit ang mandato sa loob ng hindi bababa sa 36 na buwan."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Hindi wasto ang pagkakasunod-sunod ng paniningil."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "Dapat 1–14 na araw sa kalendaryo ang panahon ng abiso."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Walang petsa ng pagpapadala ng paunang abiso o hindi nasunod ang panahon ng abiso."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Isang bayarin lamang bawat export ang maaari sa minsanan o panghuling mandato."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Pumili ng kahit isang hindi pa nababayarang bayarin."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Hanggang 500 bayarin bawat export."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Nawawala o hindi wasto ang schema ng SEPA. Makipag-ugnayan sa tagapangasiwa ng server."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Hindi sumusunod ang file sa DK schema. Suriin ang detalye ng pinagkakautangan at mandato."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Walang nakatalaga"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s tala"
+msgstr[1] "%(counter)s tala"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Napakaraming pagtatangkang mag-sign in. Subukan muli pagkalipas ng 15 minuto."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Pag-sign in"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Hindi nakapag-sign in"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Hindi nakapag-sign in. Tingnan kung tama ang iyong email at password."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Pag-sign out"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Napakaraming pagtatangka. Subukan muli mamaya."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Hindi wasto, nag-expire na o nagamit na ang imbitasyon."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "May account na para sa email na ito. Mag-sign in muna, saka buksang muli ang imbitasyon."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "May account na para sa email na ito. Mag-sign in muna."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Tinanggap ang imbitasyon"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Maligayang pagdating! Naka-set up na ang iyong access."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Bayad na"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Na-update"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Nagawa"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "Na-save ang %(resource)s."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "I-edit ang %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Gumawa ng %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Hindi mabubura ang mga na-export na bayarin. Kung naaangkop, itapon muna ang export sa app."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Umalis ang miyembro"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Nabura"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Na-save ang pagbabago."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Ginagamit pa ng mga bayarin ang talang ito kaya hindi ito mabubura."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Itala ang pag-alis"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "I-archive"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Burahin ang tala"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Sagot sa kaganapan"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Na-save ang iyong sagot."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Na-update ang katayuan ng gawain"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Na-update ang mga detalye sa pakikipag-ugnayan"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Na-save ang mga detalye sa pakikipag-ugnayan."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Impormasyon sa pakikipag-ugnayan"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Nagawa ang club"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Maglagay ng pangalan ng club. Maaari kang gumawa ng hanggang tatlong club bawat araw."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Mga club mo"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Club at access"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Inalis ang logo ng club"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Inalis ang logo ng club."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Binago ang logo ng club"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Na-save ang logo ng club."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Nagawa ang imbitasyon"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Binawi ang imbitasyon"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Dapat manatili ang access ng huling tagapangasiwa."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Na-update ang tungkulin para sa access"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Na-save ang tungkulin."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Binawi ang access sa club"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Natapos na ang access sa club. Napanatili ang personal na account at datos ng club."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Alisin ang access sa samahan"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Napakaraming pagtatangka. Subukan muli pagkalipas ng 15 minuto."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Pinalitan ang password"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Pinalitan ang password. Nawalan na ng bisa ang iba mong session."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Hindi wasto ang password o naka-enable na ang two-factor authentication."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Naka-enable ang two-factor authentication"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "Naka-enable na ang two-factor authentication."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Hindi wasto ang code. Subukan muli."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Kailangan ng two-factor authentication para sa iyong tungkulin sa club."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "Naka-disable ang two-factor authentication"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Mali ang password o code."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Aking account"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "Kaarawan"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "Edad"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Kaarawang may natatanging bilang ng taon"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Oo"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Mga kaarawan sa %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "I-export "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Walang magagamit na tala."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Suriin muna ang isang file para sa kasalukuyang club."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Nagbago ang datos. Suriing muli ang file."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "Na-import"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "Na-import ang %(count)s miyembro."
+msgstr[1] "Na-import ang %(count)s miyembro."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Kinansela ang pag-import. Walang datos na na-import. Suriing muli ang mga numero ng miyembro at iba pang detalye."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Pumili ng XLSX file na hindi lalampas sa 2 MB."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Masyadong malaki ang file pagkatapos i-unpack."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Maaari kang mag-import ng hanggang 1,000 miyembro sa isang beses."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Kailangan ang mga column ng pangalan, apelyido at numero ng miyembro."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Hanggang 1,000 miyembro sa bawat pag-import."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Hanay %(line)s: Dobleng numero ng miyembro."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Hanay %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Walang miyembro sa file."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Hindi mabasa ang file. Gumamit ng wastong XLSX file."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Mag-import ng mga miyembro"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Subukan muli."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "Hindi mapatunayang ligtas ang kahilingan. I-reload ang pahina at subukang muli."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Bumalik sa buod"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Hindi makuha ang tala."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Walang ganitong pahina o wala kang pahintulot na buksan ito."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Pansamantalang hindi magamit ang app."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Subukan muli mamaya."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "MALIGAYANG PAGDATING SA IYONG CLUB"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Natutuwa kaming makita ka."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Mag-sign in sa OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "Email address"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Code mula sa authenticator app"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Mag-sign in"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Nakalimutan mo ang iyong password?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Kailangan ng access? Humiling ng personal na imbitasyon sa tagapangasiwa ng club."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Magpapadala kami ng link sa pag-reset kung may account para sa iyong email."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Humiling ng link"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Bumalik sa pag-sign in"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Na-save ang password."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Maaari ka nang mag-sign in gamit ang bagong password mo."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Bagong password"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "I-save ang password"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Hindi wasto o nag-expire na ang link."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Humiling ng bagong link"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Tingnan ang iyong inbox."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Kung may account para sa email na ito, makatatanggap ka ng link para sa pag-reset. Tingnan din ang spam folder."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"May humiling na i-reset ang password ng iyong OpenClubManager account.\n"
+"\n"
+"Buksan ang link na ito sa loob ng isang oras:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Kung hindi ka humiling ng bagong password, wala kang kailangang gawin."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "I-reset ang iyong password sa OpenClubManager"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "ANG IYONG PERSONAL NA ACCESS"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Maligayang pagdating sa samahan."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Gamitin ang iyong imbitasyon upang i-set up ang iyong access."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Tanggapin ang imbitasyon"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "May account ka na ba?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Mag-sign in muna"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "at pagkatapos ay buksang muli ang link ng imbitasyon."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Lumaktaw sa nilalaman"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Pangunahing nabigasyon"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Isara ang menu"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "ANG IYONG CLUB"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Club mo. Datos mo."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Open source · Sa sariling server"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Mag-sign out"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Buksan ang menu"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Mas marami tayong magagawa nang sama-sama."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Open source. Sa sarili mong hardware. Nasa iyong mga kamay."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Kailangan ng two-factor authentication para sa iyong tungkulin. I-set up ito upang ma-access ang datos ng club."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Two-factor authentication"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Hindi pa naka-enable"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Pinoprotektahan ng karagdagang code mula sa authenticator app ang iyong access."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Pinoprotektahan ng pangalawang salik ang iyong pag-sign in."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "I-off ang two-factor authentication"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Kasalukuyang password"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "I-disable"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "QR code para sa pag-set up ng authenticator"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "I-scan ang code gamit ang iyong authenticator app. Itago ang setup key sa ligtas na lugar."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Setup key"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "Nakopya"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Pakikopya"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Kopyahin"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Anim na digit na code"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Kumpirmahin ang pag-activate"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "I-set up ang authenticator app"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Palitan ang password"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Kapag pinalitan mo ang password, mawawalan ng bisa ang iba mong session."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Aking mga membership at pamilya"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "I-edit ang mga detalye sa pakikipag-ugnayan"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "MGA SANDALING NAGLALAPIT SA ATIN"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Taunang buod para sa %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "Taon"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Salain ang mga kaarawan"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Lahat ng kaarawan"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Mga kaarawang may natatanging bilang ng taon"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Ipakita"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Mahalagang anibersaryo"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Edad %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Magiging %(value0)s taong gulang"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s kaarawan"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Walang naitalang kaarawan"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Magdagdag ng mga petsa ng kapanganakan sa pamamahala ng miyembro."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Iisang account para sa lahat ng club mo."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Pumili ng club"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Buksan"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Wala ka pang kinabibilangang club. Tumanggap ng imbitasyon o gumawa ng sarili mong club."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Gumawa ng bagong club"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Gumawa ng club"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "maligayang pagdating"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Kumusta, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Mabuti at narito ka. Narito ang buod ng iyong club."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Magdagdag ng miyembro"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Mga kinabibilangan kong club"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s bago"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "sa nakaraang 30 araw"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Sama-samang bahagi ng club"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Mga paparating na kaganapan"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Susunod na kaganapan sa %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Lugar para sa mga karanasang pinagsasaluhan"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Mga gawaing hindi pa tapos"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Lahat ng mahalaga sa iisang lugar"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Hindi pa bayad na kontribusyon"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Naghihintay ng bayad"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Sama-sama"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Ang iyong mga grupo"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Makilahok. Magsama-sama."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Lahat ng kaganapan"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Wala pang kaganapan"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Dito magsisimula ang susunod ninyong pagkikita."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Gumawa ng kaganapan"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Buod ng mga gawain"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Lahat ng gawain"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Markahang tapos ang %(value0)s"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Mataas na priyoridad"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Tapos na ang lahat"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Lilitaw rito ang mga susunod mong gawain."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Balita mula sa iyong club"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Lahat ng balita"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Manatiling konektado rito"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Mga balita at impormasyon para sa iyong club."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Ilathala ang balita"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Mga paparating na kaarawan"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Lilitaw rito ang mga kaarawan kapag naitala na ang mga ito."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Pananalapi ng club"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Mga natanggap at naitalang bayad"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Pamahalaan ang mga bayarin"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Ako at ang aking pamilya"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Pamahalaan ang mga detalye sa pakikipag-ugnayan"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Itatala ang miyembro bilang umalis na. Pananatilihin ang kasalukuyang datos."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Ililipat sa archive ang katitikan ng pulong."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Permanenteng buburahin ang talang ito. Maaari ring mabura ang kaugnay na datos."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Kanselahin"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Huling na-update noong %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "I-edit"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Mga sagot"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s ang dadalo"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s ang hindi pa tiyak"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s ang tumanggi"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Dapat nakaugnay sa isang membership ang iyong account upang makasagot."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Baguhin ang katayuan"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "I-save"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Mga kapamilya"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Mga gawain mula sa katitikan ng pulong"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Gumawa ng gawain"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Wala pang gawaing nakaugnay sa katitikan ng pulong na ito."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Kasaysayan ng mga pagbabago"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Bumalik sa mga miyembro"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Ligtas na mag-import ng mga dati nang listahan ng miyembro."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "I-download ang Excel template"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "Napatunayan ang datos ng %(value0)s miyembro"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Wala pang na-import na datos. Suriin ang paunang tingin at kumpirmahin ang pag-import."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Pangalan"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "Numero"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "I-import ang %(value0)s miyembro"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Pumili ng Excel file"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Gamitin ang template o isang XLSX file na may mga column na"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "at"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". Gamitin ang petsang YYYY-MM-DD. Hanggang 1,000 miyembro at 2 MB bawat file."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Listahan ng miyembro (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Suriin ang file"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Kapag may error, kakanselahin ang buong pag-import. Pagkatapos, maaari kang mag-imbita sa “Club at access”."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "ANG IYONG CLUB, MAAYOS NA NAKAORGANISA"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " para sa “%(value0)s”"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "I-import"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Gumawa ng %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Pamamahala ng pananalapi"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "Mga mandato ng SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Mga liham at export"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Hanapin ang %(value0)s …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Hanapin ang %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Salain ayon sa katayuan"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Lahat ng katayuan"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Hanapin"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "I-reset"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s miyembro"
+msgstr[1] "%(counter)s miyembro"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Pinili"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Petsa at oras"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Takdang oras"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Isinulat ni"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Halaga"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Taunang bayarin"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Mga aksyon"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Piliin ang bayaring %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "Na-export ang SEPA"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Buksan ang %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Pahina %(current)s ng %(pages)s · %(counter)s tala"
+msgstr[1] "Pahina %(current)s ng %(pages)s · %(counter)s tala"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Nakaraan"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Susunod"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Walang tumutugmang tala"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Magsimula rito"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Sumubok ng ibang paghahanap o i-reset ang mga filter."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Makikita rito ang mga tala kapag mayroon nang nagawa."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Agad na mawawala ang access ng taong ito sa %(value0)s. Mananatili ang personal na account, access sa ibang mga club at kasalukuyang datos ng club. Kailangan ng bagong imbitasyon upang maibalik ang access."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Ang iyong club"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Pamahalaan ang mga club"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Gamitin ang simbolo ng iyong club sa nabigasyon, pagpili ng club at mga PDF export."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Gagamitin sa mga bagong liham ang kasalukuyang logo. Mananatili ang dating anyo ng mga nalikhang liham."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "I-save ang logo"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Alisin ang logo"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Handa na ang imbitasyon"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Ngayon lang ipapakita ang link na ito. May bisa ito sa loob ng pitong araw at isang beses lang magagamit. Ibahagi ito sa inimbitahang tao lamang."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Link ng imbitasyon"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "QR code para sa personal na imbitasyon"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Mag-imbita para sa access"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Sa pamamagitan lamang ng personal na imbitasyon maaaring gumawa ng bagong account."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Gumawa ng link ng imbitasyon"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Mga nakabinbing imbitasyon"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · hanggang %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Bawiin"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Walang nakabinbing imbitasyon."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Access sa club"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "Tao"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Access"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Tungkulin para kay %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Alisin ang access"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Talaan ng aktibidad"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Ang huling 50 aksyon. Hindi itinatago rito ang nilalaman, mga password at link ng imbitasyon."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Wala pang aktibidad."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Subukan muli mamaya. Hindi maproseso ang kahilingan mo sa ngayon."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Buksan ang buod o i-reload ang nakaraang pahina."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Reperensiya"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Bumalik sa pananalapi ng club"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Ang huling 100 liham at export. I-download muli ang mga naka-save na file."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Mga liham tungkol sa bayarin"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Nagawa"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Dokumento"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "Paghahatid ng email"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "I-download ang PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Ipilang muli para ipadala"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "Ang pagtanggap ng SMTP ay hindi katibayang natanggap na ng tao ang email. Kapag hindi tiyak ang katayuan, tingnan muna ang mailbox o mail server. Mananatili ang tatanggap, mensahe at PDF."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Ipadala muli. Kapag hindi tiyak ang katayuan, maaaring maulit ang email."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Wala pang nagawang liham."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "Mga SEPA export"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s direktang debit · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Itinapon sa app"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "I-download ang XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Itapon ang export sa app"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Hindi nito kakanselahin ang direktang debit sa bangko. Huwag muling isumite ang file na naisumite na."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Hindi naisumite ang file o ganap itong tinanggihan ng bangko."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "Wala pang nagawang SEPA export."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "DIREKTANG DEBIT NG SEPA · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "MGA PERSONAL NA LIHAM TUNGKOL SA BAYARIN"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Suriin at i-download ang file, pagkatapos ay isumite ito gamit ang app ng iyong bangko."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Isang personal na email bawat bayarin, na may sarili nitong naka-attach na PDF."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Isang liham sa bawat bayarin, na pinagsama sa iisang PDF file."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Mga detalye ng bangko at template"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Format na pain.008.001.08 · Euro · CORE · nakabalangkas na mga adres. Kumpirmahin sa bangko ang mga takdang petsa at tinatanggap na format. Dapat naipadala na ang mga paunang abiso. Hindi naniningil o nagtatala ng bayad ang pag-export."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Suriin ang mga email address, paksa at mensahe bago ipadala. Ang liham lamang ng mismong miyembro ang laman ng bawat email. Hindi muling gagawin ang mga naitala nang pagpapadala."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Pinupunan ang template gamit ang detalye ng miyembro. Mananatili ang numero at nilalaman ng mga dating liham. Walang ipinadadalang paunang abiso sa pagbuo ng PDF."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Piliin lahat"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Alisin ang pagkakapili"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Suriin ang mga tatanggap"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Nasuri ko na ang mga tatanggap at nais kong ipadala ang mga email na ito kasama ang mga PDF attachment."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Suriin ang export"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Ipakita ang paunang tingin"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "I-download ang SEPA XML file"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "Ipila ang mga email para ipadala"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Gumawa ng mga liham bilang PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Handa nang i-export"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Mga awtomatikong kaltas sa account"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Kabuuang halaga"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Pinagkakautangan"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "Account"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Petsa ng paniningil"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Mandato"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Sinusuri ang file laban sa DK schema. Hindi nito pinatutunayan ang mga partikular na tuntunin ng bangko o kung maaabot ang account."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "PAUNANG TINGIN SA LIHAM · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · takda sa %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Paunang abiso: Sisingilin ang %(value0)s sa %(value1)s mula sa account na %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Pangkilalang numero ng pinagkakautangan: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Reperensiya ng mandato: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Paglilipat sa %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Reperensiya ng bayad: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Bumalik sa mga mandato"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Mga detalye mula sa aktuwal na ipinagkaloob na mandato ng SEPA CORE."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "I-save ang mandato"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Mga detalye ng bangko at pahintulot sa paniningil sa isang ligtas na lugar."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Gumawa ng mandato"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Hindi aktibo"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Wala pang mandato"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Itala ang pinirmahang mandato upang makasingil ng bayarin sa pamamagitan ng direktang debit."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Iisang nagpapadala at template para sa mga personal na liham ng iyong club."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Ginagamit ang mga detalye ng bangko sa mga liham ng bayarin at sa mga SEPA export."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "May naka-save na IBAN ng club."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Mga placeholder ng template"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Teksto at ang mga placeholder na ito lamang ang pinapayagan. Mananatili ang orihinal na template ng mga lumang liham."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "I-save ang template"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Pumili ng wika"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Gamitin ang maliwanag na tema"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Gamitin ang madilim na tema"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Madilim na tema"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "I-set up ang iyong club"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Handa na ang iyong account. I-enable na ang two-factor authentication."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Pumili ng password. Pagkatapos, protektahan ang iyong account gamit ang authenticator app."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "I-set up ang account"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "May bisa ang link ng pag-set up sa loob ng isang oras at isang beses lang ito magagamit."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Mag-sign in gamit ang passkey"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Mga passkey"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Sa passkey, maaari kang mag-sign in nang walang password. Para gumamit ng YubiKey, piliin ang “Security key” sa browser at sundin ang mga tagubilin."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Upang alisin ang passkey na ito, mag-set up muna ng ibang passkey o ng authenticator app."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Alisin ang “%(name)s”"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Kumpirmahin ang pag-aalis"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Upang pamahalaan ang iyong mga passkey, mag-sign out at mag-sign in muli gamit ang passkey. Pagkatapos, buksan ang “Aking account” sa loob ng limang minuto."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Pangalan ng passkey"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "hal. YubiKey sa aking susian"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Magdagdag ng passkey"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Hindi makagamit ng passkey ang browser sa pahinang ito. Buksan ang HTTPS na adres sa isang browser na sumusuporta sa passkey."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Sundin ang mga tagubilin ng browser upang kumpirmahin ang passkey."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Hindi nakumpirma ang passkey. Maaari mong subukang muli."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Nakarehistro na ang passkey na ito sa iyong account."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Hindi suportado ng device na ito ang hinihinging passkey. Subukan ang FIDO2 security key na may PIN o biometric verification."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Nagkaroon ng problema. I-reload ang pahina at subukang muli."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "I-enable ang JavaScript sa browser para makagamit ng mga passkey."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Kailangan ng two-factor authentication para sa iyong tungkulin. Mag-set up ng passkey o authenticator app upang ma-access ang datos ng club."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Authenticator app"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Maaari kang mag-sign in gamit ang iyong password at isang code mula sa app."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "I-off ang authenticator app"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Pumili ng password. Sa susunod na hakbang, protektahan ang iyong account gamit ang passkey o authenticator app."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Mali ang kasalukuyang password."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Pag-sign in gamit ang passkey"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Naidagdag ang passkey"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Na-save ang passkey."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Inalis ang passkey."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Hindi wasto ang code mula sa authenticator. Gumamit ng bagong code."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Mag-sign in muli gamit ang passkey upang pamahalaan ang iyong mga security key."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Naka-sign in ka na."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Maglagay ng pangalang hindi hihigit sa 80 character."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Na-save ang passkey. Mag-sign in gamit ang bago mong passkey."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Inalis ang passkey"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Inalis ang passkey. Mag-sign in muli."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Hindi magagamit ang pag-sign in gamit ang passkey sa adres na ito."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Hindi nakapag-sign in gamit ang passkey. Magsimulang muli."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Hindi na-set up ang passkey. Subukan muli."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Mag-set up muna ng ibang passkey o ng authenticator app."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Mag-sign in muli gamit ang passkey upang mag-set up ng authenticator app."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Kumpirmahin ang pag-sign in"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Ilagay ang kasalukuyang anim na digit na code mula sa iyong authenticator app."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Gumamit ng ibang account"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Gumamit ng passkey upang mag-sign in sa account na ito."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Nag-expire ang pagtatangkang mag-sign in. Ilagay muli ang email at password."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "IBAN ng account ng club"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Maglagay ng tatlong titik na code ng salapi, gaya ng EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "File mula sa bangko (CSV o CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Hanggang 5 MB at 10,000 transaksyon. Inirerekomendang format ang CAMT V8 XML para sa mga naitalang transaksyon."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Hindi dapat lumampas sa 5 MB ang file."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Pananda ng desimal"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Kuwit: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Tuldok: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Walang ibinigay"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Itugma ang column ng halaga o ang parehong column ng debit at credit."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Sa isang field lamang maaaring itugma ang bawat column ng CSV."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Palitan ang mga dating pagtatalaga, kasama ang mga hinating halaga"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Pumili ng hanggang 500 transaksyon sa isang beses."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Halaga ng bahagi kasama ang tandang plus o minus"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "I-save bilang tuntunin para sa mga susunod na transaksyon"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Karagdagang tekstong hahanapin (opsyonal)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Halimbawa, ilagay ang “kuryente” kung naniningil din ng tubig ang parehong kompanya. Magmumungkahi ang tuntunin ng kategoryang maaari mong kumpirmahin."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Bank statement o katibayan ng mga balanse"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Account sa bank statement"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Petsa ng pagtatala"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Petsa ng bisa"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Hiwalay na column ng credit"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Hiwalay na column ng debit"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Salapi"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Kabilang partido"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "IBAN ng kabilang partido"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Sanggunian ng pagbabayad"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Paglalarawan ng transaksyon"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Reperensiya ng bangko"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "End-to-end na reperensiya"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Kategorya ng transaksyon sa bangko"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Hindi wasto ang halaga. Suriin ang pananda ng desimal at pagtutugma ng mga column."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Hindi wasto ang halaga."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Masyadong malaki ang halaga."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Hindi wasto ang petsa. Mga tinatanggap na format: DD.MM.YYYY, DD.MM.YY, YYYY-MM-DD at DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Hindi sinusuportahan ang character encoding ng CSV na ito."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Mag-upload ng CSV o CAMT XML file."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "Dapat may header ang CSV at hindi hihigit sa 80 ang column."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "Magkakaiba ang bilang ng column sa mga hanay ng CSV."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Masyadong mahaba ang isang field ng CSV."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Maaari kang mag-import ng hanggang 10,000 transaksyon sa isang beses."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "Walang laman o hindi wasto ang CSV file."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "Walang transaksyon sa CSV."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Hindi tugma ang account sa statement at ang napiling account ng club."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Hindi tugma ang salapi sa account ng club."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Dapat positibo ang mga halaga ng debit at credit. Isang panig lamang ang maaaring magkaroon ng halaga."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "Hanay %(row)s ng CSV: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Hindi wasto o hindi ligtas ang XML. Hindi pinapayagan ang DTD o external entity."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Pumili ng CAMT.053 V2 o V8 XML export ng mga naitalang transaksyon."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "Walang halaga sa CAMT file."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "Iba ang salaping ginamit sa CAMT statement."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "Hindi dapat may tandang plus o minus ang mga halaga sa CAMT."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "Nawawala o hindi malinaw ang palatandaan ng debit o credit sa CAMT."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "Walang bank statement sa CAMT file."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "May ibang account sa CAMT file. I-import nang hiwalay ang bawat account ng club."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "May mga transaksyong hindi pa naitala sa CAMT file. I-export lamang ang mga naitala na."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "Walang nakahiwalay na halaga ang isang pangkat ng transaksyon sa CAMT. Gumamit ng export na detalyado bawat item."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Gumagamit ng ibang salapi ang isang item sa CAMT."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "May negatibong halaga ang isang item sa CAMT."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "Hindi wasto ang palatandaan ng debit o credit sa CAMT."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "Hindi katumbas ng naitalang halaga ang kabuuan ng mga item sa CAMT."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "Walang naitalang transaksyon sa CAMT file."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Mga transaksyon sa bangko at taunang pagtutugma"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Mayroon nang ganitong account ng club."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Nagawa ang account ng club"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Magdagdag ng account ng club"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "I-edit ang mga bahagi sa pahina ng detalye ng transaksyon."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Naikategorya ang transaksyon gamit ang mabilisang pagtatalaga"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Naikategorya ang %(count)s transaksyon."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Pinanatili ang %(count)s dating pagtatalaga."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Walang laman o masyadong malaki ang file."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Nagawa ang paunang tingin sa datos ng bangko"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Na-upload na ang file na ito. Maaari mong suriin ang dati nitong pag-import."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "I-upload ang file mula sa bangko"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Kung mayroon, pumili ng CAMT V8 XML export ng mga naitalang transaksyon. Maaari mo ring i-import ang CSV-CAMT V2/V8 at CSV-MT940 sa pamamagitan ng pagtutugma ng mga column. Hindi sinusuportahan ang plain-text MT940."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Na-import na ang file na ito."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Nakumpirma ang pagtutugma ng mga column"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Kumpirmahing nais mong i-import ang mga transaksyong ipinakita."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Kumpirmahin muna ang pagtutugma ng mga column ng CSV."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Nagbago ang paunang tingin. Suriin at kumpirmahing muli."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Na-import ang mga transaksyon sa bangko"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Na-import ang %(count)s transaksyon. Nilaktawan ang %(skipped)s posibleng duplikado."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Suriin ang datos na i-import mula sa bangko"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Na-download ang orihinal na file mula sa bangko"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Mayroon nang ganitong kategorya."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Nabago ang kategorya ng transaksyon sa bangko"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Nagawa ang kategorya ng transaksyon sa bangko"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Mga kategorya ng transaksyon sa bangko"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Kailangan ng tuntunin ng iisang kategorya at ng IBAN o creditor ID ng kabilang partido."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Dapat lumitaw sa transaksyong ito ang karagdagang teksto ng tuntunin."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Naikategorya ang transaksyon at nagawa ang tuntunin"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Naikategorya ang transaksyon sa bangko"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Na-save ang pagtatalaga."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Italaga ang kategorya ng transaksyon sa bangko"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Na-enable ang tuntunin sa pag-uuri ng transaksyon"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Na-disable ang tuntunin sa pag-uuri ng transaksyon"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Naitala ang mga balanse para sa taunang pagtutugma"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Taunang pagtutugma para sa %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Itinutugma ng tuntunin ang IBAN o creditor ID, direksiyon ng transaksyon at anumang itinakdang paglalarawan."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Magkakaiba ang kategoryang iminungkahi ng mga tuntunin. Pumili mismo ng kategorya."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Para sa bawat posibleng duplikado, piliin kung i-import o lalaktawan ito."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Magtalaga ng kahit isang kategorya."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Sa ibang club ang kategorya."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Dapat eksaktong katumbas ng halaga ng transaksyon sa bangko ang kabuuan ng mga bahagi."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Dapat kapareho ng sa transaksyon ang tandang plus o minus ng bawat bahagi. Hindi maaaring sero ang halaga nito."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Bayad sa pagiging miyembro para sa {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Mahal na {mitglied},\n"
+"\n"
+"Pakibayaran ang iyong bayad sa pagiging miyembro na {betrag} para sa {jahr}.\n"
+"\n"
+"Uri ng bayarin: {beitragsart}\n"
+"Numero ng miyembro: {mitgliedsnummer}\n"
+"Takdang petsa: {faelligkeit}\n"
+"\n"
+"Salamat sa pagsuporta sa aming club."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Lubos na gumagalang,\n"
+"Ang lupon"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Pangalan ng account"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Asul"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Berde"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Berdeng-asul"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Lila"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Rosas"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Kahel"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Pula"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Abo"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "Kulay"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Paglilipat sa pagitan ng sariling mga account"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Halagang ibinawas"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Halagang pumasok"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Teksto: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Panimulang balanse"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Pangwakas na balanse sa statement"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Nilalaman"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Kabilang partido / reperensiya ng bayad"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Pagtatalaga"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Samahan"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Aksyon"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Format"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Mga transaksyon"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "Pattern"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "May bisa hanggang"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Balanse"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Tala"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Taunang pagtutugma para sa %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Mga transaksyong wala pang nakatalagang kategorya lamang"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Salain"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Pagtugmain ang mga tala para sa %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Mga napiling transaksyon"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Pumili ng kategorya …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Italaga sa lahat ng napili"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s ang napili"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Sine-save ang pagtatalaga …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Hindi na-save ang pagtatalaga."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Hindi nakumpirma ang pag-save. I-reload ang pahina at tingnan ang pagtatalaga."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Piliin ang lahat ng transaksyon sa pahinang ito"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Piliin ang transaksyon noong %(booked_on)s na nagkakahalaga ng %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Hindi kilalang kabilang partido"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Kategorya ng transaksyon noong %(booked_on)s na nagkakahalaga ng %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Hatiin ang transaksyon"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Mga detalye / paghahati"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Walang transaksyong tumutugma sa pinili."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Pahina %(number)s ng %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Mga tuntunin sa pagtatalaga"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Nagmumungkahi ng mga kategorya ang mga tuntunin. Mananatili ang mga dati nang pagtatalaga."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· ginawa noong %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "I-enable"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Kapag nagtalaga ka ng kategorya, maaari kang mag-save ng tuntunin para sa mga susunod na transaksyon."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "PAMAMAHALA NG PANANALAPI"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Mga kategorya para sa mga serbisyo, donasyon at iba pang transaksyon ng club."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Ang iyong mga kategorya"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Gamitin ang mga kulay upang madaling makilala ang mga pagtatalaga."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Kita at gastos"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Gumawa ng iyong unang kategorya"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Halimbawa, idagdag ang “Kuryente” o “Mga bayad sa pagiging miyembro”."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "I-edit ang kategorya"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Bagong kategorya"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Baguhin ang pangalan, kulay at gamit."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Mas madaling ikategorya ang mga transaksyon kapag malinaw ang pangalan."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "I-save ang mga pagbabago"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Gumawa ng kategorya"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Ihanda ang paunang tingin"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Gumawa ng account"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Mag-import ng mga bank statement, ikategorya ang mga transaksyon at pagtugmain ang mga balanse."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Mga bank account ng club"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Mga transaksyong hindi pa napoproseso"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Gawin muna ang account ng club gamit ang IBAN nito. Pagkatapos, maaari kang mag-upload ng file mula sa bangko."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Mga kamakailang pag-import"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Wala pang na-upload na file mula sa bangko."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "I-download ang orihinal na file"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Tapos na ang pag-import"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Na-import ang %(imported_count)s transaksyon. Nilaktawan ang %(skipped_count)s posibleng duplikado."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Tingnan ang mga transaksyon"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. Itugma ang mga column ng CSV"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Suriin ang mga iminungkahing column at pananda ng desimal. Gagamitin ang %(currency)s para sa mga walang nakasaad na salapi."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Pagtutugma ng mga column at orihinal na paunang tingin"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Suriin at i-save ang pagtutugma ng mga column"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Suriin ang mga transaksyon"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "May %(count)s transaksyon. Ipinapakita rito ang unang 200. I-import ang lahat ng kinumpirmang transaksyon."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Mga balanse mula sa CAMT statement"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Pangwakas na balanse"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "sa %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Para sa statement na ito lamang ang mga balanseng ito. Hiwalay na itala ang taunang balanse sa taunang pagtutugma."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Posibleng duplikado"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Ilang beses lumilitaw sa file ang transaksyon"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Mungkahi: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Suriin ang mga posibleng duplikado"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Katulad ng mga dati nang na-import na transaksyon ang mga talang ito. Maaari ring mga tunay na paulit-ulit na bayad ang mga ito."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Hanay %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Pumili ng aksyon"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Naroon na — laktawan"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Hiwalay na transaksyon — i-import"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Nasuri ko na ang account, mga halaga at paunang tingin at nais kong i-import ang mga transaksyong ito."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Mag-import ng mga transaksyon"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Pamamahala ng mga bank account"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Mga transaksyon sa bangko"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Mga kategorya"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "IBAN ng kabilang partido"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Petsa ng bisa"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Orihinal na file mula sa bangko"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Kategorya at mga hinating halaga"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Maaari mong hatiin ang transaksyon sa ilang kategorya. Dapat %(amount)s %(currency)s ang kabuuan. Upang magdagdag ng bahagi, punan ang bakanteng hanay at i-save."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Mungkahi: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Pagtatalaga %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "I-save ang pagtatalaga"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Gumawa ng bagong kategorya"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · ayon sa petsa ng pagtatala"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Mga na-import na transaksyon"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Mga pumasok na pondo kasama ang mga paglilipat"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Mga lumabas na pondo kasama ang mga paglilipat"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Mga transaksyong wala pang kategorya"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Mga na-import na petsa ng pagtatala: %(booked_on)s hanggang %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Sinusuri ng pagtutugma kung pareho ang mga halaga. Hiwalay na suriin ang pagkakumpleto, mga katibayan, iba pang account at petty cash."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Panimulang balanse: %(opening_balance)s %(currency)s · Kinalkulang pangwakas na balanse: %(expected)s %(currency)s · Pangwakas na balanse sa statement: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Pagkakaiba: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Ilagay ang panimula at pangwakas na balanse upang mapagtugma ang account."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Suriin ang mga transaksyong wala pang kategorya"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Mga kabuuan bawat kategorya"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Paglilipat sa pagitan ng sariling mga account — suriin nang hiwalay"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Wala pang transaksyong naikategorya."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Mga balanse sa bank statement"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "I-save at pagtugmain ang mga balanse"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Mga setting ng system"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Ayusin ayon sa"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Default"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Pagkakasunod-sunod"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Pataas"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Pababa"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Ayusin"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Abiso sa bayad sa pagiging miyembro %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Bayad sa pagiging miyembro"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Takda sa %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "Paunang abiso sa direktang debit ng SEPA: Sisingilin namin ang %(amount)s sa %(date)s mula sa account na %(iban)s ni %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Pakilipat ang %(amount)s pagsapit ng %(date)s sa:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Abiso sa bayad sa pagiging miyembro. Walang nakahiwalay na VAT."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Mga bayad sa pagiging miyembro"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Pahina %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "I-export bilang %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Imbitasyon"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Passkey"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Pag-import ng datos ng bangko"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Taunang pagtutugma"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Ni-reset ng tagapangasiwa ng server ang multi-factor authentication"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Tapos na ang pag-install"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Nagawa ang halimbawang datos"

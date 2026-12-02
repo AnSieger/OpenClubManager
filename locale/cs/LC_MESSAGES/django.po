@@ -1,0 +1,3813 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n >= 2 && n <= 4 ? 1 : 2);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Přehled"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Členové"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Rodiny"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Skupiny"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Události"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Klubové zprávy"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Úkoly"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Rozpisy služeb"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Zápisy ze schůzí"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Příspěvky a finance"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Narozeniny"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Přístup není dostupný"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Stránka nenalezena"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Dočasně nedostupné"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Povolené jsou pouze držitelé místa uvedené v {curly braces}. Bez formátování, atributů ani kódu."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "Klub IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Nechte prázdné, abyste si ponechali uložený IBAN."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Zadejte dvěma písmeny ISO kód země, např. DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Použijte 1 až 10 písmen, číslic nebo hyphens."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN majitele účtu"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Vyžadováno pro nový mandát. Nechte prázdné, abyste si ponechali uložený IBAN."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "S držitelem účtu byla dohodnutá kratší oznámení"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Aktivujte pouze, pokud existuje platná autorizační dokument. Uchovávejte podepsaný dokument samostatně."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Zadejte skutečný datum předložení bank, včetně zamítnutých nebo vrátených sbírek.Stáhnout XML se nepovažuje za předložení."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Zadejte dvěma písmeny ISO kód země."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Datum souhlasu s inkasem nemůže být v budoucnu."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Zadejte datum odeslání do banky mezi datem vystavení hotovosti a dnešní."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Potvrďte dohodu o kratším období upozornění."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Tento dokument již je použit v dopisech nebo exportech. Změny jeho identity vyžadují samostatný proces změny dokumentu a nelze je provést zde."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Vyberte členské příspěvky"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Vyberte maximálně 500 poplatků za členství."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Způsob platby v dopise"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Bankovní převod"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA přímý debet / předem oznámení"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "E-mailové téma"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Krátká e-mailová zpráva"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Předmět nesmí obsahovat přerušení linie."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Vyberte maximálně 100 poplatků za členství na jednu dávku e-mailů."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Identifikátor věřitele, který již používáte, nelze změnit. Změna identifikátoru věřitele vyžaduje nové autorizační dokumenty."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Aktualizované finanční šablony"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Uloženy bankovní údaje a šablona dopisu."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Bankovní údaje a šablona dopisu"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "Dokument SEPA aktualizován"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "Dokument SEPA zaznamenán"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "Dokument SEPA uložen"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Upravte dokument SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Vytvořte dokument SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "Vybraná částka za členství již obsahuje dopis s jinou metodou platby. Vyberte původní metodu platby."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Náhled"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Členské příspěvky (listy) byly vygenerovány"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Vystavit fakturu"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Vaše členské příspěvky"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Dobrý den,\n"
+"\n"
+"v příloze najdete dopis k vašemu členskému příspěvku. Děkujeme za podporu našeho klubu.\n"
+"\n"
+"S pozdravem\n"
+"výbor klubu"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Platby členství nelze odeslat e-mailem."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Pro vybranou částku za členství již existuje e-mailová notifikace. Zkontrolujte její stav v archivu dopisů."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Potvrďte odeslání na uvedené adresáty."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "E-maily s poplatky za členství byly odeslány. Zkontrolujte jejich stav v archivu dopisů."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Fakturační prostřednictvím e-mailu"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Tato dodání nelze znovu vyplatit."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Potvrďte opětovné odeslání. Pokud je stav doručení nejistý, je možné, že budou odeslány duplikáty e-mailů."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "E-mail s poplatkem za členství znovu odeslán"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Dodání je opět zrušen."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Exporty a SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Členský příspěvek (list) stažen"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML exportovaný"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Vygenerovat soubor SEPA XML"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML opět stáhnout"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Potvrďte, že soubor nebyl odeslán nebo byl bankou úplně zamítnut."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "Export SEPA zrušen v aplikaci"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Exportování v aplikaci. Toto neplatí žádné bankovní pokyny. Členské příspěvky lze znovu exportovat."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Rodina"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "strážci"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Vedoucí skupiny"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Skupina"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "Role"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Členové skupiny"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "Skutečné datum odeslání předběžného oznámení SEPA. Samotné vytvoření PDF oznámení neodešle."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Zablokováno kvůli existujícímu potvrzení o platbě členství nebo exportu SEPA."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Konec musí být po začátku."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Datum narození nemůže být v budoucnu."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Výše nemůže být negativní."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Zadejte platné číslo roku pro poplatky za členství."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Datum odesílat nemůže být v budoucnu."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Neplatný člen."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Jméno"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Příjmení"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Heslo"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Alespoň 12 znaků. Použijte jedinečné heslo pro tuto aplikaci."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Potvrdit heslo"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Hesla se neshodují."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Člen"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Klubové logo"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG nebo WebP, až 2 MB a 4 miliony pixelů."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: chybí platná e-mailová adresa."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "E-mail s poplatkem za členství znovu odeslán"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "E-mail s poplatkem za členství přijat poštovním serverem"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Nejasné doručení e-mailu s poplatkem za členství"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "E-mail s poplatkem za členství nebyl odeslán"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Členské příspěvky (listy) vyžadují kladnou částku."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Poplatek za členství a člen musí patřit do stejného klubu."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: Poštní adresa chybí."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Nejprve v nastavení dopisů doplňte majitele účtu, adresu odesílatele a IBAN klubu."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Dokončený dopis je příliš dlouhý. Zkrátka text nebo opakované držitele místa."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: Chybí autorizace podle SEPA."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Žádná aktivní autorizace."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Chybí identifikátor věřitele."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Logo nesmí být větší než 2 MB."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Logo nesmí mít více než 4 miliony pixelů a 8192 pixelů na straně."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Použijte stálý obrázek jako logo klubu."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Nahrajte platný soubor PNG, JPEG nebo WebP. SVG a další formáty souborů nejsou povoleny."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Název klubu"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Město / umístění"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Správa"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Výbor"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Pokladník"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Zapisovatel"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Rodinné jméno"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "E-mail"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Telefon"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Adresa"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Datum narození"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Datum vstupu"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Členské číslo"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Stav"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Aktivní"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "pasivní"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Členství ukončeno"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "jméno skupiny"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Popis"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "Publikace"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Všichni členové"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Titulek"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Start"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Konec"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Kategorie"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "setkání"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "trénink"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "Událost"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Další"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "přijímat"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Možná"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Zamítnout"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Novinky článek"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Úkol"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Datum splatnosti"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "Přidělené k"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Otevřeno"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "V pokroku"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Dokončeno"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Priorita"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "normální"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "Vysoká"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Ze zápisu ze schůze"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Služba"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "Přidělené k"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Datum"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Zápis ze schůze"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Návrh"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Schváleno"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "archivováno"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Typ příspěvku"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Roční poplatek (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Výše (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Rok členského příspěvku"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Datum platby"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Předchozí oznámení zaslán na"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Věřitel / držitel účtu"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Ulice"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Číslo domu"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Poštní kód"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Kód země"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (volitelně v rámci EHP)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Identifikace věřitele"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Číslo předpisu"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Templátní předmět"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Šablon dopisu"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Zavření a odesílat"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Opakované inkaso (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "První inkaso (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Jednorázové inkaso (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Poslední inkaso (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Majitel účtu"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Referenční číslo povolenu"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "Podepsáno na"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Typ inkasa"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Účetní strana ulice"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Město držitele účtu"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Doba dohodnuté oznámení (kalendářské dny)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Poslední předložení banky"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Povolen existuje a je aktivní."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Ve frontě"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "odesílání"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Přijímat poštovní server"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Neodesláno"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Dodání nejistě"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "Událost"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Poplatek za členství"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Typy příspěvků"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Zadejte platný IBAN."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "Neplatná délka IBAN nebo kód země SEPA."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Účetní část tohoto IBAN musí obsahovat pouze číslice."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "Čeková částka IBAN je neplatná."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC má 8 nebo 11 znaků ve formátu ISO 9362."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Zadejte platný identifikátor věřitele."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Německý věřitel má 18 znaků."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Čekové prostředky identifikace věřitele jsou neplatné."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Reference vyžadují 1 až 35 povolených znaků SEPA (bez omlavu)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Reference nemají vedoucí nebo sledující prostory nebo slashy, ani nemají obsahovat //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Text dle standardu SEPA obsahuje neplatné znaky nebo překračuje %(maximum)s osoby. Zkontrolujte jména, adresy a údaje pro platby."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Adresa věřitele vyžaduje kód města a země ISO."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Tento exportní profil vyžaduje BIC pro účet věřitele."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Poplatek za členství vybrán dvakrát."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Platba za členství nebo jeden z jejích propojených záznamů patří jinému klubu."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Poplatek za členství již zaplacen."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Poplate za členství již byla exportována. Stáhněte si aktuální soubor znovu."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": Přímá výška debetů musí být mezi 0,01 € a 999,999,999."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Datum splatnosti musí být budoucí pracovní den společnosti TARGET."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Chybí souhlas s inkasem SEPA."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Příkaz patří jinému klubu."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Povolen je neaktivní nebo zrušené."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Tato jednorázová/závěrečná příkazová operace již byla exportována."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Adresa držitele účtu vyžaduje kód města a země ISO."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Tento exportní profil vyžaduje pro tento účet BIC."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Datum povolen je v budoucnosti."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Datum poslední předložení banky je neplatný."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Povolen nebyl použit alespoň 36 měsíců."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Sběrová sekvence je neplatná."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "Období oznámení musí být 1–14 kalendářních dní."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Chybí datum odeslání předběžného oznámení nebo nebyla dodržena lhůta pro oznámení."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Jednorázový/závěrečný mandát může obsahovat pouze jeden členský příspěvek na export."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Vyberte alespoň jeden nevyplněný poplatek za členství."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Maximálně 500 poplatků za členství na export."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Schéma pro ověření SEPA chybí nebo je neplatné. Kontaktujte administrátora serveru."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Soubor neodpovídá schématu ověření DK. Zkontrolujte údaje o věřiteli a mandátu."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Nepříslušný"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s záznam"
+msgstr[1] "%(counter)s záznamy"
+msgstr[2] "%(counter)s záznamů"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Příliš mnoho pokusů o přihlášení. Zkuste to znovu za 15 minut."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Přihlášení"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Přihlášení se nezdařilo"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Přihlášení selhalo. Zkontrolujte svou e-mailovou adresu a heslo."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Odhlásit se"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Hodně pokusů, zkuste to později."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Tato pozvánka je neplatná, vypršela nebo již byla použita."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Pro tento e-mail již existuje účet. Nejprve se přihlaste a poté znovu otevřete pozvánku."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Pro tento e-mail již existuje účet. Nejprve se přihlaste."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Pozvánka přijata"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Vítejte! Vaše přístupová práva byla nastavena."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Zaplaceno"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Aktualizováno"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Vytvořeno"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s uloženo."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Úprava %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Vytvořte %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Exportované členské příspěvky nelze smazat. Pokud je to vhodné, nejprve exportujte v aplikaci."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Člen odjíždí"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Smazáno"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Změněno."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Tento záznam je stále používán pro platby členství a nelze jej smazat."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Zaznamenat ukončení členství"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Archivovat"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Smazat záznam"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Odpovídá událost"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Vaše odpověď byla uložena."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Aktualizace stavu úkolů"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Kontaktní údaje aktualizované"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Uloženy kontaktní údaje."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Kontaktní údaje"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Klub vytvořený"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Zadejte jméno klubu.Můžete vytvořit až tři kluby denně."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Vaše kluby"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Klub a přístup"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Logo klubu odstraněno"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Logo klubu odstraněno."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Logo klubu změnilo"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Logo klubu uloženo."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Pozvánka vytvořena"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Pozvánka zrušena"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Poslední administrátor musí mít přístup."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Role přístupu aktualizována"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Role uložena."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Přístup ke klubu zrušen"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Přístup do klubu byl ukončen. Osobní účet a data klubu jsou stále k dispozici."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Ukončit přístup do klubu"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Zkuste to znovu za 15 minut."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Heslo změněno"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Heslo změněno. Všechny stávající relace byly zrušeny."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Neplatné heslo nebo dvoufaktorová autentizace je již aktivní."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Dvoufaktorové ověření povoleno"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "Dvoufaktorové ověření je nyní povoleno."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Kód je neplatný. zkuste znovu."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Vaše role v klubu vyžaduje dvoufaktorové ověření."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "Dvoufaktorové ověření je vypnuto"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Neplatné heslo nebo kód."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Můj účet"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "narozeniny"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "věk"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Kulaté narozeniny"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Ano"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "narozeniny %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "Vývoz "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Žádné dostupné záznamy."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Nejprve ověřte soubor pro aktuální klub."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Data byla změněna. Prosím, znovu ověřte soubor."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "Importováno"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "Importován %(count)s člen."
+msgstr[1] "Importováni %(count)s členové."
+msgstr[2] "Importováno %(count)s členů."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Import zrušen.Není importováno žádné údaje. Zkontrolujte číslice členů a další údaje znovu."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Vyberte soubor XLSX, který není větší než 2 MB."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Neobsahovaný soubor je příliš velký."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Můžete importovat až 1000 členů najednou."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Je nutné sloupce jméno, příjmení a členské číslo."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Nejméně 1000 členů na dovoz."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Řádek %(line)s: duplicitní členské číslo."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Řádek %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Soubor neobsahuje žádné členy."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Soubor nelze číst. Použijte platný soubor XLSX."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Importní členové"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Prosím zkuste znovu."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "Žádost nemohla být bezpečně ověřena. Obnovte stránku a zkuste to znovu."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Zpět k přehledu"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Zobrazit nedokonalé záznamy."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Tato stránka neexistuje nebo nemáte k ní přístup."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Aplikace není v současné době k dispozici."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Zkuste to znovu později."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Vítejte ve Vašem klubu"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Rádi vás vidíme."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Přihlaste se do OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "E-mailová adresa"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Kód z ověřovací aplikace"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Přihlásit se"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Zapomněli jste heslo?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Potřebujete přístup? Požádejte svého správce klubu o osobní pozvání."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Pokud existuje účet pro váš e-mail, zašleme vám odkaz na obnovení hesla."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Link žádosti"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Zpět na přihlášení"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Heslo uloženo."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Nyní můžete přihlásit pomocí nového hesla."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Nové heslo"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Uložit heslo"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Tento odkaz je neplatný nebo uplynulý."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Požádejte o nový odkaz"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Zkontrolujte svou vnitřní krabičku."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Pokud existuje účet pro tento e-mail, obdržíte odkaz na obnovení hesla. Zkontrolujte také složku „Spam“."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"Bylo požádáno o obnovení hesla k vašemu účtu OpenClubManager.\n"
+"\n"
+"Otevřete tento odkaz do jedné hodiny:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Pokud jste nepožádali o nové heslo, nemusíte nic dělat."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Resetujte své heslo v OpenClubManager"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "Váš osobní přístup"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Vítejte v klubu."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Použijte své pozvánkové heslo pro nastavení přístupu."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Potvrdit pozvánku"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Už máte účet?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Přihlaste se"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "a poté znovu otevřete odkaz pozvánky."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Přejít na obsah"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Hlavní navigace"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Zavřené menu"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "Váš klub"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Váš klub. Vaše údaje"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Open Source · Self-hosted"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Odhlásit se"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Open Menu"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Dosáhněte více společně."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Na hardwaru. ve vašich rukách."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Vaše role v klubu vyžaduje dvoufaktorové ověření. Nastavte to, abyste měli přístup k datům klubu."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Dvoufaktorové ověření"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Zatím není povoleno"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Dodatkový kód z vaší aplikace pro ověření chrání váš přístup."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Vaše přihlášení je chráněno druhým faktorem."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Vypnout dvoufaktorové ověření"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Aktuální heslo"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Vypnout"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "QR kód pro nastavení autentizátoru"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Naskenujte kód pomocí své aplikace pro ověření. Uložte klíč pro nastavení na bezpečné místo."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Setup klíč"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "Kopírování"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Prosím kopírujte"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Kopírování"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Šestimístný kód"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Potvrdit aktivaci"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Nastavit ověřovací aplikaci"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Změnit heslo"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Změna vašeho hesla zruší všechny vaše stávající relace."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Moje členství a rodina"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Edit kontaktní údaje"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "Malé chvíle, které nás spojují"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Výroční přehled pro %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "Rok"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Filtrace narozenin"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Všechny narozeniny"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Kulaté narozeniny"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Zobrazit"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Výročí"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Věk %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Oslaví %(value0)s. narozeniny"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s narozeniny"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Narozeniny nejsou zaznamenány"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Přidat data narození do vedení členů."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Jeden účet. všechny vaše kluby."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Vyberte si klub"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Otevřít"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Zatím jste nejsou přidáni do žádného klubu. Přijměte pozvánku nebo vytvořte svůj klub."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Vytvořte nový klub"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Vytvořte klub"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "Vítejte"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Dobrý den, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Ještě je to dobře, že jste tady.Tady je váš klub na pohled."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Přidat člen"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Moje členství"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s nové"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "za posledních 30 dní"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Současně se klubem"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Příští události"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Další událost na %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Místo pro sdílené zkušenosti"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Otvorené úkoly"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Všechno důležité na jednom místě"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Neuhrazené členské příspěvky"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Čeká na platbu"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Společně"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Vaše skupiny"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Přijďte se dohromady."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Všechny události"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Zatím žádné události"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Váš další společný okamžik začíná zde."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Vytvořte událost"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Úkoly na pohled"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Všechny úkoly"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Označit %(value0)s jako dokončené"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Vysoká priorita"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Vše hotovo"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Vaše další úkoly se objeví zde."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Novinky z vašeho klubu"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Všechny novinky"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Zůstaňte připojeni zde"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Novinky a informace pro váš klub."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Publikovat novinky"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Příští narozeniny"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Narozeniny se zde objevují, jakmile jsou zaznamenány."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Klubové finance"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Zaznamenané platby přijaty"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Spravujte členské příspěvky"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Moje rodina a já"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Správa kontaktních údajů"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Člen bude označen jako opustil. Stávající údaje budou zachovány."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Minuty schůzky budou přemístěny do archivu."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Tento záznam bude trvale smazán. Může být smazán i související data."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Zrušit"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Poslední aktualizace na %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Upravit"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Odpovědi"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s účastníků"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s Možná"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s odmítl/a pozvánku"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Váš účet musí být propojen s členstvím, abyste odpovídal."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Změnit stav"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Uložit"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Rodinní členové"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Úkoly ze zápisu ze schůze"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Vytvořte úkol"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Zatím nejsou žádné úkoly spojené s těmito minutami."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Změna historie"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Zpět k členům"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Dohoda stávajících členů je bezpečně."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Stáhnout šablonu pro Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s členové ověřeni"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Zatím nebyla importována žádná data. Zkontrolujte předběžný náhled a potvrďte import."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Název"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "Číslo"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Import %(value0)s členů"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Vybrat soubor aplikace Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Použijte šablónu nebo soubor XLSX s sloupci"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "a"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". Použijte data YYYY-MM-DD. Nejvýše 1000 členů a 2 MB na soubor."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Seznam členů (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Ověřte soubor"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Pokud dojde k chybám, celý import je zrušen. Poté můžete pozvat lidi pod „Klub a přístup“."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "Váš klub, dobře organizovaný"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " pro „%(value0)s“"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Importovat"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Vytvořte %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Finanční řízení"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "Dokumenty SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Dopisy a exporty"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Vyhledávání %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Vyhledávání %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Filtrování stavu"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Všechny statuty"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Hledat"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Resetovat"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s člen"
+msgstr[1] "%(counter)s členové"
+msgstr[2] "%(counter)s členů"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Výběr"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Datum & čas"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Časový slot"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Napsáno by"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Výše"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Roční poplatek"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Akce"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Vyberte poplatek za členství pro %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA vyvážená"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "otevřené %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Strana %(current)s z %(pages)s · %(counter)s záznam"
+msgstr[1] "Strana %(current)s z %(pages)s · %(counter)s záznamy"
+msgstr[2] "Strana %(current)s z %(pages)s · %(counter)s záznamů"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Předchozí"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Další"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Žádné odpovídající záznamy"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Začněte zde"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Vyzkoušejte jiný vyhledávací termín nebo resetujte filtry."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Jakmile jsou vytvořeny záznamy, najdete je zde."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Tato osoba okamžitě ztrácí přístup k %(value0)s. Jejich osobní účet, přístup k jiným klubům a stávajícím datům klubu zůstávají zachovány. Pro obnovení přístupu je nutné zaslat nové pozvánku."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Váš klub"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Správy klubů"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Známý symbol pro váš klub – v navigaci, výběru klubu a exportu PDF."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Nové dopisy s poplatkem za členství používají aktuální logo. Dopisy, které byly již vytvořeny, si zachovají svůj původní vzhled."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Uložte logo"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Odebrat logo"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Pozvánka připravena"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Tento odkaz je zobrazen pouze nyní.Je platný sedm dní a lze ho použít jednou. Sdílejte ho pouze s pozvánkou osobou."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Odkaz na pozvánku"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "QR kód pro osobní pozvánku"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Pozvěte k přístupu"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Nové účty lze vytvořit pouze prostřednictvím osobního pozvání."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Vytvořit odkaz na pozvánku"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Čekající pozvánky"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · až do %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Odvolat"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Žádné nevyřízené pozvánky."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Přístup ke klubu"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "osobní"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Přístup"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Role pro %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Ukončit přístup"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Protokol aktivit"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Posledních 50 akcí. Obsah, hesla a odkazy na pozvánky zde nejsou uloženy."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Zatím žádná aktivita."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Prosím, zkuste to znovu později. Vaši žádost nebyla zpracována právě teď."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Otevřete přehled nebo přeložte předchozí stránku."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Reference"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Zpět na finance klubu"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Posledních 100 informací a exportů. Stáhněte si uložené soubory znovu."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Dopisy o členských příspěvcích"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Vytvořeno"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Dokumenty"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "e-mailová doručení"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "Stáhnout PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Znovu zařadit do fronty k odeslání"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "Akceptace SMTP neznamená potvrzení obdržení. Pokud je stav nejistý, nejprve zkontrolujte poštovní schránku nebo poštovní server. Příjemce, zpráva a PDF zůstávají nezměněny."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Odeslat znovu; duplicitní e-maily jsou možné, pokud je stav nejistý."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Zatím nebyly generovány žádné písmeny."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "Vývoz SEPA"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "Počet inkas: %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Odstraněno v aplikaci"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "Stáhnout XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Vyřadit export v aplikaci"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Tím se nezruší inkaso v bance. Nikdy znovu nepodávejte soubor, který jste již bance předali."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Soubor nebyl předložen nebo byl v plném rozsahu zamítnut bankou."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "Zatím nebyla vytvořena žádná exportní exportace SEPA."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA PRÍM DOBIT · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "Osobní dopisy ohledně členských příspěvků"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Ověřte, stáhněte a poté jej odešlete prostřednictvím vaší bankovní aplikace."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Jedna osobní e-mail pro každou platbu za členství s přílohou ve formátu PDF."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Jedna faktura za členský příspěvek v jednom PDF souboru."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Bankovní údaje a šablon"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Formát pain.008.001.08 · Euro · CORE · strukturované adresy. Potvrďte termíny odeslání a přijetí formátu u svého banky. Předchozí upozornění by již měla být zaslána. Export neprovádí žádné platby ani nezaznamenává platby."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Před odesláním zkontrolujte e-mailové adresy, předmět a text. Každá zpráva obsahuje pouze dopis pro daného člena. Existující požadavky na odeslání se znovu nevytvoří."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Šablona se vyplní údaji člena. Dříve vytvořené dopisy si ponechají číslo a obsah. Vytvořením PDF se předběžné oznámení neodešle."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Vybrat vše"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Zrušit výběr"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Zkontrolovat příjemce"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Přezkoumal jsem příjemce a chtěl bych tyto e-maily poslat s přílohami PDF."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Ověření exportu"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Show Preview"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "Stáhnout soubor SEPA XML"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "E-maily pro odesílání"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Vygenerovat dopisy ve formátu PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Připraven na export"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Inkasa"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Celková částka"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Věřitel"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "účet"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Datum inkasa"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Příkaz pro přímý úhrad"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Soubor byl ověřen podle schématu DK. To neznamená, že jsou splněny specifické bankovní pravidla nebo skutečná dostupnost účtu."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "Písemní přehlídka · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · splatnost %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Předchozí oznámení: %(value0)s bude shromažďována na %(value1)s z účtu %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Identifikace věřitele: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Referenční číslo: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Převod na %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Referenční číslo: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Zpět na autorizační dokumenty"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Detaily z mandátu SEPA CORE pro přímé platby, které byly skutečně schváleny."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Uložit povolen"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Bankovní údaje a povolení sběru v chráněném místě."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Vytvořte příkaz"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Neaktivní"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Zatím žádné požadavky"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Zaznamenejte podepsaný souhlas s inkasem pro výběr členských příspěvků."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Jeden odesílatel, jeden šablon. Osobní dopisy pro váš klub."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Bankovní údaje se používají pro zasílání informací o členských poplatcích a exporty SEPA."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "IBAN klubu je uložena."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Templáti umístění"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Povolené jsou pouze text a tyto držitelé místa. Stávající písmeny si zachovávají původní šablony."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Uložit šablonu"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Vybrat jazyk"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Aktivujte režim světla"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Aktivujte režim tmavé"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Tmavé módy"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Vytvořte svůj klub"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Váš účet je připraven. Aktivujte dvoufaktorové ověření nyní."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Vyberte si heslo. Poté zabezpečte svůj účet pomocí aplikace pro ověření."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Vytvořte účet"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Tento odkaz je platný po dobu jedné hodiny a lze ho použít jednou."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Přihlásit se pomocí přístupového klíče"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Přístupové klíče"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Přístupový klíč umožňuje přihlášení bez hesla. Pro použití YubiKey vyberte v prohlížeči „Bezpečnostní klíč“ a postupujte podle pokynů."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Před odebráním tohoto přístupového klíče nastavte jiný přístupový klíč nebo ověřovací aplikaci."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Odebrat „%(name)s“"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Potvrdit odebrání"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Chcete-li spravovat přístupové klíče, odhlaste se a znovu se přihlaste přístupovým klíčem. Do pěti minut pak otevřete „Můj účet“."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Název klíče"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "např. YubiKey na mém svazku klíčů"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Přidat klíč"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Tento prohlížeč nemůže používat klíče pro přihlášení na této stránce. Otevřete adresu HTTPS v prohlížeči, který podporuje klíče pro přihlášení."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Přístupový klíč potvrďte podle pokynů v prohlížeči."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Přístupový klíč nebyl potvrzen. Můžete to zkusit znovu."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Tento klíč již je zaregistrován k vašemu účtu."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Toto zařízení nepodporuje požadovaný klíč. Zkuste použít bezpečnostní klíč FIDO2 s PINem nebo biometrickou autentizací."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Něco se stalo špatně. přeložte stránku a zkuste to znovu."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Povolte JavaScript ve svém prohlížeči pro použití passkeyů."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Vaše role vyžaduje dvoufázové ověření. Pro přístup k údajům klubu nastavte přístupový klíč nebo ověřovací aplikaci."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Aplikace pro autentizaci"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Můžete se přihlásit pomocí svého hesla a kódu z vaší aplikace."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Vypnout ověřovací aplikaci"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Zvolte heslo. V dalším kroku zabezpečte účet přístupovým klíčem nebo ověřovací aplikací."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Současné heslo je nesprávné."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Přihlášení pomocí klíče"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Klíč přidán"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Klíč uložen."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Klíč odstraněn."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Kód pro ověření je neplatný. Prosím, použijte nový kód."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Chcete-li spravovat bezpečnostní klíče, znovu se přihlaste přístupovým klíčem."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Už jste se podepsali."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Zadejte jméno až 80 znaků."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Klíč uložen. Přihlaste se pomocí nového klíče."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Klíč odstraněn"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Klíč odstraněn. Prosím, přihlaste se znovu."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Na této adrese se nelze přihlásit přístupovým klíčem."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Přihlášení přístupovým klíčem se nezdařilo. Začněte znovu."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Přístupový klíč se nepodařilo nastavit. Zkuste to znovu."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Nejprve nastavte jiný přístupový klíč nebo ověřovací aplikaci."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Chcete-li nastavit ověřovací aplikaci, znovu se přihlaste přístupovým klíčem."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Potvrdit své přihlášení"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Zadejte aktuální šestimístný kód z vaší aplikace pro ověření."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Použijte jiný účet"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Přihlaste se k tomuto účtu přístupovým klíčem."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Vaše pokus o přihlášení vypršelo. Zadejte znovu svou e-mailovou adresu a heslo."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "Klubový účet IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Zadejte třílásobný kód měny, jako je EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Bankovní export (CSV nebo CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Maximálně 5 MB a 10 000 transakcí. Doporučený formát: CAMT V8 XML pro rezervované transakce."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Soubor musí být 5 MB nebo menší."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Desátní separátor"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Článek: 1 234 56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Doba: 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Není poskytováno"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Mapy součetního sloupce nebo oba sloupce debitu a kreditů."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Každý sloupec CSV lze mapovat do jednoho pole."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "nahradit stávající úkoly, včetně rozdělených částí"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Vyberte až 500 transakcí najednou."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Dílčí částka se znaménkem"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Uložte jako pravidlo pro budoucí transakce"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Další text pro zápas (volitelně)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Například, zadejte „elektřina“, pokud stejný dodavatel účtuje i za vodu. Systém navrhuje kategorii, kterou můžete potvrdit."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Bankovní prohlášení nebo důkaz o bilanci"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Účet na bankovním výpisu"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Datum zaúčtování"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Datum hodnoty"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Oddělitý kreditní sloupec"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Oddělitý debitový sloupec"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Měna"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Protistrana"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "protistrané IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Účel platby"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Popis transakce"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Reference banky"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Koncový identifikátor platby"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Kategorie Bank"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Neplatné množství. Zkontrolujte desátkový separátor a mapování sloupců."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Neplatná částka."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Suma je příliš velká."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Podporované formáty jsou DD.MM.YYYY, DD.MM, YYY-MM-DD a DD/MM/YYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Tento kódování znaků CSV není podporován."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Nahrajte soubor CSV nebo CAMT XML."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV musí mít řádek hlavičky s nejvýše 80 sloupců."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "Části CSV mají různé množství sloupců."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Pole CSV je příliš dlouhé."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Můžete importovat až 10 000 transakcí najednou."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "Soubor CSV je prázdný nebo neplatný."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV neobsahuje žádné transakce."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Účet na prohlášení neodpovídá vybranému účtu klubu."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Měna neslučuje s klubovým účtem."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Dluhy a úvěrové sumy musí být pozitivní. pouze jedna strana může mít částku."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV řád %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Neplatné nebo bezpečné XML. DTD a externí subjekty jsou zakázány."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Vyberte CAMT.053 V2 nebo V8 XML export rezervovaných transakcí."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "V souboru CAMT chybí částka."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "Zpráva CAMT obsahuje jinou měnu."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "Částky v souboru CAMT musí být uvedeny bez znaménka."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "Úvěrový ukazatel CAMT chybí nebo je jednoznačný."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "Soubor CAMT neobsahuje bankovní prohlášení."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "Soubor CAMT obsahuje další účet. Import každý účet klubu samostatně."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "Soubor CAMT obsahuje nenabízené transakce. Export pouze rezervované transakce."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "V rámci baterie CAMT chybí jednotlivé množství. Použijte produktově vyváženou."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Článek CAMT používá jinou měnu."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "Jeden položka CAMT line má negativní množství."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "Debetní nebo kreditní indikátor CAMT je neplatný."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "Položky řádku CAMT nepřidávají k rezervovanému množství."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "Soubor CAMT neobsahuje rezervované transakce."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Bankovní transakce · Roční odsouhlasení bankovních zůstatků"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Tento účet už existuje."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Klubový účet vytvořený"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Přidat účet klubu"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Upravte rozdělené transakce na stránce podrobností o transakci."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Bankovní transakce kategorizované pomocí rychlého přidělení"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Členové skupiny: %(count)s"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Zůstávající úkoly: %(count)s"
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Soubor je prázdný nebo příliš velký."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Bankovní přezkum zveřejněný"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Tento soubor byl již nahran. Můžete přezkoumat jeho stávající import."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Připojení bankovní export"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Vyberte si CAMT V8 XML export rezervovaných transakcí, pokud je k dispozici. Můžete také importovat CSV-CAMT V2/V8 a CSV-MT940 mapováním jejich sloupců."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Tento soubor byl již importován."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Potvrzení mapování sloupců pro import z banky"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Potvrďte, že chcete importovat zobrazené transakce."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Nejdříve potvrďte mapování sloupců v CSV souboru."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Předběžný náhled byl změněn. Zkontrolujte jej a potvrďte znovu."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Dovážené bankovní transakce"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Importované transakce: %(count)s. Možné duplikáty přepravené: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Přezkum bankovní import"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Originální bankovní export stáhnout"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Tato kategorie již existuje."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Změnila kategorie bank"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Bankovní kategorie vytvořena"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Bankovní kategorie"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Pravidlo potřebuje přesně jednu kategorii a IBAN nebo ID věřitele."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Doplňující text pravidla musí být uveden v této transakci."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Bankovní transakce kategorizované a vytvořené pravidlo"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Bankovní transakce kategorizované"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Přiřazení bylo uloženo."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Kategorie bankovní transakce"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Pravidlo pro kategorizaci bankovních transakcí bylo zapnuto"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Pravidlo pro kategorizaci bankovních transakcí bylo vypnuto"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Roční bilance smíření banky zaznamenána"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Roční odsouhlasení bankovních zůstatků · %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Pravidlo odpovídá IBAN nebo ID věřitele, směr transakce a jakémkoli specifikovaném popisu."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Několik pravidel naznačuje různé kategorie. Vyberte si kategorii ručně."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Vyberte, zda importovat nebo přepnout každý možný duplikát."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Přidělovat alespoň jednu kategorii."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Tato kategorie patří k jinému klubu."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Rozdělené částky musí být přidány k přesné výši bankovní transakce."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Rozdělené částky musí mít stejné znamení jako bankovní transakce a nemůže být nulová."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Členské příspěvky pro {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Dobrý den, {mitglied},\n"
+"\n"
+"prosíme o úhradu členského příspěvku za rok {jahr} ve výši {betrag}.\n"
+"\n"
+"Druh příspěvku: {beitragsart}\n"
+"Členské číslo: {mitgliedsnummer}\n"
+"Datum splatnosti: {faelligkeit}\n"
+"\n"
+"Děkujeme za podporu našeho klubu."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Milé pohledy,\n"
+"Panelová"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Název účtu"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Modrá"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "zelená"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Teal"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Purple"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Růžová"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Orange"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "červená"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Grey"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "barva"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Převod mezi vlastními účty"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Odchozí platba"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Příchozí platba"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Text: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Počáteční zůstatek"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Zavření rovnováhy na prohlášení"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Obsah"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Platba / referenční číslo"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Přidělené"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Klub"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Operace"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Formát"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Transakce"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "vzorec"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "platné až"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "vyváženost"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Poznámka"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Roční odsouhlasení bankovních zůstatků · %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Pouze nevydělené transakce"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Filtr"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Smíření %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Výběr transakcí"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Vyberte si jednu kategorii..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Přidělovat všem vybraným"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s vybraných"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Ušetřování úkolů..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Přiřazení se nepodařilo uložit."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Uložení se nepodařilo. Obnovte stránku a zkontrolujte přiřazení."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Vyberte všechny transakce na této stránce"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Vyberte transakci datované %(booked_on)s pro %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Neznámá protistrana"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Kategorie pro transakci datované %(booked_on)s pro %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Rozdělená transakce"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Podrobnosti / Split"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Žádná transakce odpovídá této volbě."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Stránka %(number)s z %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Pravidla přidělování"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Pravidla naznačují kategorie. stávající úkoly jsou zachovány."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· vytvořeno %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Zapnout"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Při kategorizaci transakce můžete uložit pravidlo pro budoucí transakce."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Finanční řízení"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Kategorie pro služby, dary a další klubové transakce."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Vaše kategorie"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Barvy vám pomohou rozpoznat úkoly na pohled."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Příjmy a výdaje"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Vytvořte svou první kategorii"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Například: přidejte \"Elektrické energie\" nebo \"Členské příspěvky\"."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Edit kategorie"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Nová kategorie"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Aktualizujte jméno, barvu a účel."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Popisní název usnadňuje klasifikace transakcí."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Uložit změny"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Vytvořte kategorii"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Připravte si preview"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Vytvořte účet"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Import bankovní výkazy, kategorizace transakcí a usmíření bilance."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Bankovní účty klubu"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Otevřené transakce"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Nejprve vytvořit účet klubu pomocí jeho IBAN. Pak můžete nahrát bankovní export."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Nedávný dovoz"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Zatím nebyla vyvezena žádná banka."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Stáhněte si originální soubor"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Import kompletní"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Importované transakce: %(imported_count)s. Možné duplikáty přepravené: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Zobrazit transakce"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. mapy CSV sloupců"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Zkontrolujte navrhované sloupce a desátkový separátor. Chybějící měny budou předvolně na %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Mapování sloupců a originální předchozí přehled"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Zkontrolujte a uložte mapování sloupců."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Přezkum transakcí"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Nalezeno transakcí: %(count)s. Předběžný přehled zobrazuje prvních 200 transakcí. Všechny potvrzené transakce budou importovány."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Výsledky z prohlášení CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Konečný zůstatek"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "na %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Tyto bilance se vztahují na jednotlivé prohlášení. zaznamenává roční bilanci samostatně v ročním smíření."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Možná duplicita"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Transakce se v souboru objeví několikrát"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Návrh: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Vyřešit možné duplikáty"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Tyto záznamy připomínají transakce, které byly již importovány. Mohou se také jednat o platby, které se opakují."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Růž %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Vyberte si akci"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Již existuje — přeskočit"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Oddělná transakce – import"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Přezkoumal jsem účet, částky a předchozí přehled a chci tyto transakce importovat."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Importní transakce"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Správa bankovních účtů"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Bankovní transakce"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Kategorie"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "protistrané IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Datum hodnoty"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Originální banky export"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Kategorie a rozdělené množství"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Můžete rozdělit transakci do různých kategorií. Celková částka musí být rovna %(amount)s %(currency)s. Pro přidání dalšího rozdělení vyplňte další řádek a uložte."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Návrh: %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Přidělené %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Uložit přiřazení"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Vytvořte novou kategorii"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · podle data zaúčtování"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Importované transakce"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Příjmy včetně převodů"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Výdaje včetně převodů"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Nepřidělené transakce"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Dátumy dovezené rezervace: %(booked_on)s až %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Smíření kontroluje, zda se čísla shodují. Zkontrolujte úplnost, podporující dokumenty, další účty a malé hotovosti odděleně."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Otevřená bilance: %(opening_balance)s %(currency)s · Vypočítaná bilance uzavření: %(expected)s %(currency)s · Závěrečná bilance na prohlášení: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Rozdíl: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Zadejte otevření a zavření bilance pro usmíření účtu."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Přezkum nevěřených transakcí"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Celkové podle kategorie"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Převod mezi vlastními účty – přezkoumání samostatně"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Zatím nejsou žádné transakce kategorizovány."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Vývahy na bankovní výkaze"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Uložte a vyrovnejte zůstatky"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Nastavení systému"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "černá"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Default"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Pořadí"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Vzestupně"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Sestupně"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Seřadit"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Upozornění na členský příspěvek %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Poplatek za členství"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Dopadnutí %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit předem oznámení: Shromažďujeme %(amount)s na %(date)s z účtu %(iban)s, který má %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Prosím přenesete %(amount)s podle %(date)s na:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Upozornění na členský příspěvek. Daň z přidané hodnoty není rozepsána."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Členské příspěvky"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Stránka %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "Vývoz %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Pozvánka"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Klíč"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Bankovní import"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Roční odsouhlasení bankovních zůstatků"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Resetování dvoufaktorové autentizace administrátorem serveru"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Instalace dokončena"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Vzhled dat vytvořený"

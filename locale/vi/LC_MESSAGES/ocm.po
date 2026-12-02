@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Nhập một giá trị."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Nhập một dòng duy nhất mà không có ký tự kiểm soát."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Invalid Configuration Enter."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Một cài đặt, sao lưu hoặc cập nhật đã được chạy."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 hoặc mới hơn là cần thiết."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Cài đặt Docker với Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "Cài đặt age. Trên Debian hoặc Ubuntu, hãy chạy %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s mất tích. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Không tìm thấy Docker Compose. Hãy cài Compose phiên bản 2.24.4 trở lên."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 hoặc mới hơn là cần thiết."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Không thể truy cập Docker.Bắt đầu Docker và kiểm tra quyền của người dùng."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Thiếu cấu hình hoặc cấu hình không hợp lệ. Hãy chạy %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Thư mục cho bản sao lưu hàng ngày (một ổ đĩa sao lưu được gắn cũng được hỗ trợ)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Bạn đã có khóa age công khai để sao lưu chưa?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Chìa khóa công cộng (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Khóa age công khai không hợp lệ."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Sau khi thiết lập, hãy lưu khóa khôi phục trên một thiết bị riêng."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Thư mục cho bộ phục hồi (tệp hiện có được bảo tồn)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Quyền truy cập tệp khóa khôi phục hiện tại không an toàn. Không có tệp nào bị thay đổi."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Sử dụng lại chìa khóa phục hồi hiện có."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Không thể tạo ra chìa khóa phục hồi."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Không thể đọc chìa khóa công cộng."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager phục hồi\n"
+"\n"
+"Sao chép toàn bộ thư mục này vào một thiết bị riêng biệt và lưu trữ nó an toàn.\n"
+"Sau đó, hãy loại bỏ chìa khóa riêng từ máy chủ sản xuất.\n"
+"Bạn cần %(key_file)s để giải mã bản sao lưu của bạn.\n"
+"\n"
+"Ngoài ra, sao chép thư mục sao lưu đầy đủ vào một thiết bị riêng biệt.\n"
+"Từ thư mục dự án, chạy %(check_command)s\n"
+"Nếu máy chủ bị mất, hãy chạy điều này trên cài đặt mới: %(restore_command)s\n"
+"Xem %(install_doc)s và %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Bộ phục hồi: %(folder)s\n"
+"Người nhận bản sao lưu công cộng: %(recipient)s\n"
+"Lưu nó riêng ngay bây giờ. Khóa riêng không được lưu trong cấu hình sản xuất."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Tên miền Club (lần %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP server cho email xuất phát"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "Cổng SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Nhà cung cấp của bạn có sử dụng TLS mặc định (thường là trên cổng 465) không?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP (Let Blank for a Authorized Relay)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "Mật khẩu SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Địa chỉ email gửi"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Kiểm tra chi tiết và thử lại."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Invalid release meta data."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Một hình ảnh phát hành được ghi bằng %(digest)s là cần thiết."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Tên miền không giải quyết trong DNS cho đến nay. Đặt hồ sơ DNS của nó vào máy chủ này và thử lại."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Cổng %(port)s đã được sử dụng. Kiểm tra máy chủ web hiện có trước khi cài đặt."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Ít hơn 1 GiB không gian miễn phí. tạo không gian cho hình ảnh và dữ liệu."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Club tên"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Tên đầu tiên của bạn"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Quản trị website"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Địa chỉ email quản trị viên"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Nhập một địa chỉ email hợp lệ và tên ngắn hơn."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Cài đặt đã hoàn thành. Không có liên kết thiết lập mới sẽ được tạo ra."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Mở liên kết sử dụng đơn giản này trong vòng 1 giờ:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Chọn mật khẩu của bạn và bật xác thực hai yếu tố. sau đó chạy %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Không thể đọc status setup."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Các trình điều khiển yêu cầu một thiết bị kết nối tương tác. chạy %(command)s trực tiếp."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"Thiết lập OpenClubManager\n"
+"Bạn cần một tên miền chỉ đến máy chủ này và cổng 80 và 443 có thể truy cập từ Internet."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Sử dụng lại cấu hình sản xuất hiện."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Thiếu cấu hình vận hành của bản cài đặt này. Hãy khôi phục cấu hình từ bản sao lưu. Không có khóa mới nào được tạo."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Không thể kiểm tra Docker Volume."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Dữ liệu sản xuất đã tồn tại, nhưng cấu hình của nó đã mất. Run %(restore_command)s trên một máy chủ mới."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Cài đặt hiện có sử dụng hình ảnh khác nhau. Để thay đổi phiên bản, hãy sử dụng %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Tải về hình ảnh phát hành và dịch vụ khởi động ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Cài đặt từ nguồn: xây dựng ứng dụng và bắt đầu dịch vụ ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Kiểm tra truy cập công cộng HTTPS ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Bản sao lưu mã hóa đầu tiên tạo ra: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Lập trình bản sao lưu tự động hàng ngày lúc 03:15 (đòi hỏi sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Bản sao lưu tự động chưa được lên lịch. Trên Linux, chạy %(schedule_command)s. Trên các hệ thống khác, lên lịch %(backup_command)s trong lập trình tác vụ."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Cài đặt này đã được thiết lập: %(scheme)s%(domain)s\n"
+"Hãy chạy %(check_command)s để kiểm tra nó."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Đường không hợp lệ cho việc lập trình nhiệm vụ."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Lập trình tự động yêu cầu Linux với systemd. Thêm %(backup_command)s vào lập trình nhiệm vụ của hệ thống này."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Tài khoản dịch vụ không thể được sử dụng với Systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Một dịch vụ sao lưu OpenClubManager khác đã được cài đặt. Kiểm tra lịch hiện có. Nó sẽ không được viết quá nhiều."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Không thể cài đặt máy tính backup timer."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Không thể tải lại systemd."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Không thể bật máy tính backup timer."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "Bản sao lưu hàng ngày được bật. Ngoài ra, sao chép thư mục sao lưu hoàn chỉnh để lưu trữ riêng biệt."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Hình ảnh phát hành này đã được cấu hình. Run %(check_command)s để xác minh cài đặt."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Kiểm tra sao lưu và kiểm tra phục hồi trước khi cập nhật ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Con đường đến khóa phục hồi riêng trên kho tách hoặc lắp đặt"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Không thể tải xuống hình ảnh phát hành. cài đặt chạy được bảo tồn."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Cập nhật đã thất bại sau khi nó đã bắt đầu. sao lưu: %(snapshot)s. Cài đặt trước: %(config)s. Chuyển đổi cơ sở dữ liệu có thể đã chạy. Khôi phục lại một cài đặt mới bằng cách sử dụng %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Cập nhật hoàn chỉnh. HTTPS, xác thực đa yếu tố và dữ liệu đã được kiểm tra."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Chìa khóa phục hồi phải là một tập tin thường xuyên với quyền 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Không thể giải mã cấu hình sao lưu."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Cấu hình backup quá lớn."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Configuration backup không hợp lệ."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Hình ảnh cơ sở dữ liệu không hợp lệ."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "Email nhân viên đã được bật."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Một bản sao lưu cũ vẫn có thể liệt kê hóa đơn theo chuỗi ngay cả khi chúng đã được gửi. So sánh chuỗi với bản ghi giao hàng SMTP trước tiên. Xem %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Bạn đã kiểm tra hàng và muốn bật công nhân email bây giờ?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Email Workers được bật."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Phục hồi yêu cầu một thư mục cài đặt mới không có cấu hình. Các cài đặt hiện có được bảo tồn."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Số lượng sản xuất đã tồn tại. Khôi phục trên một máy chủ mới."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Cơ sở dữ liệu đích để khôi phục không trống."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Không thể khôi phục toàn bộ cơ sở dữ liệu."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Không thể xác định được người nhận sao lưu."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Phục hồi hoàn chỉnh. Điểm DNS đến máy chủ này. Nhân viên email bị tạm dừng. So sánh hàng với hồ sơ giao hàng SMTP, sau đó chạy %(mailer_command)s, %(check_command)s, và %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Phục hồi thất bại. mục tiêu đã dừng lại và sao lưu được giữ lại. Sử dụng một máy chủ mới để thử lại."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Cài đặt và vận hành OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Bắt đầu cài đặt hướng dẫn hoặc tái khởi động cài đặt bị gián đoạn"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Hình ảnh phát hành được đăng bằng %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Kiểm tra dịch vụ, HTTPS và bản sao lưu"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Chạy tất cả các kiểm tra chuẩn bị sản xuất"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Thay thế liên kết thiết lập hết hạn trước khi thiết lập ban đầu hoàn thành"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Tạo một bản sao lưu mã hóa"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Khả năng nhân viên sao lưu hàng ngày trên Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Tái lại nhân viên email sau khi phục hồi và xác minh giao hàng"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Gửi email thử nghiệm đến hộp thư của riêng bạn"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Cài đặt một hình ảnh phát hành sau khi sao lưu và thử nghiệm phục hồi"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Khôi phục trên một server mới"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Kiểm tra bản sao lưu bằng cách sử dụng tài nguyên cô lập"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Máy chủ SMTP đã chấp nhận email thử nghiệm. Kiểm tra hộp thư của bạn."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "Nhân viên email được dừng lại sau khi phục hồi. Sau khi xác minh giao hàng, chạy %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Kiểm tra giao hàng email và cho phép nhân viên email hoàn thành kiểm tra sẵn sàng sản xuất."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Dịch vụ, HTTPS và bản sao lưu khỏe mạnh: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Thời gian sao lưu hàng ngày được cấu hình."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Thời gian sao lưu hàng ngày vẫn chưa được cấu hình."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Kiểm tra sẵn sàng sản xuất không hoàn chỉnh. Xem tin nhắn ở trên."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "Hoàn thành hoạt động, công cụ không sẵn dùng, hoặc tệp không thể truy cập. Kiểm tra trạng thái và cấu hình. Sử dụng %(install_command)s để tái khởi động cài đặt bị gián đoạn."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Các dấu hiệu mở rộng biến và các dấu chỉ trích không được phép."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Chuỗi thoát không hợp lệ trong cấu hình sản xuất."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Cấu hình chứa các mục không rõ, nhân đôi hoặc không hợp lệ."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Các ký tự mở rộng và kiểm soát biến thể không được phép trong cấu hình sản xuất."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Nhập một tên miền hợp lệ mà không có giao thức, cổng hoặc con đường."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Nhập tên miền sản xuất thực tế của bạn thay vì một tên miền demo hoặc ví dụ."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Các phím cài đặt ngẫu nhiên cần thiết. Sử dụng %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Host SMTP không được cấu hình."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Cổng SMTP không hợp lệ."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Cho phép chính xác một chế độ mã hóa SMTP: STARTTLS hoặc SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Nhập một địa chỉ gửi hợp lệ cho SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Tên người dùng và mật khẩu SMTP phải được thiết lập cùng nhau."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Hình ảnh container không hợp lệ."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Cấu hình sản xuất phải là một tập tin thường xuyên thuộc sở hữu của người dùng hiện tại với quyền 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "File configuration sản xuất quá lớn."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Cấu hình sản xuất không có hoặc không thể đọc được.Tạo và điền %(config)s riêng biệt."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Thư mục sao lưu hoặc báo cáo phải thuộc sở hữu của người dùng hiện tại và có quyền 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Sử dụng tên dự án sản xuất chuyên dụng trong biểu mẫu %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker hoạt động %(command)s thất bại. Kiểm tra máy chủ để biết chi tiết. Các giá trị cấu hình không được in."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Configuration Docker Compose không hợp lệ."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Dịch vụ sản xuất không mong đợi"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Mod Debug hoặc xác thực đa yếu tố bắt buộc được cấu hình không an toàn."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker được cấu hình với các phím cài đặt khác nhau."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "Các cài đặt HTTPS và tên miền không phù hợp."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Việc cách ly ứng dụng, cách ly cơ sở dữ liệu, hoặc giấy phép container là không an toàn."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Người lao động email không an toàn hoặc cấu hình của nó không phù hợp."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Cơ sở dữ liệu sản xuất không nên được khởi động bằng cách sử dụng vai trò demo hoặc ứng dụng."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL phải yêu cầu SCRAM để xác thực mạng."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Số lượng sản xuất không nên sử dụng số lượng demo bên ngoài."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Ứng dụng và cơ sở dữ liệu phải chạy để tạo bản sao lưu."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Không thể xác định hình ảnh container."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Không thể xác định các tham chiếu hình ảnh phát hành."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Không thể kiểm tra cấu hình của cài đặt chạy."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Container chạy và cấu hình sản xuất sử dụng các phím khác nhau. Một bản sao lưu có thể sử dụng không thể tạo ra."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Máy chủ phải được cài đặt age."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Cung cấp một khóa age công khai của người nhận."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Backup database encryption đã thất bại."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Không thể mã hóa cấu hình cài đặt."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Phiên bản sao lưu mã hóa hoàn thành: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Bản sao lưu không hoàn chỉnh hoặc số tiền kiểm tra của nó không phù hợp."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Một hình ảnh sao lưu được xây dựng tại chỗ đang bị mất. nhập các hình ảnh được lưu bằng cách sử dụng %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Không thể tải xuống một hình ảnh sao lưu."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Hình ảnh sao lưu không phù hợp. Sử dụng cùng một kiến trúc máy chủ và các hình ảnh được lưu."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Cung cấp một khóa age riêng tư với quyền 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Cấu hình backup quá lớn."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Không thể giải mã cấu hình backup."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Thử nghiệm phục hồi thất bại: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Dự án thử nghiệm tạm thời đã được sử dụng."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Vị trí đích để khôi phục không trống."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Khôi phục cơ sở dữ liệu hoặc giải mã thất bại."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Phục hồi, di chuyển, xác thực đa yếu tố và giải mã đã thông qua trong dự án thử nghiệm cô lập."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "HTTPS, chứng chỉ hoặc kiểm tra sức khỏe bên ngoài đã thất bại."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Ít nhất một container sản xuất bị mất hoặc không lành mạnh."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Không có bản sao lưu mã hóa hoàn chỉnh được tìm thấy."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Không hợp lệ Backup Time Stamp."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Bản sao lưu hoàn chỉnh mới nhất là quá cũ hoặc dấu hiệu thời gian của nó không có hiệu lực."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Địa chỉ email của người nhận cảnh báo không hợp lệ."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: kiểm tra sức khỏe sản xuất thất bại"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Một container, sao lưu, hoặc kiểm tra HTTPS thất bại. Kiểm tra nhật ký sản xuất địa phương. Thông báo này không chứa dữ liệu thành viên hoặc xác nhận."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Không thể gửi cảnh báo thông qua SMTP. Kiểm tra nhật ký địa phương."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Các hoạt động sản xuất cho OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Cấu hình sản xuất được kiểm tra: khối lượng chuyên dụng, chế độ debug tắt, xác thực đa yếu tố trên và SMTP với TLS. Không có dịch vụ được bắt đầu."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Các thao tác Compose được phép: %(commands)s. Các volume không bị xóa tự động."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Một thử nghiệm phục hồi thành công bằng cách sử dụng khóa cài đặt này là cần thiết trong vòng bảy ngày qua."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Kiểm tra sản xuất đã qua cho HTTPS, tài khoản, sao lưu và xác minh phục hồi. Ngoài ra, kiểm tra giao hàng SMTP và nhận được một đánh giá bảo mật bên ngoài."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Container, sao lưu và HTTPS đều khỏe mạnh."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Công cụ hoạt động không sẵn dùng hoặc một tập tin không thể truy cập."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "sử dụng : "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Các arguments position"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Arguments Optional"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Options"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Subcommand"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "hiển thị thông điệp giúp đỡ này và thoát"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "luận số %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Các đối số không nhận ra: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Các đối số sau đây cần thiết: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Một luận án mong đợi"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "tùy chọn không rõ ràng: %(option)s có thể phù hợp với %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "bỏ qua lý luận rõ ràng %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "giá trị vô hiệu %(type)s: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "Chọn không hợp lệ: %(value)r (chọn từ %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "không biết parser %(parser_name)r (lựa chọn: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "Chương %(prog)s: Lỗi: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Có"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Không"

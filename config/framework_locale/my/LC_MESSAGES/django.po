@@ -1,0 +1,443 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: my\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s အချိန်အခြေအနေမှာ အပြင်အပြင်အကြံပြုချက်မရှိ %(current_timezone)sအဆိုပါအခါ, သို့မဟုတ်အခါ, ဒါဟာ မရှိနိုင်မဟုတ် မရှိနိုင်."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(field_label)s %(date_field_label)s %(lookup_type)s အတွက်အထူးသဖြင့်ဖြစ်ပါသည်။"
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "%(model_name)s အဆိုပါ %(field_label)s အဆိုပါအခါအခါ"
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "%(model_name)s အဆိုပါ %(field_labels)s အဆိုပါအခါအခါ"
+
+msgid "Change"
+msgstr "ပြောင်းလဲရန်"
+
+msgid "Clear"
+msgstr "အကွယ်အကွယ်"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "အဆိုပါ Constraint “%(name)s” အတွက်အပြင်ပြန်လည်ခဲ့သည်။"
+
+msgid "Currently"
+msgstr "အနေ့အကြံပြုချက်"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "အဆိုပါအချိန်အချိန်းအချိတ်အချိမ်းအချိမှုအချိန့်ကိုမရှိပါတယ် %(max)s ။"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "အဆိုပါ decimal point ကိုအပေါ် %(max)s အနုပညာအနုပညာကိုမရှိပါတယ်."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "အဆိုပါအပေါ်အပေါ် %(max)s အတွက်အများဆုံးအနုပညာအမှတ်တံဆိပ်များရှိပါတယ်."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "အဆိုပါ Filename ကိုအများဆုံး %(max)d အကွက်များရှိပါတယ် (အဆိုပါ %(length)d အကွယ်များရှိပါသည်။)"
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "အဆိုပါအနည်းငယ် %(limit_value)d အကွက်များရှိပါတယ် (အနည်းက %(show_value)d အကွယ်များရှိပါသည်။)"
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "အဆိုပါအမြင့်အမြင့်ကိုအမြင့်မားတဲ့ အမြင့်မေးကွက်ကို %(limit_value)d အဆိုပါအမျိုးအစား (It has %(show_value)d)."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "အဆိုပါအမြင့်ကိုအမှတ်တံဆိပ်အရွယ်အစားအချိန်အများဆုံးဖြစ်ပါတယ် %(limit_value)s, %(offset)s အတွက်ကနေဖြင့်, သို့မဟုတ် %(offset)s, %(valid_value1)s, %(valid_value2)s, နှင့်အတူ."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "အဆိုပါအရွယ်အစားအချိန်အရွယ် %(limit_value)s အဖြစ်အကြံပြုချက်များ။"
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "အဆိုပါအမြင့်မားတဲ့ သို့မဟုတ်အတူအမြင့်အမြင့်ကိုအမြင့်ပါလိမ့်မယ် %(limit_value)s."
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "အဆိုပါအမြင့်အချိန်ကိုအမေးပါတယ် သို့မဟုတ်အတူအဖြစ် %(limit_value)s ဖြစ်ပါသည်။"
+
+msgid "Enter a list of values."
+msgstr "အဆိုပါအနည်းပညာအနည်းလမ်းများကို list ကိုပါ."
+
+msgid "Enter a number."
+msgstr "ဂဏန်းတစ်ခု ထည့်ပါ။"
+
+msgid "Enter a valid date."
+msgstr "မှန်ကန်သော ရက်စွဲ ထည့်ပါ။"
+
+msgid "Enter a valid date/time."
+msgstr "မှန်ကန်သော ရက်စွဲနှင့် အချိန် ထည့်ပါ။"
+
+msgid "Enter a valid email address."
+msgstr "မှန်ကန်သော အီးမေးလ်လိပ်စာ ထည့်ပါ။"
+
+msgid "Enter a valid integer."
+msgstr "မှန်ကန်သော ကိန်းပြည့် ထည့်ပါ။"
+
+msgid "Enter a valid time."
+msgstr "မှန်ကန်သော အချိန် ထည့်ပါ။"
+
+msgid "Enter a valid value."
+msgstr "မှန်ကန်သော တန်ဖိုး ထည့်ပါ။"
+
+msgid "Enter a whole number."
+msgstr "ကိန်းပြည့်တစ်ခု ထည့်ပါ။"
+
+msgid "Enter new password"
+msgstr "စကားဝှက်အသစ် ထည့်ပါ"
+
+msgid "Enter the same password as before, for verification."
+msgstr "အဆိုပါ password ကိုအကြံပြုချက်များအတွက်အကြံပေးထားပါ"
+
+msgid "New password"
+msgstr "စကားဝှက်အသစ်"
+
+msgid "New password confirmation"
+msgstr "စကားဝှက်အသစ်ကို အတည်ပြုပါ"
+
+msgid "No file was submitted."
+msgstr "ဖိုင် မတင်သွင်းထားပါ။"
+
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "အဆိုပါ file ကိုအပေါ်မရှိပါတယ်. အဆိုပါ form ကိုအပေါင်းအပေါ် encoding type ကိုကို check."
+
+msgid "Null characters are not allowed."
+msgstr "Null အတွက်အခြားအခြားသူများကို မရှိပါတယ်."
+
+msgid "Old password"
+msgstr "စကားဝှက်အဟောင်း"
+
+msgid "Password change"
+msgstr "အဆိုပါ Password ကို"
+
+msgid "Password change successful"
+msgstr "အဆိုပါ password ကိုအကောင်းဆုံးမယ့်"
+
+msgid "Password confirmation"
+msgstr "စကားဝှက်ကို အတည်ပြုပါ"
+
+msgid "Password reset"
+msgstr "အဆိုပါ Password ကို"
+
+msgid "Password reset complete"
+msgstr "အဆိုပါ Password ကိုအပေါ်အပြောင်းလဲ"
+
+msgid "Password reset sent"
+msgstr "အဆိုပါ Password ကို re-envoy ကို"
+
+msgid "Password reset unsuccessful"
+msgstr "အဆိုပါ password ကိုအပြင်အပြင်"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "သို့မဟုတ်အဆိုပါ file ကိုပေးပါသို့မဟုတ် clear checkbox ကိုကို check, သို့မော်တို့ကိုမော်တို့ပါ."
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "အဆိုပါအခြားအခြား အခြားအမြင်အခြားကို အခြား အမြင်အမြင် အခြားကိုအခြားမှာ အခြားမဖြစ်ပါတယ်. %(value)s အခြားမှာအခြားမရှိပါတယ်."
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "သင်တန်းကနေကြသည်, သင်တန်ကနေကြတယ်, သင်တို့သည်အခြားအခြားမဟုတ်အခြားနည်းပညာများကိုအခြားနားသောအခြားဖြစ်ပါသည်."
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "အဆိုပါ password ကိုအတူအတူအဖြစ် %(verbose_name)s အဖြစ်အဖြစ်အဖြစ်ဖြစ်ပါတယ်။"
+
+msgid "The submitted file is empty."
+msgstr "တင်သွင်းသော ဖိုင်သည် အလွတ်ဖြစ်နေသည်။"
+
+msgid "The two password fields didn’t match."
+msgstr "ထည့်သွင်းထားသော စကားဝှက်နှစ်ခု မကိုက်ညီပါ။"
+
+msgid "This field cannot be blank."
+msgstr "ဤအကွက်ကို အလွတ်ထား၍ မရပါ။"
+
+msgid "This field cannot be null."
+msgstr "အဆိုပါအဆိုပါ Null ကိုမရှိပါတယ်."
+
+msgid "This field is required."
+msgstr "ဤအကွက်ကို ဖြည့်ရန် လိုအပ်သည်။"
+
+msgid "This password is entirely numeric."
+msgstr "ဤစကားဝှက်တွင် ဂဏန်းများသာ ပါဝင်သည်။"
+
+msgid "This password is too common."
+msgstr "ဤစကားဝှက်ကို အသုံးများလွန်းပါသည်။"
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "အဆိုပါ password ကိုအလွန်အလွန် အလွန် အမြတ်။ ဒါဟာအချိန်မဟုတ် %d အကွက်ကိုအတူပါလိမ့်မယ်။"
+
+msgid "Upload a valid image. The file you uploaded was either not an image or a corrupted image."
+msgstr "သင် upload လုပ်ထားသော file ကို သင်တစ်ဦး image ကိုသို့မဟုတ်အခြားအခြားပုံကိုဖြစ်ပါသည်."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "အကြံပြုချက် %(value)r အဆိုပါအချိန်မှာတော့ အဆိုပါ အချိန်တွင် အဆိုပါ မူလစာမျက်နှာကို အဆိုပါ လုပ်ထားပါဘူး."
+
+msgid "Your old password was entered incorrectly. Please enter it again."
+msgstr "စကားဝှက်အဟောင်း မမှန်ပါ။ ပြန်ထည့်ပါ။"
+
+msgid "Your password can’t be a commonly used password."
+msgstr "သင့်ရဲ့ password ကိုအသုံးပြုသူဖြစ်နိုင်မဟုတ်."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "သင့်ရဲ့ password ကိုအလွန်အချိန်မရှိပါတယ်."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "သင့်ရဲ့ password ကိုသင့်ရဲ့အခြားအခြားသင့်ရဲ့ကိုယ်ပိုင်အနည်းပညာများနှင့်အတူအတူအဖြစ်နိုင်ပါတယ်."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "သင့်ရဲ့ password ကိုအနည်းငယ် %(min_length)d အကွက်ကိုဖုံးပါတယ်."
+
+msgid "email address"
+msgstr "အဆိုပါ email address ကို"
+
+msgid "first name"
+msgstr "အဆိုပါ First Name"
+
+msgid "last name"
+msgstr "အဆိုပါအမည်"
+
+msgid "username"
+msgstr "အဆိုပါ User Name"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” သည်အကြံပြုချက်ဖြစ်ပါသည်."
+
+msgid "Mon"
+msgstr "တနင်္လာ"
+
+msgid "Tuesday"
+msgstr "အင်္ဂါ"
+
+msgid "Tue"
+msgstr "အင်္ဂါ"
+
+msgid "Wednesday"
+msgstr "ဗုဒ္ဓဟူး"
+
+msgid "Wed"
+msgstr "ဗုဒ္ဓဟူး"
+
+msgid "Thursday"
+msgstr "ကြာသပတေး"
+
+msgid "Thu"
+msgstr "ကြာသပတေး"
+
+msgid "Friday"
+msgstr "သောကြာ"
+
+msgid "Fri"
+msgstr "သောကြာ"
+
+msgid "Saturday"
+msgstr "စနေ"
+
+msgid "Sat"
+msgstr "စနေ"
+
+msgid "Sunday"
+msgstr "တနင်္ဂနွေ"
+
+msgid "Sun"
+msgstr "တနင်္ဂနွေ"
+
+msgid "January"
+msgstr "ဇန်နဝါရီ"
+
+msgid "jan"
+msgstr "ဇန်"
+
+msgctxt "alt. month"
+msgid "January"
+msgstr "ဇန်နဝါရီ"
+
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "ဇန်"
+
+msgid "February"
+msgstr "ဖေဖော်ဝါရီ"
+
+msgid "feb"
+msgstr "ဖေ"
+
+msgctxt "alt. month"
+msgid "February"
+msgstr "ဖေဖော်ဝါရီ"
+
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "ဖေ"
+
+msgid "March"
+msgstr "မတ်"
+
+msgid "mar"
+msgstr "မတ်"
+
+msgctxt "alt. month"
+msgid "March"
+msgstr "မတ်"
+
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "မတ်"
+
+msgid "April"
+msgstr "ဧပြီ"
+
+msgid "apr"
+msgstr "ဧ"
+
+msgctxt "alt. month"
+msgid "April"
+msgstr "ဧပြီ"
+
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "ဧ"
+
+msgid "May"
+msgstr "မေ"
+
+msgid "may"
+msgstr "မေ"
+
+msgctxt "alt. month"
+msgid "May"
+msgstr "မေ"
+
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "မေ"
+
+msgid "June"
+msgstr "ဇွန်"
+
+msgid "jun"
+msgstr "ဇွန်"
+
+msgctxt "alt. month"
+msgid "June"
+msgstr "ဇွန်"
+
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "ဇွန်"
+
+msgid "July"
+msgstr "ဇူလိုင်"
+
+msgid "jul"
+msgstr "ဇူ"
+
+msgctxt "alt. month"
+msgid "July"
+msgstr "ဇူလိုင်"
+
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "ဇူ"
+
+msgid "August"
+msgstr "ဩဂုတ်"
+
+msgid "aug"
+msgstr "ဩ"
+
+msgctxt "alt. month"
+msgid "August"
+msgstr "ဩဂုတ်"
+
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "ဩ"
+
+msgid "September"
+msgstr "စက်တင်ဘာ"
+
+msgid "sep"
+msgstr "စက်"
+
+msgctxt "alt. month"
+msgid "September"
+msgstr "စက်တင်ဘာ"
+
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "စက်"
+
+msgid "October"
+msgstr "အောက်တိုဘာ"
+
+msgid "oct"
+msgstr "အောက်"
+
+msgctxt "alt. month"
+msgid "October"
+msgstr "အောက်တိုဘာ"
+
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "အောက်"
+
+msgid "November"
+msgstr "နိုဝင်ဘာ"
+
+msgid "nov"
+msgstr "နို"
+
+msgctxt "alt. month"
+msgid "November"
+msgstr "နိုဝင်ဘာ"
+
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "နို"
+
+msgid "December"
+msgstr "ဒီဇင်ဘာ"
+
+msgid "dec"
+msgstr "ဒီ"
+
+msgctxt "alt. month"
+msgid "December"
+msgstr "ဒီဇင်ဘာ"
+
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "ဒီ"

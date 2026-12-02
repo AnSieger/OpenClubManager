@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "അവലോകനം"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "അംഗങ്ങൾ"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "കുടുംബങ്ങൾ"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "ഗ്രൂപ്പുകൾ"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "പരിപാടികൾ"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "ക്ലബ് വാർത്തകൾ"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "ചുമതലകൾ"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "ഡ്യൂട്ടി പട്ടിക"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "യോഗങ്ങളുടെ നടപടിക്കുറിപ്പുകൾ"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "അംഗത്വ ഫീസും ധനകാര്യവും"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "ജന്മദിനങ്ങൾ"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "ആക്സസ് ലഭ്യമല്ല"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "പേജ് കണ്ടെത്താനായില്ല"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "താൽക്കാലികമായി ലഭ്യമല്ല"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "{curly braces}-നുള്ളിൽ നൽകിയിട്ടുള്ള പ്ലേസ്‌ഹോൾഡറുകൾ മാത്രമേ അനുവദനീയമാകൂ. ഫോർമാറ്റിംഗോ അറ്റ്രിബ്യൂട്ടുകളോ കോഡോ അനുവദനീയമല്ല."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "ക്ലബ് IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "സേവ് ചെയ്ത IBAN നിലനിർത്താൻ ഒഴിച്ചിടുക."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "DE പോലെ രണ്ട് അക്ഷരമുള്ള ISO രാജ്യ കോഡ് നൽകുക."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1–10 അക്ഷരങ്ങൾ, അക്കങ്ങൾ അല്ലെങ്കിൽ ഹൈഫനുകൾ ഉപയോഗിക്കുക."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "അക്കൗണ്ട് ഉടമയുടെ IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "പുതിയ മാൻഡേറ്റിന് ഇത് ആവശ്യമാണ്. സേവ് ചെയ്ത IBAN നിലനിർത്താൻ ഇത് ശൂന്യമായി വിടുക."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "അക്കൗണ്ട് ഉടമയുമായി കുറഞ്ഞ നോട്ടീസ് കാലാവധി സമ്മതിച്ചിട്ടുണ്ട്"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "സാധുവായ ഒരു മാൻഡേറ്റ് ഉണ്ടെങ്കിൽ മാത്രം ഇത് പ്രവർത്തനക്ഷമമാക്കുക. ഒപ്പിട്ട മാൻഡേറ്റ് പ്രത്യേകം സൂക്ഷിക്കുക."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "നിരസിക്കപ്പെട്ടതോ തിരിച്ചയച്ചതോ ആയ കളക്ഷനുകൾ ഉൾപ്പെടെ ബാങ്കിലേക്ക് സമർപ്പിച്ച യഥാർത്ഥ തീയതി നൽകുക. XML ഡൗൺലോഡ് ചെയ്യുന്നത് സമർപ്പണമായി കണക്കാക്കില്ല."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "രണ്ട് അക്ഷരമുള്ള ISO രാജ്യ കോഡ് നൽകുക."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "മാൻഡേറ്റ് തീയതി ഭാവിയിലുള്ളതാകാൻ പാടില്ല."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "മാൻഡേറ്റ് തീയതിക്കും ഇന്നത്തെ തീയതിക്കും ഇടയിലുള്ള ഒരു ബാങ്ക് സബ്മിഷൻ തീയതി നൽകുക."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "കുറഞ്ഞ അറിയിപ്പ് കാലയളവിനുള്ളതിനുള്ള (notification period) കരാർ സ്ഥിരീകരിക്കുക."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "ഈ മാൻഡേറ്റ് (mandate) കത്തുകളിലോ എക്സ്പോർട്ടുകളിലോ ഇതിനകം ഉപയോഗിച്ചിട്ടുണ്ട്. ഇതിന്റെ ഐഡന്റിറ്റിയിൽ മാറ്റം വരുത്താൻ പ്രത്യേക മാൻഡേറ്റ് മാറ്റൽ പ്രക്രിയ ആവശ്യമാണ്, ഇവിടെ മാറ്റങ്ങൾ വരുത്താൻ കഴിയില്ല."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "സംഭാവനകൾ തിരഞ്ഞെടുക്കുക"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "500-ൽ കൂടുതൽ വിഹിതങ്ങൾ തിരഞ്ഞെടുക്കരുത്."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "കത്തിൽ പറഞ്ഞിരിക്കുന്ന പേയ്‌മെന്റ് രീതി"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "ബാങ്ക് കൈമാറ്റം"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA ഡയറക്ട് ഡെബിറ്റ് / പ്രീ-നോട്ടിഫിക്കേഷൻ"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "ഇമെയിൽ വിഷയം"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "ചെറിയ ഇമെയിൽ സന്ദേശം"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "വിഷയത്തിൽ (Subject) വരികൾക്കിടയിൽ ഇടവേളകൾ (line breaks) പാടില്ല."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "ഒരു ഇമെയിൽ ബാച്ചിൽ 100-ൽ കൂടുതൽ വിഹിതങ്ങൾ തിരഞ്ഞെടുക്കരുത്."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "നിലവിൽ ഉപയോഗത്തിലുള്ള ഒരു ക്രെഡിറ്റർ ഐഡന്റിഫയർ മാറ്റാൻ കഴിയില്ല. ക്രെഡിറ്റർ മാറ്റണമെങ്കിൽ പുതിയ മാൻഡേറ്റുകൾ ആവശ്യമാണ്."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "ഫിനാൻസ് ടെംപ്ലേറ്റ് പുതുക്കി"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "ബാങ്ക് വിവരങ്ങളും കത്ത് ടെംപ്ലേറ്റും സേവ് ചെയ്തു."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "ബാങ്ക് വിവരങ്ങളും ലെറ്റർ ടെംപ്ലേറ്റും"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA മാൻഡേറ്റ് പുതുക്കി"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA മാൻഡേറ്റ് രേഖപ്പെടുത്തി"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA മാൻഡേറ്റ് സേവ് ചെയ്തു."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA മാൻഡേറ്റ് എഡിറ്റ് ചെയ്യുക"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA മാൻഡേറ്റ് സൃഷ്ടിക്കുക"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "തിരഞ്ഞെടുത്ത ഒരു വിഹിതത്തിന് (contribution) നിലവിൽ മറ്റൊരു പേയ്‌മെന്റ് രീതിയിലുള്ള കത്ത് ഉണ്ട്. യഥാർത്ഥ പേയ്‌മെന്റ് രീതി തിരഞ്ഞെടുക്കുക."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "പ്രിവ്യൂ"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "വിഹിത കത്തുകൾ തയ്യാറാക്കി"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "ഇൻവോയ്സ് സൃഷ്ടിക്കുക"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "നിങ്ങളുടെ അംഗത്വ ഫീസ്"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"നമസ്കാരം,\n"
+"\n"
+"നിങ്ങളുടെ കോൺട്രിബ്യൂഷൻ കത്ത് ഇതിനോടൊപ്പം ചേർത്തിട്ടുണ്ട്. ഞങ്ങളുടെ ക്ലബ്ബിനെ പിന്തുണയ്ക്കുന്നതിന് നന്ദി.\n"
+"\n"
+"സ്നേഹാദരങ്ങളോടെ,\n"
+"ബോർഡ്"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "അടച്ച സംഭാവനകൾ ഇമെയിൽ ചെയ്യാൻ കഴിയില്ല."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "തിരഞ്ഞെടുത്ത ഒരു വിഹിതത്തിനായി ഇമെയിൽ ഡെലിവറി നിലവിലുണ്ട്. കത്ത് ആർക്കൈവിൽ (letter archive) അതിന്റെ സ്റ്റാറ്റസ് പരിശോധിക്കുക."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "ലിസ്റ്റിലുള്ള സ്വീകർത്താക്കൾക്ക് അയക്കുന്നത് സ്ഥിരീകരിക്കുക."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "സംഭാവന സംബന്ധിച്ച ഇമെയിലുകൾ ക്യൂ ചെയ്തിട്ടുണ്ട്. കത്തുകളുടെ ആർക്കൈവിൽ (letter archive) അവയുടെ നിലവിലെ അവസ്ഥ പരിശോധിക്കുക."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "ഇമെയിൽ വഴി ഇൻവോയിസുകൾ"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "ഈ ഡെലിവറി വീണ്ടും ക്യൂ ചെയ്യാനാവില്ല."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "വീണ്ടും അയക്കുന്നത് സ്ഥിരീകരിക്കുക. ഡെലിവറി സ്റ്റാറ്റസ് അനിശ്ചിതത്വത്തിലാണെങ്കിൽ, ഇമെയിലുകൾ ആവർത്തിച്ചു ലഭിക്കാൻ സാധ്യതയുണ്ട്."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "വിഹിതത്തിനായുള്ള ഇമെയിൽ വീണ്ടും ക്യൂവിൽ ചേർത്തു"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "ഡെലിവറി വീണ്ടും ക്യൂവിൽ ചേർത്തു."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "കത്തുകളും SEPA എക്സ്പോർട്ടുകളും"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "സംഭാവന കത്ത് ഡൗൺലോഡ് ചെയ്തു"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML എക്‌സ്‌പോർട്ട് ചെയ്തു"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML ഫയൽ സൃഷ്ടിക്കുക"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML വീണ്ടും ഡൗൺലോഡ് ചെയ്തു"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "ഫയൽ സമർപ്പിച്ചിട്ടില്ലെന്നോ അല്ലെങ്കിൽ ബാങ്ക് അത് പൂർണ്ണമായും നിരസിച്ചെന്നോ ഉറപ്പുവരുത്തുക."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "SEPA എക്‌സ്‌പോർട്ട് ആപ്പിൽ നിന്ന് ഒഴിവാക്കി"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "കയറ്റുമതി ആപ്പിൽ റദ്ദാക്കി. ബാങ്കിന് നൽകിയ നിർദേശങ്ങളൊന്നും ഇതിലൂടെ റദ്ദാകില്ല. അംഗത്വ ഫീസ് വിവരങ്ങൾ വീണ്ടും കയറ്റുമതി ചെയ്യാം."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "കുടുംബം"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "രക്ഷാകർത്താക്കൾ"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "സംഘത്തലവൻ"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "ഗ്രൂപ്പ്"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "റോൾ"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "ഗ്രൂപ്പ് അംഗങ്ങൾ"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA പ്രീ-നോട്ടിഫിക്കേഷൻ അയച്ച യഥാർത്ഥ തീയതി. PDF ജനറേറ്റ് ചെയ്യുന്നത് നോട്ടിഫിക്കേഷൻ അയക്കുന്നതിന് തുല്യമല്ല."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "നിലവിലുള്ള ഒരു വിഹിത കത്ത് (contribution letter) അല്ലെങ്കിൽ SEPA എക്സ്പോർട്ട് ഉപയോഗിച്ച് ലോക്ക് ചെയ്തിരിക്കുന്നു."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "അവസാന തീയതി ആരംഭ തീയതിക്ക് ശേഷമായിരിക്കണം."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "ജനന തീയതി ഭാവിയിലുള്ളതാകാൻ പാടില്ല."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "തുക നെഗറ്റീവ് ആകാൻ പാടില്ല."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "ശരിയായ സംഭാവന വർഷം നൽകുക."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "അയക്കേണ്ട തീയതി ഭാവിയിലുള്ളതാകാൻ പാടില്ല."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "അസാധുവായ അംഗം."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "ആദ്യ പേര്"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "കുടുംബപ്പേര്"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "പാസ്‌വേഡ്"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "കുറഞ്ഞത് 12 അക്ഷരങ്ങൾ വേണം. ഈ ആപ്ലിക്കേഷനായി ഒരു യുണീക് പാസ്‌വേഡ് ഉപയോഗിക്കുക."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "പാസ്‌വേഡുകൾ തമ്മിൽ യോജിക്കുന്നില്ല."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "അംഗം"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "ക്ലബ് ലോഗോ"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG അല്ലെങ്കിൽ WebP, പരമാവധി 2 MB, 4 മില്യൺ പിക്സൽ വരെ. സുതാര്യത (Transparency) നിലനിർത്തുന്നു."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: സാധുവായ ഒരു ഇമെയിൽ വിലാസം ലഭ്യമല്ല."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "വിഹിതത്തിനായുള്ള ഇമെയിൽ ക്യൂവിൽ"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "വിഹിതത്തിനായുള്ള ഇമെയിൽ മെയിൽ സെർവർ സ്വീകരിച്ചു"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "വിഹിതത്തിനായുള്ള ഇമെയിൽ അയക്കുന്നതിൽ അനിശ്ചിതത്വം"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "വിഹിതത്തിനായുള്ള ഇമെയിൽ അയച്ചില്ല"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "വിഹിത കത്തുകൾക്ക് പോസിറ്റീവ് തുക ആവശ്യമാണ്."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "വിഹിതവും അംഗവും ഒരേ ക്ലബ്ബിൽപ്പെട്ടതായിരിക്കണം."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: പോസ്റ്റൽ വിലാസം ലഭ്യമല്ല."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "ആദ്യം ലെറ്റർ സെറ്റിംഗ്‌സിൽ അക്കൗണ്ട് ഉടമയുടെ പേര്, അയക്കുന്ന ആളുടെ വിലാസം, ക്ലബ്ബിന്റെ IBAN എന്നിവ ചേർക്കുക."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "പൂർത്തിയാക്കിയ കത്ത് വളരെ ദൈർഘ്യമേറിയതാണ്. ടെക്സ്റ്റ് ചുരുക്കുകയോ ആവർത്തിച്ചുള്ള പ്ലേസ്‌ഹോൾഡറുകൾ ഒഴിവാക്കുകയോ ചെയ്യുക."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA മാൻഡേറ്റ് ലഭ്യമല്ല."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: സജീവമായ മാൻഡേറ്റ് ഇല്ല."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "പണം ലഭിക്കേണ്ട കക്ഷിയുടെ തിരിച്ചറിയൽ നമ്പർ നൽകിയിട്ടില്ല."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "ലോഗോയുടെ വലിപ്പം 2 MB-യിൽ കൂടാൻ പാടില്ല."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "ലോഗോയ്ക്ക് പരമാവധി 4 മില്യൺ പിക്സലുകൾ മാത്രമേ പാടുള്ളൂ, കൂടാതെ ഓരോ വശത്തും 8192 പിക്സലുകൾക്ക് മുകളിൽ പാടില്ല."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "ക്ലബ്ബ് ലോഗോയായി ഒരു സ്റ്റിൽ ഇമേജ് ഉപയോഗിക്കുക."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "ശരിയായ PNG, JPEG അല്ലെങ്കിൽ WebP ഫയൽ അപ്‌ലോഡ് ചെയ്യുക. SVG അല്ലെങ്കിൽ മറ്റ് ഫയൽ ഫോർമാറ്റുകൾ അനുവദനീയമല്ല."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "ക്ലബ്ബ് പേര്"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "നഗരം / സ്ഥലം"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "കാര്യനിർവഹണം"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "ഭരണസമിതി"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "ഖജാൻജി"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "സെക്രട്ടറി"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "കുടുംബപ്പേര്"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "ഇമെയിൽ"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "ഫോൺ"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "വിലാസം"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "ജനനത്തീയതി"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "ചേർന്ന തീയതി"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "അംഗത്വ നമ്പർ"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "നില"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "സജീവം"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "പാസീവ്"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "ഇടത്"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "ഗ്രൂപ്പിന്റെ പേര്"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "വിവരണം"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "ശ്രോതാക്കൾ"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "എല്ലാ അംഗങ്ങളും"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "തലക്കെട്ട്"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "ആരംഭിക്കുക"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "അവസാനം"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "വിഭാഗം"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "യോഗം"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "പരിശീലനം"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "ഇവന്റ്"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "മറ്റുള്ളവ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "സ്വീകരിക്കുക"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "ഒരുപക്ഷേ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "നിരസിക്കുക"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "വാർത്താ ലേഖനം"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "ടാസ്ക്"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "അവസാന തീയതി"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "ആരോ സമർപ്പിച്ചു"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "തീർപ്പാകാത്തത്"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "നടന്നുകൊണ്ടിരിക്കുന്നു"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "പൂർത്തിയായി"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "മുൻഗണന"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "സാധാരണ"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "ഉയർന്നത്"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "മീറ്റിംഗ് മിനിറ്റ്സിൽ നിന്ന്"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "ഡ്യൂട്ടി"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "ആരോ സമർപ്പിച്ചു"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "തീയതി"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "യോഗത്തിന്റെ നടപടിക്കുറിപ്പ്"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "ഡ്രാഫ്റ്റ്"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "അംഗീകരിച്ചിരിക്കുന്നു"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "ആർക്കൈവ് ചെയ്തവ"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "ഫീ തരം"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "വാർഷിക ഫീസ് (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "തുക (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "വിഹിത വർഷം"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "അടച്ചത്"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "മുൻ അറിയിപ്പ് അയച്ചത്"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "അക്കൗണ്ട് ഉടമ / പണം ലഭിക്കേണ്ട കക്ഷി"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "തെരുവ്"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "വീട്ടുനമ്പർ"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "പോസ്റ്റൽ കോഡ്"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "രാജ്യത്തിന്റെ കോഡ്"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (EEA പരിധിയിൽ നിർബന്ധമില്ല)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "പണം ലഭിക്കേണ്ട കക്ഷിയുടെ തിരിച്ചറിയൽ നമ്പർ"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "നമ്പർ പ്രിഫിക്സ്"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "ടെംപ്ലേറ്റ് വിഷയം"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "ലെറ്റർ ടെംപ്ലേറ്റ്"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "ക്ലോസിംഗും അയക്കുന്നയാളും"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "ആവർത്തിച്ചുള്ളത് (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "ആദ്യ ശേഖരണം (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "ഒറ്റത്തവണ (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "അവസാന ശേഖരണം (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "അക്കൗണ്ട് ഉടമ"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "മാൻഡേറ്റ് റഫറൻസ്"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "സൈൻ ഇൻ ചെയ്തു"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "കളക്ഷൻ ക്രമം"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "അക്കൗണ്ട് ഉടമയുടെ തെരുവ്"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "അക്കൗണ്ട് ഉടമയുടെ നഗരം"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "സമ്മതിച്ച നോട്ടീസ് കാലാവധി (കലണ്ടർ ദിവസങ്ങൾ)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "ബാങ്കിലേക്കുള്ള അവസാന സമർപ്പണം"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "മാൻഡേറ്റ് നിലവിലുണ്ട്, സജീവവുമാണ്"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "ക്യൂവിൽ"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "അയച്ചുകൊണ്ടിരിക്കുന്നു"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "മെയിൽ സെർവർ സ്വീകരിച്ചു"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "അയച്ചിട്ടില്ല"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "ഡെലിവറി അനിശ്ചിതത്വത്തിലാണ്"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "ഇവന്റ്"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "സംഭാവന"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "ഫീ തരങ്ങൾ"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "ശരിയായ IBAN നൽകുക."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "അസാധുവായ IBAN ദൈർഘ്യമോ SEPA രാജ്യ കോഡോ."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "ഈ IBAN-ന്റെ നാഷണൽ അക്കൗണ്ട് ഭാഗത്ത് അക്കങ്ങൾ മാത്രമേ പാടുള്ളൂ."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN ചെക്ക്സം (checksum) അസാധുവാണ്."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "ISO 9362 ഫോർമാറ്റിലുള്ള ഒരു BIC-ക്ക് 8 അല്ലെങ്കിൽ 11 അക്ഷരങ്ങൾ ഉണ്ടായിരിക്കണം."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "ശരിയായ ക്രെഡിറ്റർ ഐഡന്റിഫയർ നൽകുക."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "ഒരു ജർമ്മൻ ക്രെഡിറ്റർ ഐഡന്റിഫയറിൽ 18 അക്ഷരങ്ങളുണ്ട്."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "ക്രെഡിറ്റർ ഐഡന്റിഫയർ ചെക്ക്സം (checksum) അസാധുവാണ്."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "റഫറൻസുകൾക്ക് അനുവദനീയമായ 1–35 SEPA അക്ഷരങ്ങൾ ആവശ്യമാണ് (Umlauts ഇല്ലാതെ)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "റഫറൻസിന്റെ തുടക്കത്തിലോ അവസാനത്തിലോ സ്പേസോ സ്ലാഷോ പാടില്ല. അതിൽ // ഉണ്ടായിരിക്കാനും പാടില്ല."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "ഒരു SEPA ടെക്സ്റ്റിൽ അസാധുവായ അക്ഷരങ്ങളുണ്ട് അല്ലെങ്കിൽ അത് %(maximum)s അക്ഷരങ്ങൾ കവിയുന്നു. പേരുകളും വിലാസങ്ങളും പേയ്‌മെന്റ് റഫറൻസുകളും പരിശോധിക്കുക."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "പണം ലഭിക്കേണ്ട കക്ഷിയുടെ വിലാസത്തിൽ പട്ടണവും ISO രാജ്യകോഡും വേണം."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ഈ എക്‌സ്‌പോർട്ട് പ്രൊഫൈലിന് ക്രെഡിറ്റർ അക്കൗണ്ടിനായി ഒരു BIC ആവശ്യമാണ്."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": വിഹിതം രണ്ടുതവണ തിരഞ്ഞെടുത്തു."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "ഒരു വിഹിതമോ അല്ലെങ്കിൽ അതുമായി ബന്ധപ്പെട്ട റെക്കോർഡുകളോ മറ്റൊരു ക്ലബ്ബിൽപ്പെട്ടതാണ്."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": വിഹിതം ഇതിനകം അടച്ചു കഴിഞ്ഞു."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": വിഹിതം ഇതിനകം എക്‌സ്‌പോർട്ട് ചെയ്തിട്ടുണ്ട്. നിലവിലുള്ള ഫയൽ വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": ഡയറക്ട് ഡെബിറ്റ് തുക €0.01 നും €999,999,999.99 നും ഇടയിലായിരിക്കണം."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": കാലാവധി അവസാനിക്കുന്ന തീയതി ഭാവിയിലെ ഒരു TARGET പ്രവൃത്തിദിവസം ആയിരിക്കണം."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": SEPA മാൻഡേറ്റ് നിലവിലില്ല."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "മാൻഡേറ്റ് മറ്റൊരു ക്ലബ്ബിന്റേതാണ്."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "മാൻഡേറ്റ് പ്രവർത്തനരഹിതമോ റദ്ദാക്കപ്പെട്ടതോ ആണ്."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "ഈ വൺ-ഓഫ്/അവസാന മാൻഡേറ്റ് ഇതിനകം എക്സ്പോർട്ട് ചെയ്തിട്ടുണ്ട്."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "അക്കൗണ്ട് ഉടമയുടെ വിലാസത്തിൽ നഗരവും ISO രാജ്യ കോഡും ആവശ്യമാണ്."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ഈ എക്‌സ്‌പോർട്ട് പ്രൊഫൈലിന് ഈ അക്കൗണ്ടിനായി ഒരു BIC ആവശ്യമാണ്."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "മാൻഡേറ്റ് തീയതി ഭാവിയിലുള്ളതാണ്."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "അവസാന ബാങ്ക് സബ്മിഷൻ തീയതി തെറ്റാണ്."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "മാൻഡേറ്റ് കുറഞ്ഞത് 36 മാസമായി ഉപയോഗിച്ചിട്ടില്ല."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "കളക്ഷൻ ക്രമം തെറ്റാണ്."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "അറിയിപ്പ് കാലയളവ് 1–14 കലണ്ടർ ദിവസങ്ങൾ ആയിരിക്കണം."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "മുൻ അറിയിപ്പ് അയക്കേണ്ട തീയതി വിട്ടുപോയി അല്ലെങ്കിൽ അറിയിപ്പ് കാലയളവ് പാലിക്കപ്പെട്ടിട്ടില്ല."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "ഒരു ഒറ്റത്തവണ/അവസാന മാനിഡേറ്റിൽ ഒരു എക്‌സ്‌പോർട്ടിന് ഒരു വിഹിതം മാത്രമേ ഉൾക്കൊള്ളാൻ കഴിയൂ."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "കുറഞ്ഞത് ഒരു ഓപ്പൺ വിഹിതമെങ്കിലും തിരഞ്ഞെടുക്കുക."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "ഒരു എക്‌സ്‌പോർട്ടിൽ 500-ൽ കൂടുതൽ വിഹിതങ്ങൾ (contributions) പാടില്ല."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA വാലിഡേഷൻ സ്കീമ വിട്ടുപോയിരിക്കുന്നു അല്ലെങ്കിൽ അസാധുവാണ്. സെർവർ അഡ്മിനിസ്ട്രേറ്ററെ ബന്ധപ്പെടുക."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "ഫയൽ DK വാലിഡേഷൻ സ്കീമയുമായി പൊരുത്തപ്പെടുന്നില്ല. ക്രെഡിറ്റർ, മാൻഡേറ്റ് വിവരങ്ങൾ പരിശോധിക്കുക."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "അസൈൻ ചെയ്തിട്ടില്ല"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s രേഖ"
+msgstr[1] "%(counter)s രേഖകൾ"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "സൈൻ ഇൻ ചെയ്യാൻ ശ്രമിച്ച തവണകൾ കൂടുതലാണ്. 15 മിനിറ്റിനുശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "സൈൻ-ഇൻ"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "സൈൻ ഇൻ ചെയ്യാനായില്ല"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "സൈൻ-ഇൻ പരാജയപ്പെട്ടു. ഇമെയിലും പാസ്‌വേഡും പരിശോധിക്കുക."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "സൈൻ ഔട്ട്"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "ധാരാളം ശ്രമങ്ങൾ നടന്നു. പിന്നീട് ശ്രമിക്കുക."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "ഈ ക്ഷണം അസാധുവോ, കാലാവധി കഴിഞ്ഞതോ അല്ലെങ്കിൽ ഇതിനകം ഉപയോഗിച്ചതോ ആണ്."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "ഈ ഇമെയിലിൽ നിലവിൽ ഒരു അക്കൗണ്ട് ഉണ്ട്. ആദ്യം സൈൻ ഇൻ ചെയ്ത ശേഷം ക്ഷണം വീണ്ടും തുറക്കുക."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "ഈ ഇമെയിലിൽ നിലവിൽ ഒരു അക്കൗണ്ട് ഉണ്ട്. ആദ്യം സൈൻ ഇൻ ചെയ്യുക."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "ക്ഷണം സ്വീകരിച്ചു"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "സ്വാഗതം! നിങ്ങളുടെ ആക്‌സസ് സജ്ജീകരിച്ചു."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "അടച്ചത്"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "പുതുക്കി"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "സൃഷ്ടിച്ചത്"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s സേവ് ചെയ്തു."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "%(resource)s തിരുത്തുക"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "%(resource)s നിർമ്മിക്കുക"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "എക്സ്പോർട്ട് ചെയ്ത വിഹിതങ്ങൾ (contributions) നീക്കം ചെയ്യാൻ കഴിയില്ല. അനുയോജ്യമാണെങ്കിൽ ആദ്യം ആപ്പിലെ എക്സ്പോർട്ട് ഒഴിവാക്കുക."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "അംഗം വിട്ടുപോയി"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "നീക്കം ചെയ്തു"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "മാറ്റങ്ങൾ സേവ് ചെയ്തു."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "ഈ റെക്കോർഡ് ഇപ്പോഴും വിഹിതങ്ങൾക്കായി (contributions) ഉപയോഗിക്കുന്നുണ്ട്, അതിനാൽ ഇത് നീക്കം ചെയ്യാൻ കഴിയില്ല."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "പുറപ്പെടുന്ന സമയം രേഖപ്പെടുത്തുക"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "ആർക്കൈവിലേക്ക് മാറ്റുക"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "രേഖ നീക്കം ചെയ്യുക"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "പരിപാടിക്ക് നൽകിയ മറുപടി"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "നിങ്ങളുടെ മറുപടി സേവ് ചെയ്തിട്ടുണ്ട്."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "ടാസ്ക് സ്റ്റാറ്റസ് പുതുക്കി"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ പുതുക്കി"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ സേവ് ചെയ്തു."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · കോൺടാക്റ്റ് വിവരങ്ങൾ"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "ക്ലബ് സൃഷ്ടിച്ചു"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "ക്ലബ്ബിന്റെ പേര് നൽകുക. ഒരു ദിവസം പരമാവധി മൂന്ന് ക്ലബ്ബുകൾ സൃഷ്ടിക്കാം."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "നിങ്ങളുടെ ക്ലബ്ബുകൾ"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "ക്ലബ് & ആക്സസ്"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "ക്ലബ്ബ് ലോഗോ നീക്കം ചെയ്തു"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "ക്ലബ് ലോഗോ നീക്കം ചെയ്തു."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "ക്ലബ് ലോഗോ മാറ്റി"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "ക്ലബ് ലോഗോ സേവ് ചെയ്തു."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "ക്ഷണം സൃഷ്ടിച്ചു"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "ക്ഷണം റദ്ദാക്കി"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "അവസാന അഡ്മിനിസ്ട്രേറ്റർക്ക് ആക്സസ് നിലനിർത്തേണ്ടതുണ്ട്."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "പ്രവേശനത്തിനുള്ള ചുമതല പുതുക്കി"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "റോൾ സേവ് ചെയ്തു."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "ക്ലബ് ആക്സസ് റദ്ദാക്കി"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "ക്ലബ്ബ് ആക്സസ് അവസാനിച്ചു. വ്യക്തിഗത അക്കൗണ്ടും ക്ലബ്ബ് വിവരങ്ങളും നിലനിർത്തിയിട്ടുണ്ട്."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "ക്ലബ്ബിലേക്കുള്ള പ്രവേശനാനുമതി അവസാനിപ്പിക്കുക"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "ധാരാളം ശ്രമങ്ങൾ നടന്നു. 15 മിനിറ്റിനുശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "പാസ്‌വേഡ് മാറ്റി"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "പാസ്‌വേഡ് മാറ്റി. മറ്റ് സെഷനുകൾ റദ്ദാക്കപ്പെട്ടു."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "അസാധുവായ പാസ്‌വേഡ് അല്ലെങ്കിൽ ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ ഇതിനകം പ്രവർത്തനസജ്ജമാണ്."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ പ്രവർത്തനസജ്ജമാണ്"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ ഇപ്പോൾ പ്രവർത്തനസജ്ജമായി."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "കോഡ് തെറ്റാണ്. വീണ്ടും ശ്രമിക്കുക."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "നിങ്ങളുടെ ക്ലബ് റോളിൽ രണ്ട് ഘട്ടത്തിലുള്ള സംരക്ഷണ സംവിധാനം (two-factor authentication) ആവശ്യമാണ്."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ പ്രവർത്തനരഹിതമാണ്"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "പാസ്‌വേഡോ കോഡോ തെറ്റാണ്."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "എന്റെ അക്കൗണ്ട്"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "ജന്മദിനം"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "പ്രായം"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "പ്രധാന ജന്മദിനം"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "അതെ"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "ജന്മദിനങ്ങൾ %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "എക്‌സ്‌പോർട്ട് ചെയ്യുക "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "റെക്കോർഡുകൾ ലഭ്യമല്ല."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "ആദ്യം നിലവിലെ ക്ലബ്ബിനായി ഒരു ഫയൽ പരിശോധിക്കുക."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "ഡാറ്റയിൽ മാറ്റം വന്നിട്ടുണ്ട്. ഫയൽ വീണ്ടും പരിശോധിക്കുക."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "ഇംപോർട്ട് ചെയ്തു"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s അംഗത്തെ ഇറക്കുമതി ചെയ്തു."
+msgstr[1] "%(count)s അംഗങ്ങളെ ഇറക്കുമതി ചെയ്തു."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "ഇംപോർട്ട് റദ്ദാക്കി. ഒരു ഡാറ്റയും ഇംപോർട്ട് ചെയ്തിട്ടില്ല. അംഗത്വ നമ്പറുകളും മറ്റ് വിവരങ്ങളും വീണ്ടും പരിശോധിക്കുക."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "2 MB-യിൽ കൂടുതൽ വലുപ്പമില്ലാത്ത ഒരു XLSX ഫയൽ തിരഞ്ഞെടുക്കുക."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "അൺപാക്ക് ചെയ്ത ഫയൽ വളരെ വലുതാണ്."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "ഒറ്റത്തവണയായി നിങ്ങൾക്ക് പരമാവധി 1,000 അംഗങ്ങളെ ഇറക്കുമതി ചെയ്യാം."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "First name, Last name, Member number എന്നീ കോളങ്ങൾ നിർബന്ധമാണ്."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "ഒരു ഇംപോർട്ടിൽ 1,000 അംഗങ്ങളിൽ കൂടാൻ പാടില്ല."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "വരി %(line)s: ഡ്യൂപ്ലിക്കേറ്റ് മെമ്പർ നമ്പർ."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "വരി %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "ഫയലിൽ അംഗങ്ങൾ ആരുമില്ല."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല. ശരിയായ ഒരു XLSX ഫയൽ ഉപയോഗിക്കുക."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "അംഗങ്ങളെ ഇംപോർട്ട് ചെയ്യുക"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "അഭ്യർത്ഥന സുരക്ഷിതമായി പരിശോധിക്കാൻ കഴിഞ്ഞില്ല. പേജ് റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "അവലോകനത്തിലേക്ക് തിരികെ പോകുക"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "റെക്കോർഡ് ലഭ്യമല്ല."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "ഈ പേജ് നിലവിലില്ല അല്ലെങ്കിൽ നിങ്ങൾക്ക് ഇതിലേക്ക് പ്രവേശനം ലഭ്യമല്ല."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "ആപ്ലിക്കേഷൻ നിലവിൽ ലഭ്യമല്ല."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "നിങ്ങളുടെ ക്ലബ്ബിലേക്ക് സ്വാഗതം"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "നിങ്ങളെ കണ്ടതിൽ സന്തോഷം."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManager-ലേക്ക് സൈൻ ഇൻ ചെയ്യുക."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "ഇമെയിൽ വിലാസം"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "ഓതന്റിക്കേറ്റർ ആപ്പിലെ കോഡ്"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "സൈൻ ഇൻ ചെയ്യുക"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "പാസ്‌വേഡ് മറന്നോ?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "ആക്സസ് ആവശ്യമുണ്ടോ? ഒരു വ്യക്തിഗത ക്ഷണത്തിനായി നിങ്ങളുടെ ക്ലബ് അഡ്മിനിസ്‌ട്രേറ്ററോട് ചോദിക്കുക."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "നിങ്ങളുടെ ഇമെയിലിൽ ഒരു അക്കൗണ്ട് ഉണ്ടെങ്കിൽ ഞങ്ങൾ ഒരു റീസെറ്റ് ലിങ്ക് അയച്ചുതരാം."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "റിക്വസ്റ്റ് ലിങ്ക്"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "സൈൻ ഇൻ ചെയ്യാൻ തിരികെ പോകുക"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "പാസ്‌വേഡ് സേവ് ചെയ്തു."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "നിങ്ങൾക്ക് ഇപ്പോൾ പുതിയ പാസ്‌വേഡ് ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യാം."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "പുതിയ പാസ്‌വേര്‍ഡ്"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "പാസ്‌വേഡ് സേവ് ചെയ്യുക"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "ഈ ലിങ്ക് അസാധുവോ അല്ലെങ്കിൽ കാലാവധി കഴിഞ്ഞതോ ആണ്."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "പുതിയ ലിങ്കിനായി അഭ്യർത്ഥിക്കുക"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "നിങ്ങളുടെ ഇൻബോക്സ് പരിശോധിക്കുക."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "ഈ ഇമെയിലിൽ ഒരു അക്കൗണ്ട് ഉണ്ടെങ്കിൽ, നിങ്ങൾക്ക് ഒരു റീസെറ്റ് ലിങ്ക് ലഭിക്കും. നിങ്ങളുടെ സ്പാം ഫോൾഡറും പരിശോധിക്കുക."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"നിങ്ങളുടെ OpenClubManager അക്കൗണ്ടിനായി പാസ്‌വേഡ് റീസെറ്റ് ചെയ്യാൻ അഭ്യർത്ഥിച്ചു.\n"
+"\n"
+"ഒരു മണിക്കൂറിനുള്ളിൽ ഈ ലിങ്ക് തുറക്കുക:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "നിങ്ങൾ ഒരു പുതിയ പാസ്‌വേഡിനായി അഭ്യർത്ഥിച്ചിട്ടില്ലെങ്കിൽ, നിങ്ങൾ ഒന്നും ചെയ്യേണ്ടതില്ല."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "നിങ്ങളുടെ OpenClubManager പാസ്‌വേഡ് റീസെറ്റ് ചെയ്യുക"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "നിങ്ങളുടെ വ്യക്തിഗത ആക്സസ്"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "ക്ലബിലേക്ക് സ്വാഗതം."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "നിങ്ങളുടെ ആക്‌സസ് സജ്ജീകരിക്കുന്നതിന് ക്ഷണം (invitation) ഉപയോഗിക്കുക."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "ക്ഷണം സ്വീകരിക്കുക"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "ഇതിനകം അക്കൗണ്ട് ഉണ്ടോ?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "ആദ്യം സൈൻ ഇൻ ചെയ്യുക"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "എന്നിട്ട് ഇൻവിറ്റേഷൻ ലിങ്ക് വീണ്ടും തുറക്കുക."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "ഉള്ളടക്കത്തിലേക്ക് പോകുക"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "പ്രധാന നാവിഗേഷൻ"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "മെനു അടയ്ക്കുക"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "നിങ്ങളുടെ ക്ലബ്"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "നിങ്ങളുടെ ക്ലബ്. നിങ്ങളുടെ വിവരങ്ങൾ."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "ഓപ്പൺ സോഴ്സ് · സെൽഫ് ഹോസ്റ്റഡ്"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "സൈൻ ഔട്ട് ചെയ്യുക"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "മെനു തുറക്കുക"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "ഒരുമിച്ച് കൂടുതൽ നേടാം."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "ഓപ്പൺ സോഴ്സ്. നിങ്ങളുടെ ഹാർഡ്‌വെയറിൽ. നിങ്ങളുടെ കൈകളിൽ."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "നിങ്ങളുടെ ക്ലബ് റോളിൽ രണ്ട് ഘട്ടങ്ങളിലായുള്ള प्रमाണം (two-factor authentication) ആവശ്യമാണ്. ക്ലബ് വിവരങ്ങൾ ലഭ്യമാക്കുന്നതിനായി ഇത് സജ്ജീകരിക്കുക."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "ഇതുവരെ പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "നിങ്ങളുടെ ഓതന്റിക്കേറ്റർ ആപ്പിൽ നിന്നുള്ള ഒരു അധിക കോഡ് നിങ്ങളുടെ ആക്‌സസ് സംരക്ഷിക്കുന്നു."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "നിങ്ങളുടെ സൈൻ-ഇൻ ഒരു സെക്കൻഡ് ഫാക്ടർ ഉപയോഗിച്ച് സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ പ്രവർത്തനരഹിതമാക്കുക"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "നിലവിലെ പാസ്‌വേഡ്"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "നിർവീര്യമാക്കുക"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "ഓതന്റിക്കേറ്റർ സെറ്റപ്പിനായുള്ള QR കോഡ്"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "നിങ്ങളുടെ ഓതന്റിക്കേറ്റർ ആപ്പ് ഉപയോഗിച്ച് കോഡ് സ്കാൻ ചെയ്യുക. സെറ്റപ്പ് കീ സുരക്ഷിതമായ ഒരിടത്ത് സൂക്ഷിക്കുക."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "സെറ്റപ്പ് കീ"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "കോപ്പി ചെയ്തു"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "ദയവായി കോപ്പി ചെയ്യുക"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "കോപ്പി ചെയ്യുക"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "ആറക്ക കോഡ്"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "ആക്ടിവേഷൻ സ്ഥിരീകരിക്കുക"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "സ്ഥിരീകരണ ആപ്പ് സജ്ജമാക്കുക"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "പാസ്‌വേഡ് മാറ്റുക"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "നിങ്ങളുടെ പാസ്‌സ്‌വേഡ് മാറ്റുന്നത് മറ്റ് സെഷനുകളെ അസാധുവാക്കും."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "എന്റെ അംഗത്വങ്ങളും കുടുംബവും"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ തിരുത്തുക"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "നമ്മെ ബന്ധിപ്പിക്കുന്ന ചെറിയ നിമിഷങ്ങൾ"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "%(value0)s-ന്റെ വാർഷിക അവലോകനം."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "വർഷം"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "ജന്മദിനങ്ങൾ ഫിൽട്ടർ ചെയ്യുക"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "എല്ലാ ജന്മദിനങ്ങളും"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "പ്രധാന ജന്മദിനങ്ങൾ"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "കാണിക്കുക"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "പ്രത്യേക ജന്മദിനം"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "പ്രായം %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "%(value0)s തവണകൾ"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s ജന്മദിനങ്ങൾ"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "ജന്മദിന വിവരങ്ങൾ രേഖപ്പെടുത്തിയിട്ടില്ല"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "മെമ്പർ മാനേജ്‌മെന്റിൽ ജനനത്തീയതികൾ ചേർക്കുക."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "ഒരു അക്കൗണ്ട്. നിങ്ങളുടെ എല്ലാ ക്ലബ്ബുകളും."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "ക്ലബ് തിരഞ്ഞെടുക്കുക"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "തുറക്കുക"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "നിങ്ങളെ ഇതുവരെ ഒരു ക്ലബ്ബിലും ഉൾപ്പെടുത്തിയിട്ടില്ല. ഒരു ക്ഷണം സ്വീകരിക്കുകയോ അല്ലെങ്കിൽ നിങ്ങളുടെ സ്വന്തം ക്ലബ്ബ് നിർമ്മിക്കുകയോ ചെയ്യുക."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "പുതിയ ക്ലബ്ബ് സൃഷ്ടിക്കുക"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "ക്ലബ് സൃഷ്ടിക്കുക"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "സ്വാഗതം"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "ഹലോ, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "നിങ്ങളെ ഇവിടെ കാണുന്നതിൽ സന്തോഷം. നിങ്ങളുടെ ക്ലബ്ബിനെക്കുറിച്ചുള്ള ഒരു ലഘുവിവരണം ഇതാ."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "അംഗത്തെ ചേർക്കുക"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "എന്റെ അംഗത്വങ്ങൾ"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s പുതിയവ"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "കഴിഞ്ഞ 30 ദിവസത്തിനുള്ളിൽ"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "ക്ലബ്ബിനൊപ്പം ഒരുമിച്ച്"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "വരാനിരിക്കുന്ന ഇവന്റുകൾ"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "അടുത്ത ഇവന്റ് %(value0)s-ന്"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "പങ്കുവെക്കപ്പെട്ട അനുഭവങ്ങൾക്കായി ഒരു ഇടം"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "തുറന്ന ജോലികൾ"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "പ്രധാനപ്പെട്ടതെല്ലാം ഒരിടത്ത്"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "കുടിശ്ശികയായ അംഗത്വ ഫീസ്"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "പേയ്‌മെന്റിനായി കാത്തിരിക്കുന്നു"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "ഒന്നിച്ചു"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "നിങ്ങളുടെ ഗ്രൂപ്പുകൾ"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "കൂടെ ചേരൂ. ഒത്തുചേരൂ."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "എല്ലാ ഇവന്റുകളും"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "ഇതുവരെ ഇവന്റുകൾ ഒന്നുമില്ല"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "നിങ്ങളുടെ അടുത്ത പങ്കിട്ട നിമിഷം ഇവിടെ തുടങ്ങുന്നു."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "ഇവന്റ് സൃഷ്ടിക്കുക"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "ടാസ്ക്കുകൾ ഒറ്റനോട്ടത്തിൽ"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "എല്ലാ ടാസ്ക്കുകളും"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "%(value0)s പൂർത്തിയായതായി അടയാളപ്പെടുത്തുക"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "ഉയർന്ന മുൻഗണന"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "എല്ലാം പൂർത്തിയായി"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "നിങ്ങളുടെ അടുത്ത ജോലികൾ ഇവിടെ കാണാം."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "നിങ്ങളുടെ ക്ലബ്ബിൽ നിന്നുള്ള വാർത്തകൾ"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "എല്ലാ വാർത്തകളും"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "ഇവിടെ കണക്റ്റഡ് ആയിരിക്കുക"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "നിങ്ങളുടെ ക്ലബ്ബിനായുള്ള വാർത്തകളും വിവരങ്ങളും."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "വാർത്തകൾ പ്രസിദ്ധീകരിക്കുക"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "വരാനിരിക്കുന്ന ജന്മദിനങ്ങൾ"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "രേഖപ്പെടുത്തിയാൽ ജന്മദിനങ്ങൾ ഇവിടെ കാണാൻ സാധിക്കും."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "ക്ലബ് സാമ്പത്തികവിവരങ്ങൾ"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "രേഖപ്പെടുത്തിയ പേയ്‌മെന്റുകൾ ലഭിച്ചു"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "സംഭാവനകൾ നിയന്ത്രിക്കുക"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "എന്റെ കുടുംബവും ഞാനും"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ കൈകാര്യം ചെയ്യുക"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "മെമ്പർ അംഗത്വം ഉപേക്ഷിച്ചതായി അടയാളപ്പെടുത്തും. നിലവിലുള്ള വിവരങ്ങൾ നിലനിർത്തുന്നതാണ്."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "മീറ്റിംഗ് മിനിറ്റ്സ് ആർക്കൈവിലേക്ക് മാറ്റുന്നതാണ്."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "ഈ റെക്കോർഡ് ശാശ്വതമായി നീക്കം ചെയ്യും. ഇതിനോട് ബന്ധപ്പെട്ട ഡാറ്റയും നീക്കം ചെയ്തേക്കാം."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "റദ്ദാക്കുക"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "അവസാനമായി പുതുക്കിയത് %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "തിരുത്തുക"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "മറുപടികൾ"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s പങ്കെടുക്കുന്നു"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s ഒരുപക്ഷേ"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s നിരസിച്ചു"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "മറുപടി നൽകുന്നതിന് നിങ്ങളുടെ അക്കൗണ്ട് ഒരു അംഗത്വവുമായി ബന്ധിപ്പിച്ചിരിക്കണം."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "നില മാറ്റുക"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "സൂക്ഷിക്കുക"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "കുടുംബാംഗങ്ങൾ"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "മീറ്റിംഗ് മിനിറ്റ്സിൽ നിന്നുള്ള ടാസ്ക്കുകൾ"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "ടാസ്ക് നിർമ്മിക്കുക"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "ഈ മിനിറ്റ്സുമായി ബന്ധപ്പെട്ട ടാസ്ക്കുകൾ ഇതുവരെ ലഭ്യമല്ല."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "മാറ്റങ്ങളുടെ ചരിത്രം"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "മെമ്പർമാരുടെ ലിസ്റ്റിലേക്ക് തിരികെ"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "നിലവിലുള്ള അംഗപ്പട്ടികകൾ സുരക്ഷിതമായി ഇംപോർട്ട് ചെയ്യുക."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel മാതൃക ഡൗൺലോഡ് ചെയ്യുക"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s അംഗങ്ങളെ സാധൂകരിച്ചു"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "ഇതുവരെ ഡാറ്റ ഇംപോർട്ട് ചെയ്തിട്ടില്ല. പ്രിവ്യൂ പരിശോധിച്ച് ഇംപോർട്ട് സ്ഥിരീകരിക്കുക."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "പേര്"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "നമ്പർ"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "%(value0)s അംഗങ്ങളെ ഇംപോർട്ട് ചെയ്യുക"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel ഫയൽ തിരഞ്ഞെടുക്കുക"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "താഴെ പറയുന്ന കോളങ്ങളുള്ള ടെംപ്ലേറ്റോ അല്ലെങ്കിൽ ഒരു XLSX ഫയലോ ഉപയോഗിക്കുക"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "കൂടാതെ"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". YYYY-MM-DD തീയതികൾ ഉപയോഗിക്കുക. പരമാവധി 1,000 അംഗങ്ങളും ഫയൽ വലുപ്പം 2 MB-യും."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "അംഗപ്പട്ടിക (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "ഫയൽ പരിശോധിക്കുക"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "പിശകുകൾ സംഭവിച്ചാൽ, ഇംപോർട്ട് പൂർണ്ണമായും റദ്ദാക്കപ്പെടും. അതിനുശേഷം നിങ്ങൾക്ക് “Club & access”-ന് കീഴിൽ ആളുകളെ ക്ഷണിക്കാവുന്നതാണ്."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "നിങ്ങളുടെ ക്ലബ്, മികച്ച രീതിയിൽ സംഘടിപ്പിക്കപ്പെട്ടത്"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " \"%(value0)s\" -ന് വേണ്ടി"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "ഇംപോർട്ട് ചെയ്യുക"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "%(value0)s നിർമ്മിക്കുക"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "സാമ്പത്തിക മാനേജ്‌മെന്റ്"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA മാൻഡേറ്റുകൾ"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "കത്തുകളും എക്സ്പോർട്ടുകളും"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "%(value0)s തിരയുക …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "%(value0)s തിരയുക"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "നില ഫിൽട്ടർ ചെയ്യുക"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "എല്ലാ സ്റ്റാറ്റസുകളും"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "പരതുക"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "റീസെറ്റ് ചെയ്യുക"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s അംഗം"
+msgstr[1] "%(counter)s അംഗങ്ങൾ"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "തിരഞ്ഞെടുപ്പ്"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "തീയതിയും സമയവും"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "സമയക്രമം"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "എഴുതിയത്"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "തുക"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "വാർഷിക ഫീസ്"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "പ്രവർത്തനങ്ങൾ"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s %(value1)s എന്ന വിഹിതം തിരഞ്ഞെടുക്കുക"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA എക്‌സ്‌പോർട്ട് ചെയ്തത്"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "%(value0)s തുറക്കുക"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "ആകെ %(pages)s പേജുകളിൽ %(current)s-ാം പേജ് · %(counter)s രേഖ"
+msgstr[1] "ആകെ %(pages)s പേജുകളിൽ %(current)s-ാം പേജ് · %(counter)s രേഖകൾ"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "മുമ്പത്തെ"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "അടുത്തത്"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "പൊരുത്തപ്പെടുന്ന റെക്കോർഡുകൾ ലഭ്യമല്ല"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "ഇവിടെ തുടങ്ങുക"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "മറ്റൊരു സെർച്ച് പരീക്ഷിക്കുക അല്ലെങ്കിൽ ഫിൽട്ടറുകൾ റീസെറ്റ് ചെയ്യുക."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "റെക്കോർഡുകൾ സൃഷ്ടിച്ചു കഴിഞ്ഞാൽ, അവ നിങ്ങൾക്ക് ഇവിടെ കാണാം."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "%(value0)s ലേക്ക് ഉള്ള പ്രവേശനം ഈ വ്യക്തിക്ക് ഉടൻ നഷ്ടപ്പെടും. അവരുടെ വ്യക്തിഗത അക്കൗണ്ട്, മറ്റ് ക്ലബ്ബുകളിലേക്കുള്ള പ്രവേശനം, നിലവിലുള്ള ക്ലബ് ഡാറ്റ എന്നിവ നിലനിർത്തുന്നതാണ്. പ്രവേശനം വീണ്ടെടുക്കുന്നതിന് പുതിയൊരു ക്ഷണം ആവശ്യമാണ്."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "നിങ്ങളുടെ ക്ലബ്"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "ക്ലബ്ബുകൾ നിയന്ത്രിക്കുക"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "നിങ്ങളുടെ ക്ലബ്ബിനായി പരിചിതമായ ഒരു ചിഹ്നം – നാവിഗേഷൻ, ക്ലബ്ബ് തിരഞ്ഞെടുക്കൽ, PDF എക്സ്പോർട്ടുകൾ എന്നിവയിൽ."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "പുതിയ വിഹിത അറിയിപ്പുകൾ (contribution letters) നിലവിലെ ലോഗോ ഉപയോഗിക്കുന്നു. മുമ്പ് തയ്യാറാക്കിയ അറിയിപ്പുകൾ അവയുടെ യഥാർത്ഥ രൂപത്തിൽ തന്നെ നിലനിൽക്കും."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "ലോഗോ സേവ് ചെയ്യുക"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "ലോഗോ നീക്കം ചെയ്യുക"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "ക്ഷണം തയ്യാറാണ്"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "ഈ ലിങ്ക് ഇപ്പോൾ മാത്രമേ കാണിക്കുന്നുള്ളൂ. ഇതിന് ഏഴ് ദിവസത്തെ കാലാവധിയുണ്ട്, ഇത് ഒരു തവണ മാത്രമേ ഉപയോഗിക്കാൻ കഴിയൂ. ക്ഷണിക്കപ്പെട്ട വ്യക്തിയുമായി മാത്രം ഇത് പങ്കിടുക."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "ക്ഷണം ലിങ്ക്"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "വ്യക്തിഗത ക്ഷണത്തിനായുള്ള QR കോഡ്"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "ക്ഷണം അയക്കുക"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "വ്യക്തിഗത ക്ഷണം (personal invitation) വഴി മാത്രമേ പുതിയ അക്കൗണ്ടുകൾ സൃഷ്ടിക്കാൻ കഴിയൂ."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "ക്ഷണ ലിങ്ക് സൃഷ്ടിക്കുക"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "തീർപ്പാക്കാത്ത ക്ഷണങ്ങൾ"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · %(value1)s വരെ"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "പിൻവലിക്കുക"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "തീർപ്പാക്കാത്ത ക്ഷണം ഒന്നുമില്ല."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "ക്ലബ് ആക്സസ്"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "വ്യക്തി"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "ആക്സസ്"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "%(value0)s-നുള്ള റോൾ"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "പ്രവേശനാനുമതി അവസാനിപ്പിക്കുക"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "ആക്റ്റിവിറ്റി ലോഗ്"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "അവസാനത്തെ 50 പ്രവർത്തനങ്ങൾ. ഉള്ളടക്കം, പാസ്‌വേഡുകൾ, ഇൻവിറ്റേഷൻ ലിങ്കുകൾ എന്നിവ ഇവിടെ സൂക്ഷിക്കപ്പെടുന്നില്ല."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "ഇതുവരെ പ്രവർത്തനങ്ങളൊന്നുമില്ല."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "ദയവായി പിന്നീട് ശ്രമിക്കുക. നിങ്ങളുടെ അഭ്യർത്ഥന ഇപ്പോൾ പ്രോസസ്സ് ചെയ്യാൻ സാധിക്കുന്നില്ല."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "അവലോകനം (Overview) തുറക്കുകയോ മുൻപത്തെ പേജ് റീലോഡ് ചെയ്യുകയോ ചെയ്യുക."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "റഫറൻസ്"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "ക്ലബ്ബ് സാമ്പത്തിക ഇടപാടുകളിലേക്ക് തിരികെ"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "അവസാനത്തെ 100 കത്തുകളും എക്സ്പോർട്ടുകളും. സേവ് ചെയ്ത ഫയലുകൾ വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "വിഹിത കത്തുകൾ"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "സൃഷ്ടിച്ചത്"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "ഡോക്യുമെന്റ്"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "ഇമെയിൽ ഡെലിവറി"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF ഡൗൺലോഡ് ചെയ്യുക"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "ഡെലിവറി വീണ്ടും ക്യൂവിൽ"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP സ്വീകരണം ലഭിച്ചുവെന്നതിനെ സ്ഥിരീകരിക്കുന്നില്ല. സ്റ്റാറ്റസ് അനിശ്ചിതത്വത്തിലാണെങ്കിൽ, ആദ്യം മെയിൽബോക്സോ മെയിൽ സെർവറോ പരിശോധിക്കുക. സ്വീകർത്താവ്, സന്ദേശം, PDF എന്നിവയിൽ മാറ്റം വരുത്തിയിട്ടില്ല."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "വീണ്ടും അയക്കുക; സ്റ്റാറ്റസ് അനിശ്ചിതത്വത്തിലാണെങ്കിൽ ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ ലഭിക്കാൻ സാധ്യതയുണ്ട്."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "കത്തുകൾ ഇതുവരെ തയ്യാറാക്കിയിട്ടില്ല."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA എക്‌സ്‌പോർട്ടുകൾ"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s ഡയറക്ട് ഡെബിറ്റുകൾ · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "ആപ്പിൽ നിന്ന് ഒഴിവാക്കി"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML ഡൗൺലോഡ് ചെയ്യുക"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "ആപ്പിലെ എക്സ്പോർട്ട് ഒഴിവാക്കുക"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "ഇത് ബാങ്കിലെ ഡയറക്ട് ഡെബിറ്റ് റദ്ദാക്കുന്നില്ല. ഇതിനകം സമർപ്പിച്ച ഫയലുകൾ വീണ്ടും സമർപ്പിക്കരുത്."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "ഫയൽ സമർപ്പിച്ചിട്ടില്ല അല്ലെങ്കിൽ ബാങ്ക് പൂർണ്ണമായും നിരസിച്ചു."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "SEPA എക്സ്പോർട്ടുകൾ ഇതുവരെ സൃഷ്ടിച്ചിട്ടില്ല."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA നേരിട്ടുള്ള ഡെബിറ്റ് · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "വ്യക്തിഗത വിഹിത അറിയിപ്പുകൾ"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "സാധുവായിക്കഴിഞ്ഞാൽ, ഡൗൺലോഡ് ചെയ്ത് നിങ്ങളുടെ ബാങ്കിംഗ് ആപ്ലിക്കേഷൻ വഴി സമർപ്പിക്കുക."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "ഓരോ വിഹിതത്തിനും (contribution) ഒരു വ്യക്തിഗത ഇമെയിൽ വീതം, അതിനോടൊപ്പം സ്വന്തമായി പിഡിഎഫ് (PDF) ഉള്ള രീതിയിൽ."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "ഓരോ കുടിശ്ശികയ്ക്കും ഒരു കത്ത് വീതം തയ്യാറാക്കി എല്ലാം ഒറ്റ PDF ഫയലിൽ ചേർക്കും."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "ബാങ്ക് വിവരങ്ങളും ടെംപ്ലേറ്റും"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "ഫോർമാറ്റ് pain.008.001.08 · യൂറോ · CORE · സ്ട്രക്ചർഡ് അഡ്രസ്സുകൾ. സമർപ്പിക്കേണ്ട അവസാന തീയതികളും ഫോർമാറ്റ് സ്വീകാര്യതയും നിങ്ങളുടെ ബാങ്കുമായി സ്ഥിരീകരിക്കുക. പ്രീ-നോട്ടിഫിക്കേഷനുകൾ ഇതിനകം അയച്ചിരിക്കണം. ഒരു എക്സ്പോർട്ട് പണം പിരിച്ചെടുക്കുകയോ പണമടച്ചതായി രേഖപ്പെടുത്തുകയോ ചെയ്യുന്നില്ല."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "അയക്കുന്നതിന് മുമ്പ് ഇമെയിൽ വിലാസങ്ങളും വിഷയവും സന്ദേശവും പരിശോധിക്കുക. ഓരോ ഇമെയിലിലും ഈ അംഗത്തിന്റെ കത്ത് മാത്രമേ അടങ്ങിയിട്ടുള്ളൂ. നിലവിലുള്ള ഡെലിവറികൾ വീണ്ടും സൃഷ്ടിക്കപ്പെടില്ല."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "ടെംപ്ലേറ്റിൽ അംഗങ്ങളുടെ വിവരങ്ങൾ പൂരിപ്പിച്ചിട്ടുണ്ട്. നിലവിലുള്ള കത്തുകൾ അവയുടെ നമ്പറും ഉള്ളടക്കവും നിലനിർത്തുന്നു. PDF നിർമ്മിക്കുന്നത് ഒരു മുൻ അറിയിപ്പും (pre-notification) അയക്കുന്നില്ല."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "എല്ലാം തിരഞ്ഞെടുക്കുക"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "തെരഞ്ഞെടുത്തത് റദ്ദാക്കുക."
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "റിവ്യൂ സ്വീകർത്താക്കൾ"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "ഞാൻ സ്വീകർത്താക്കളെ പരിശോധിച്ചു, പിഡിഎഫ് (PDF) അറ്റാച്ച്‌മെന്റുകളോടു കൂടി ഈ ഇമെയിലുകൾ അയക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "എക്സ്പോർട്ട് പരിശോധിക്കുക"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "പ്രിവ്യൂ കാണിക്കുക"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML ഫയൽ ഡൗൺലോഡ് ചെയ്യുക"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "അയക്കുന്നതിനായി ഇമെയിലുകൾ ക്യൂ ചെയ്യുക"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "കത്തുകൾ PDF ആയി സൃഷ്ടിക്കുക"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "എക്സ്പോർട്ട് ചെയ്യാൻ തയ്യാർ"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "നേരിട്ടുള്ള ഡെബിറ്റുകൾ"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "ആകെ തുക"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "പണം ലഭിക്കേണ്ട കക്ഷി"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "അക്കൗണ്ട്"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "ശേഖരണ തീയതി"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "മാൻഡേറ്റ്"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "ഫയൽ DK സ്കീമയ്ക്ക് അനുസൃതമാണെന്ന് പരിശോധിച്ചു കഴിഞ്ഞു. ഇത് ബാങ്ക് പ്രത്യേക നിയമങ്ങളോ അക്കൗണ്ട് സജീവമാണോ എന്നതോ സ്ഥിരീകരിക്കുന്നില്ല."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "ലെറ്റർ പ്രിവ്യൂ · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · കാലാവധി %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "മുൻ അറിയിപ്പ്: %(value2)s അക്കൗണ്ടിൽ നിന്ന് %(value1)s തീയതിയിൽ %(value0)s സമാഹരിക്കും (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "പണം ലഭിക്കേണ്ട കക്ഷിയുടെ തിരിച്ചറിയൽ നമ്പർ: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "മാൻഡേറ്റ് റഫറൻസ്: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "%(value0)s-ലേക്ക് കൈമാറുക"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "പേയ്‌മെന്റ് റഫറൻസ്: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "മാൻഡേറ്റുകളിലേക്ക് തിരികെ"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "നൽകിയിട്ടുള്ള SEPA CORE ഡയറക്ട് ഡെബിറ്റ് മാൻഡേറ്റിൽ നിന്നുള്ള വിശദാംശങ്ങൾ."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "മാൻഡേറ്റ് സേവ് ചെയ്യുക"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "ബാങ്ക് വിവരങ്ങളും കളക്ഷൻ ഓതറൈസേഷനുകളും സുരക്ഷിതമായ ഇടത്തിൽ സൂക്ഷിച്ചിരിക്കുന്നു."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "മാൻഡേറ്റ് സൃഷ്ടിക്കുക"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "നിഷ്ക്രിയമാണ്"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "ഇതുവരെ മാൻഡേറ്റുകൾ ഇല്ല"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "ഡയറക്ട് ഡെബിറ്റിലൂടെ വിഹിതങ്ങൾ ശേഖരിക്കുന്നതിനായി ഒപ്പിട്ട ഒരു മാൻഡേറ്റ് രേഖപ്പെടുത്തുക."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "ഒരു സന്ദേശക്കാരൻ, ഒരു ടെംപ്ലേറ്റ്. നിങ്ങളുടെ ക്ലബ്ബിനായുള്ള വ്യക്തിഗത കത്തുകൾ."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "സംഭാവന കത്തുകൾക്കും (contribution letters) SEPA എക്സ്പോർട്ടുകൾക്കുമായി ബാങ്ക് വിവരങ്ങൾ ഉപയോഗിക്കുന്നു."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "ക്ലബ്ബിന്റെ IBAN സേവ് ചെയ്തു."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "ടെംപ്ലേറ്റ് പ്ലേസ്‌ഹോൾഡറുകൾ"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "ടെക്സ്റ്റും ഈ പ്ലേസ്‌ഹോൾഡറുകളും മാത്രമേ അനുവദനീയമാകൂ. നിലവിലുള്ള അക്ഷരങ്ങൾ അവയുടെ യഥാർത്ഥ ടെംപ്ലേറ്റ് നിലനിർത്തുന്നു."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "ടെംപ്ലേറ്റ് സേവ് ചെയ്യുക"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "ഭാഷ തിരഞ്ഞെടുക്കുക"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "ലൈറ്റ് മോഡ് പ്രവർത്തനക്ഷമമാക്കുക"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "ഡാർക്ക് മോഡ് പ്രവർത്തനസജ്ജമാക്കുക"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "ഡാർക്ക് മോഡ്"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "നിങ്ങളുടെ ക്ലബ് സജ്ജീകരിക്കുക"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "നിങ്ങളുടെ അക്കൗണ്ട് തയ്യാറാണ്. ഇപ്പോൾ തന്നെ ടു-ഫാക്ടർ ഓതന്റിക്കേഷൻ പ്രവർത്തനസജ്ജമാക്കുക."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "നിങ്ങളുടെ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക. അടുത്തതായി, ഒരു ഓതന്റിക്കേറ്റർ ആപ്പ് ഉപയോഗിച്ച് നിങ്ങളുടെ അക്കൗണ്ട് സുരക്ഷിതമാക്കുക."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "അക്കൗണ്ട് സജ്ജീകരിക്കുക"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "ഈ സെറ്റപ്പ് ലിങ്ക് ഒരു മണിക്കൂർ നേരത്തേക്ക് മാത്രമേ സാധുതയുള്ളൂ, ഇത് ഒരു തവണ മാത്രമേ ഉപയോഗിക്കാൻ കഴിയൂ."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "പാസ്‌കീ ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "പാസ്‌കീകൾ"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "പാസ്സ്‌കീ ഉപയോഗിച്ച് പാസ്‌സ്‌വേഡ് ഇല്ലാതെ നിങ്ങൾക്ക് സൈൻ ഇൻ ചെയ്യാം. ഒരു YubiKey ഉപയോഗിക്കാൻ, നിങ്ങളുടെ ബ്രൗസറിൽ “Security key” തിരഞ്ഞെടുക്കുക, തുടർന്ന് നിർദ്ദേശങ്ങൾ പാലിക്കുക."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ഈ പാസ്കീ (passkey) നീക്കം ചെയ്യുന്നതിന്, ആദ്യം മറ്റൊരു പാസ്കീ അല്ലെങ്കിൽ ഒരു ഓതന്റിക്കേറ്റർ ആപ്പ് സജ്ജീകരിക്കുക."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "“%(name)s” നീക്കം ചെയ്യുക"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "നീക്കം ചെയ്യുന്നത് സ്ഥിരീകരിക്കുക"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "നിങ്ങളുടെ പാസ്കീകൾ (passkeys) നിയന്ത്രിക്കുന്നതിന്, സൈൻ ഔട്ട് ചെയ്ത ശേഷം ഒരു പാസ്കീ ഉപയോഗിച്ച് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക. അതിനുശേഷം അഞ്ച് മിനിറ്റിനുള്ളിൽ “My account” തുറക്കുക."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "പാസ്സ്‌കീ പേര്"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "ഉദാ. എന്റെ താക്കോൽക്കൂട്ടത്തിലെ YubiKey"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "ഒരു പാസ്കീ ചേർക്കുക"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "ഈ ബ്രൗസറിന് ഈ പേജിൽ പാസ്കീകൾ (passkeys) ഉപയോഗിക്കാൻ കഴിയില്ല. പാസ്കീകൾ പിന്തുണയ്ക്കുന്ന ഒരു ബ്രൗസറിൽ ഈ HTTPS അഡ്രസ്സ് തുറക്കുക."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "പാസ്കീ (passkey) സ്ഥിരീകരിക്കുന്നതിനായി നിങ്ങളുടെ ബ്രൗസറിലെ നിർദ്ദേശങ്ങൾ പാലിക്കുക."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "പാസ്കീ സ്ഥിരീകരിച്ചിട്ടില്ല. നിങ്ങൾക്ക് വീണ്ടും ശ്രമിക്കാവുന്നതാണ്."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "ഈ പാസ്കീ (passkey) ഇതിനകം തന്നെ നിങ്ങളുടെ അക്കൗണ്ടിൽ രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "ഈ ഉപകരണം ആവശ്യപ്പെട്ട പാസ്കീ പിന്തുണയ്ക്കുന്നില്ല. പിൻ (PIN) അല്ലെങ്കിൽ ബയോമെട്രിക് വെരിഫിക്കേഷൻ ഉള്ള ഒരു FIDO2 സെക്യൂരിറ്റി കീ ഉപയോഗിക്കാൻ ശ്രമിക്കുക."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "എന്തോ പിശക് സംഭവിച്ചു. പേജ് റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "പാസ്കീകൾ ഉപയോഗിക്കുന്നതിന് നിങ്ങളുടെ ബ്രൗസറിൽ ജാവാസ്ക്രിപ്റ്റ് പ്രവർത്തനസജ്ജമാക്കുക."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "നിങ്ങളുടെ ക്ലബ് റോളിൽ രണ്ട് ഘട്ടത്തിലുള്ള സംരക്ഷണ സംവിധാനം (two-factor authentication) ആവശ്യമാണ്. ക്ലബ് വിവരങ്ങൾ ആക്സസ് ചെയ്യുന്നതിനായി ഒരു പാസ്കീ (passkey) അല്ലെങ്കിൽ ഒരു ഓതന്റിക്കേറ്റർ ആപ്പ് സജ്ജീകരിക്കുക."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "ഓതന്റിക്കേറ്റർ ആപ്പ്"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "നിങ്ങളുടെ പാസ്‌വേഡും ആപ്പിൽ നിന്നുള്ള കോഡും ഉപയോഗിച്ച് നിങ്ങൾക്ക് സൈൻ ഇൻ ചെയ്യാം."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "സ്ഥിരീകരണ ആപ്പ് പ്രവർത്തനരഹിതമാക്കുക"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "നിങ്ങളുടെ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക. അടുത്ത ഘട്ടത്തിൽ, ഒരു പാസ്കീ ഉപയോഗിച്ചോ ഓതന്റിക്കേറ്റർ ആപ്പ് ഉപയോഗിച്ചോ നിങ്ങളുടെ അക്കൗണ്ട് സുരക്ഷിതമാക്കുക."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "നിലവിലെ പാസ്‌വേഡ് തെറ്റാണ്."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "പാസ്സ്‌കീ സൈൻ-ഇൻ"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "പാസ്കീ ചേർത്തു"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "പാസ്കീ സേവ് ചെയ്തു."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "പാസ്കീ നീക്കം ചെയ്തു."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "അതന്റിക്കേറ്റർ കോഡ് തെറ്റാണ്. ദയവായി പുതിയ കോഡ് ഉപയോഗിക്കുക."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "നിങ്ങളുടെ സെക്യൂരിറ്റി കീകൾ നിയന്ത്രിക്കുന്നതിനായി ഒരു പാസ്‌കീ (passkey) ഉപയോഗിച്ച് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "നിങ്ങൾ ഇതിനകം സൈൻ ഇൻ ചെയ്തിട്ടുണ്ട്."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "പരമാവധി 80 അക്ഷരങ്ങളുള്ള ഒരു പേര് നൽകുക."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "പാസ്കീ സേവ് ചെയ്തു. നിങ്ങളുടെ പുതിയ പാസ്കീ ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "പാസ്കീ നീക്കം ചെയ്തു"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "പാസ്‌കീ നീക്കി. വീണ്ടും സൈൻ ഇൻ ചെയ്യുക."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "ഈ വിലാസത്തിൽ Passkey ഉപയോഗിച്ചുള്ള സൈൻ-ഇൻ ലഭ്യമല്ല."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "പാസ്കീ ഉപയോഗിച്ചുള്ള സൈൻ ഇൻ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "പാസ്കീ (passkey) സജ്ജീകരിക്കാൻ കഴിഞ്ഞില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ആദ്യം മറ്റൊരു പാസ്‌കെയോ അല്ലെങ്കിൽ ഒരു ഓതന്റിക്കേറ്റർ ആപ്പോ സെറ്റ് ചെയ്യുക."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "ഒരു ഓതന്റിക്കേറ്റർ ആപ്പ് സജ്ജീകരിക്കുന്നതിനായി ഒരു പാസ്‌കീ (passkey) ഉപയോഗിച്ച് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "നിങ്ങളുടെ സൈൻ-ഇൻ സ്ഥിരീകരിക്കുക"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "നിങ്ങളുടെ ഓതന്റിക്കേറ്റർ ആപ്പിലെ നിലവിലെ ആറ് അക്ക കോഡ് നൽകുക."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "മറ്റൊരു അക്കൗണ്ട് ഉപയോഗിക്കുക"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "ഈ അക്കൗണ്ടിൽ സൈൻ ഇൻ ചെയ്യാൻ ഒരു പാസ്കീ (passkey) ഉപയോഗിക്കുക."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "നിങ്ങളുടെ സൈൻ-ഇൻ ശ്രമം കാലാവധി കഴിഞ്ഞു. ദയവായി ഇമെയിലും പാസ്‌വേഡും വീണ്ടും നൽകുക."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "ക്ലബ് അക്കൗണ്ട് IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "EUR പോലെ മൂന്നക്ഷരമുള്ള കറൻസി കോഡ് നൽകുക."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "ബാങ്ക് എക്സ്പോർട്ട് (CSV അല്ലെങ്കിൽ CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "പരമാവധി 5 MB-യും 10,000 ഇടപാടുകളും. ശുപാർശ ചെയ്യുന്ന ഫോർമാറ്റ്: ബുക്ക് ചെയ്ത ഇടപാടുകൾക്കായി CAMT V8 XML."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "ഫയൽ 5 MB അല്ലെങ്കിൽ അതിൽ താഴെയായിരിക്കണം."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "ഡെസിമൽ സെപ്പറേറ്റർ"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "കോമ: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "കാലയളവ്: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "നൽകിയിട്ടില്ല"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "തുകയുടെ കോളമോ അല്ലെങ്കിൽ ഡെബിറ്റ്, ക്രെഡിറ്റ് കോളങ്ങൾ രണ്ടും ചേർന്നോ മാപ്പ് ചെയ്യുക."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "ഓരോ CSV കോളവും ഒരു ഫീൽഡിലേക്ക് മാത്രമേ മാപ്പ് ചെയ്യാൻ കഴിയൂ."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "വിഭജിക്കപ്പെട്ട തുകകൾ ഉൾപ്പെടെ നിലവിലുള്ള അസൈൻമെന്റുകൾ മാറ്റുക"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "ഒറ്റസമയം പരമാവധി 500 ഇടപാടുകൾ തിരഞ്ഞെടുക്കുക."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "ചിഹ്നത്തോടു കൂടിയ തുക വിഭജിക്കുക"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "ഭാവി ഇടപാടുകൾക്കായി ഒരു റൂൾ ആയി സേവ് ചെയ്യുക"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "മാച്ച് ചെയ്യാൻ അധിക ടെക്സ്റ്റ് (ഓപ്ഷണൽ)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "ഉദാഹരണത്തിന്, ഒരേ സപ്ലയർ തന്നെയാണ് വെള്ളത്തിനും ബില്ല് നൽകുന്നതെങ്കിൽ “electricity” എന്ന് നൽകുക. നിങ്ങൾക്ക് സ്ഥിരീകരിക്കാനായി ഒരു കാറ്റഗറി ഈ നിയമം നിർദ്ദേശിക്കുന്നു."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "ബാങ്ക് സ്റ്റേറ്റ്‌മെന്റോ ബാലൻസ് തെളിവോ"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "സ്റ്റേറ്റ്‌മെന്റിലെ അക്കൗണ്ട്"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "അക്കൗണ്ടിൽ രേഖപ്പെടുത്തിയ തീയതി"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "വാല്യൂ ഡേറ്റ്"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "ക്രെഡിറ്റ് കോളം വേർതിരിക്കുക"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "ഡെബിറ്റ് കോളം വേർതിരിക്കുക"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "കറൻസി"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "കൗണ്ടർപാർട്ടി"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "എതിർകക്ഷി IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "പണമടയ്ക്കൽ റഫറൻസ്"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "ട്രാൻസാക്ഷൻ വിവരണം"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "ബാങ്ക് റഫറൻസ്"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "എൻഡ്-ടു-എൻഡ് റഫറൻസ്"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "ബാങ്ക് കാറ്റഗറി"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "അസാധുവായ തുക. ഡെസിമൽ സെപ്പറേറ്ററും കോളം മാപ്പിംഗും പരിശോധിക്കുക."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "അസാധുവായ തുക."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "തുക വളരെ കൂടുതലാണ്."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "അസാധുവായ തീയതി. അനുവദനീയമായ ഫോർമാറ്റുകൾ DD.MM.YYYY, DD.MM.YY, YYYY-MM-DD, DD/MM/YYYY എന്നിവയാണ്."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "ഈ CSV ക്യാരക്ടർ എൻകോഡിംഗ് പിന്തുണച്ചുവരുന്നില്ല."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "ഒരു CSV അല്ലെങ്കിൽ CAMT XML ഫയൽ അപ്‌ലോഡ് ചെയ്യുക."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV ഫയലിൽ 80 കോളങ്ങളിൽ കൂടുതൽ പാടില്ലാത്ത ഒരു ഹെഡർ റോ ഉണ്ടായിരിക്കണം."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV വരികളിൽ കോളങ്ങളുടെ എണ്ണം വ്യത്യസ്തമാണ്."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "ഒരു CSV ഫീൽഡ് വളരെ ദൈർഘ്യമേറിയതാണ്."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "ഒറ്റത്തവണയായി നിങ്ങൾക്ക് പരമാവധി 10,000 ഇടപാടുകൾ ഇറക്കുമതി ചെയ്യാം."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV ഫയൽ ശൂന്യമോ അല്ലെങ്കിൽ അസാധുതമോ ആണ്."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV-യിൽ ഇടപാടുകൾ (transactions) ഒന്നുമില്ല."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "സ്റ്റേറ്റ്‌മെന്റിലെ അക്കൗണ്ട് തിരഞ്ഞെടുത്ത ക്ലബ് അക്കൗണ്ടുമായി പൊരുത്തപ്പെടുന്നില്ല."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "കറൻസി ക്ലബ് അക്കൗണ്ടുമായി പൊരുത്തപ്പെടുന്നില്ല."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "ഡെബിറ്റ്, ക്രെഡിറ്റ് തുകകൾ പോസിറ്റീവ് ആയിരിക്കണം. ഒരു വശത്ത് മാത്രമേ തുക പാടുള്ളൂ."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV വരി %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "XML അസാധുവോ സുരക്ഷിതമല്ലാത്തതോ ആണ്. DTD-കളും ബാഹ്യ എന്റിറ്റികളും അനുവദനീയമല്ല."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "ബുക്ക് ചെയ്ത ഇടപാടുകളുടെ ഒരു CAMT.053 V2 അല്ലെങ്കിൽ V8 XML എക്സ്പോർട്ട് തിരഞ്ഞെടുക്കുക."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT ഫയലിൽ തുക നൽകിയിട്ടില്ല."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT സ്റ്റേറ്റ്‌മെന്റിൽ വ്യത്യസ്തമായ ഒരു കറൻസി ആണ് ഉള്ളത്."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT തുകകൾക്ക് മുന്നിൽ പ്ലസ് അല്ലെങ്കിൽ മൈനസ് ചിഹ്നം പാടില്ല."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMT ഡെബിറ്റ് അല്ലെങ്കിൽ ക്രെഡിറ്റ് സൂചിക കാണുന്നില്ല അല്ലെങ്കിൽ അവ്യക്തമാണ്."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT ഫയലിൽ ബാങ്ക് സ്റ്റേറ്റ്‌മെന്റ് ഇല്ല."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT ഫയലിൽ മറ്റൊരു അക്കൗണ്ട് അടങ്ങിയിരിക്കുന്നു. ഓരോ ക്ലബ് അക്കൗണ്ടും പ്രത്യേകം ഇമ്പോർട്ട് ചെയ്യുക."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT ഫയലിൽ ബുക്ക് ചെയ്യാത്ത ഇടപാടുകൾ ഉൾപ്പെടുന്നു. ബുക്ക് ചെയ്ത ഇടപാടുകൾ മാത്രം എക്‌സ്‌പോർട്ട് ചെയ്യുക."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "ഒരു CAMT ബാച്ചിൽ വ്യക്തിഗത തുകകൾ ഇല്ല. ഐറ്റംലൈസ്ഡ് എക്സ്പോർട്ട് ഉപയോഗിക്കുക."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "ഒരു CAMT വരിയിലെ തുക വ്യത്യസ്തമായ ഒരു കറൻസിയിലാണ്."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "ഒരു CAMT ലൈൻ ഐറ്റത്തിന് നെഗറ്റീവ് തുകയുണ്ട്."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMT ഡെബിറ്റ് അല്ലെങ്കിൽ ക്രെഡിറ്റ് സൂചിക തെറ്റാണ്."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT വരികൾ രേഖപ്പെടുത്തിയ തുകയുമായി പൊരുത്തപ്പെടുന്നില്ല."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT ഫയലിൽ ബുക്ക് ചെയ്ത ഇടപാടുകൾ ഒന്നുമില്ല."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "ബാങ്ക് ഇടപാടുകളും വാർഷിക റീകൺസിലിയേഷനും"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "ഈ ക്ലബ് അക്കൗണ്ട് നിലവിലുണ്ട്."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "ക്ലബ് അക്കൗണ്ട് സൃഷ്ടിച്ചു"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "ക്ലബ് അക്കൗണ്ട് ചേർക്കുക"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "ട്രാൻസാക്ഷൻ ഡീറ്റെയിൽസ് പേജിൽ സ്പ്ലിറ്റ് ട്രാൻസാക്ഷനുകൾ എഡിറ്റ് ചെയ്യുക."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "ക്വിക്ക് അസൈൻമെന്റ് ഉപയോഗിച്ച് ബാങ്ക് ഇടപാട് തരംതിരിച്ചു"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "വിഭാഗം തിരിച്ചറിഞ്ഞ ഇടപാടുകൾ: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "നിലവിലുള്ള അസൈൻമെന്റുകൾ നിലനിർത്തി: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "ഫയൽ ശൂന്യമാണ് അല്ലെങ്കിൽ വലിപ്പം കൂടുതലാണ്."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "ബാങ്ക് ഇംപോർട്ട് പ്രിവ്യൂ തയ്യാറായി"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "ഈ ഫയൽ ഇതിനകം അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട്. നിലവിലുള്ള ഇംപോർട്ട് നിങ്ങൾക്ക് പരിശോധിക്കാവുന്നതാണ്."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "ബാങ്ക് എക്സ്പോർട്ട് അപ്‌ലോഡ് ചെയ്യുക"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "ലഭ്യമാണെങ്കിൽ ബുക്ക് ചെയ്ത ഇടപാടുകളുടെ ഒരു CAMT V8 XML എക്‌സ്‌പോർട്ട് തിരഞ്ഞെടുക്കുക. കോളങ്ങൾ മാപ്പ് ചെയ്തുകൊണ്ട് നിങ്ങൾക്ക് CSV-CAMT V2/V8, CSV-MT940 എന്നിവയും ഇംപോർട്ട് ചെയ്യാം. പ്ലെയിൻ-ടെക്സ്റ്റ് MT940 സപ്പോർട്ട് ചെയ്യുന്നില്ല."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "ഈ ഫയൽ ഇതിനകം ഇംപോർട്ട് ചെയ്തിട്ടുണ്ട്."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "ബാങ്ക് ഇംപോർട്ട് കോളം മാപ്പിംഗ് സ്ഥിരീകരിച്ചു"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "പ്രിവ്യൂ ചെയ്ത ഇടപാടുകൾ ഇംപോർട്ട് ചെയ്യാൻ ആഗ്രഹിക്കുന്നുവെന്ന് സ്ഥിരീകരിക്കുക."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "ആദ്യം CSV കോളം മാപ്പിംഗ് സ്ഥിരീകരിക്കുക."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "പ്രിവ്യൂവിൽ മാറ്റം വന്നിട്ടുണ്ട്. ഇത് പരിശോധിച്ച ശേഷം വീണ്ടും സ്ഥിരീകരിക്കുക."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "ബാങ്ക് ഇടപാടുകൾ ഇംപോർട്ട് ചെയ്തു"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "ഇംപോർട്ട് ചെയ്ത ഇടപാടുകൾ: %(count)s. ഒഴിവാക്കിയേക്കാവുന്ന ഡ്യൂപ്ലിക്കേറ്റുകൾ: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "ബാങ്ക് ഇംപോർട്ട് പരിശോധിക്കുക"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "ഒറിജിനൽ ബാങ്ക് എക്സ്പോർട്ട് ഡൗൺലോഡ് ചെയ്തു"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "ഈ കാറ്റഗറി നിലവിലുണ്ട്."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "ബാങ്ക് കാറ്റഗറി മാറ്റി"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "ബാങ്ക് കാറ്റഗറി നിർമ്മിച്ചു"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "ബാങ്ക് കാറ്റഗറികൾ"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "ഒരു നിയമത്തിന് കൃത്യമായി ഒരു കാറ്റഗറിയും കൗണ്ടർപാർട്ടിയുടെ IBAN അല്ലെങ്കിൽ ക്രെഡിറ്റർ ID-യും ആവശ്യമാണ്."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "റൂളിനായുള്ള അധിക ടെക്സ്റ്റ് ഈ ഇടപാടിൽ (transaction) കാണിക്കേണ്ടതുണ്ട്."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "ബാങ്ക് ഇടപാട് തരംതിരിക്കുകയും റൂൾ നിർമ്മിക്കുകയും ചെയ്തു"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "ബാങ്ക് ഇടപാട് തരംതിരിച്ചു"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "അസൈൻമെന്റ് സേവ് ചെയ്തു."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "ബാങ്ക് ഇടപാട് തരംതിരിക്കുക"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "ബാങ്ക് അസൈൻമെന്റ് റൂൾ പ്രവർത്തനസജ്ജമാണ്"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "ബാങ്ക് അസൈൻമെന്റ് റൂൾ പ്രവർത്തനരഹിതമാണ്"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "വാർഷിക ബാങ്ക് റീകൺസിലിയേഷൻ ബാലൻസുകൾ രേഖപ്പെടുത്തി"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "%(year)s-ലെ വാർഷിക ഒത്തുനോക്കൽ"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "ഒരു നിയമം IBAN അല്ലെങ്കിൽ ക്രെഡിറ്റർ ഐഡി, ഇടപാടിന്റെ ദിശ, കൂടാതെ നിർദ്ദേശിച്ചിട്ടുള്ള വിവരണം എന്നിവയുമായി പൊരുത്തപ്പെടുന്നു."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "പല നിയമങ്ങളും വ്യത്യസ്ത വിഭാഗങ്ങളെ സൂചിപ്പിക്കുന്നു. ഒരു വിഭാഗം നേരിട്ട് തിരഞ്ഞെടുക്കുക."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "ഓരോ ഡ്യൂപ്ലിക്കേറ്റും ഇംപോർട്ട് ചെയ്യണോ അതോ ഒഴിവാക്കണോ എന്ന് തിരഞ്ഞെടുക്കുക."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "കുറഞ്ഞത് ഒരു കാറ്റഗറി എങ്കിലും നൽകുക."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "ഈ കാറ്റഗറി മറ്റൊരു ക്ലബ്ബിൽപ്പെട്ടതാണ്."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "വിഭജിച്ച തുകകൾ ബാങ്ക് ഇടപാടിന്റെ കൃത്യമായ തുകയുമായി പൊരുത്തപ്പെടണം."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "വിഭജിച്ച തുകകൾക്ക് ബാങ്ക് ഇടപാടിന്റെ അതേ ചിഹ്നം തന്നെയായിരിക്കണം, കൂടാതെ അവ പൂജ്യം ആകാൻ പാടില്ല."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} വർഷത്തേക്കുള്ള മെമ്പർഷിപ്പ് ഫീസ്‌"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"പ്രിയപ്പെട്ട {mitglied},\n"
+"\n"
+"ദയവായി {jahr} വർഷത്തേക്കുള്ള നിങ്ങളുടെ അംഗത്വ ഫീസ് ആയ {betrag} അടയ്ക്കുക.\n"
+"\n"
+"ഫീസ് ഇനം: {beitragsart}\n"
+"അംഗത്വ നമ്പർ: {mitgliedsnummer}\n"
+"അടയ്ക്കേണ്ട അവസാന തീയതി: {faelligkeit}\n"
+"\n"
+"ഞങ്ങളുടെ ക്ലബ്ബിനെ പിന്തുണയ്ക്കുന്നതിന് നന്ദി."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"സ്നേഹാദരങ്ങളോടെ,\n"
+"ബോർഡ്"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "അക്കൗണ്ട് പേര്"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "നീല"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "ഗ്രീൻ"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "റ്റീൽ"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "പർപ്പിൾ"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "പിങ്ക്"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "ഓറഞ്ച്"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "ചുവപ്പ്"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "ഗ്രേ"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "നിറം"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "സ്വന്തം അക്കൗണ്ടുകൾ തമ്മിലുള്ള കൈമാറ്റം"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "പറ്റ്"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "വരവ്"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "ടെക്സ്റ്റ്: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "പ്രാരംഭ നീക്കിയിരിപ്പ്"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "സ്റ്റേറ്റ്‌മെന്റിലെ ക്ലോസിംഗ് ബാലൻസ്"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "ഉള്ളടക്കം"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "ഇടപാടിലെ മറുകക്ഷി / പണമടയ്ക്കൽ റഫറൻസ്"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "അസൈൻമെന്റ്"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "ക്ലബ്"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "പ്രവർത്തി"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "ഫോർമാറ്റ്"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "ഇടപാടുകൾ"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "പാറ്റേൺ"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "കാലാവധി"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "ബാക്കി തുക"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "കുറിപ്പ്"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "%(current_year)s-ലെ വാർഷിക ഒത്തുനോക്കൽ"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "അസൈൻ ചെയ്യാത്ത ഇടപാടുകൾ മാത്രം"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "അരിപ്പ"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "%(year)s റീകൺസൈൽ ചെയ്യുക"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "തിരഞ്ഞെടുത്ത ട്രാൻസാക്ഷനുകൾ"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "ഒരു വിഭാഗം തിരഞ്ഞെടുക്കുക …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "തിരഞ്ഞെടുത്തവയെല്ലാം നൽകുക"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s തിരഞ്ഞെടുത്തു"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "അസൈൻമെന്റ് സേവ് ചെയ്യുന്നു …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "അസൈൻമെന്റ് സേവ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "സേവ് ചെയ്യുന്നത് സ്ഥിരീകരിക്കാൻ കഴിഞ്ഞില്ല. പേജ് റീലോഡ് ചെയ്ത് അസൈൻമെന്റ് പരിശോധിക്കുക."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "ഈ പേജിലെ എല്ലാ ഇടപാടുകളും തിരഞ്ഞെടുക്കുക"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "%(booked_on)s തീയതിയിലെ %(amount)s ഇടപാട് തിരഞ്ഞെടുക്കുക"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "അജ്ഞാത കൗണ്ടർപാർട്ടി"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "%(booked_on)s തീയതിയിലെ %(amount)s ഇടപാടിനായുള്ള വിഭാഗം"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "ട്രാൻസാക്ഷൻ വിഭജിക്കുക"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "വിവരങ്ങൾ / വിഭജനം"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "ഈ തിരഞ്ഞെടുപ്പുമായി പൊരുത്തപ്പെടുന്ന ഇടപാടുകൾ ലഭ്യമല്ല."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "പേജ് %(number)s / %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "അസൈൻമെന്റ് നിയമങ്ങൾ"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "റൂളുകൾ കാറ്റഗറികൾ നിർദ്ദേശിക്കുന്നു. നിലവിലുള്ള അസൈൻമെന്റുകൾ നിലനിർത്തുന്നു."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· നിർമ്മിച്ചത് %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "സജ്ജമാക്കുക"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "ഒരു ഇടപാട് തരംതിരിക്കുമ്പോൾ (categorizing), ഭാവിയിലെ ഇടപാടുകൾക്കായി നിങ്ങൾക്ക് ഒരു റൂൾ സേവ് ചെയ്യാം."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "സാമ്പത്തിക മാനേജ്‌മെന്റ്"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "യൂട്ടിലിറ്റികൾ, സംഭാവനകൾ, മറ്റ് ക്ലബ് ഇടപാടുകൾ എന്നിവയ്ക്കായുള്ള വിഭാഗങ്ങൾ."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "നിങ്ങളുടെ കാറ്റഗറികൾ"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "അസൈൻമെന്റുകൾ പെട്ടെന്ന് തിരിച്ചറിയാൻ നിറങ്ങൾ സഹായിക്കുന്നു."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "വരുമാനവും ചെലവും"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "നിങ്ങളുടെ ആദ്യത്തെ കാറ്റഗറി നിർമ്മിക്കുക"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "ഉദാഹരണത്തിന്, “വൈദ്യുതി” അല്ലെങ്കിൽ “അംഗത്വ ഫീസ്” എന്ന് ചേർക്കുക."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "കാറ്റഗറി എഡിറ്റ് ചെയ്യുക"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "പുതിയ കാറ്റഗറി"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "പേര്, നിറം, ഉദ്ദേശ്യം എന്നിവ പുതുക്കുക."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "വിവരണാത്മകമായ ഒരു പേര് ഇടപാടുകൾ തരംതിരിക്കുന്നത് എളുപ്പമാക്കുന്നു."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "മാറ്റങ്ങൾ സേവ് ചെയ്യുക"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "വിഭാഗം സൃഷ്ടിക്കുക"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "പ്രിവ്യൂ തയ്യാറാക്കുക"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "അക്കൗണ്ട് നിർമ്മിക്കുക"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "ബാങ്ക് സ്റ്റേറ്റ്‌മെന്റുകൾ ഇംപോർട്ട് ചെയ്യുക, ഇടപാടുകൾ തരംതിരിക്കുക, ബാലൻസ് ഒത്തുനോക്കുക."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "ക്ലബ് ബാങ്ക് അക്കൗണ്ടുകൾ"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "പൂർത്തിയാകാത്ത ഇടപാടുകൾ"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "ആദ്യം ക്ലബ്ബിന്റെ IBAN ഉപയോഗിച്ച് ക്ലബ് അക്കൗണ്ട് നിർമ്മിക്കുക. അതിനുശേഷം നിങ്ങൾക്ക് ബാങ്ക് എക്സ്പോർട്ടുകൾ അപ്‌ലോഡ് ചെയ്യാം."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "അടുത്തകാലത്ത് ഇറക്കുമതി ചെയ്തവ"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "ബാങ്ക് എക്സ്പോർട്ടുകൾ ഇതുവരെ അപ്‌ലോഡ് ചെയ്തിട്ടില്ല."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "ഒറിജിനൽ ഫയൽ ഡൗൺലോഡ് ചെയ്യുക"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "ഇംപോർട്ട് പൂർത്തിയായി"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "ഇംപോർട്ട് ചെയ്ത ഇടപാടുകൾ: %(imported_count)s. ഒഴിവാക്കിയേക്കാവുന്ന ഡ്യൂപ്ലിക്കേറ്റുകൾ: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "ഇടപാടുകൾ കാണുക"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. CSV കോളങ്ങൾ മാപ്പ് ചെയ്യുക"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "നിർദ്ദേശിക്കപ്പെട്ട കോളങ്ങളും ഡെസിമൽ സെപ്പറേറ്ററും പരിശോധിക്കുക. ലഭ്യമല്ലാത്ത കറൻസികൾക്ക് %(currency)s ആയിരിക്കും ഡിഫോൾട്ട്."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "കോളം മാപ്പിംഗും യഥാർത്ഥ പ്രിവ്യൂവും"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "കോളム മാപ്പിംഗ് പരിശോധിച്ചു സേവ് ചെയ്യുക"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "ട്രാൻസാക്ഷനുകൾ പരിശോധിക്കുക"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "കണ്ടെത്തിയ ഇടപാടുകൾ: %(count)s. പ്രിവ്യൂവിൽ ആദ്യത്തെ 200 ഇടപാടുകൾ കാണിക്കുന്നു. സ്ഥിരീകരിച്ച എല്ലാ ഇടപാടുകളും ഇംപോർട്ട് ചെയ്യപ്പെടും."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMT സ്റ്റേറ്റ്‌മെന്റിൽ നിന്നുള്ള ബാലൻസുകൾ"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "അന്തിമ നീക്കിയിരിപ്പ്"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s-ൽ: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "ഈ ബാലൻസുകൾ വ്യക്തിഗത സ്റ്റേറ്റ്‌മെന്റിന് ബാധകമാണ്. വാർഷിക റീകൺസിലിയേഷനിൽ വാർഷിക ബാലൻസുകൾ പ്രത്യേകം രേഖപ്പെടുത്തുക."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "സാധ്യമായ ഡ്യൂപ്ലിക്കേറ്റ്"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "ഫയലിൽ ഇടപാടുകൾ പലതവണ കാണപ്പെടുന്നു"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "നിർദ്ദേശം: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "സാധ്യമായ ഡ്യൂപ്ലിക്കേറ്റുകൾ പരിഹരിക്കുക"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "ഈ എൻട്രികൾ ഇതിനകം ഇംപോർട്ട് ചെയ്ത ഇടപാടുകൾക്ക് സമാനമാണ്. ഇവ യഥാർത്ഥമായ ആവർത്തന പേയ്‌മെന്റുകളും ആകാം."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "വരി %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "ഒരു പ്രവർത്തനം തിരഞ്ഞെടുക്കുക"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "ഇതിനകം ഉണ്ട് — ഒഴിവാക്കുക"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "പ്രത്യേക ഇടപാട് — ഇംപോർട്ട്"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "ഞാൻ അക്കൗണ്ട്, തുകകൾ, പ്രിവ്യൂ എന്നിവ പരിശോധിച്ചു, ഈ ഇടപാടുകൾ ഇംപോർട്ട് ചെയ്യാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "ട്രാൻസാക്ഷനുകൾ ഇംപോർട്ട് ചെയ്യുക"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "ബാങ്ക് അക്കൗണ്ട് മാനേജ്‌മെന്റ്"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "ബാങ്ക് ഇടപാടുകൾ"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "വിഭാഗങ്ങൾ"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "എതിർകക്ഷി IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "വാല്യൂ ഡേറ്റ്"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "ഒറിജിനൽ ബാങ്ക് എക്സ്പോർട്ട്"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "കാറ്റഗറിയും തുകയുടെ വിഭജനവും"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "നിങ്ങൾക്ക് ഒരു ഇടപാട് വിവിധ കാറ്റഗറികളായി തിരിക്കാം. ആകെ തുക %(amount)s %(currency)s ആയിരിക്കണം. മറ്റൊരു സ്പ്ലിറ്റ് ചേർക്കാൻ, അധിക വരി പൂരിപ്പിച്ച് സേവ് ചെയ്യുക."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "നിർദ്ദേശം: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "അസൈൻമെന്റ് %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "അസൈൻമെന്റ് സേവ് ചെയ്യുക"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "പുതിയ കാറ്റഗറി സൃഷ്ടിക്കുക"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · അക്കൗണ്ടിൽ രേഖപ്പെടുത്തിയ തീയതി പ്രകാരം"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "ഇംപോർട്ട് ചെയ്ത ഇടപാടുകൾ"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "ട്രാൻസ്ഫറുകൾ ഉൾപ്പെടെയുള്ള ഇൻഫ്ലോകൾ"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "ട്രാൻസ്ഫറുകൾ ഉൾപ്പെടെയുള്ള പണമൊഴുക്ക്"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "അസൈൻ ചെയ്യാത്ത ഇടപാടുകൾ"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "ഇറക്കുമതി ചെയ്ത ഇടപാടുകൾ അക്കൗണ്ടിൽ രേഖപ്പെടുത്തിയ തീയതികൾ: %(booked_on)s മുതൽ %(other_booked_on)s വരെ."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "റീകൺസിലിയേഷൻ (Reconciliation) കണക്കുകൾ കൃത്യമാണോ എന്ന് പരിശോധിക്കുന്നു. പൂർണ്ണത, അനുബന്ധ രേഖകൾ, മറ്റ് അക്കൗണ്ടുകൾ, പെറ്റി ക്യാഷ് എന്നിവ പ്രത്യേകം പരിശോധിക്കുക."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "തുടക്കത്തിലെ ബാലൻസ്: %(opening_balance)s %(currency)s · കണക്കാക്കിയ അവസാന ബാലൻസ്: %(expected)s %(currency)s · സ്റ്റേറ്റ്‌മെന്റിലെ അവസാന ബാലൻസ്: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "വ്യത്യാസം: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "അക്കൗണ്ട് ഒത്തുനോക്കുന്നതിനായി (reconcile) ഓപ്പണിംഗ്, ക്ലോസിംഗ് ബാലൻസുകൾ നൽകുക."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "അസൈൻ ചെയ്യാത്ത ഇടപാടുകൾ പരിശോധിക്കുക"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "വിഭാഗം തിരിച്ചുള്ള ആകെ തുക"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "സ്വന്തം അക്കൗണ്ടുകൾ തമ്മിലുള്ള കൈമാറ്റം — പ്രത്യേകം പരിശോധിക്കുക"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "ഇതുവരെ ഇടപാടുകൾ തരംതിരിച്ചിട്ടില്ല."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "ബാങ്ക് സ്റ്റേറ്റ്‌മെന്റിലെ ബാലൻസുകൾ"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "ബാലൻസുകൾ സേവ് ചെയ്യുക, ഒത്തുനോക്കുക"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "സിസ്റ്റം ക്രമീകരണങ്ങൾ"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "ക്രമീകരിക്കേണ്ടത്"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "ഡിഫോൾട്ട്"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "ക്രമം"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "അതുകയറ്റത്തിൽ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "അധഃക്രമണ ക്രമം"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "ക്രമീകരിക്കുക"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "മെമ്പർഷിപ്പ് ഫീ നോട്ടീസ് %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "മെമ്പർഷിപ്പ് ഫീസ്‌"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "%(date)s ആണ് അവസാന തീയതി"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA ഡയറക്ട് ഡെബിറ്റ് മുൻ അറിയിപ്പ്: %(debtor)s-ന്റെ %(iban)s എന്ന അക്കൗണ്ടിൽ നിന്നും %(date)s തീയതിയിൽ %(amount)s ഞങ്ങൾ ഈടാക്കുന്നതാണ്."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "ദയവായി %(amount)s തുക %(date)s-നകം താഴെ പറയുന്നവയിലേക്ക് കൈമാറുക:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "മെമ്പർഷിപ്പ് ഫീ നോട്ടീസ്. VAT പ്രത്യേകം രേഖപ്പെടുത്തിയിട്ടില്ല."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · അംഗത്വ ഫീസുകൾ"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "പേജ് %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "എക്‌സ്‌പോർട്ട് %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "ക്ഷണം"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "പാസ്കീ (Passkey)"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "ബാങ്ക് ഇംപോർട്ട്"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "വാർഷിക ഒത്തുനോക്കൽ"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "സെർവർ അഡ്മിനിസ്ട്രേറ്റർ മൾട്ടി-ഫാക്ടർ ഓതന്റിക്കേഷൻ റീസെറ്റ് ചെയ്തു"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "ഇൻസ്റ്റാളേഷൻ പൂർത്തിയായി"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "സാമ്പിൾ ഡാറ്റ സൃഷ്ടിച്ചു"

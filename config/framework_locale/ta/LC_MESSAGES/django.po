@@ -1,0 +1,284 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s நேரம் பகுதியில் %(current_timezone)s விளக்கப்படவில்லை; அது தெளிவாக இருக்கலாம் அல்லது அது அங்கு இருக்க முடியாது."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(field_label)s %(date_field_label)s %(lookup_type)s க்கு தனிப்பட்ட இருக்க வேண்டும்."
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "%(model_name)s இந்த %(field_label)s இப்போது உள்ளன."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "%(model_name)s இந்த %(field_labels)s இப்போது உள்ளன."
+
+msgid "Clear"
+msgstr "தெளிவான"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "%(name)s க்குள் விண்ணப்பம் ஏற்பட்டுள்ளது."
+
+msgid "Currently"
+msgstr "இப்போது"
+
+msgid "Email"
+msgstr "மின்னஞ்சல்"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "%(max)s கிலோமீட்டர் இடங்களில் அதிகமாக இல்லை என்பதை உறுதி செய்யுங்கள்."
+msgstr[1] "%(max)s கிலோமீட்டர் இடங்கள் உள்ளன என்பதை உறுதி செய்யுங்கள்."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "%(max)s அறிகுறிகள் முன் தடவைகள் இல்லை என்பதை உறுதி செய்யுங்கள்."
+msgstr[1] "அதாவது %(max)s அறிகுறிகள் முன் தாமதமாக இருக்காது என்று உறுதி செய்யுங்கள்."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "மொத்தத்தில் %(max)s அறிகுறிகள் இருக்காது என்று உறுதி செய்யுங்கள்."
+msgstr[1] "மொத்தத்தில் %(max)s அறிகுறிகள் இல்லை என்பதை உறுதி செய்யுங்கள்."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "இந்த கோப்பு பெயர் அதிகபட்சமாக %(max)d அறிகுறிகள் உள்ளது உறுதி செய்யுங்கள் (அது %(length)d உள்ளது)."
+msgstr[1] "இந்த கோப்பு பெயர் அதிகபட்சமாக %(max)d அறிகுறிகள் உள்ளது (அது உள்ளது %(length)d)."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "இந்த மதிப்பு குறைந்தபட்சமாக %(limit_value)d அறிகுறிகள் உள்ளது (அது %(show_value)d உள்ளது)."
+msgstr[1] "இந்த மதிப்பு குறைந்தபட்சமாக %(limit_value)d அறிகுறிகள் உள்ளது (அது %(show_value)d உள்ளது)."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "இந்த மதிப்பு அதிகபட்சமாக %(limit_value)d அறிகுறிகள் உள்ளது உறுதி செய்யவும் (அது %(show_value)d உள்ளது)."
+msgstr[1] "இந்த மதிப்பு அதிகபட்சமாக %(limit_value)d அறிகுறிகள் உள்ளது உறுதி செய்யுங்கள் (அது %(show_value)d உள்ளது)."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "இந்த மதிப்பு ஒரு பல படி அளவு %(limit_value)s, %(offset)s, முதல், %(offset)s, %(valid_value1)s, %(valid_value2)s, போன்றவை என்று உறுதி செய்யவும்."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "இந்த மதிப்பு ஒரு பல படி அளவு %(limit_value)s என்று உறுதி செய்யுங்கள்."
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "இந்த மதிப்பு %(limit_value)s க்கு மேல் அல்லது சமமானதாக இருக்கும் என்று உறுதி செய்யவும்."
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "இந்த மதிப்பு %(limit_value)s விட குறைவாக அல்லது சமமானதாக இருக்கும் என்று உறுதி செய்யவும்."
+
+msgid "Enter a list of values."
+msgstr "மதிப்புகளின் பட்டியலை உள்ளிடவும்."
+
+msgid "Enter a number."
+msgstr "ஒரு எண் உள்ளிடவும்."
+
+msgid "Enter a valid date."
+msgstr "ஒரு valid date உள்ளிடவும்."
+
+msgid "Enter a valid date/time."
+msgstr "செல்லுபடியாகும் தேதி/நேரத்தை உள்ளிடவும்."
+
+msgid "Enter a valid email address."
+msgstr "செல்லுபடியாகும் மின்னஞ்சல் முகவரியை உள்ளிடவும்."
+
+msgid "Enter a valid integer."
+msgstr "செல்லுபடியாகும் முழு எண்ணை உள்ளிடவும்."
+
+msgid "Enter a valid time."
+msgstr "செல்லுபடியாகும் நேரத்தை உள்ளிடவும்."
+
+msgid "Enter a valid value."
+msgstr "செல்லுபடியாகும் மதிப்பை உள்ளிடவும்."
+
+msgid "Enter new password"
+msgstr "புதிய கடவுச்சொல்லை உள்ளிடவும்"
+
+msgid "Enter the same password as before, for verification."
+msgstr "அதே முன்பே, அதே password ஐ உள்ளிடவும்."
+
+msgid "New password"
+msgstr "புதிய கடவுச்சொல்"
+
+msgid "New password confirmation"
+msgstr "புதிய password உறுதி"
+
+msgid "No file was submitted."
+msgstr "எந்த file அனுப்பப்படவில்லை."
+
+msgid "Null characters are not allowed."
+msgstr "0 characters அனுமதிக்கப்படவில்லை."
+
+msgid "Old password"
+msgstr "பழைய Password"
+
+msgid "Password change"
+msgstr "Password மாற்றம்"
+
+msgid "Password change successful"
+msgstr "கடவுச்சொல் மாற்றம் வெற்றிகரமாக முடிந்தது"
+
+msgid "Password confirmation"
+msgstr "Password உறுதி"
+
+msgid "Password reset"
+msgstr "கடவுச்சொல் மாற்றம்"
+
+msgid "Password reset complete"
+msgstr "கடவுச்சொல் மாற்றம் நிறைவடைந்தது"
+
+msgid "Password reset sent"
+msgstr "கடவுச்சொல் மாற்றத்திற்கான விவரம் அனுப்பப்பட்டது"
+
+msgid "Password reset unsuccessful"
+msgstr "கடவுச்சொல் மாற்றம் தோல்வியடைந்தது"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "தயவு செய்து ஒரு கோப்பு அனுப்புங்கள் அல்லது தெளிவான checkbox, இரண்டு இல்லை."
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "ஒரு சாத்தியமான தேர்வு தேர்வு செய்யவும். %(value)s கிடைக்கும் தேர்வுகளில் ஒன்றாகும்."
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "தேர்வு ஒரு சரியான தேர்வு.அந்த தேர்வு கிடைக்கும் தேர்வுகளில் ஒன்றும் இல்லை."
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "இந்த வசதி %(verbose_name)s க்கு மிகவும் ஒத்திருக்கிறது."
+
+msgid "The two password fields didn’t match."
+msgstr "இரண்டு பேருந்துகள் ஒப்பிடவில்லை."
+
+msgid "This field cannot be blank."
+msgstr "இந்த வகை வெள்ளை இருக்க முடியாது."
+
+msgid "This password is entirely numeric."
+msgstr "இந்த password முழுமையாக numerical ஆகும்."
+
+msgid "This password is too common."
+msgstr "இந்த password மிகவும் பொதுவானது."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "இந்த கடவுச்சொல் மிகவும் குறுகியது.அது குறைந்தது %d அறிகுறிகள் உள்ளன."
+msgstr[1] "இந்த கடவுச்சொல் மிகவும் குறுகியது.அது குறைந்தது %d அறிகுறிகள் உள்ளன."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "மதிப்பு %(value)r ஒரு சரியான தேர்வு அல்ல."
+
+msgid "Your old password was entered incorrectly. Please enter it again."
+msgstr "உங்கள் பழைய கடவுச்சொல்லை தவறாக உள்ளிட்டது. தயவு செய்து மீண்டும் உள்ளிடவும்."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "உங்கள் password ஒரு பொதுவாக பயன்படுத்தப்பட்ட password இருக்க முடியாது."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "உங்கள் password முழுமையாக எண்கள் இருக்க முடியாது."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "உங்களுடைய bio-data, or personal information தெரிந்து இருந்தால் போதுமானது."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "உங்கள் கடவுச்சொல் குறைந்தபட்சம் %(min_length)d அறிகுறிகள் உள்ளன."
+msgstr[1] "உங்கள் கடவுச்சொல் குறைந்தது %(min_length)d அறிகுறிகள் உள்ளன."
+
+msgid "email address"
+msgstr "மின்னஞ்சல் முகவரி"
+
+msgid "midnight"
+msgstr "இரவு"
+
+msgid "noon"
+msgstr "மாலை"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” ஒரு சாத்தியமான மதிப்பு அல்ல."
+
+msgid "Mon"
+msgstr "திங்."
+
+msgid "Tue"
+msgstr "செவ்."
+
+msgid "Wed"
+msgstr "புத."
+
+msgid "Thu"
+msgstr "வியா."
+
+msgid "Fri"
+msgstr "வெள்."
+
+msgid "Sat"
+msgstr "சனி"
+
+msgid "Sun"
+msgstr "ஞாயி."
+
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "ஜன."
+
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "பிப்."
+
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "ஆக."
+
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "செப்."
+
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "அக்."
+
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "நவ."
+
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "டிச."
+
+msgid "AM"
+msgstr "AM"
+
+msgid "a.m."
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "p.m."
+msgstr "PM"

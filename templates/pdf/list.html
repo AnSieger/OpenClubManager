@@ -1,0 +1,7 @@
+{% load i18n club_language %}{% active_locale as locale %}
+<html lang="{{ locale }}" dir="{{ locale|text_direction }}"><body dir="{{ locale|text_direction }}">
+{% if has_logo %}<img src="logo.png" width="50" height="50">{% endif %}
+<h1>{{ club }}</h1><h2>{{ title }}</h2><p class="muted">{{ today|date:"SHORT_DATE_FORMAT" }}</p>
+{% for row in rows %}<div class="record">{% for heading, value in row %}<div><b>{{ heading }}:</b> {{ value|linebreaksbr }}</div>{% endfor %}</div>
+{% empty %}<p>{% translate 'Keine Einträge vorhanden.' %}</p>{% endfor %}
+</body></html>

@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "ఒక విలువను నమోదు చేయండి."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "నియంత్రణ అక్షరాలు లేకుండా ఒకే లైన్‌లో నమోదు చేయండి."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "చెల్లని కాన్ఫిగరేషన్ ఎంట్రీ."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "ఇప్పటికే ఒక సంస్థాపన, బ్యాకప్ లేదా నవీకరణ నడుస్తోంది."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 లేదా తరువాత అవసరం."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "సంస్థాపన చేయండి Docker తో Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "సంస్థాపన చేయండి ageపై Debian లేదా Ubuntuఅమలు చేయండి %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s అందుబాటులో లేదు. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose ఇది తప్పిపోయింది. ఇన్‌స్టాల్ చేయండి Compose 2.24.4 లేదా తరువాత వెర్షన్."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 లేదా తరువాత అవసరం."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "చేరుకోలేరు Dockerప్రారంభించండి Docker మరియు వినియోగదారు యొక్క అనుమతులను తనిఖీ చేయండి."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "సెటప్ తప్పిపోయిన లేదా చెల్లనిది. అమలు చేయండి %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "రోజువారీ బ్యాకప్‌ల కోసం డైరెక్టరీ (ఒక మౌంట్ చేసిన బ్యాకప్ డ్రైవ్ కూడా మద్దతు ఉంది)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "మీకు ఇప్పటికే ఒక పబ్లిక్ కీ ఉందా, దీనిని బ్యాకప్‌ల కోసం ఉపయోగించవచ్చు? age బ్యాకప్‌ల కోసం కీ ఏమిటి?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "ప్రజా కీ (age1…)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "సాధారణ ప్రజలు age కీ చెల్లదు."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "సెటప్ చేసిన తర్వాత, రికవరీ కీని వేరే పరికరంలో నిల్వ చేయండి."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "రికవరీ కిట్ కోసం డైరెక్టరీ (ఇప్పటికే ఉన్న ఫైళ్లు భద్రంగా ఉంటాయి)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "ప్రస్తుతం ఉన్న రికవరీ కీకి సురక్షిత అనుమతులు లేవు. ఏ ఫైళ్ళను మార్చలేదు."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "ప్రస్తుతం ఉన్న రికవరీ కీని తిరిగి ఉపయోగించడం."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "రికవరీ కీని ఉత్పత్తి చేయలేకపోయాము."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "పబ్లిక్ కీని చదవలేకపోయాము."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager తిరిగి పొందడం\n"
+"\n"
+"ఈ మొత్తం డైరెక్టరీని వేరే పరికరానికి కాపీ చేసి, సురక్షితంగా నిల్వ చేయండి.\n"
+"తరువాత ఉత్పత్తి సర్వర్ నుండి ప్రైవేట్ కీని తొలగించండి.\n"
+"మీకు అవసరం %(key_file)s మీ బ్యాకప్‌లను డీకోడ్ చేయడానికి.\n"
+"\n"
+"అలాగే, పూర్తి బ్యాకప్ డైరెక్టరీలను వేరే పరికరానికి కూడా కాపీ చేయండి.\n"
+"ప్రాజెక్ట్ డైరెక్టరీ నుండి, %(check_command)s ఆదేశాన్ని అమలు చేయండి.\n"
+"సర్వర్ పోయినట్లయితే, ఈ ఆదేశాన్ని కొత్త సంస్థాపనలో అమలు చేయండి: %(restore_command)s\n"
+"చూడండి %(install_doc)s మరియు %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"తిరిగి పొందే కిట్: %(folder)s\n"
+"ప్రజా బ్యాకప్ గ్రహీత: %(recipient)s\n"
+"ఇప్పుడే విడిగా సేవ్ చేయండి. ప్రైవేట్ కీ ఉత్పత్తి కాన్ఫిగరేషన్‌లో నిల్వ చేయబడలేదు."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "క్లబ్ డొమైన్ ( %(scheme)s ను మినహాయించి)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "వెలుపలి ఇమెయిల్‌ల కోసం SMTP సర్వర్"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP పోర్ట్"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "మీ ప్రొవైడర్ స్పష్టమైన TLSని ఉపయోగిస్తుందా (సాధారణంగా పోర్ట్ 465లో)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP వినియోగదారు పేరు (ఒక అధీకృత రిలే కోసం ఖాళీగా ఉంచండి)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP పాస్‌వర్డ్"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "పంపే ఇమెయిల్ చిరునామా"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s వివరాలను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "చెల్లని విడుదల మెటాడేటా."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "ఒక ప్రత్యేకంగా హైలైట్ చేసిన విడుదల చిత్రం %(digest)s అవసరం."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "డొమైన్ ఇంకా DNSలో పరిష్కరించబడలేదు. ఈ సర్వర్‌కు దాని DNS రికార్డ్‌లను కేటాయించి, మళ్లీ ప్రయత్నించండి."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "పోర్ట్ %(port)s ఇప్పటికే ఉపయోగంలో ఉంది. సంస్థాపన చేయడానికి ముందు, ప్రస్తుతం ఉన్న వెబ్ సర్వర్‌ను తనిఖీ చేయండి."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "1 GiB కంటే తక్కువ ఖాళీ స్థలం ఉంది. చిత్రాలు మరియు డేటా కోసం స్థలం కేటాయించండి."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "క్లబ్ పేరు"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "మీ మొదటి పేరు"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "పరిపాలన"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "నిర్వాహకుడి ఇమెయిల్ చిరునామా"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "సరైన ఇమెయిల్ చిరునామా మరియు చిన్న పేర్లను నమోదు చేయండి."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "సెటప్ ఇప్పటికే పూర్తయింది. కొత్త సెటప్ లింక్ సృష్టించబడదు."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"ఈ ఒకసారి మాత్రమే ఉపయోగించగల లింక్‌ను ఒక గంటలో తెరవండి:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"మీ పాస్‌వర్డ్‌ను ఎంచుకోండి మరియు రెండు-కారకాల ధ్రువీకరణను ప్రారంభించండి. ఆపై %(check_command)s ను అమలు చేయండి."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "సెటప్ స్థితిని చదవలేకపోయాము."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "ఈ అప్లికేషన్‌కు ఇంటరాక్టివ్ టెర్మినల్ అవసరం. అమలు చేయండి. %(command)s ప్రత్యక్షంగా."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"స్థాపన OpenClubManager\n"
+"మీకు ఈ సర్వర్‌కు ఒక డొమైన్ అవసరం, అలాగే ఇంటర్నెట్ నుండి పోర్ట్‌లు 80 మరియు 443 అందుబాటులో ఉండాలి."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "ఇప్పటికే ఉన్న ఉత్పత్తి కాన్ఫిగరేషన్‌ను తిరిగి ఉపయోగించడం."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "ఈ సంస్థాపన యొక్క ఉత్పత్తి కాన్ఫిగరేషన్ లేదు. బ్యాకప్ నుండి పునరుద్ధరించండి. కొత్త కీలు సృష్టించబడలేదు."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "తనిఖీ చేయడం సాధ్యం కాలేదు Docker పరిమాణాలు."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "ఉత్పత్తి డేటా ఇప్పటికే ఉంది, కానీ దాని కాన్ఫిగరేషన్ లేదు. కొత్త సర్వర్‌లో %(restore_command)s అమలు చేయండి."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "ప్రస్తుతం ఉన్న వ్యవస్థ వేరే చిత్రాన్ని ఉపయోగిస్తుంది. వెర్షన్‌లను మార్చడానికి, ఈ క్రింది వాటిని ఉపయోగించండి: %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "విడుదల చిత్రాలను డౌన్‌లోడ్ చేయడం మరియు సేవలను ప్రారంభించడం…"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "సోర్స్ నుండి ఇన్‌స్టాల్ చేయడం: అప్లికేషన్‌ను నిర్మించడం మరియు సేవలను ప్రారంభించడం…"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "పబ్లిక్ HTTPS యాక్సెస్‌ను తనిఖీ చేయడం…"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "మొదటి ఎన్‌క్రిప్టెడ్ బ్యాకప్ సృష్టించబడింది: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "ప్రతిరోజు ఉదయం 03:15 గంటలకు ఆటోమేటిక్ బ్యాకప్‌ను షెడ్యూల్ చేయండి (sudo అవసరమా)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "ఆటోమేటిక్ బ్యాకప్‌లు ఇంకా షెడ్యూల్ చేయబడలేదు. దయచేసి Linuxనొక్కండి. %(schedule_command)sఇతర సిస్టమ్‌లలో, టాస్క్ షెడ్యూలర్‌లో షెడ్యూల్ చేయండి. %(backup_command)s టాస్క్ షెడ్యూలర్‌లో."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"ఈ సంస్థ ఇప్పటికే ఏర్పాటు చేయబడింది: %(scheme)s%(domain)s\n"
+"దీనిని ధృవీకరించడానికి, %(check_command)s ను అమలు చేయండి."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "టాస్క్ షెడ్యూలర్ కోసం చెల్లని మార్గం."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "ఆటోమేటిక్ షెడ్యూలింగ్ కోసం, Linux మరియు systemd అవసరం. జోడించండి %(backup_command)s ఈ సిస్టమ్ యొక్క టాస్క్ షెడ్యూలర్‌కు."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "systemdతో సర్వీస్ ఖాతాను ఉపయోగించలేము."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "మరొక OpenClubManager బ్యాకప్ సర్వీస్ ఇప్పటికే ఇన్‌స్టాల్ చేయబడింది. ప్రస్తుతం ఉన్న షెడ్యూల్‌ను తనిఖీ చేయండి. ఇది భర్తీ చేయబడదు."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "బ్యాకప్ టైమర్‌ను ఇన్‌స్టాల్ చేయలేకపోయాము."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemdను రీలోడ్ చేయలేకపోయాము."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "బ్యాకప్ టైమర్‌ను ప్రారంభించలేకపోయాము."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "రోజువారీ బ్యాకప్‌లు ప్రారంభించబడ్డాయి. అలాగే పూర్తి బ్యాకప్ డైరెక్టరీలను వేర్వేరు నిల్వ ప్రదేశాలకు కాపీ చేయండి."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "ఈ విడుదల చిత్రం ఇప్పటికే కాన్ఫిగర్ చేయబడింది. అమలు చేయండి %(check_command)s ఇన్‌స్టాలేషన్‌ను ధృవీకరించడానికి."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "నవీకరణకు ముందు బ్యాకప్‌ను తనిఖీ చేయడం మరియు పునరుద్ధరణను పరీక్షించడం…"
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "వేర్వేరు లేదా మౌంట్ చేసిన నిల్వ ప్రదేశంలో ప్రైవేట్ పునరుద్ధరణ కీ యొక్క మార్గం."
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "విడుదల చిత్రం డౌన్‌లోడ్ చేయలేకపోయాము. ప్రస్తుతం ఉన్న సంస్థాపన అలాగే ఉంది."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "నవీకరణ ప్రారంభమైన తర్వాత విఫలమైంది. బ్యాకప్: %(snapshot)s. మునుపటి కాన్ఫిగరేషన్: %(config)s. డేటాబేస్ మైగ్రేషన్ ఇప్పటికే పూర్తయిన ఉండవచ్చు. %(restore_command)s ఉపయోగించి కొత్త సంస్థాపనకు పునరుద్ధరించుకోండి."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "నవీకరణ పూర్తయింది. HTTPS, మల్టీ-ఫాక్టర్ ప్రామాణీకరణ మరియు డేటా తనిఖీ చేయబడ్డాయి."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "రికవరీ కీ ఒక సాధారణ ఫైల్ అయి ఉండాలి, దీనికి 600 అనుమతులు ఉండాలి."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "బ్యాకప్ కాన్ఫిగరేషన్‌ను డీక్రిప్ట్ చేయలేకపోయాము."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "బ్యాకప్ కాన్ఫిగరేషన్ చాలా పెద్దది."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "చెల్లని బ్యాకప్ కాన్ఫిగరేషన్."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "చెల్లని డేటాబేస్ చిత్రం."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "ఇమెయిల్ వర్కర్ ఇప్పటికే ప్రారంభించబడింది."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "పాత బ్యాకప్, ఇన్వాయిస్‌లు ఇంకా \"క్యూలో\" అని చూపించవచ్చు, అవి ఇప్పటికే పంపబడినప్పటికీ. మొదట SMTP డెలివరీ రికార్డులతో క్యూను సరిపోల్చండి. దయచేసి %(doc)s చూడండి."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "మీరు క్యూను తనిఖీ చేశారా మరియు ఇప్పుడు ఈమెయిల్ వర్కర్‌ను ప్రారంభించాలనుకుంటున్నారా?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "ఈమెయిల్ వర్కర్ ప్రారంభించబడింది."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "పునరుద్ధరణ కోసం, కాన్ఫిగరేషన్ లేకుండా కొత్త ఇన్స్టాలేషన్ డైరెక్టరీ అవసరం. ఇప్పటికే ఉన్న ఇన్స్టాలేషన్‌లు అలాగే ఉంటాయి."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "ఉత్పత్తి పరిమాణం ఇప్పటికే ఉంది. కొత్త సర్వర్‌పై పునరుద్ధరించండి."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "పునరుద్ధరణ లక్ష్య డేటాబేస్ ఖాళీగా లేదు."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "మొత్తం డేటాబేస్‌ను పునరుద్ధరించలేము."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "బ్యాకప్ గ్రహీతను గుర్తించలేము."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "పునరుద్ధరణ పూర్తయింది. ఈ సర్వర్‌కు DNSని కేటాయించండి. ఇమెయిల్ వర్కర్ నిలిపివేయబడింది. SMTP డెలివరీ రికార్డులతో క్యూను సరిపోల్చండి, ఆపై %(mailer_command)s, %(check_command)s మరియు %(schedule_command)s అమలు చేయండి."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "పునరుద్ధరణ విఫలమైంది. లక్ష్యాన్ని ఆపి, బ్యాకప్ భద్రపరచబడింది. మళ్లీ ప్రయత్నించడానికి కొత్త సర్వర్‌ను ఉపయోగించండి."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManagerను ఇన్‌స్టాల్ చేసి, ఆపరేట్ చేయండి."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "మార్గదర్శకమైన సెటప్‌ను ప్రారంభించండి లేదా నిలిపివేయబడిన ఇన్‌స్టాలేషన్‌ను కొనసాగించండి."
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "ప్రచురించిన విడుదల చిత్రం, దీనితో అనుబంధించబడింది %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "సేవలు, HTTPS మరియు బ్యాకప్‌లను తనిఖీ చేయండి."
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "అన్ని ఉత్పత్తి సిద్ధంగా ఉన్న తనిఖీలను అమలు చేయండి."
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "ప్రారంభ సెటప్ పూర్తయ్యే ముందు గడువు ముగిసిన సెటప్ లింక్‌ను మార్చండి."
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "ఎన్‌క్రిప్టెడ్ బ్యాకప్‌ను సృష్టించండి"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linuxలో రోజువారీ బ్యాకప్ టైమర్‌ను ప్రారంభించండి"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "రికవరీ మరియు డెలివరీ ధృవీకరణ తర్వాత ఈమెయిల్ వర్కర్‌ను పునఃప్రారంభించండి"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "మీ స్వంత ఇన్‌బాక్స్‌కు పరీక్షా ఈమెయల్‌ను పంపండి"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "బ్యాకప్ మరియు రికవరీ పరీక్షించిన తర్వాత ఒక విడుదల చిత్రాన్ని ఇన్‌స్టాల్ చేయండి"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "కొత్త సర్వర్‌లో రికవరీ చేయండి"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "ప్రత్యేక వనరులను ఉపయోగించి బ్యాకప్‌ను పరీక్షించండి"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP సర్వర్ పరీక్షా ఈమెయిల్‌ను స్వీకరించింది. మీ ఇన్‌బాక్స్‌ను తనిఖీ చేయండి."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "రికవరీ తర్వాత ఇమెయిల్ ప్రక్రియ నిలిపివేయబడుతుంది. డెలివరీలను ధృవీకరించిన తర్వాత, %(mailer_command)s ను అమలు చేయండి."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "ఇమెయిల్ డెలివరీలను ధృవీకరించండి మరియు ఉత్పత్తికి సిద్ధంగా ఉన్నట్లు నిర్ధారించడానికి ఇమెయిల్ ప్రక్రియను ప్రారంభించండి."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "సేవలు, HTTPS మరియు బ్యాకప్‌లు ఆరోగ్యంగా ఉన్నాయి: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "రోజువారీ బ్యాకప్ టైమర్ కాన్ఫిగర్ చేయబడింది."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "రోజువారీ బ్యాకప్ టైమర్ ఇంకా కాన్ఫిగర్ చేయబడలేదు."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "ఉత్పత్తికి సిద్ధంగా ఉన్న తనిఖీలు పూర్తి కాలేదు. పైన పేర్కొన్న సందేశాలను సమీక్షించండి."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "కార్యక్రమం రద్దు చేయబడింది, సాధనం అందుబాటులో లేదు లేదా ఫైల్ అందుబాటులో లేదు. స్థితి మరియు కాన్ఫిగరేషన్‌ను తనిఖీ చేయండి. ఉపయోగించండి %(install_command)s విరతింపబడిన సంస్థాపనను తిరిగి ప్రారంభించడానికి."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "వేరియబుల్ విస్తరణ మరియు చెల్లని కోట్ గుర్తులు అనుమతించబడవు."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "ఉత్పత్తి కాన్ఫిగరేషన్‌లో చెల్లని ఎస్కేప్ సీక్వెన్స్ ఉంది."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "కాన్ఫిగరేషన్‌లో తెలియని, నకిలీ లేదా చెల్లని ఎంట్రీలు ఉన్నాయి."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "ఉత్పత్తి కాన్ఫిగరేషన్‌లో వేరియబుల్ విస్తరణ మరియు కంట్రోల్ క్యారెక్టర్లను ఉపయోగించడం అనుమతించబడదు."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "ప్రోటోకాల్, పోర్ట్ లేదా పాత్ లేకుండా చెల్లుబాటు అయ్యే డొమైన్‌ను నమోదు చేయండి."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "డెమో లేదా ఉదాహరణ డొమైన్ బదులుగా మీ అసలైన ఉత్పత్తి డొమైన్‌ను నమోదు చేయండి."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "యాదృచ్ఛిక సంస్థాపన కీలు అవసరం. దయచేసి ఉపయోగించండి. %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP హోస్ట్ కాన్ఫిగర్ చేయబడలేదు."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "చెల్లని SMTP పోర్ట్."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "ఖచ్చితంగా ఒక SMTP ఎన్‌క్రిప్షన్ మోడ్‌ను ప్రారంభించండి: STARTTLS లేదా SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP కోసం చెల్లుబాటు అయ్యే పంపే చిరునామాను నమోదు చేయండి."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP వినియోగదారు పేరు మరియు పాస్‌వర్డ్ రెండూ కలిసి సెట్ చేయాలి."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "చెల్లని కంటైనర్ ఇమేజ్ సూచన."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "ఉత్పత్తి కాన్ఫిగరేషన్ అనేది ప్రస్తుత వినియోగదారుకు చెందిన ఒక సాధారణ ఫైల్ అయి ఉండాలి, దీనికి 600 అనుమతులు ఉండాలి."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "ఉత్పత్తి కాన్ఫిగరేషన్ ఫైల్ చాలా పెద్దది."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "ఉత్పత్తి కాన్ఫిగరేషన్ లేదు లేదా చదవడానికి వీలు కాదు. దాన్ని సృష్టించి నింపండి. %(config)s విడివిడిగా."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "బ్యాకప్ లేదా రిపోర్ట్ డైరెక్టరీ ప్రస్తుత వినియోగదారుకు చెందినది అయి ఉండాలి మరియు 700 అనుమతులు కలిగి ఉండాలి."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "\"పేరును ఈ విధంగా ఉపయోగించండి:\" %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker నిర్వహణ %(command)s విఫలమైంది. మరింత సమాచారం కోసం సర్వర్‌ను తనిఖీ చేయండి. కాన్ఫిగరేషన్ విలువలు ముద్రించబడలేదు."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "చెల్లదు Docker Compose కాన్ఫిగరేషన్."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "ఊహించని ఉత్పత్తి సేవలు."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "డీబగ్ మోడ్ లేదా తప్పనిసరి మల్టీ-ఫాక్టర్ ప్రామాణీకరణ సురక్షితంగా కాన్ఫిగర్ చేయబడలేదు."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker వివిధ సంస్థాపన కీలతో కాన్ఫిగర్ చేయబడింది."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS మరియు డొమైన్ సెట్టింగ్‌లు సరిపోలడం లేదు."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "అప్లికేషన్ ఐసోలేషన్, డేటాబేస్ ఐసోలేషన్ లేదా కంటైనర్ అనుమతులు సురక్షితంగా లేవు."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "ఇమెయిల్ వర్కర్ సురక్షితంగా లేకపోవచ్చు లేదా దాని కాన్ఫిగరేషన్ సరిగ్గా లేకపోవచ్చు."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "ఉత్పత్తి డేటాబేస్ను డెమో లేదా అప్లికేషన్ పాత్రను ఉపయోగించి ప్రారంభించకూడదు."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL నెట్‌వర్క్ ప్రామాణీకరణ కోసం SCRAMను తప్పనిసరిగా ఉపయోగించాలి."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "ఉత్పత్తి వాల్యూమ్‌లు బాహ్య డెమో వాల్యూమ్‌లను ఉపయోగించకూడదు."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "బ్యాకప్ చేయడానికి అప్లికేషన్ మరియు డేటాబేస్ రన్ అవుతూ ఉండాలి."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "కంటైనర్ ఇమేజ్‌ను గుర్తించలేకపోయాము."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "విడుదల చిత్రం సూచనలను గుర్తించలేకపోయాము."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "ప్రస్తుతం ఉన్న సంస్థాపన యొక్క కాన్ఫిగరేషన్‌ను ధృవీకరించలేకపోయాము."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "ప్రస్తుతం ఉన్న కంటైనర్ మరియు ఉత్పత్తి కాన్ఫిగరేషన్ వేర్వేరు కీలను ఉపయోగిస్తున్నాయి. ఉపయోగకరమైన బ్యాకప్ సృష్టించలేము."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "హోస్ట్ తప్పనిసరిగా ఉండాలి age ఇన్‌స్టాల్ చేయాలి."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "ఒక బహిరంగ age గ్రహీత కీని అందించండి."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "ఎన్‌క్రిప్టెడ్ డేటాబేస్ బ్యాకప్ విఫలమైంది."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "సంస్థాపన కాన్ఫిగరేషన్‌ను ఎన్‌క్రిప్ట్ చేయలేము."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "ఎన్‌క్రిప్టెడ్ బ్యాకప్ పూర్తయింది: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "బ్యాకప్ అసంపూర్తిగా ఉంది లేదా దాని చెక్‌సమ్‌లు సరిపోలడం లేదు."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "స్థానికంగా రూపొందించిన బ్యాకప్ చిత్రం లేదు. సేవ్ చేసిన చిత్రాలను ఈ క్రింది విధంగా దిగుమతి చేయండి %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "బ్యాకప్ చిత్రాన్ని డౌన్‌లోడ్ చేయలేకపోయాము."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "బ్యాకప్ చిత్రం సరిపోలడం లేదు. అదే సర్వర్ నిర్మాణాన్ని మరియు సేవ్ చేసిన చిత్రాలను ఉపయోగించండి."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "అనుమతులతో ఒక ప్రైవేట్ కీని అందించండి age కీని అందించండి 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "బ్యాకప్ చేసిన కాన్ఫిగరేషన్ చాలా పెద్దది."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "బ్యాకప్ చేసిన కాన్ఫిగరేషన్‌ను డీక్రిప్ట్ చేయలేకపోయాము."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "రికవరీ పరీక్ష విఫలమైంది: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "తాత్కాలిక పరీక్ష ప్రాజెక్ట్ ఇప్పటికే ఉపయోగంలో ఉంది."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "పునరుద్ధరణ లక్ష్యం ఖాళీగా లేదు."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "డేటాబేస్ పునరుద్ధరణ లేదా డీక్రిప్షన్ విఫలమైంది."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "ప్రత్యేక పరీక్ష ప్రాజెక్ట్‌లో పునరుద్ధరణ, మైగ్రేషన్, మల్టీ-ఫాక్టర్ ప్రమాణీకరణ మరియు డీక్రిప్షన్ విజయవంతమయ్యాయి."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "బాహ్య HTTPS, సర్టిఫికేట్ లేదా హెల్త్ చెక్ విఫలమయ్యాయి."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "కనీసం ఒక ఉత్పత్తి కంటైనర్ లేదు లేదా అది సరిగా పనిచేయడం లేదు."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "పూర్తి ఎన్‌క్రిప్టెడ్ బ్యాకప్ కనుగొనబడలేదు."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "చెల్లని బ్యాకప్ టైమ్‌స్టాంప్."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "తాజా పూర్తి బ్యాకప్ చాలా పాతది లేదా దాని టైమ్‌స్టాంప్ చెల్లదు."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "చెల్లని అలర్ట్ గ్రహీత ఇమెయిల్ చిరునామా."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: ఉత్పత్తి హెల్త్ చెక్ విఫలమైంది"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "ఒక కంటైనర్, బ్యాకప్ లేదా HTTPS తనిఖీ విఫలమైంది. స్థానిక ఉత్పత్తి లాగ్‌లను సమీక్షించండి. ఈ సందేశంలో సభ్యత్వ డేటా లేదా ఆధారాలు లేవు."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP ద్వారా హెచ్చరికను పంపలేకపోయాము. స్థానిక లాగ్‌లను తనిఖీ చేయండి."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager కోసం ఉత్పత్తి కార్యకలాపాలు."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "ఉత్పత్తి కాన్ఫిగరేషన్ తనిఖీ చేయబడింది: ప్రత్యేక వాల్యూమ్‌లు, డీబగ్ మోడ్ ఆఫ్, మల్టీ-ఫాక్టర్ ప్రమాణీకరణ ఆన్, మరియు TLSతో SMTP. ఎటువంటి సేవలు ప్రారంభించబడలేదు."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "అనుమతించబడింది Compose చర్యలు: %(commands)sవాల్యూలు స్వయంచాలకంగా తొలగించబడవు."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "ఈ సంస్థాపన కీని ఉపయోగించి విజయవంతమైన పునరుద్ధరణ పరీక్షను గత ఏడు రోజులలోపు నిర్వహించాలి."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS, ఖాతాలు, బ్యాకప్‌లు మరియు పునరుద్ధరణ ధృవీకరణ కోసం ఉత్పత్తి తనిఖీలు పూర్తయ్యాయి. అలాగే SMTP డెలివరీని తనిఖీ చేయండి మరియు బాహ్య భద్రతా సమీక్షను పొందండి."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "కంటైనర్‌లు, బ్యాకప్‌లు మరియు HTTPS సక్రమంగా ఉన్నాయి."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "ఆపరేషన్స్ టూల్ అందుబాటులో లేదు లేదా ఫైల్ యాక్సెస్ చేయలేకపోయాము."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "వినియోగం: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "స్థానీయ వాదనలు"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "ఐచ్ఛిక వాదనలు"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "ఎంపికలు"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "ఉప-కమాండ్‌లు"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "ఈ సహాయ సందేశాన్ని చూపించు మరియు నిష్క్రమించు"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "వాదన %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "గుర్తించబడని వాదనలు: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "ఈ క్రింది వాదనలు అవసరం: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "ఒక వాదనను ఆశించబడుతోంది"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "అస్పష్టమైన ఎంపిక: %(option)s పోల్చవచ్చు %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "స్పష్టమైన వాదనను విస్మరించబడింది %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "చెల్లదు %(type)s విలువ: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "చెల్లని ఎంపిక: %(value)r (కింది వాటిలో ఎంచుకోండి: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "తెలియని పార్సర్ %(parser_name)r (ఎంపికలు: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: లోపం: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "అవును"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "కాదు"

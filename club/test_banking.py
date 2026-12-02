@@ -73,6 +73,17 @@ class BankingTests(TestCase):
     def upload(self, content=CSV, account=None):
         return self.client.post(reverse('bank_upload', args=[(account or self.account).pk]), {'file': SimpleUploadedFile('export.csv', content)})
 
+    def test_bank_labels_feedback_and_validation_follow_browser_language(self):
+        headers = {'HTTP_ACCEPT_LANGUAGE': 'en-US'}
+        page = self.client.get(reverse('bank_account', args=[self.account.pk]), **headers)
+        self.assertContains(page, 'Unassigned transactions only')
+        self.assertContains(page, 'data-saving="Saving assignment …"')
+        self.assertContains(page, 'data-label="__COUNT__ selected"')
+        self.assertContains(page, self.category.name)
+        error = self.client.post(reverse('bank_account_create'),
+            {'name': 'Sample', 'iban': OWN_IBAN, 'currency': '12'}, **headers)
+        self.assertContains(error, 'Enter a three-letter currency code, such as EUR.')
+
     def test_csv_sparkasse_headers_and_exact_amount(self):
         data = read_csv(CSV)
         mapped = suggest_mapping(data['headers'])

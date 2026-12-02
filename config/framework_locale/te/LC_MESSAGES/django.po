@@ -1,0 +1,173 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "\"%(datetime)s\" సమయ మండల %(current_timezone)s లో అర్థం కాలేదు; ఇది అస్పష్టంగా ఉండవచ్చు లేదా అది లేకపోవచ్చు."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(field_label)s ఇది ప్రత్యేకంగా ఉండాలి %(date_field_label)s %(lookup_type)s."
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "%(model_name)s దీనితో %(field_label)s ఇది ఇప్పటికే ఉంది."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "%(model_name)s దీనితో %(field_labels)s ఇది ఇప్పటికే ఉంది."
+
+msgid "Clear"
+msgstr "క్లియర్ చేయండి"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "\"%(name)s\" అనే నియమం ఉల్లంఘించబడింది."
+
+msgid "Email"
+msgstr "ఇమెయిల్"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "దశాంశ స్థానంలో %(max)s కంటే ఎక్కువ ఉండకూడదు."
+msgstr[1] "గరిష్టంగా %(max)s దశాంశ స్థానాలు మాత్రమే ఉండేలా చూసుకోండి."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "దశాంశ బిందువుకు ముందు %(max)s కంటే ఎక్కువ అంకెలు ఉండకూడదు."
+msgstr[1] "దశాంశ బిందువుకు ముందు గరిష్టంగా %(max)s అంకెలు మాత్రమే ఉండాలి."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "మొత్తం %(max)s కంటే ఎక్కువ అంకెలు ఉండకూడదు."
+msgstr[1] "మొత్తం మీద గరిష్టంగా %(max)s అంకెలు మాత్రమే ఉండాలి."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "ఈ ఫైల్ పేరులో గరిష్టంగా %(max)d అక్షరాలు ఉండాలి (ఇందులో %(length)d అక్షరాలు ఉన్నాయి)."
+msgstr[1] "ఈ ఫైల్ పేరులో గరిష్టంగా %(max)d అక్షరాలు ఉండాలి (ఇందులో %(length)d అక్షరాలు ఉన్నాయి)."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ఈ విలువలో కనీసం %(limit_value)d అక్షరాలు ఉండాలి (ఇందులో %(show_value)d అక్షరాలు ఉన్నాయి)."
+msgstr[1] "ఈ విలువ కనీసం %(limit_value)d అక్షరాలను కలిగి ఉండాలి (ఇది %(show_value)d అక్షరాలను కలిగి ఉంది)."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ఈ విలువ గరిష్టంగా %(limit_value)d అక్షరాలను కలిగి ఉండాలి (ఇది %(show_value)d అక్షరాలను కలిగి ఉంది)."
+msgstr[1] "ఈ విలువ గరిష్టంగా %(limit_value)d అక్షరాలను కలిగి ఉండాలి (ఇది %(show_value)d అక్షరాలను కలిగి ఉంది)."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "ఈ విలువ, స్టెప్ సైజు యొక్క గుణిజంగా ఉండాలి. %(limit_value)s, ప్రారంభం నుండి %(offset)sఉదాహరణకు, %(offset)s, %(valid_value1)s, %(valid_value2)sమరియు ఇలాంటివి కూడా."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "ఈ విలువ, స్టెప్ సైజు యొక్క గుణిజంగా ఉండాలి. %(limit_value)s."
+
+msgid "Enter a valid integer."
+msgstr "సరైన పూర్ణాంకాన్ని నమోదు చేయండి."
+
+msgid "Enter new password"
+msgstr "కొత్త పాస్‌వర్డ్‌ను నమోదు చేయండి"
+
+msgid "Enter the same password as before, for verification."
+msgstr "ధృవీకరణ కోసం, ఇంతకు ముందు ఉపయోగించిన అదే పాస్‌వర్డ్‌ను నమోదు చేయండి."
+
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "ఏ ఫైల్ కూడా సమర్పించబడలేదు. ఫారమ్‌లో ఎన్‌కోడింగ్ రకాన్ని తనిఖీ చేయండి."
+
+msgid "Null characters are not allowed."
+msgstr "ఖాళీ అక్షరాలు అనుమతించబడవు."
+
+msgid "Password change"
+msgstr "పాస్‌వర్డ్ మార్చడం"
+
+msgid "Password change successful"
+msgstr "పాస్‌వర్డ్ మార్చడం విజయవంతం"
+
+msgid "Password reset"
+msgstr "పాస్‌వర్డ్ రీసెట్ చేయడం"
+
+msgid "Password reset complete"
+msgstr "పాస్‌వర్డ్ రీసెట్ పూర్తయింది"
+
+msgid "Password reset sent"
+msgstr "పాస్‌వర్డ్ రీసెట్ పంపబడింది"
+
+msgid "Password reset unsuccessful"
+msgstr "పాస్‌వర్డ్ రీసెట్ విఫలమైంది"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "దయచేసి ఒక ఫైల్‌ను సమర్పించండి లేదా చెక్ బాక్స్‌ను తనిఖీ చేయండి, రెండూ కాదు."
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "సరైన ఎంపికను ఎంచుకోండి. %(value)s ఇది అందుబాటులో ఉన్న ఎంపికలలో ఒకటి కాదు."
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "సరైన ఎంపికను ఎంచుకోండి. ఆ ఎంపిక అందుబాటులో ఉన్న ఎంపికలలో ఒకటి కాదు."
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "పాస్‌వర్డ్, %(verbose_name)s కు చాలా దగ్గరగా ఉంది."
+
+msgid "The two password fields didn’t match."
+msgstr "రెండు పాస్‌వర్డ్ ఫీల్డ్‌లు సరిపోలలేదు."
+
+msgid "This password is entirely numeric."
+msgstr "ఈ పాస్‌వర్డ్ పూర్తిగా సంఖ్యలతో కూడి ఉంది."
+
+msgid "This password is too common."
+msgstr "ఈ పాస్‌వర్డ్ చాలా సాధారణమైనది."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "ఈ పాస్‌వర్డ్ చాలా చిన్నది. ఇది కనీసం %d అక్షరాలను కలిగి ఉండాలి."
+msgstr[1] "ఈ పాస్‌వర్డ్ చాలా చిన్నది. ఇది కనీసం %d అక్షరాలను కలిగి ఉండాలి."
+
+msgid "Upload a valid image. The file you uploaded was either not an image or a corrupted image."
+msgstr "సరైన చిత్రాన్ని అప్‌లోడ్ చేయండి. మీరు అప్‌లోడ్ చేసిన ఫైల్ చిత్రం కాదు లేదా పాడైపోయిన చిత్రం."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "%(value)r అనే విలువ సరైన ఎంపిక కాదు."
+
+msgid "Your old password was entered incorrectly. Please enter it again."
+msgstr "మీ పాత పాస్‌వర్డ్ తప్పుగా నమోదు చేయబడింది. దయచేసి మళ్లీ నమోదు చేయండి."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "మీ పాస్‌వర్డ్ సాధారణంగా ఉపయోగించే పాస్‌వర్డ్ కాకూడదు."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "మీ పాస్‌వర్డ్ పూర్తిగా సంఖ్యలతో ఉండకూడదు."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "మీ పాస్‌వర్డ్ మీ ఇతర వ్యక్తిగత సమాచారంతో ఎక్కువగా పోలి ఉండకూడదు."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "మీ పాస్‌వర్డ్‌లో కనీసం %(min_length)d అక్షరాలు ఉండాలి."
+msgstr[1] "మీ పాస్‌వర్డ్‌లో కనీసం %(min_length)d అక్షరాలు ఉండాలి."
+
+msgid "email address"
+msgstr "ఇమెయిల్ చిరునామా"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "\"%(pk)s\" అనేది చెల్లుబాటు అయ్యే విలువ కాదు."

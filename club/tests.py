@@ -3,6 +3,7 @@ import io
 import time
 from datetime import timedelta
 from decimal import Decimal
+from unittest.mock import patch
 import pyotp
 from django.conf import settings
 from django.contrib.auth import get_user_model
@@ -12,7 +13,7 @@ from django.urls import reverse
 from django.utils import timezone
 from openpyxl import Workbook, load_workbook
 from .models import *
-from .security import cipher, verify_totp
+from .security import cipher
 
 @override_settings(REQUIRE_PRIVILEGED_MFA=False, ALLOWED_HOSTS=['testserver', 'localhost'], SECURE_SSL_REDIRECT=False, STORAGES={'default': {'BACKEND': 'django.core.files.storage.FileSystemStorage'}, 'staticfiles': {'BACKEND': 'django.contrib.staticfiles.storage.StaticFilesStorage'}})
 class SecurityTests(TestCase):
@@ -149,14 +150,91 @@ class SecurityTests(TestCase):
             self.assertEqual(self.client.post('/beitreten/', data).status_code, 200)
         self.assertFalse(get_user_model().objects.filter(email='expired@example.org').exists())
 
-    def test_mfa_secret_encrypted_totp_replay_denied_and_login_requires_code(self):
-        secret = pyotp.random_base32(); user = self.users['admin']
-        mfa = TwoFactor.objects.create(user=user, secret=cipher().encrypt(secret.encode()), enabled=True)
-        self.assertNotIn(secret.encode(), bytes(mfa.secret))
-        self.assertTrue(verify_totp(user, pyotp.TOTP(secret).now()))
-        self.assertFalse(verify_totp(user, pyotp.TOTP(secret).now()))
-        self.client.post('/anmelden/', {'email':user.email, 'password':'Safe-Example-Passphrase-2026'})
+    def enable_login_totp(self):
+        totp = pyotp.TOTP(pyotp.random_base32())
+        TwoFactor.objects.create(user=self.users['admin'], secret=cipher().encrypt(totp.secret.encode()), enabled=True)
+        return totp
+
+    def test_password_then_authenticator_code_and_replay_protection(self):
+        user = self.users['admin']
+        totp = self.enable_login_totp()
+        self.assertNotIn(totp.secret.encode(), bytes(TwoFactor.objects.get(user=user).secret))
+        credentials = {'email': user.email, 'password': 'Safe-Example-Passphrase-2026'}
+        otp_url = reverse('login_otp')
+        # A browser with the previous form cached may still submit a code at step one.
+        code = totp.now()
+        self.assertRedirects(self.client.post(reverse('login'), {**credentials, 'otp': code}), otp_url)
         self.assertNotIn('_auth_user_id', self.client.session)
+        self.assertEqual(self.client.get('/mitglieder/').status_code, 302)
+        page = self.client.get(otp_url)
+        self.assertContains(page, 'name="otp"')
+        self.assertNotContains(page, 'name="password"')
+        self.assertNotContains(page, 'name="email"')
+        self.assertNotIn(credentials['password'], str(dict(self.client.session)))
+        self.assertNotIn(repr(code), str(dict(self.client.session)))
+        self.client.post(otp_url, {'otp': 'invalid'})
+        self.assertNotIn('_auth_user_id', self.client.session)
+        self.assertRedirects(self.client.post(otp_url, {'otp': code}), reverse('dashboard'))
+        self.assertEqual(self.client.session['_auth_user_id'], str(user.pk))
+        self.assertTrue(self.client.session['mfa_verified'])
+
+        self.client.logout()
+        self.assertRedirects(self.client.post(reverse('login'), credentials), otp_url)
+        self.client.post(otp_url, {'otp': code})
+        self.assertNotIn('_auth_user_id', self.client.session)
+
+    def test_code_page_requires_valid_password_in_same_browser(self):
+        totp = self.enable_login_totp()
+        login_url, otp_url = reverse('login'), reverse('login_otp')
+        for email in (self.users['admin'].email, 'unknown@example.org'):
+            with self.subTest(email=email):
+                response = self.client.post(login_url, {'email': email, 'password': 'incorrect'})
+                self.assertNotContains(response, 'name="otp"')
+                self.assertNotContains(response, 'Authenticator-Code')
+                self.assertRedirects(self.client.get(otp_url), login_url)
+        self.assertRedirects(self.client.post(login_url, {'email': self.users['admin'].email,
+                                                          'password': 'Safe-Example-Passphrase-2026'}), otp_url)
+        other_browser = Client()
+        self.assertRedirects(other_browser.post(otp_url, {'otp': totp.now()}), login_url)
+        self.assertNotIn('_auth_user_id', other_browser.session)
+        self.client.get(login_url)
+        self.assertRedirects(self.client.post(otp_url, {'otp': totp.now()}), login_url)
+        self.assertNotIn('_auth_user_id', self.client.session)
+
+    def test_password_challenge_expires_and_is_invalid_after_password_change(self):
+        user = self.users['admin']
+        totp = self.enable_login_totp()
+        credentials = {'email': user.email, 'password': 'Safe-Example-Passphrase-2026'}
+        login_url, otp_url = reverse('login'), reverse('login_otp')
+        self.assertRedirects(self.client.post(login_url, credentials), otp_url)
+        future = time.time() + 301
+        with patch('time.time', return_value=future):
+            self.assertRedirects(self.client.post(otp_url, {'otp': totp.at(future)}), login_url)
+        self.assertNotIn('_auth_user_id', self.client.session)
+
+        self.assertRedirects(self.client.post(login_url, credentials), otp_url)
+        user.set_password('Changed-Synthetic-Passphrase')
+        user.save(update_fields=['password'])
+        self.assertRedirects(self.client.post(otp_url, {'otp': totp.now()}), login_url)
+        self.assertNotIn('_auth_user_id', self.client.session)
+
+    def test_code_attempt_limit_requires_new_password_verification(self):
+        totp = self.enable_login_totp()
+        login_url, otp_url = reverse('login'), reverse('login_otp')
+        self.assertRedirects(self.client.post(login_url, {'email': self.users['admin'].email,
+                                                          'password': 'Safe-Example-Passphrase-2026'}), otp_url)
+        for _ in range(5):
+            self.assertContains(self.client.post(otp_url, {'otp': 'invalid'}), 'name="otp"')
+        self.assertRedirects(self.client.post(otp_url, {'otp': totp.now()}), login_url)
+        self.assertNotIn('_auth_user_id', self.client.session)
+
+    def test_password_login_without_enabled_authenticator_skips_code(self):
+        user = self.users['member']
+        TwoFactor.objects.create(user=user, secret=cipher().encrypt(pyotp.random_base32().encode()), enabled=False)
+        response = self.client.post(reverse('login'), {'email': user.email, 'password': 'Safe-Example-Passphrase-2026'})
+        self.assertRedirects(response, reverse('dashboard'))
+        self.assertEqual(self.client.session['_auth_user_id'], str(user.pk))
+        self.assertFalse(self.client.session.get('mfa_verified'))
 
     @override_settings(REQUIRE_PRIVILEGED_MFA=True)
     def test_privileged_users_must_enroll_mfa_before_access(self):
@@ -171,6 +249,24 @@ class SecurityTests(TestCase):
         self.assertContains(response, 'Zu viele Anmeldeversuche')
         self.assertNotIn('_auth_user_id', self.client.session)
 
+    def test_failed_password_login_restores_focus_to_last_credential_field(self):
+        from lxml.html import fromstring
+
+        login_url = reverse('login')
+        initial = self.client.get(login_url)
+        self.assertEqual(fromstring(initial.content).xpath('//*[@autofocus]'), [])
+
+        for field, expected in (('email', 'email'), ('password', 'password'),
+                                (None, 'password'), ('unrecognized-field', 'password')):
+            with self.subTest(field=field):
+                data = {'email': self.users['admin'].email, 'password': 'incorrect'}
+                if field is not None:
+                    data['focus_field'] = field
+                response = self.client.post(login_url, data)
+                self.assertEqual(response.status_code, 200)
+                focused = fromstring(response.content).xpath('//*[@autofocus]')
+                self.assertEqual([(node.tag, node.get('name')) for node in focused], [('input', expected)])
+
     def test_failed_login_retains_escaped_inputs_without_persisting_them(self):
         from html.parser import HTMLParser
         class Inputs(HTMLParser):
@@ -179,7 +275,7 @@ class SecurityTests(TestCase):
                 attrs = dict(attrs)
                 if tag == 'input' and attrs.get('name') in ('email', 'password', 'otp'):
                     self.values[attrs['name']] = attrs.get('value', '')
-        entered = {'email': 'Admin@EXAMPLE.org', 'password': 'wrong\" autofocus onfocus=\"alert(1)<>&', 'otp': '123456'}
+        entered = {'email': 'Admin@EXAMPLE.org', 'password': 'wrong\" autofocus onfocus=\"alert(1)<>&'}
         for attempt in range(6):
             response = self.client.post('/anmelden/', entered)
             parser = Inputs(); parser.feed(response.content.decode())
@@ -190,7 +286,7 @@ class SecurityTests(TestCase):
             self.assertNotIn(entered['password'], str(dict(self.client.session)))
         self.assertContains(response, 'Zu viele Anmeldeversuche')
         parser = Inputs(); parser.feed(self.client.get('/anmelden/').content.decode())
-        self.assertEqual(parser.values, {'email': '', 'password': '', 'otp': ''})
+        self.assertEqual(parser.values, {'email': '', 'password': ''})
         self.assertFalse(Audit.objects.filter(action__contains=entered['password']).exists())
 
     def test_security_headers_xss_escaping_and_no_private_caching(self):

@@ -1,10 +1,11 @@
 # Sicherheitsmodell
 
-Die Sprachauswahl akzeptiert ausschließlich Deutsch und Englisch per CSRF-geschütztem
-POST. Sichere Rückleitungen werden durch Djangos Sprach-Endpunkt geprüft. Die Auswahl
-wird als `HttpOnly`-/`SameSite=Lax`-Cookie gespeichert, in Produktion zusätzlich mit
-`Secure`; der Cookie enthält nur den Sprachcode. Der Sprachwechsel ist auch während
-verpflichtender MFA-Einrichtung erreichbar und gewährt keinen Zugriff auf Vereinsdaten.
+Der CSRF-geschützte Sprachwechsel akzeptiert die in `config/locales.py` aufgeführten
+Sprachcodes und die automatische Sprachauswahl. Vor der Weiterleitung prüft die
+Anwendung Zielhost und Protokoll. Ein explizit gewählter Sprachcode wird in einem
+`HttpOnly`-Cookie mit `SameSite=Lax` gespeichert. In Produktion ist zusätzlich
+`Secure` gesetzt. „Systemeinstellung“ löscht die gespeicherte Präferenz. Der
+Sprachwechsel ist auch während der verpflichtenden MFA-Einrichtung erreichbar.
 Übersetzungen kommen aus lokalen Katalogen. Vertrauliche Texte werden nicht an externe
 Übersetzungsdienste übertragen.
 
@@ -18,7 +19,8 @@ Serveradministratoren und Personen mit Zugriff auf PostgreSQL, Docker, `.env`, B
 
 - Argon2-Passworthashes, mindestens zwölf Zeichen und weitere Django-Passwortprüfungen. Keine produktiven Defaultkonten oder Passwörter.
 - Serverseitige Sitzungen; HttpOnly, SameSite=Lax, Secure-Cookies im Produktionsmodus. Sitzungsrotation bei Anmeldung, maximal acht Stunden Gesamtzeit und 30 Minuten Inaktivität. Eine Auflösung der Sitzung durch den Browser beendet sie ebenfalls.
-- TOTP-MFA mit verschlüsseltem Secret und serverseitigem Schutz gegen die Wiederverwendung eines Codes. Für privilegierte Vereinsrollen in Produktion verpflichtend. MFA-Aktivierung verlangt das aktuelle Passwort und einen gültigen Code.
+- Privilegierte Vereinsrollen benötigen in Produktion einen verifizierten Faktor. Zur Wahl stehen TOTP mit Passwort und WebAuthn-Passkeys mit Benutzerverifikation. Bei aktivierter TOTP-Prüfung erscheint die Code-Abfrage erst nach erfolgreicher Prüfung von E-Mail-Adresse und Passwort. Die Person ist erst mit gültigem Code angemeldet. TOTP-Secrets werden verschlüsselt, bereits verwendete Codes abgewiesen. Die TOTP-Aktivierung verlangt das aktuelle Passwort und einen gültigen Code.
+- Passkeys verwenden auffindbare FIDO2-Zugangsdaten. Die Anwendung speichert den öffentlichen Schlüssel, der private Schlüssel bleibt beim Authenticator. Bei der Anmeldung prüft der Server die Signatur, den Webursprung, die Bindung an die Domain, die Benutzerverifikation und eine kurzlebige Einmal-Challenge. Besitz und PIN oder Biometrie erfüllen gemeinsam die MFA-Anforderung. [Yubico-Dokumentation](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/Resident_Keys.html)
 - Datenbankgestützte Anmeldesperren pro normalisierter E-Mail sowie eine zusätzliche globale/IP-Grenze. Kontoschwelle: fünf Versuche je 15 Minuten. Die IP-Grenze verwendet bewusst `REMOTE_ADDR`, keine ungeprüften Forwarded-Header. Hinter dem enthaltenen Proxy teilen Clients dessen Grenze von 60 Versuchen je 15 Minuten; bei größeren Installationen ist zusätzliches Rate-Limiting am vertrauenswürdigen Proxy sinnvoll.
 - Einladungen: 256 Bit zufälliger Token, nur SHA-256-Hash in der Datenbank, sieben Tage Gültigkeit, Widerruf und atomare Einmalverwendung. Der Link trägt den Token im URL-Fragment; JavaScript entfernt das Fragment und übergibt ihn nur im geschützten POST. Der Token erscheint nicht im normalen HTTP-Pfad. Die E-Mail und Rolle stammen aus der Einladung, nicht aus dem Registrierungsformular.
 - CSRF-Prüfung bei jeder Änderung einschließlich Anmeldung und Abmeldung. Löschaktionen werden über eine separate Bestätigungsseite per POST durchgeführt.
@@ -49,7 +51,7 @@ ungeprüften Daten. Das vertrauenswürdige, beim Build hashgeprüfte XSD wird oh
 Netzwerkzugriff, DTDs oder Entity-Auflösung geladen. Fachliche Prüfungen laufen
 zusätzlich. Briefvorlagen erlauben nur eine feste Menge einfacher Platzhalter;
 es gibt keine Template-Engine, Attributzugriffe oder benutzerdefinierten Code.
-PDF-Text wird vor der ReportLab-Darstellung escaped.
+Django maskiert Nutzereingaben beim Rendern der PDF-Vorlagen. Der PDF-Renderer erhält als Bildquelle ausschließlich das mitgelieferte Vereinslogo.
 
 Finanzschreibzugriffe und Exporte werden je Verein in PostgreSQL durch eine
 Zeilensperre serialisiert. Ein zweiter Export derselben offenen Beiträge wird
@@ -59,7 +61,7 @@ Verwerfen eines Exports ist keine Bankstornierung. PDF- und XML-Downloads
 enthalten vertrauliche Daten und verlassen nach dem Download den Schutz der
 Anwendung; Browser-Downloadordner und Weitergabe müssen geschützt werden.
 
-MFA-Wiederherstellung erfolgt in dieser Version über `reset_mfa` mit Serverzugriff und vorheriger Identitätsprüfung. Es gibt keine Recovery-Codes oder Passkeys. Passwortreset läuft ausschließlich über korrekt eingerichtetes SMTP und deaktiviert MFA nicht. Der initiale Administrator richtet MFA direkt nach dem Bootstrap ein; vor abgeschlossener MFA-Einrichtung sind Vereinsdaten im Produktionsmodus gesperrt.
+Bei Verlust eines Schlüssels kann der Kontoinhaber einen weiteren registrierten Passkey oder die eingerichtete Kombination aus Passwort und TOTP verwenden. Fehlt jeder verfügbare Faktor, kann die Serveradministration nach Identitätsprüfung mit `reset_mfa` alle registrierten Passkeys und TOTP des Kontos entfernen und dessen Sitzungen beenden. Nach einem Passwortreset bleiben die registrierten Faktoren erforderlich. Der initiale Administrator richtet MFA direkt nach dem Bootstrap ein.
 
 Die Anwendung ist keine vollständige Buchhaltung, führt keinen Zahlungsverkehr aus und erfüllt Datenschutzpflichten nicht automatisch. Ein Austritt ist keine Datenschutzlöschung. Für Löschbegehren müssen Vereinsverantwortliche gesetzliche Aufbewahrung und abhängige Daten individuell prüfen. Datenschutzlöschung ist in dieser Version kein automatisierter Workflow.
 

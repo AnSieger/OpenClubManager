@@ -1,0 +1,3813 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 2 ? 1 : 2);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "סקירה כללית"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "חברים"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "משפחות"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "קבוצות"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "אירועים"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "חדשות המועדון"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "משימות"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "סידורי תורנות"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "פרוטוקולים של ישיבות"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "דמי חבר וכספים"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "ימי הולדת"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "גישה לא זמינה"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "דף לא קיים"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "זמני לא זמין"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "אפשר להשתמש רק במצייני המיקום שברשימה, בתוך {סוגריים מסולסלים}. אין להשתמש בעיצוב, בתכונות או בקוד."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "מספר IBAN של המועדון"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "השאר ריק כדי לשמור את ה-IBAN השמורה."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "הקלד קוד מדינה ISO בשתי אותיות, למשל DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "השתמשו ב-1-10 אותיות, ציורים או היפנים."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "מספר IBAN של בעל החשבון"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "נדרש עבור הוראה חדשה. השאר ריק כדי לשמור את ה-IBAN השמורה."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "תקופת ההודעה הקצרה הסכימה עם בעל החשבון"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "יש להפעיל זאת רק אם קיים מסמך מתאים. יש לשמור את המסמך החתום בנפרד."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "יש להזין את מועד ההגשה בפועל לבנק, גם אם בקשת הגבייה נדחתה או הוחזרה. הורדת קובץ XML אינה נחשבת להגשה."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "הקלד קוד מדינה ISO בשתי אותיות."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "תאריך ההוראה לא יכול להיות בעתיד."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "הזן תאריך הגשה לבנק בין תאריך ההוראה ליום הנוכחי."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "ודאו על הסכם למועד הודעה קצר יותר."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "הוראה זו כבר נמצאת במכתבים או בייצואים. שינויים באימות שלה דורשים תהליך שינוי הוראה נפרד ואי אפשר לבצע אותם כאן."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "בחירת תשלומים לחברות"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "בחר עד 500 דמי חבר."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "שיטת תשלום במכתב"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "העברה בנקאית"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA דמי מיד / הודעה מוקדמת"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "נושא דואר אלקטרוני"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "הודעת דואר אלקטרוני קצרה"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "נושא לא צריך להכיל פריצות קו."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "בחר עד 100 דמי חבר לכל קבוצת דוא\"ל."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "מספר זיהוי של גורם תשלום שכבר נמצא בשימוש לא ניתן לשנות. שינוי מספר זיהוי דורש אישורים חדשים."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "דוגמאות פיננסיות מתעדכנות"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "פרטי בנק ותבנית מכתב שמורות."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "פרטים בנקאיים & טופס מכתב"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "הוראה SEPA עודכנה"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "הוראה SEPA נרשמה"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "הוראה SEPA שמר."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "ערוכו הוראה SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "צרו הוראה SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "תשלום חברות שנבחר כבר כולל מכתב עם שיטת תשלום שונה. בחרו את שיטת התשלום המקורית."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "תצוגה מקדימה"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "מכתבי תשלום חברות נוצרו"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "הפקת חשבונית"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "דמי החבר שלך"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"שלום,\n"
+"\n"
+"נא למצוא את המכתב בנוגע לתשלום החברות המצורף. תודה על תמיכתכם בעמותה שלנו.\n"
+"\n"
+"בכבוד רב,\n"
+"הדירקטוריון"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "אי אפשר לשלוח הודעת תשלום בדוא״ל עבור דמי חבר שכבר שולמו."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "כבר קיים דוא\"ל עבור תשלום חברות שנבחר. בדקו את סטטוסו בארכיון המכתבים."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "ודאו שליחת הקובץ לכל המקבלים הרשומים."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "הודעות התשלום של החברות נמצאות בתור. בדוק את הסטטוס שלהן בארכיון המכתבים."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "חשבוניות באמצעות דואר אלקטרוני"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "אסור להגיש בקשה נוספת למסירה זו."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "ודאו שליחה חוזרת. אם סטטוס המסירה אינו ברור, ניתן לשלוח הודעות דוא\"ל כפולות."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "שליחת דמי חברות בדוא\"ל – נשלח שוב"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "משלוח הושלם שוב."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "מכתבים וייצוא SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "מכתב תשלום חברות הורד"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML ייצוא"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "יצירת קובץ SEPA XML"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "קובץ SEPA XML הורד שוב"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "יש לאשר שהקובץ טרם הוגש או שהבנק דחה אותו במלואו."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "רשומת הייצוא של SEPA בוטלה באפליקציה"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "רשומת הייצוא בוטלה באפליקציה. פעולה זו אינה מבטלת הוראה שניתנה לבנק. ניתן לייצא שוב את דמי החבר."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "משפחה"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "שומרים"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "ראש קבוצה"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "קבוצה"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "תפקיד"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "חברי הקבוצה"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "התאריך שבו נשלחה בפועל ההודעה המוקדמת על חיוב SEPA. יצירת קובץ PDF אינה שולחת את ההודעה."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "נעול עקב מכתב דמי חבר קיים או ייצוא SEPA."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "הסוף חייב להיות לאחר ההתחלה."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "תאריך הלידה לא יכול להיות בעתיד."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "הסכום לא יכול להיות שלילי."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "הזן תאריך שנתי תקף עבור דמי חבר."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "תאריך ההשלמה לא יכול להיות בעתיד."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "חבר חסר תועלת"
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "שם פרטי"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "שם משפחה"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "סיסמה"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "לפחות 12 תווים. השתמשו בסיסמא ייחודי עבור אפליקציה זו."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "אישור סיסמה"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "הסיסמאות אינן תואמות."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "חבר"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "לוגו מועדון"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG או WebP, עד 2 MB ו 4 מיליון פיקסלים."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: כתובת דואר אלקטרוני תקינה נעלמת."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "דמי חברות בדוא\"ל – נשלח"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "דמי חברות בדוא\"ל – התקבל על ידי שרת הדוא\"ל"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "שליחת דמי חברות בדוא\"ל – לא וודא"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "דמי חברות בדוא\"ל – לא נשלח"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "הסכום בהודעת דמי החבר חייב להיות גדול מאפס."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "דמי החברות ופרט החבר חייבים להיות באותו מועדון."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)sכתובת הדואר נעלמת."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "ראשית, הוסף את בעל החשבון, כתובת השולח ואת IBAN המועדון להגדרות האותיות."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "המכתב המושלם ארוך מדי, קצר את הטקסט או מחזיקים את המקום חוזרים."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: חסרה הוראה SEPA."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: אין הוראה פעילה."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "המקור האשראי נעלם."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "הלוגו לא צריך להיות גדול יותר מ 2 MB."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "הלוגו חייב להיות לא יותר מ 4 מיליון פיקסלים ו 8192 פיקסלים בצד."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "השתמש בתמונה קבועה כאל תגית המועדון."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "הורד קובץ PNG, JPEG או WebP בתוקף. SVG ופורמטי קובץ אחרים אינם מותרים."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "שם המועדון"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "עיר / מיקום"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "ניהול"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "ועד מנהל"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "גזבר"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "מזכיר"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "שם משפחה"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "דוא״ל"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "טלפון"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "כתובת"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "תאריך לידה"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "תאריך הצטרפות"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "מספר חבר"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "מצב"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "פעיל"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "פסיבי"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "עזב את המועדון"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "שם הקבוצה"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "תיאור"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "קהל"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "כל החברים"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "כותרת"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "התחל"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "סוף"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "קטגוריה"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "פגישה"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "אימון"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "אירוע"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "אחרים"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "קבלת"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "אולי"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "דחה"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "חדשות מאמרים"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "משימה"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "מועד התשלום"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "נמסר ל"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "פתוח"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "התקדמות"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "הושלם"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "עדיפות"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "נורמלי"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "גבוה"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "דקות מפגש"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "תורנות"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "נמסר ל"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "תאריך"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "פרוטוקול ישיבה"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "פרויקט"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "מאושר"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "ארכיון"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "סוג תשלום"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "תשלום שנתי (יורו)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "סכום (€ )"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "שנת תשלום חברות"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "תשלום בוצע ב-"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "הודעה מוקדמת שנשלחה"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "חשבונאי / אשראי"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "רחוב"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "מספר בית"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "קוד הדואר"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "קוד המדינה"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (אופציונלי בתוך EEA)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "זיהוי האשראי"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "מספר מראש"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "נושא ה-Template"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "טמבלת מכתב"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "סגור ומשלח"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "חוזר (RCUR )"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "הקבוצה הראשונה (FRST )"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "חד־פעמי (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "הקבוצה הסופית (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "בעל החשבון"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "שם המסמך"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "חתום על"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "סדר אוסף"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "רחוב החשבון"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "עיר של בעל חשבון"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "תקופת ההודעה המוסכמת (ימים לוח שנה)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "הפרישה האחרונה לבנק"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "המסמך קיים ופעיל."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "שואב"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "משלוח"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "התקבל בשרת הדואר"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "לא נשלח"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "משלוח לא בטוח"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "אירוע"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "דמי חברות"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "סוגי תשלומים"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "נכנסו ל-IBAN בתוקף."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "אי-אורך IBAN או קוד מדינה SEPA."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "החלק הלאומי של החשבון של IBAN זה חייב להכיל רק דיגיטליים."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "הסמכות של ה-IBAN אינה חוקית."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC יש 8 או 11 תווים בפורמט ISO 9362."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "הקלד את המקור של האשראי."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "לזהות האשראי הגרמני יש 18 תווים."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "הסמכת הזיהוי של האשראי אינה חוקית."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "דרישות הדרישות 1 עד 35 תווים SEPA מורשים (ללא תוויות)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "לא ניתן להציג רמזים או מרחבים מובילים או מעקב, או להכיל //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "טקסט SEPA מכיל תווים לא חוקיים או עולה על %(maximum)s שמות, כתובות ופרטי תשלום. בדוק את הנתונים."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "כתובת האשראי דורשת קוד עיר ו- ISO מדינה."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "פרופיל ייצוא זה דורש BIC עבור חשבון האשראי."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": תשלום חברות נבחר פעמיים."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "דמי חבר או אחד מהרשומות הקשורות אליהם שייכים למועדון אחר."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": תשלום חברות כבר שולם."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": דמי החבר כבר יצאו. הורד את הקובץ הקיים שוב."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr "סכום ההלוואה הישירה חייב להיות בין €0.01 ל €999,999,999.99."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": מועד התשלום חייב להיות יום עסקים עתידי במערכת TARGET."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": אין דרישה SEPA."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "ההוראה שייכת לאגודה אחרת."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "המסמך אינו פעיל או שהוא בוטל."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "ההוראה הזו, חד פעמית/סופית, כבר יצאה."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "כתובת החשבון דורשת עיר ומספר מדינה ISO."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "פרופיל ייצוא זה דורש BIC עבור חשבון זה."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "תאריך המסמך הוא בעתיד."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "תאריך ההגשה האחרון לבנק אינו חוקי."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "המסמך לא נעשה בו שימוש במשך לפחות 36 חודשים."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "סדרת הקבלה אינה חוקית."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "תקופת ההודעה חייבת להיות 1-14 ימי לוח שנה."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "חסר תאריך המשלוח של ההודעה המוקדמת, או שלא נשמר פרק הזמן הנדרש למתן הודעה מראש."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "הוראה חד פעמית/סופית יכולה להכיל רק תשלום אחד לכל ייצוא."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "בחר לפחות דמי חבר אחד פתוח."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "לא יותר מ-500 תשלומים של חברות לכל ייצוא."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "תבנית האימות של SEPA חסרה או לא תקינה. פנו למנהל השרת."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "הקובץ אינו תואם לסכימת אימות DK. בדוק פרטי נושה והוראות."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "לא מונה"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "רשומה אחת (%(counter)s)"
+msgstr[1] "%(counter)s רשומות"
+msgstr[2] "%(counter)s רשומות"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "מספר רב מדי ניסיונות כניסה. נסו שוב בעוד 15 דקות."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "התחברות"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "הכניסה נכשלה"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "התחברות נכשלה. בדוק את המייל והסיסמה שלך."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "יציאה"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "הרבה ניסיונות, נסה שוב מאוחר יותר."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "ההזמנה הזו אינה תקפה, פגה או כבר נעשה בה שימוש."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "כבר קיים חשבון עבור כתובת הדוא\"ל זו. אנא התחילו בהתחברות, ולאחר מכן פתחו מחדש את ההזמנה."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "חשבון קיים כבר עבור כתובת הדוא\"ל הזו. התחילו קודם."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "הזמנה התקבלה"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "ברוכים הבאים! הגישה שלכם הוגדרה."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "שולם"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "עדכון"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "יצירת"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s שמר."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "פורסם ב %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "יצירת %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "תשלומים עבור חברות שיוצאו אינם ניתנים למחיקה. אם רלוונטי, יש לבטל את הייצוא באפליקציה תחילה."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "חבר עזב"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "מחק"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "שינוי שמור."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "רשומה זו עדיין משמשת עבור תשלומים של חברות ואי אפשר למחוק אותה."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "שיא היציאה"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "העברה לארכיון"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "מחיקת רשומה"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "התגובה לאירוע"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "התגובה שלכם נשמרה."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "מעשי עבודה עדכניים"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "פרטים ליצירת קשר עדכניים"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "פרטי קשר שמורים."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · פרטים ליצירת קשר"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "מועדון שנוצר"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "תוכל ליצור עד 3 מועדונים ביום."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "המועדונים שלך"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "חברות וגישה"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "הלוגו של החברה הוסר"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "הלוגו של החברה הוסר."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "שינויים בלוג המועדון"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "הלוגו של החברה שמר."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "הזמנה נוצרה"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "ביטול הזמנה"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "המנהל האחרון חייב לשמור על גישה."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "תפקיד הגישה עודכן"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "תפקיד שמר."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "גישה לחברה בוטלה"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "גישת המועדון הסתיימה. חשבון המשתמש ונתוני המועדון נשמרו."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "סיום הגישה למועדון"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "ניסיונות רבים, נסה שוב תוך 15 דקות."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "שינית את הסיסמה"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "הסיסמה שונתה. סשנים קודמים בוטלו."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "הסיסמה שגויה או שאימות דו־שלבי כבר מופעל."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "אימות דו-שלבי מופעל"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "אימות דו-שלבי מופעל כעת."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "הקוד אינו אפשרי, נסה שוב."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "התפקיד שלך במועדון דורש אימות דו-שלבי."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "אימות דו-שלבי מושבת"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "הסיסמה או הקוד שגויים."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "החשבון שלי"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "יום הולדת"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "גיל"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "יום הולדת Milestone"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "כן"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "יום הולדת %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "ייצוא "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "אין רשומות זמינות."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "ודא קובץ עבור המועדון הנוכחי."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "הנתונים השתנו. יש לאמת את הקובץ שוב."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "ייבוא"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "יובא חבר אחד (%(count)s)."
+msgstr[1] "יובאו %(count)s חברים."
+msgstr[2] "יובאו %(count)s חברים."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "איסור על ייבוא, לא הושגו נתונים, בדקו שוב את מספר החברים ופרטים נוספים."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "בחר קובץ XLSX לא גדול מ 2 MB."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "הקובץ הלא מוחלף הוא גדול מדי."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "ניתן לייבא עד 1,000 חברים בבת אחת."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "השם הראשון, השם האחרון והמספרים של המשתתפים נדרשים."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "לא יותר מ 1,000 חברים לכל ייבוא."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "שורה %(line)s: מספר חבר כפול."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "סעיף %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "הקובץ אינו מכיל חברים."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "הקובץ לא יכול להיקרא.השתמש בקובץ XLSX בתוקף."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "חברים ייבוא"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "בבקשה נסה שוב."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "הבקשה לא יכלה להיות מאומתת בצורה מאובטחת. טענו מחדש את הדף ונסו שוב."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "חזרה ל- Overview"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "רשומות לא זמינות"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "דף זה אינו קיים או שאין לך גישה אליו."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "בקשה זו אינה זמינה כרגע."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "נסה שוב מאוחר יותר."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "ברוכים הבאים למועדון"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "טוב לראות אותך."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "התחבר ל-OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "כתובת דוא״ל"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "קוד מאפליקציית האימות"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "כניסה"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "שכחת את הסיסמה?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "צריכים גישה? בקשו הזמנה אישית מהמנהל של הקבוצה."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "נשלח לכם קישור לשחזור הסיסמה אם קיים חשבון עבור כתובת הדוא\"ל שלכם."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "בקשה קישור"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "חזרה למעקב"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "הסיסמה שבה הצלחת."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "ניתן כעת להתחבר באמצעות הסיסמה החדשה שלך."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "סיסמה חדשה"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "שמור סיסמה"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "קישור זה אינו חוקי או נגמר."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "בקשה לינק חדש"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "בדוק את הקופסה שלך."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "אם קיים חשבון עבור כתובת הדוא\"ל זו, תקבלו קישור לשחזור הסיסמה. בדקו גם את תיבת ה\"ספאם\"."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"התקבלה בקשה לאיפוס הסיסמה לחשבון OpenClubManager שלך.\n"
+"\n"
+"יש לפתוח את הקישור הבא בתוך שעה:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "אם לא בקשתם סיסמה חדשה, אין צורך לעשות דבר."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "אתחול הסיסמה של OpenClubManager שלך"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "גישה אישית שלך"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "ברוכים הבאים למועדון."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "השתמשו בהזמנה שלכם כדי להגדיר את הגישה שלכם."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "קבל הזמנה"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "יש לך כבר חשבון?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "התחברו"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "ואז פתח מחדש את קישור ההזמנה."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "לרוץ לתוכן"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "ניווט עיקרי"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "תפריט קרוב"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "המועדון שלך"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "המועדון שלך, הנתונים שלך"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "מקור פתוח · Hosted"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "יציאה"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "תפריט פתוח"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "להשיג יותר ביחד."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "על החומרה שלך, בידיים שלך"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "התפקיד שלך במועדון דורש אימות דו-שלבי. הגדר אותו כדי לגשת לנתוני המועדון."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "אימות דו-שלבי"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "לא מאפשר עדיין"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "קוד נוסף מהאפליקציה שלכם מאפשר גישה מאובטחת."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "ההתחברות שלכם מוגנת על ידי גורם שני."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "השבת אימות דו-שלבי"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "הסיסמה הנוכחית"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "השבתה"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "קוד QR להגדרת אימות"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "סרוק את הקוד באמצעות האפליקציה שלך. שמור את מפתח ההגדרות במקום בטוח."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "מפתח הגדרה"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "עותקים"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "בבקשה להעתיק"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "עותק"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "קוד בן שש ספרות"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "אישור הפעלה"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "הגדרת אפליקציית אימות"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "שינוי סיסמה"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "שינוי הסיסמה שלכם מבטל את כל הפעולות הקודמות."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "חברים ומשפחה"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Edit פרטים ליצירת קשר"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "רגעים קטנים שמתחברים אלינו"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "סקירה שנתית של %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "שנה"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Filter יום הולדת"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "כל ימי הולדת"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "יום הולדת Milestone"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "הצגה"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "מילסטון"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "גיל %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "צעד אחר צעד %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s יום הולדת"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "אין תאריך לידה רשום"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "הוסף תאריכי לידה לניהול חבר."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "כל המועדונים שלך - כל המועדון שלך"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "בחר מועדון"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "פתיחה"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "עדיין לא הוגדרת כחבר של מועדון. קבל הזמנה או צור מועדון."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "יצירת מועדון חדש"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "יצירת מועדון"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "ברוכים הבאים"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "שלום, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "טוב שיש לך כאן, הנה המועדון שלך במבט אחד."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "הוסף חבר"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "חברתי"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s חדש"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "במהלך 30 הימים האחרונים"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "חלק מועדון יחד"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "אירועים מתקדמים"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "תוצאות חיפוש עבור: %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "חדר לחוויות משותפות"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "משימות פתוחות"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "הכל חשוב במקום אחד"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "דמי חבר שטרם שולמו"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "ממתין לתשלום"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "יחד"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "הקבוצות שלך"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "תשתתפו, תבואו יחד"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "כל האירועים"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "אין אירועים עדיין"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "הרגע הבא שלך מתחיל כאן."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "יצירת אירוע"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "משימות במבט אחד"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "כל המשימות"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "מארק %(value0)s כפי שעשה"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "עדיפות גבוהה"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "הכל נעשה"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "המשימות הבאות שלך יופיעו כאן."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "חדשות מועדון שלך"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "כל החדשות"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "הישארו מחוברים כאן"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "חדשות ומידע עבור המועדון שלך"
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "פרסום חדשות"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "יום הולדת הקרוב"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "יום הולדת מופיע כאן ברגע שהם נרשמו."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "מועדון פיננסים"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "רישום תשלומים שהתקבלו"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "ניהול תשלומים לחברות"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "המשפחה שלי ואני"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "ניהול פרטים ליצירת קשר"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "המשתתפים יפורסמו כשאיר את הנתונים הקיימים יישמרו."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "דוחות הפגישה יועברו לארכיון."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "הרשומה הזו תוסר לצמיתות. ייתכן שגם נתונים קשורים יוסרו."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "ביטול"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "עדכון אחרון ב- %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "עריכה"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "תגובות"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s השתתפות"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s אולי"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s סירב להזמנה"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "החשבון שלך חייב להיות מקושר לחברות כדי לענות."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "שינוי מצב"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "שמירה"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "בני משפחה"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "משימה מתוך דקות ישיבה"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "יצירת משימה"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "עדיין אין משימה קשורה לדקות אלה."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "שינוי היסטוריה"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "בחזרה לחברי"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "רשימות חברים קיימות ייבוא ברצינות."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "הורדת תבנית Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s חברים מאומתים"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "עדיין לא בוצע ייבוא נתונים. בדוק את ההצגה ובדוק את הייבוא."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "שם"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "מספר"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "ייבוא %(value0)s חברים"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "בחירת קובץ Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "השתמש בתבנית או בקובץ XLSX עם העמודים"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "ו"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "• משתמשים בהיסטוריה של YYY-MM-DD. לא יותר מ 1,000 חברים ו 2 MB לפי קובץ."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "רשימת המשתתפים ( .xlsx )"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "אימות קובץ"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "במקרה של שגיאות, הייבוא כולו מבוטל. ניתן אז להזמין אנשים תחת \"מועדונים וגישה\"."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "המועדון שלך, מאורגן"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " על “%(value0)s”"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "ייבוא"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "יצירת %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "ניהול פיננסי"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "הוראות SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "מכתבים וייצוא"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "חיפוש %(value0)s"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "חיפוש %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "מצב מסנן"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "כל המעמד"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "חיפוש"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "איפוס"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "חבר אחד (%(counter)s)"
+msgstr[1] "%(counter)s חברים"
+msgstr[2] "%(counter)s חברים"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "בחירה"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "תאריך & זמן"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "זמן סולו"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "כתוב על ידי"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "סכום"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "תשלום שנתי"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "פעולות"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "בחר/י את דמי החבר עבור %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA ייצוא"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "פתיחה %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "עמוד %(current)s מתוך %(pages)s · רשומה אחת (%(counter)s)"
+msgstr[1] "עמוד %(current)s מתוך %(pages)s · %(counter)s רשומות"
+msgstr[2] "עמוד %(current)s מתוך %(pages)s · %(counter)s רשומות"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "הקודם"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "הבא"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "אין שיא מתאים"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "התחל כאן"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "נסה חיפוש אחר או אתחול המסננים."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "ברגע שהרשומות יצרו, תוכלו למצוא אותם כאן."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "האדם הזה מאבד מיד את הגישה ל- %(value0)s. חשבון האישי שלהם, גישה למועדונים אחרים ונתוני המועדון הקיימים נשמרים. יש צורך לשלוח הזמנה חדשה כדי להשיב את הגישה."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "המועדון שלך"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "ניהול מועדונים"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "סמל מוכר עבור המועדון שלך – במניווט, בחירת המועדון ובייצוא PDF."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "מכתבי דמי חבר חדשים משתמשים בסמל הנוכחי. מכתבים שנוצרו בעבר שומרים על המראה המקורי שלהם."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "שמור לוגו"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "הסרת הלוגו"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "הזמנה מוכנה"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "קישור זה מופיע רק עכשיו.זה בתוקף במשך שבעה ימים וניתן להשתמש בו פעם אחת."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "קישור להזמנה"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "קוד QR להזמנה אישית"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "הזמנת גישה"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "ניתן ליצור חשבונות חדשים רק באמצעות הזמנה אישית."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "יצירת קישור להזמנה"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "הזמנות בתהליך"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · עד %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "ביטול הרשאה"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "אין הזמנות פתוחות."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "גישה לחברה"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "אדם"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "גישה"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "תגיות קשורות %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "סיום הגישה"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "פעילות לוג"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "50 הפעולות האחרונות. תוכן, סיסמאות וקישורי הזמנה אינן מאוחסנים כאן."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "אין עוד פעילות."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "אנא נסה שוב מאוחר יותר.הבקשה שלך לא יכולה להיות מעובדת עכשיו."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "פתח את התצוגה או להעלות מחדש את הדף הקודם."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "רמז"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "בחזרה למועדון הפיננסים"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "100 האותיות והייצואים האחרונים. יש להוריד שוב את הקבצים השמורים."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "מכתבי תשלום חברות"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "יצירת"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "מסמך"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "משלוח דואר אלקטרוני"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "הורדת PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "שוב קבלת משלוח"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "אישור משרת SMTP אינו מעיד שההודעה הגיעה לנמען. אם מצב המסירה אינו ודאי, יש לבדוק תחילה את תיבת הדואר או את שרת הדואר. הנמען, ההודעה וקובץ ה־PDF נשארים ללא שינוי."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "שלח שוב; ניתן לשלוח דואר אלקטרוני כפול אם המצב אינו בטוח."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "עדיין לא נוצר מכתב."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "ייצוא SEPA"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s דמי ישיר · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "מוחק באפליקציה"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "הורד XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "ביטול ייבוא באפליקציה"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "זה לא מבטל את ההפקדה הישירה בבנק. לעולם לא להגיש מחדש את הקבצים שכבר הוגשו."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "המסמך לא הוגש או נדחה במלואו על ידי הבנק."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "עדיין לא הוקמו ייצוא SEPA."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "חיוב ישיר SEPA · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "מכתבים אישיים לגבי תשלום חברות"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "אישור, הורדה ואז שלי באמצעות אפליקציית הבנק שלך."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "אימייל אישי אחד לכל תשלום חבר, עם קובץ PDF מצורף."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "תשלום אחד לכל חבר, המאוגדים בקובץ PDF אחד."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "פרטים בנקאיים & דפוסים"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "פורמט pain.008.001.08 · אירו · CORE · כתובות מובנות. ודאו עם הבנק שלכם את תאריכי הגשה ואת קבלת הפורמט. ההודעות המוקדמות כבר צריכות להישלח. ייצוא לא אוסף כסף ולא מתעד תשלום."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "בדוק את כתובת הדואר האלקטרוני, נושא והודעה לפני שליחת.כל דואר אלקטרוני מכיל רק את המכתב של החבר הזה."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "התבנית מתמלאת בפרטי החבר. המספר והתוכן של מכתבים קיימים נשמרים. יצירת קובץ PDF אינה שולחת הודעה מוקדמת."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "בחירת הכול"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "איפוס בחירה"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "ביקורת קבלנים"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "בדקתי את המועמדים ורוצה לשלוח את הדואר האלקטרוני הזה עם תוספי PDF."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "אימות הייצוא"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "הצג Preview"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "הורדת קובץ SEPA XML"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "דואר אלקטרוני שנשלח"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "יצירת מכתבים בפורמט PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "מוכנים לייצוא"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "חיובים ישירים"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "סכום הכולל"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "האשראי"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "חשבון"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "תאריך אוסף"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "הוראה לתשלום ישיר"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "הקובץ מאומת על פי סכימת DK. זה אינו מאשר כללים ספציפיים לבנק או יכולת גישה לחשבון בפועל."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "פורסם בכתב העת: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · תשלום ב- %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "הודעה מוקדמת: %(value0)s יוחזר על %(value1)s מהחשבון %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "מספר האשראי: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "שם המסמך: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "העברה ל- %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "מספר התשלום: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "חזרה להוראות"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "פרטים מההוראה ישירה של SEPA שקיבלו בפועל."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "שמור מסמך"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "פרטים בנקאיים והרשאות איסוף במקום מוגן."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "צור הוראה"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "לא פעיל"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "אין הנחיות עדיין"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "רישום מסמך חתום המאפשר גביית דמי חבר באמצעות העברה ישירה."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "מכתב אחד, מכתב אחד למועדון שלך."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "פרטי הבנק משמשים למכתבי תשלום חברות ולייצוא SEPA."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "מספר IBAN של המועדון נשמר."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "תגיות Template"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "רק טקסט ובעלי מקומות אלה מותרים.הכתובות הקיימות שומרות את התבנית המקורית שלהם."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "שמור תבנית"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "בחירת שפה"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "מאפשר אור אופנה"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "אפשרות למצב כהה"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "אופנה כהה"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "הקמת המועדון שלך"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "החשבון שלך מוכן. הפעילו אימות דו-שלבי עכשיו."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "בחרו את הסיסמה שלכם. לאחר מכן, הגנו את החשבון שלכם באמצעות אפליקציית אימות."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "הגדרת חשבון"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "קישור ההגדרה הזה הוא בתוקף במשך שעה וניתן להשתמש בו פעם אחת."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "כניסה באמצעות מפתח גישה"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "מפתחות גישה"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "מפתח גישה מאפשר להיכנס ללא סיסמה. כדי להשתמש ב־YubiKey, יש לבחור בדפדפן ב״מפתח אבטחה״ ולפעול לפי ההנחיות."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "כדי להסיר את מפתח הגישה הזה, יש להגדיר תחילה מפתח גישה אחר או אפליקציית אימות."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "הסרת ״%(name)s״"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "אישור ההסרה"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "כדי לנהל מפתחות גישה יש לצאת מהחשבון, להיכנס שוב באמצעות מפתח גישה ולפתוח את ״החשבון שלי״ בתוך חמש דקות."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "שם מפתח הגישה"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "לדוגמה, מפתח YubiKey בצרור המפתחות שלי"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "הוספת מפתח גישה"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "הדפדפן הזה אינו יכול להשתמש במפתחות גישה בדף הזה. יש לפתוח את כתובת ה־HTTPS בדפדפן שתומך במפתחות גישה."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "יש לפעול לפי הנחיות הדפדפן כדי לאשר את מפתח הגישה."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "מפתח הגישה לא אושר. אפשר לנסות שוב."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "מפתח הגישה הזה כבר רשום בחשבון שלך."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "המכשיר אינו תומך במפתח הגישה המבוקש. אפשר לנסות מפתח אבטחה FIDO2 עם קוד PIN או אימות ביומטרי."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "משהו לא בסדר, הורידו את הדף וניסו שוב."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "כדי להשתמש במפתחות גישה יש להפעיל JavaScript בדפדפן."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "התפקיד שלך במועדון מחייב אימות דו־שלבי. כדי לגשת לנתוני המועדון יש להגדיר מפתח גישה או אפליקציית אימות."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "אפליקציית אימות"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "ניתן להתחבר באמצעות הסיסמה והקוד מהאפליקציה שלך."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "השבתת אפליקציית האימות"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "יש לבחור סיסמה. בשלב הבא יש להגן על החשבון באמצעות מפתח גישה או אפליקציית אימות."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "הסיסמה הנוכחית שגויה."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "כניסה באמצעות מפתח גישה"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "מפתח הגישה נוסף"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "מפתח הגישה נשמר."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "מפתח הגישה הוסר."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "קוד האימות אינו תקין. אנא השתמשו בקוד חדש."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "כדי לנהל מפתחות אבטחה יש להיכנס שוב באמצעות מפתח גישה."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "כבר נכנסת לחשבון."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "הקלד שם של עד 80 תווים."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "מפתח הגישה נשמר. יש להיכנס באמצעות מפתח הגישה החדש."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "מפתח הגישה הוסר"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "מפתח הגישה הוסר. יש להיכנס שוב."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "כניסה באמצעות מפתח גישה אינה זמינה בכתובת זו."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "הכניסה באמצעות מפתח הגישה נכשלה. יש להתחיל מחדש."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "לא היה אפשר להגדיר את מפתח הגישה. יש לנסות שוב."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "יש להגדיר תחילה מפתח גישה אחר או אפליקציית אימות."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "כדי להגדיר אפליקציית אימות יש להיכנס שוב באמצעות מפתח גישה."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "אישור ההתחברות"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "הזן את הקוד הנוכחי בן ששת הספרות מהאפליקציה שלך."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "השתמש בחשבון שונה"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "יש להיכנס לחשבון הזה באמצעות מפתח גישה."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "ניסוי הכניסה שלך פג. אנא הזן שוב את כתובת הדוא\"ל והסיסמה שלך."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "מספר IBAN של חשבון המועדון"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "הקלד קוד מטבע של 3 אותיות, כגון EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "ייצוא בנק (CSV או CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "עד 5 MB ו 10,000 עסקאות.פורמט מומלץ: CAMT V8 XML עבור עסקאות מבוזרות."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "הקובץ חייב להיות 5 MB או קטן יותר."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "עשרה מחלקת"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "קומי: 1,234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "תקופת זמן: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "לא מסופק"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "יש לשייך את עמודת הסכום או את שתי עמודות החובה והזכות."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "כל עמוד CSV יכול להיות מפותח רק לשדה אחד."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "להחליף את ההזמנות הקיימות, כולל סכום חלוקת"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "בחר עד 500 עסקאות בבת אחת."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "לחלק את הסכום עם סימן"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "שמרו ככלל להעברות עתידיות"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "טקסט נוסף כדי להתאים (אופציונלי)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "לדוגמה, הזן \"חשמל\" אם אותו ספק גם גובה תשלום עבור מים. החוק מציע קטגוריה שתוכל לאשר."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "תדפיס בנק או אסמכתה ליתרות"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "החשבון שמופיע בתדפיס"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "תאריך הרישום בחשבון"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "תאריך ערך"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "עמודת זכות נפרדת"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "עמודת חובה נפרדת"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "מטבע"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "מפלגת"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "מספר IBAN של הצד השני"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "אסמכתה לתשלום"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "תיאור העסקה"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "רמז בנקאי"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "סוף סוף רמז"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "בנק קטגוריה"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "סכום חסר תוקף: בדוק את הפרדה העשירית ואת המפה של העמודה."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "סכום חסר תוקף"
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "הסכום הוא גדול מדי."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "פורמטים תומכים הם DD.MM.YYY, DD.MM-YY, YYY-MM-DD ו DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "הקוד הזה של קובץ CSV אינו נתמך."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "להעלות קובץ CSV או CAMT XML."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV חייב להיות שורה של כותרות עם לא יותר מ 80 עמודים."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "שורות CSV יש מספרים שונים של עמודות."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "שדה CSV הוא ארוך מדי."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "ניתן לייבא עד 10,000 עסקאות בבת אחת."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "קובץ ה-CSV ריק או לא חוקי."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "ה-CSV אינו מכיל עסקאות."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "החשבון על ההצהרה אינו תואם את החשבון של המועדון שנבחר."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "המטבע אינו מתאים לחשבון המועדון."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "סכומי החובה והזכות חייבים להיות גדולים מאפס. בכל תנועה אפשר להזין סכום רק באחד הצדדים."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "שורה CSV %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "XML בלתי חוקי או לא בטוח.DtDs ו- entities חיצוניים אסורים."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "בחר CAMT.053 V2 או V8 XML ייצוא של עסקאות מבוזרות."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "הסכום חסר בקובץ CAMT."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "הצהרת CAMT מכילה מטבע שונה."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "יש להזין את הסכומים בקובץ CAMT ללא סימן פלוס או מינוס."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "מדד ההלוואה או האשראי של CAMT חסר או שונה."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "קובץ ה-CAMT אינו מכיל הצהרת בנק."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "קובץ CAMT מכיל חשבון אחר.אימפט כל חשבון מועדון בנפרד."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "קובץ CAMT כולל עסקאות ללא הזמנה."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "סכום מסוים של סכום מסוג CAMT חסר."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "פריט קו CAMT משתמש במטבע שונה."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "פריט קו CAMT יש כמות שלילית."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "מדד ההלוואה או האשראי של CAMT אינו חוקי."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "פריטי קו CAMT אינם מוסיפים את הסכום שהוזמן."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "קובץ ה-CAMT אינו מכיל עסקאות מבוזרות."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "עסקאות בנקאיות ושינויים שנתיים"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "חשבון המועדון הזה כבר קיים."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "חשבון מועדון שנוצר"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "הוסף חשבון מועדון"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "לערוך עסקאות מחולקות בדף פרטים על העסקה."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "עסקאות בנקאיות קטגוריות באמצעות העברת מהירות"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "סכום העסקה: %(count)s"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "מספר המשימות שנשמרו: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "הקובץ ריק או גדול מדי."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "בנק ייבוא Preview יצירת"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "קובץ זה כבר הועלה, אתה יכול לבדוק את היבוא הקיימים שלו."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "בנקים בנקאיים"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "בחר CAMT V8 XML ייצוא של עסקאות שהוזמנו אם זמין.אתה יכול גם לייבא CSV-CAMT V2/V8 ו- CSV-MT940 על ידי מפות את העמודים שלהם."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "הקובץ הזה כבר הושק."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "אישור התאמת עמוד \"ייבוא בנק\""
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "ודאו שאתם מעוניינים לייבא את העסקאות שהוצגו מראש."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "ודא את התאמת העמודות ב-CSV תחילה."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "התצוגה השתנתה. יש לבדוק אותה ולבדוק שוב."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "עסקאות בנקאיות מיובאות"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "סחר ייבוא: %(count)s.השוואות אפשריות נעצרו: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "ביקורת בנק אימור"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "הורדה בנקאית מקורית"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "קטגוריה זו כבר קיימת."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "שינוי בקטגוריה הבנק"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "קטגוריה בנקים שנוצרו"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "בנקים קטגוריות"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "כללים דורשים בדיוק קטגוריה אחת ואת IBAN של היריב או זיהוי האשראי."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "הטקסט הנוסף של הכלל חייב להופיע בעסקה זו."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "עסקאות בנקאיות קטגוריות ומדיניות שנוצרה"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "עסקאות בנקאיות קטגוריות"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "הקצאה שבוצעה."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "קטגוריה עסקאות בנקאיות"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "חוק ההסכם בבנק מאפשר"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "חוק ההסכם בנקאי חסר תקדים"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "תקציב ההסכמה הבנקאית השנתי"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "תוצאות חיפוש עבור %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "כללים מתאימים ל- IBAN או ל- ID של הקניין, לכיוון העסקה ולכל תיאור שנקבע."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "מספר כללים מצביעים על קטגוריות שונות.בחרו קטגוריה באופן ידני."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "בחר אם לייבא או לפספס כל שניים אפשריים."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "להגדיר לפחות קטגוריה אחת."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "הקבוצה שייכת למועדון אחר."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "הסכום המופרד חייב להוסיף את הסכום המדויק של העסקה הבנקאית."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "סכום חלוקה חייב להיות באותו סימן כמו העסקה הבנקאית ואינו יכול להיות אפס."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "דמי חבר ל- {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"שלום {mitglied},\n"
+"\n"
+"נא לשלם את דמי החבר לשנת {jahr} בסך {betrag}.\n"
+"\n"
+"סוג התשלום: {beitragsart}\n"
+"מספר חבר: {mitgliedsnummer}\n"
+"מועד אחרון לתשלום: {faelligkeit}\n"
+"\n"
+"תודה על התמיכה במועדון שלנו."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"מבט טוב,\n"
+"המועצה"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "שם חשבון"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "כחול"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "ירוק"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "טאי צ'י"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "פורנו"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "ורוד"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "אורנגו"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "אדום"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "גריי"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "צבע"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "העברת חשבונות בין חשבונות משלהם"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "חיוב"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "זיכוי"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "מספר המאמרים: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "יתרת פתיחה"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "הסתיימה איזון בהצהרה"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "תוכן"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "שם/מזהה תשלום"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "מינוי"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "מועדון"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "פעולה"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "פורמט"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "עסקאות"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "דפוס"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "עד כה עד כה"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "איזון"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "הערה"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "תוצאות חיפוש עבור %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "עסקאות לא הוקצו בלבד"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "סינון"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "תגית: סליחה %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "עסקאות שנבחרו"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "בחר קטגוריה ..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "כל המועמדים נבחרים"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s בחירה"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "חיסכון במשימה..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "לא ניתן לשמור את ההקצאה."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "לא ניתן היה לאשר את השמירה. טען מחדש את הדף ובדוק את ההקצאה."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "בחר את כל העסקאות בדף זה"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "בחר את העסקה המתקיימת ב- %(booked_on)s עבור %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "מפלגה לא ידועה"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "קטגוריה עבור העסקה תאריך %(booked_on)s עבור %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "שיתוף עסקאות"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "פרטים / חלוקה"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "אין עסקאות שמתאימות לבחירה זו."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "עמוד %(number)s מתוך %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "חוקי ההסכמה"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "כללים מציעים קטגוריות; משימות קיימות נשמרות."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· יצירת %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "הפעלה"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "בעת סיווג עסקה, ניתן לשמור כלל לשימוש בעסקאות עתידיות."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "ניהול פיננסי"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "קטגוריות עבור יתרונות, תרומות, ועסקאות מועדון אחרות."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "קטגוריות שלך"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "צבעים עוזרים לך לזהות משימות במבט אחד."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "הכנסות והוצאות"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "יצירת קטגוריה ראשונה"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "לדוגמה, הוסף \"חשמל\" או \"תשלום חברות\"."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "קטגוריה Edit"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "קטגוריה חדשה"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "עדכון השם, הצבע והמטרה."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "שם תיאורטי עושה את העסקאות קל יותר להגדיר."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "שמור שינויים"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "יצירת קטגוריה"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "הכנת Preview"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "יצירת חשבון"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "ייבוא דיווחים בנקאיים, קטגוריות עסקאות, ומסחר משוואות."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "חשבונות בנק של החברה"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "עסקאות פתוחות"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "ראשית, הקמת חשבון המועדון באמצעות IBAN שלה, ולאחר מכן ניתן להעלות את היצוא הבנקאי."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "היבוא האחרון"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "עדיין לא הועלו בנקים."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "הורד את הקובץ המקורי"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "ייבוא מלא"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "סחר ייבוא: %(imported_count)s.השוואות אפשריות נעצרו: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "ראה עסקאות"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1 תבנית CSV"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "סקירה של העמודים המוצעים ופרק עשרה.מטבעות חסרים יפוטרו ל %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "תצוגה מקורית ומפת מעגלים"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "בדוק ושמור את התאמת העמודות."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "ביקורת עסקאות"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "עסקאות שנמצאו: %(count)s. התצוגה מציגה את 200 העסקאות הראשונות. כל העסקאות שאושרו ייובאו."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "דברי ה-CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "יתרת סגירה"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "על %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "הריבית השנתית נרשמה בנפרד בהסכמה השנתית."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "אפשרות להכפיל"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "העסקה מופיעה מספר פעמים בקובץ"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "מספר המשתתפים: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "פתרון אפשרי של דפדפנים"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "רשומות אלו מזכירות עסקאות שכבר יובאו. ייתכן שמדובר גם בתשלומים חוזרים אמיתיים."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "שורה %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "בחר פעולה"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "עכשיו – קיפ"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "עסקה נפרדת - ייבוא"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "בדקתי את החשבון, הסכום, והצג מראש ורציתי לייבא את העסקאות האלה."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "עסקאות ייבוא"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "ניהול חשבון בנק"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "עסקאות בנקאיות"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "קטגוריות"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "מספר IBAN של הצד השני"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "תאריך ערך"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "הבנק המקורי"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "קטגוריה ומספרים מחולקים"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "ניתן לחלק עסקה למספר קטגוריות. הסכום הכולל חייב להיות %(amount)s %(currency)s. כדי להוסיף חלוקה נוספת, יש למלא את השורה הנוספת ולשמור."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "מספר המשתתפים: %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "תוצאות חיפוש %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "שמור הקצאה"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "יצירת קטגוריה חדשה"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · לפי תאריך הרישום בחשבון"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "עסקאות מיובאים"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "השפעות כולל העברות"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "תוצאות כולל העברות"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "עסקאות לא הוקצו"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "טווח תאריכי הרישום של התנועות שיובאו: %(booked_on)s עד %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "הסכמה בודקת אם המספרים מסכימים.בדוק את השלמות, תמיכה במסמכים, חשבונות אחרים, וכסף קטן בנפרד."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "שוויון פתיחה: %(opening_balance)s %(currency)s · שוויון סגירה מחושב: %(expected)s %(currency)s · שווין סגירה על הצהרה: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "הבדל: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "הקלד את שווי הפתיחה והסגירה כדי להסביר את החשבון."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "ביקורת על עסקאות לא הוקצו"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "כללים לפי קטגוריה"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "העברת חשבונות משלהם – ביקורת נפרדת"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "טרם לא הוגשו מסחר."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "דיווח על דוח הבנק"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "שמירה והשוואה של יתרות"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "הגדרות המערכת"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "סוג של"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "דוגמה"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "מיון"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "עלייה"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "יורד"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "מיון"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "הודעה לגבי תשלום דמי חבר %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "דמי חברות"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "תאריך תשלום %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit מראש הודעה: אנו אוספים %(amount)s על %(date)s מהחשבון %(iban)s, שנמצא על ידי %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "אנא העבירו את ה- %(amount)s על ידי ה- %(date)s ל:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "הודעה על תשלום חברות. אין פירוט של מס ערך מוסף."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · תשלומים לחברות"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "עמוד %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "סה\"כ %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "הזמנה"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "מפתח גישה"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "בנק אימור"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "השלום השנתי"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "אימות רב-גורמי - איפוס על ידי מנהל השרת"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "ההתקנה הושלמה"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "נתונים דוגמנית שנוצרה"

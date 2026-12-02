@@ -6,6 +6,7 @@ import json
 from decimal import Decimal
 from django.contrib import messages
 from django.core.exceptions import ValidationError
+from django.utils.translation import gettext, gettext_noop
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.http import Http404, JsonResponse
@@ -29,7 +30,7 @@ def lock_club(request): Club.objects.select_for_update().get(pk=request.club.pk)
 
 @finance_required
 def bank_home(request):
-    return render(request, 'bank/home.html', {'title': 'Bankumsätze & Jahresabgleich', 'active': 'finance',
+    return render(request, 'bank/home.html', {'title': gettext('Bankumsätze & Jahresabgleich'), 'active': 'finance',
         'accounts': BankAccount.objects.filter(club=request.club),
         'imports': BankImport.objects.filter(club=request.club).select_related('account')})
 
@@ -42,14 +43,14 @@ def bank_account_create(request):
             lock_club(request)
             value = form.cleaned_data['iban']
             if any(account.iban == value for account in BankAccount.objects.filter(club=request.club)):
-                form.add_error('iban', 'Dieses Vereinskonto ist bereits angelegt.')
+                form.add_error('iban', gettext('Dieses Vereinskonto ist bereits angelegt.'))
             else:
                 account = form.save(commit=False)
                 account.club, account.iban = request.club, value
                 account.save()
-                audit(request, 'Vereinskonto angelegt', account)
+                audit(request, gettext_noop('Vereinskonto angelegt'), account)
                 return redirect('bank_account', pk=account.pk)
-    return render(request, 'bank/form.html', {'title': 'Vereinskonto anlegen', 'active': 'finance', 'form': form})
+    return render(request, 'bank/form.html', {'title': gettext('Vereinskonto anlegen'), 'active': 'finance', 'form': form})
 
 
 @finance_required
@@ -90,16 +91,16 @@ def bank_quick_allocate(request, pk):
                 entries = list(form.cleaned_data['transactions'].select_for_update().prefetch_related('allocations'))
                 quick = request.POST.get('mode') == 'quick'
                 if quick and (len(entries) != 1 or entries[0].allocations.count() > 1):
-                    raise ValidationError('Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten.')
+                    raise ValidationError(gettext('Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten.'))
                 category = form.cleaned_data['category']
                 for entry in entries:
                     if not quick and entry.allocations.exists() and not form.cleaned_data['replace_existing']:
                         skipped += 1
                         continue
                     allocate(entry, [(category, entry.amount)])
-                    audit(request, 'Bankbuchung schnell zugeordnet', entry)
+                    audit(request, gettext_noop('Bankbuchung schnell zugeordnet'), entry)
                     changed += 1
-            text = f'{changed} Buchungen zugeordnet.' + (f' {skipped} bereits zugeordnete Buchungen unverändert.' if skipped else '')
+            text = gettext('%(count)s Buchungen zugeordnet.') % {'count': changed} + (' ' + gettext('%(count)s bereits zugeordnete Buchungen unverändert.') % {'count': skipped} if skipped else '')
             if asynchronous:
                 return JsonResponse({'message': text, 'category': {'id': str(category.pk), 'name': category.name, 'color': category.color}})
             messages.success(request, text)
@@ -120,7 +121,7 @@ def bank_upload(request, pk):
     if form.is_bound and form.is_valid():
         raw = form.cleaned_data['file'].read(MAX_BYTES + 1)
         try:
-            if not raw or len(raw) > MAX_BYTES: raise ValidationError('Die Datei ist leer oder zu groß.')
+            if not raw or len(raw) > MAX_BYTES: raise ValidationError(gettext('Die Datei ist leer oder zu groß.'))
             if raw.lstrip(b'\xef\xbb\xbf \t\r\n').startswith(b'<'):
                 data, kind = parse_camt(raw, account)
             else:
@@ -129,12 +130,12 @@ def bank_upload(request, pk):
                 lock_club(request)
                 source, created = BankImport.objects.get_or_create(club=request.club, account=account, file_hash=hashlib.sha256(raw).hexdigest(), defaults={
                     'encrypted_source': encrypt_finance(base64.b64encode(raw).decode()), 'encrypted_data': encrypt_data(data), 'format': kind, 'created_by': request.user})
-                if created: audit(request, 'Bankimport als Vorschau angelegt', source)
-                else: messages.info(request, 'Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt.')
+                if created: audit(request, gettext_noop('Bankimport als Vorschau angelegt'), source)
+                else: messages.info(request, gettext('Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt.'))
             return redirect('bank_import', pk=source.pk)
         except ValidationError as exc: form.add_error('file', exc)
-    return render(request, 'bank/form.html', {'title': 'Bankexport hochladen', 'active': 'finance', 'form': form, 'account': account,
-        'intro': 'Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt.'})
+    return render(request, 'bank/form.html', {'title': gettext('Bankexport hochladen'), 'active': 'finance', 'form': form, 'account': account,
+        'intro': gettext('Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt.')})
 
 
 @finance_required
@@ -152,14 +153,14 @@ def bank_import(request, pk):
                 with transaction.atomic():
                     lock_club(request)
                     source = BankImport.objects.select_for_update().get(club=request.club, pk=pk)
-                    if source.state != 'draft': raise ValidationError('Diese Datei wurde bereits importiert.')
+                    if source.state != 'draft': raise ValidationError(gettext('Diese Datei wurde bereits importiert.'))
                     data = import_data(source)
                     data.update(transactions=rows, mapping=mapping, decimal=form.cleaned_data['decimal'])
                     source.encrypted_data = encrypt_data(data)
                     source.save(update_fields=['encrypted_data', 'updated_at'])
                     source.account.csv_profile = {'mapping': {key: data['headers'][int(value)] for key, value in mapping.items() if value != ''}, 'decimal': data['decimal']}
                     source.account.save(update_fields=['csv_profile', 'updated_at'])
-                    audit(request, 'Bankimport-Spaltenzuordnung bestätigt', source)
+                    audit(request, gettext_noop('Bankimport-Spaltenzuordnung bestätigt'), source)
                 return redirect('bank_import', pk=source.pk)
             except ValidationError as exc: form.add_error(None, exc)
         if data.get('mapping') and not mapping_post:
@@ -168,19 +169,19 @@ def bank_import(request, pk):
     error = None
     if request.method == 'POST' and request.POST.get('action') == 'confirm':
         try:
-            if request.POST.get('confirm') != 'yes': raise ValidationError('Bitte die Übernahme der Vorschau bestätigen.')
+            if request.POST.get('confirm') != 'yes': raise ValidationError(gettext('Bitte die Übernahme der Vorschau bestätigen.'))
             with transaction.atomic():
                 lock_club(request)
                 source = get_object_or_404(BankImport.objects.select_for_update(), club=request.club, pk=pk)
-                if 'transactions' not in import_data(source): raise ValidationError('Bitte zuerst die CSV-Spaltenzuordnung bestätigen.')
+                if 'transactions' not in import_data(source): raise ValidationError(gettext('Bitte zuerst die CSV-Spaltenzuordnung bestätigen.'))
                 if request.POST.get('revision') != hashlib.sha256(bytes(source.encrypted_data)).hexdigest():
-                    raise ValidationError('Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen.')
+                    raise ValidationError(gettext('Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen.'))
                 count, skipped = confirm_import(source, {key[10:]: value for key, value in request.POST.items() if key.startswith('duplicate_')})
-                audit(request, 'Bankumsätze importiert', source)
-            messages.success(request, f'{count} Buchungen importiert; {skipped} mögliche Dubletten übersprungen.')
+                audit(request, gettext_noop('Bankumsätze importiert'), source)
+            messages.success(request, gettext('%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen.') % {'count': count, 'skipped': skipped})
             return redirect('bank_account', pk=source.account_id)
         except ValidationError as exc: error = exc.messages[0]
-    return render(request, 'bank/import.html', {'title': 'Bankimport prüfen', 'active': 'finance', 'source': source,
+    return render(request, 'bank/import.html', {'title': gettext('Bankimport prüfen'), 'active': 'finance', 'source': source,
         'account': source.account, 'form': form, 'sample': data.get('rows', [])[:3], 'headers': data.get('headers', []),
         'rows': rows, 'count': len(rows), 'duplicates': [row for row in rows if row['duplicate']],
         'balances': data.get('balances', []), 'error': error,
@@ -190,7 +191,7 @@ def bank_import(request, pk):
 @finance_required
 def bank_source_download(request, pk):
     source = get_object_or_404(BankImport, club=request.club, pk=pk)
-    audit(request, 'Original-Bankexport heruntergeladen', source)
+    audit(request, gettext_noop('Original-Bankexport heruntergeladen'), source)
     extension = 'csv' if source.format == 'CSV' else 'xml'
     return download(base64.b64decode(decrypt_finance(source.encrypted_source)), 'application/octet-stream', f'bankexport-{source.pk}.{extension}')
 
@@ -203,14 +204,14 @@ def bank_categories(request, pk=None):
         with transaction.atomic():
             lock_club(request)
             if BankCategory.objects.filter(club=request.club, name=form.cleaned_data['name']).exclude(pk=obj.pk if obj else None).exists():
-                form.add_error('name', 'Diese Kategorie existiert bereits.')
+                form.add_error('name', gettext('Diese Kategorie existiert bereits.'))
             else:
                 category = form.save(commit=False)
                 category.club = request.club
                 category.save()
-                audit(request, 'Bankkategorie geändert' if obj else 'Bankkategorie angelegt', category)
+                audit(request, gettext_noop('Bankkategorie geändert') if obj else gettext_noop('Bankkategorie angelegt'), category)
                 return redirect('bank_categories')
-    return render(request, 'bank/categories.html', {'title': 'Bankkategorien', 'active': 'finance', 'form': form, 'editing': obj, 'categories': BankCategory.objects.filter(club=request.club)})
+    return render(request, 'bank/categories.html', {'title': gettext('Bankkategorien'), 'active': 'finance', 'form': form, 'editing': obj, 'categories': BankCategory.objects.filter(club=request.club)})
 
 
 @finance_required
@@ -229,10 +230,10 @@ def bank_transaction(request, pk):
             parts = [(form.cleaned_data['category'], form.cleaned_data['amount']) for form in formset if form.cleaned_data and not form.cleaned_data.get('DELETE')]
             remember = rule_form.cleaned_data['remember']
             if remember and (len(parts) != 1 or not (details.get('iban') or details.get('creditor_id'))):
-                raise ValidationError('Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners.')
+                raise ValidationError(gettext('Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners.'))
             contains = rule_form.cleaned_data['contains']
             if remember and contains and contains.casefold() not in (details.get('memo', '') + ' ' + details.get('text', '')).casefold():
-                raise ValidationError('Der zusätzliche Regeltext muss in dieser Buchung vorkommen.')
+                raise ValidationError(gettext('Der zusätzliche Regeltext muss in dieser Buchung vorkommen.'))
             with transaction.atomic():
                 lock_club(request)
                 entry = BankTransaction.objects.select_for_update().get(club=request.club, pk=pk)
@@ -241,11 +242,11 @@ def bank_transaction(request, pk):
                     BankRule.objects.create(club=request.club, account=entry.account, category=parts[0][0], created_by=request.user,
                         encrypted_conditions=encrypt_data({'iban': details.get('iban', ''), 'creditor_id': details.get('creditor_id', ''),
                             'direction': 'debit' if entry.amount < 0 else 'credit', 'contains': contains}))
-                audit(request, 'Bankbuchung zugeordnet' + (' und Regel angelegt' if remember else ''), entry)
-            messages.success(request, 'Zuordnung gespeichert.')
+                audit(request, gettext_noop('Bankbuchung zugeordnet und Regel angelegt') if remember else gettext_noop('Bankbuchung zugeordnet'), entry)
+            messages.success(request, gettext('Zuordnung gespeichert.'))
             return redirect('bank_transaction', pk=entry.pk)
         except ValidationError as exc: error = exc.messages[0]
-    return render(request, 'bank/transaction.html', {'title': 'Bankbuchung zuordnen', 'active': 'finance', 'entry': entry, 'account': entry.account,
+    return render(request, 'bank/transaction.html', {'title': gettext('Bankbuchung zuordnen'), 'active': 'finance', 'entry': entry, 'account': entry.account,
         'details': details, 'formset': formset, 'rule_form': rule_form, 'suggestion': suggestion, 'error': error})
 
 
@@ -257,7 +258,7 @@ def bank_rule_toggle(request, pk):
         rule = get_object_or_404(BankRule.objects.select_for_update(), club=request.club, pk=pk)
         rule.active = not rule.active
         rule.save(update_fields=['active', 'updated_at'])
-        audit(request, 'Bank-Zuordnungsregel aktiviert' if rule.active else 'Bank-Zuordnungsregel deaktiviert', rule)
+        audit(request, gettext_noop('Bank-Zuordnungsregel aktiviert') if rule.active else gettext_noop('Bank-Zuordnungsregel deaktiviert'), rule)
     return redirect('bank_account', pk=rule.account_id)
 
 
@@ -273,7 +274,7 @@ def bank_year(request, pk, year):
             lock_club(request)
             saved, _ = BankYear.objects.update_or_create(club=request.club, account=account, year=year,
                 defaults={'opening_balance': form.cleaned_data['opening_balance'], 'closing_balance': form.cleaned_data['closing_balance'], 'encrypted_note': encrypt_finance(form.cleaned_data['note'])})
-            audit(request, 'Bestände für Bank-Jahresabgleich erfasst', saved)
+            audit(request, gettext_noop('Bestände für Bank-Jahresabgleich erfasst'), saved)
         return redirect('bank_year', pk=account.pk, year=year)
-    return render(request, 'bank/year.html', {'title': f'Jahresabgleich {year}', 'active': 'finance', 'account': account,
+    return render(request, 'bank/year.html', {'title': gettext('Jahresabgleich %(year)s') % {'year': year}, 'active': 'finance', 'account': account,
         'year': year, 'form': form, 'balance': balance, 'summary': year_summary(account, year, balance)})

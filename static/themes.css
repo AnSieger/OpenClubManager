@@ -8,14 +8,14 @@
 .topbar-actions{flex-shrink:0}
 .language-switch{display:inline-flex;align-items:center;flex-shrink:0;gap:6px}
 .language-select{position:relative;display:inline-flex}
-.language-select::after{content:"";position:absolute;right:14px;top:16px;width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);pointer-events:none}
-.language-switch select{appearance:none;width:118px;height:40px;min-height:40px;padding:8px 32px 8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--sidebar);color:var(--ink);font-size:.8rem;font-weight:550;cursor:pointer}
+.language-select::after{content:"";position:absolute;inset-inline-end:14px;top:16px;width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);pointer-events:none}
+.language-switch select{appearance:none;width:min(14rem,50vw);height:40px;min-height:40px;padding-block:8px;padding-inline:12px 32px;border:1px solid var(--line);border-radius:10px;background:var(--sidebar);color:var(--ink);font-size:.8rem;font-weight:550;cursor:pointer}
 .language-switch select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .auth-header .topbar-actions{display:flex;align-items:center;gap:10px}
 .auth-header{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;max-width:500px;padding:34px 20px 0}
 .auth-header .auth-brand{margin:0;padding:0;font-size:1.15rem}
 @media(max-width:760px){.auth-header{padding:24px 18px 0}.auth-header .auth-brand{font-size:1.02rem}.auth-header .brand img{width:32px;height:32px}}
-@media(max-width:760px){.topbar{height:auto;min-height:76px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:8px}.topbar>div:first-child{flex:1;overflow:hidden}.topbar>div:first-child>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.topbar .topbar-actions{gap:6px}.auth-header{flex-wrap:wrap;max-width:500px}.auth-header .topbar-actions{margin-left:auto;gap:6px}}
+@media(max-width:760px){.topbar{height:auto;min-height:76px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:8px}.topbar>div:first-child{flex:1;overflow:hidden}.topbar>div:first-child>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.topbar .topbar-actions{gap:6px}.auth-header{flex-wrap:wrap;max-width:500px}.auth-header .topbar-actions{margin-inline-start:auto;gap:6px}}
 
 /* Screen-only overrides keep PDF/printed pages light and readable. */
 @media screen{

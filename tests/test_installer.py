@@ -27,6 +27,9 @@ def values():
 
 class InstallerTests(unittest.TestCase):
     def setUp(self):
+        language = patch.dict(os.environ, {'LANGUAGE': 'de-DE'})
+        language.start()
+        self.addCleanup(language.stop)
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
@@ -176,6 +179,13 @@ class ReleaseTests(unittest.TestCase):
             subprocess.run(['git', 'init', '-q', str(root)], check=True)
             for name in ('ocm', '.env', '.env.production', '.env.example', 'db.sqlite3', 'source.py'):
                 (root / name).write_text('synthetic file')
+            launcher_files = ('ocm', 'install.sh', 'scripts/ocm.py', 'scripts/production.py',
+                              'config/__init__.py', 'config/locales.py', 'config/cli_i18n.py',
+                              'locale/en/LC_MESSAGES/ocm.mo', 'locale/de/LC_MESSAGES/ocm.mo')
+            for name in launcher_files:
+                destination = root / name
+                destination.parent.mkdir(exist_ok=True, parents=True)
+                destination.write_bytes((ROOT / name).read_bytes())
             subprocess.run(['git', 'add', '.'], cwd=root, check=True)
             subprocess.run(['git', '-c', 'user.name=Fixture', '-c', 'user.email=fixture@operators.test', 'commit', '-qm', 'fixture'], cwd=root, check=True)
             (root / 'untracked-secret').write_text('never include')
@@ -186,6 +196,21 @@ class ReleaseTests(unittest.TestCase):
                 self.assertIn('OpenClubManager-v1.2.3/.env.example', names)
                 for name in ('.env', '.env.production', 'db.sqlite3', 'untracked-secret'):
                     self.assertNotIn('OpenClubManager-v1.2.3/' + name, names)
+                extracted = root / 'extracted'
+                for name in launcher_files:
+                    dest = extracted / name
+                    dest.parent.mkdir(exist_ok=True, parents=True)
+                    dest.write_bytes(archive.extractfile(f'OpenClubManager-v1.2.3/{name}').read())
+                environment = dict(os.environ, LANGUAGE='en_US.UTF-8', LC_ALL='C')
+                result = subprocess.run([sys.executable, '-S', str(extracted / 'scripts/ocm.py'), '--help'],
+                    env=environment, cwd=root, text=True, capture_output=True, check=True)
+                self.assertIn('Install and operate OpenClubManager.', result.stdout)
+                self.assertIn('show this help message and exit', result.stdout)
+                environment.update(LANGUAGE='zz_ZZ', LANG='C', LC_MESSAGES='C')
+                result = subprocess.run(['sh', str(extracted / 'install.sh')], cwd=root,
+                    env=environment, stdin=subprocess.DEVNULL, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 1)
+                self.assertIn('interaktives Terminal', result.stderr)
                 metadata = json.load(archive.extractfile('OpenClubManager-v1.2.3/release.json'))
                 self.assertEqual(metadata['image'], 'ghcr.io/operator/club@sha256:' + 'a'*64)
             self.assertTrue((root / 'assets' / (target.name + '.sha256')).exists())

@@ -1,0 +1,19 @@
+{% load i18n club_language %}{% active_locale as locale %}
+<html lang="{{ locale }}" dir="{{ locale|text_direction }}"><body dir="{{ locale|text_direction }}">
+<table width="100%"><tr><td>{% if d.logo_png %}<img src="logo.png" width="54" height="54"><br>{% endif %}<b>{{ d.verein }}</b></td><td class="sender">{{ d.creditor }}<br>{{ d.sender_address|linebreaksbr }}</td></tr></table>
+<hr><p>{{ d.mitglied }}<br>{{ d.address|linebreaksbr }}</p>
+<p class="muted">{% blocktranslate with number=d.rechnungsnummer date=d.datum %}Beitragsanforderung {{ number }} · {{ date }}{% endblocktranslate %}</p>
+<h2>{{ d.subject }}</h2><p>{{ d.body|linebreaksbr }}</p>
+<table class="summary" width="100%"><tr><td>{% translate 'Mitgliedsbeitrag' %}<br>{{ d.beitragsart }} · {{ d.jahr }}</td><td><b>{{ d.betrag }}</b><br>{% blocktranslate with date=d.faelligkeit %}Fällig am {{ date }}{% endblocktranslate %}</td></tr></table>
+{% if d.method == 'debit' %}
+<p>{% blocktranslate with amount=d.betrag date=d.faelligkeit iban=d.masked_iban debtor=d.debtor %}Vorabinformation zur SEPA-Basislastschrift: Wir ziehen {{ amount }} am {{ date }} vom Konto {{ iban }} des Kontoinhabers {{ debtor }} ein.{% endblocktranslate %}<br>
+{% blocktranslate with value0=d.creditor_id %}Gläubiger-ID: {{ value0 }}{% endblocktranslate %}<br>
+{% blocktranslate with value0=d.mandate %}Mandatsreferenz: {{ value0 }}{% endblocktranslate %}</p>
+{% else %}
+<p>{% blocktranslate with amount=d.betrag date=d.faelligkeit %}Bitte überweise {{ amount }} bis {{ date }} an:{% endblocktranslate %}<br>
+{% translate 'Kontoinhaber' %}: {{ d.creditor }}<br>
+{% blocktranslate with value0=d.iban %}IBAN: {{ value0 }}{% endblocktranslate %}{% if d.bic %}<br>BIC: {{ d.bic }}{% endif %}<br>
+{% blocktranslate with value0=d.rechnungsnummer value1=d.mitgliedsnummer %}Verwendungszweck: {{ value0 }} / {{ value1 }}{% endblocktranslate %}</p>
+{% endif %}
+<p>{{ d.footer|linebreaksbr }}</p><p class="muted">{% translate 'Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis.' %}</p>
+</body></html>

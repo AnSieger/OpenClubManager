@@ -1,0 +1,172 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: pa_Guru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s ਨੂੰ %(current_timezone)s ਟਾਈਮ ਜ਼ੋਨ ਵਿੱਚ ਨਹੀਂ ਸਮਝਿਆ ਜਾ ਸਕਿਆ; ਇਹ ਅਸਪਸ਼ਟ ਹੋ ਸਕਦਾ ਹੈ ਜਾਂ ਸ਼ਾਇਦ ਮੌਜੂਦ ਹੀ ਨਹੀਂ ਹੈ।"
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(date_field_label)s %(lookup_type)s ਲਈ %(field_label)s ਵਿਲੱਖਣ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "ਇਸ %(field_label)s ਨਾਲ %(model_name)s ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ।"
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "ਇਸ %(field_labels)s ਨਾਲ %(model_name)s ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ।"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "ਕੰਸਟ੍ਰੇਂਟ “%(name)s” ਦੀ ਉਲੰਘਣਾ ਹੋਈ ਹੈ।"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਦਸ਼ਮਲਵ ਤੋਂ ਬਾਅਦ %(max)s ਤੋਂ ਵੱਧ ਅੰਕ ਨਾ ਹੋਣ।"
+msgstr[1] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਦਸ਼ਮਲਵ ਵਾਲੇ ਅੰਕ %(max)s ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ।"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਦਸ਼ਮਲਵ ਤੋਂ ਪਹਿਲਾਂ %(max)s ਤੋਂ ਵੱਧ ਅੰਕ ਨਾ ਹੋਣ।"
+msgstr[1] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਦਸ਼ਮਲਵ ਬਿੰਦੀ ਤੋਂ ਪਹਿਲਾਂ %(max)s ਤੋਂ ਵੱਧ ਅੰਕ ਨਾ ਹੋਣ।"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਕੁੱਲ ਅੰਕ %(max)s ਤੋਂ ਵੱਧ ਨਾ ਹੋਣ।"
+msgstr[1] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਕੁੱਲ ਮਿਲਾ ਕੇ %(max)s ਤੋਂ ਵੱਧ ਅੰਕ ਨਾ ਹੋਣ।"
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਸ ਫਾਈਲ ਦੇ ਨਾਮ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ %(max)d ਅੱਖਰ ਹੋਣ (ਇਸ ਵਿੱਚ %(length)d ਹਨ)।"
+msgstr[1] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਸ ਫਾਈਲ ਦੇ ਨਾਮ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ %(max)d ਅੱਖਰ ਹੋਣ (ਇਸ ਵਿੱਚ %(length)d ਹਨ)।"
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਸ ਮੁੱਲ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ %(limit_value)d ਅੱਖਰ ਹੋਣ (ਇਸ ਵਿੱਚ %(show_value)d ਹਨ)।"
+msgstr[1] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਸ ਮੁੱਲ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ %(limit_value)d ਅੱਖਰ ਹੋਣ (ਇਸ ਵਿੱਚ %(show_value)d ਹਨ)।"
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਸ ਮੁੱਲ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ %(limit_value)d ਅੱਖਰ ਹੋਣ (ਇਸ ਵਿੱਚ %(show_value)d ਹਨ)।"
+msgstr[1] "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਸ ਮੁੱਲ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ %(limit_value)d ਅੱਖਰ ਹੋਣ (ਇਸ ਵਿੱਚ %(show_value)d ਹਨ)।"
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਹ ਮੁੱਲ %(offset)s ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ, %(limit_value)s ਦੇ ਕਦਮ (step size) ਦਾ ਗੁਣਜ ਹੋਵੇ, ਜਿਵੇਂ ਕਿ %(offset)s, %(valid_value1)s, %(valid_value2)s, ਆਦਿ।"
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਹ ਮੁੱਲ %(limit_value)s ਦੇ ਕਦਮ (step size) ਦਾ ਗੁਣਜ ਹੋਵੇ।"
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਹ ਮੁੱਲ %(limit_value)s ਦੇ ਬਰਾਬਰ ਜਾਂ ਉਸ ਤੋਂ ਵੱਧ ਹੋਵੇ।"
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਇਹ ਮੁੱਲ %(limit_value)s ਦੇ ਬਰਾਬਰ ਜਾਂ ਇਸ ਤੋਂ ਘੱਟ ਹੈ।"
+
+msgid "Enter a valid integer."
+msgstr "ਇੱਕ ਸਹੀ ਪੂਰਨ ਅੰਕ (integer) ਦਰਜ ਕਰੋ।"
+
+msgid "Enter new password"
+msgstr "ਨਵਾਂ ਪਾਸਵਰਡ ਭਰੋ"
+
+msgid "Enter the same password as before, for verification."
+msgstr "ਪੁਸ਼ਟੀ ਲਈ ਪਹਿਲਾਂ ਵਾਂਗ ਹੀ ਉਹੀ ਪਾਸਵਰਡ ਭਰੋ।"
+
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "ਕੋਈ ਫਾਈਲ ਜਮ੍ਹਾਂ ਨਹੀਂ ਕੀਤੀ ਗਈ। ਫਾਰਮ 'ਤੇ ਇਨਕੋਡਿੰਗ ਕਿਸਮ ਦੀ ਜਾਂਚ ਕਰੋ।"
+
+msgid "Null characters are not allowed."
+msgstr "ਨਲ (Null) ਅੱਖਰਾਂ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।"
+
+msgid "Password change"
+msgstr "ਪਾਸਵਰਡ ਬਦਲਾਅ"
+
+msgid "Password change successful"
+msgstr "ਪਾਸਵਰਡ ਬਦਲਿਆ ਗਿਆ"
+
+msgid "Password reset"
+msgstr "ਪਾਸਵਰਡ ਰੀਸੈੱਟ"
+
+msgid "Password reset complete"
+msgstr "ਪਾਸਵਰਡ ਰੀਸੈੱਟ ਮੁਕੰਮਲ ਹੋ ਗਿਆ"
+
+msgid "Password reset sent"
+msgstr "ਪਾਸਵਰਡ ਰੀਸੈੱਟ ਦੀ ਜਾਣਕਾਰੀ ਭੇਜ ਦਿੱਤੀ ਗਈ ਹੈ"
+
+msgid "Password reset unsuccessful"
+msgstr "ਪਾਸਵਰਡ ਰੀਸੈੱਟ ਅਸਫਲ ਰਿਹਾ"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "ਕਿਰਪਾ ਕਰਕੇ ਜਾਂ ਤਾਂ ਇੱਕ ਫਾਈਲ ਜਮ੍ਹਾਂ ਕਰੋ ਜਾਂ ਕਲੀਅਰ ਚੈੱਕਬਾਕਸ ਨੂੰ ਚੁਣੋ, ਦੋਵੇਂ ਨਹੀਂ।"
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "ਇੱਕ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ। %(value)s ਉਪਲਬਧ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨਹੀਂ ਹੈ।"
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "ਇੱਕ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ। ਉਹ ਵਿਕਲਪ ਉਪਲਬਧ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨਹੀਂ ਹੈ।"
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "ਪਾਸਵਰਡ %(verbose_name)s ਦੇ ਬਹੁਤ ਸਮਾਨ ਹੈ।"
+
+msgid "The two password fields didn’t match."
+msgstr "ਦੋਵੇਂ ਪਾਸਵਰਡ ਖਾਨੇ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ।"
+
+msgid "This field cannot be null."
+msgstr "ਇਹ ਖੇਤਰ ਖਾਲੀ (null) ਨਹੀਂ ਹੋ ਸਕਦਾ।"
+
+msgid "This password is entirely numeric."
+msgstr "ਇਹ ਪਾਸਵਰਡ ਪੂਰੀ ਤਰ੍ਹਾਂ ਅੰਕਾਂ ਵਾਲਾ ਹੈ।"
+
+msgid "This password is too common."
+msgstr "ਇਹ ਪਾਸਵਰਡ ਬਹੁਤ ਆਮ ਹੈ।"
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "ਇਹ ਪਾਸਵਰਡ ਬਹੁਤ ਛੋਟਾ ਹੈ। ਇਸ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ %d ਅੱਖਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।"
+msgstr[1] "ਇਹ ਪਾਸਵਰਡ ਬਹੁਤ ਛੋਟਾ ਹੈ। ਇਸ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ %d ਅੱਖਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।"
+
+msgid "Upload a valid image. The file you uploaded was either not an image or a corrupted image."
+msgstr "ਇੱਕ ਸਹੀ ਤਸਵੀਰ ਅਪਲੋਡ ਕਰੋ। ਜੋ ਫਾਈਲ ਤੁਸੀਂ ਅਪਲੋਡ ਕੀਤੀ ਹੈ ਉਹ ਜਾਂ ਤਾਂ ਤਸਵੀਰ ਨਹੀਂ ਹੈ ਜਾਂ ਖਰਾਬ ਹੋ ਚੁੱਕੀ ਹੈ।"
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "ਮੁੱਲ %(value)r ਇੱਕ ਸਹੀ ਵਿਕਲਪ ਨਹੀਂ ਹੈ।"
+
+msgid "Your password can’t be a commonly used password."
+msgstr "ਤੁਹਾਡਾ ਪਾਸਵਰਡ ਕੋਈ ਆਮ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਪਾਸਵਰਡ ਨਹੀਂ ਹੋ ਸਕਦਾ।"
+
+msgid "Your password can’t be entirely numeric."
+msgstr "ਤੁਹਾਡਾ ਪਾਸਵਰਡ ਪੂਰੀ ਤਰ੍ਹਾਂ ਅੰਕਾਂ ਵਾਲਾ ਨਹੀਂ ਹੋ ਸਕਦਾ।"
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "ਤੁਹਾਡਾ ਪਾਸਵਰਡ ਤੁਹਾਡੀ ਹੋਰ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਨਾਲ ਬਹੁਤ ਮਿਲਦਾ-ਜੁਲਦਾ ਨਹੀਂ ਹੋ ਸਕਦਾ।"
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "ਤੁਹਾਡੇ ਪਾਸਵਰਡ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ %(min_length)d ਅੱਖਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।"
+msgstr[1] "ਤੁਹਾਡੇ ਪਾਸਵਰਡ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ %(min_length)d ਅੱਖਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” ਇੱਕ ਸਹੀ ਮੁੱਲ ਨਹੀਂ ਹੈ।"

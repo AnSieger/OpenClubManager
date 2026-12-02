@@ -1,0 +1,90 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: OpenClubManager contributors\n"
+"Language-Team: de\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "Verwendung: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Positionsargumente"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Optionale Argumente"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Optionen"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Unterbefehle"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "Diese Hilfe anzeigen und beenden"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "Argument %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Unbekannte Argumente: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Folgende Argumente sind erforderlich: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Ein Argument erforderlich"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "Mehrdeutige Option %(option)s: mögliche Treffer sind %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "Explizites Argument %r ignoriert"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "Ungültiger Wert für %(type)s: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "Ungültige Auswahl %(value)r (möglich: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "Unbekannter Befehl %(parser_name)r (möglich: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: Fehler: %(message)s\n"

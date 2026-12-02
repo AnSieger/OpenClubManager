@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "ಅವಲೋಕನ"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "ಸದಸ್ಯರು"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "ಕುಟುಂಬಗಳು"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "ಗುಂಪುಗಳು"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "ಕಾರ್ಯಕ್ರಮಗಳು"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "ಕ್ಲಬ್ ಸುದ್ದಿ"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "ಕಾರ್ಯಗಳು"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "ಪಾಳಿಗಳ ವೇಳಾಪಟ್ಟಿ"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "ಸಭೆಗಳ ನಡಾವಳಿಗಳು"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕ ಮತ್ತು ಹಣಕಾಸು"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "ಹುಟ್ಟುಹಬ್ಬಗಳು"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "ಪ್ರವೇಶ ಲಭ್ಯವಿಲ್ಲ"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "ಪುಟ ಕಂಡುಬಂದಿಲ್ಲ"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "ಪಟ್ಟಿಯಲ್ಲಿರುವ {ಸುರುಳಿ ಆವರಣ}ದ ಸ್ಥಾನಪೂರಕಗಳನ್ನು ಮಾತ್ರ ಬಳಸಬಹುದು. ವಿಶೇಷ ವಿನ್ಯಾಸ, ಗುಣಲಕ್ಷಣ ಅಥವಾ ಕೋಡ್ ಬಳಸುವಂತಿಲ್ಲ."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "ಕ್ಲಬ್‌ನ IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "ಉಳಿಸಿದ IBAN ಇರಿಸಿಕೊಳ್ಳಲು ಖಾಲಿ ಬಿಡಿ."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "DE ಇತ್ಯಾದಿ ಎರಡು ಅಕ್ಷರಗಳ ISO ದೇಶದ ಕೋಡ್ ನಮೂದಿಸಿ."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1ರಿಂದ 10 ಅಕ್ಷರಗಳು, ಅಂಕೆಗಳು ಅಥವಾ ಅಡ್ಡಗೆರೆಗಳನ್ನು ಬಳಸಿ."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "ಖಾತೆದಾರರ IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "ಹೊಸ ನೇರ ಕಡಿತದ ಅನುಮತಿಗೆ ಅಗತ್ಯ. ಉಳಿಸಿದ IBAN ಇರಿಸಿಕೊಳ್ಳಲು ಖಾಲಿ ಬಿಡಿ."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "ಖಾತೆದಾರರು ಕಡಿಮೆ ಮುನ್ಸೂಚನಾ ಅವಧಿಗೆ ಒಪ್ಪಿದ್ದಾರೆ"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "ಮಾನ್ಯವಾದ ನೇರ ಕಡಿತದ ಅನುಮತಿ ಇದ್ದರೆ ಮಾತ್ರ ಇದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ. ಸಹಿ ಮಾಡಿದ ಅನುಮತಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಿ."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "ತಿರಸ್ಕೃತ ಅಥವಾ ಹಿಂದಿರುಗಿಸಿದ ವಸೂಲಾತಿ ಸೇರಿದಂತೆ ಬ್ಯಾಂಕಿಗೆ ನಿಜವಾಗಿ ಸಲ್ಲಿಸಿದ ದಿನಾಂಕವನ್ನು ನಮೂದಿಸಿ. XML ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದು ಸಲ್ಲಿಕೆ ಎಂದು ಪರಿಗಣಿಸುವುದಿಲ್ಲ."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "ಎರಡು ಅಕ್ಷರಗಳ ISO ದೇಶದ ಕೋಡ್ ನಮೂದಿಸಿ."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "ಅನುಮತಿ ನೀಡಿದ ದಿನಾಂಕ ಭವಿಷ್ಯದಲ್ಲಿ ಇರಬಾರದು."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "ಅನುಮತಿಯ ದಿನಾಂಕ ಮತ್ತು ಇಂದಿನ ನಡುವಿನ ಬ್ಯಾಂಕ್ ಸಲ್ಲಿಕೆಯ ದಿನಾಂಕವನ್ನು ನಮೂದಿಸಿ."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "ಕಡಿಮೆ ಮುನ್ಸೂಚನಾ ಅವಧಿಯ ಒಪ್ಪಂದವನ್ನು ದೃಢೀಕರಿಸಿ."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "ಈ ಅನುಮತಿಯನ್ನು ಈಗಾಗಲೇ ಪತ್ರಗಳು ಅಥವಾ ರಫ್ತುಗಳಲ್ಲಿ ಬಳಸಲಾಗಿದೆ. ಗುರುತಿನ ವಿವರಗಳನ್ನು ಬದಲಿಸಲು ಪ್ರತ್ಯೇಕ ಅನುಮತಿ ಬದಲಾವಣೆ ಪ್ರಕ್ರಿಯೆ ಅಗತ್ಯ. ಇಲ್ಲಿ ಅದನ್ನು ಬದಲಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "ಗರಿಷ್ಠ 500 ಶುಲ್ಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "ಪತ್ರದಲ್ಲಿರುವ ಪಾವತಿ ವಿಧಾನ"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA ನೇರ ಡೆಬಿಟ್ / ಮುಂಚಿತ ಸೂಚನೆ"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "ಇಮೇಲ್ ವಿಷಯ"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "ಸಣ್ಣ ಇಮೇಲ್ ಸಂದೇಶ"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "ವಿಷಯ ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ಇರಬೇಕು."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "ಒಂದು ಇಮೇಲ್ ಗುಂಪಿಗೆ ಗರಿಷ್ಠ 100 ಶುಲ್ಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "ಈಗಾಗಲೇ ಬಳಕೆಯಲ್ಲಿರುವ ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆಯನ್ನು ಬದಲಿಸಲಾಗುವುದಿಲ್ಲ. ಸ್ವೀಕರಿಸುವವರು ಬದಲಾದರೆ ಹೊಸ ಅನುಮತಿಗಳು ಬೇಕು."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "ಹಣಕಾಸು ಮಾದರಿಯನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಪತ್ರದ ಮಾದರಿಯನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಪತ್ರದ ಮಾದರಿ"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA ಅನುಮತಿ ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA ಅನುಮತಿ ದಾಖಲಿಸಲಾಗಿದೆ"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA ಅನುಮತಿ ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA ಅನುಮತಿ ಸಂಪಾದಿಸಿ"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA ಅನುಮತಿ ರಚಿಸಿ"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "ಆಯ್ದ ಶುಲ್ಕವೊಂದಕ್ಕೆ ಈಗಾಗಲೇ ಬೇರೆ ಪಾವತಿ ವಿಧಾನವಿರುವ ಪತ್ರವಿದೆ. ಮೂಲ ಪಾವತಿ ವಿಧಾನ ಆಯ್ಕೆಮಾಡಿ."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "ಮುನ್ನೋಟ"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಪತ್ರಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗಿದೆ"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "ಇನ್ವಾಯ್ಸ್ ರಚಿಸಿ"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "ನಿಮ್ಮ ಸದಸ್ಯತ್ವ ಶುಲ್ಕ"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"ನಮಸ್ಕಾರ,\n"
+"\n"
+"ನಿಮ್ಮ ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಪತ್ರವನ್ನು ಈ ಇಮೇಲ್‌ಗೆ ಲಗತ್ತಿಸಲಾಗಿದೆ. ನಮ್ಮ ಕ್ಲಬ್‌ಗೆ ಬೆಂಬಲ ನೀಡುತ್ತಿರುವುದಕ್ಕೆ ಧನ್ಯವಾದಗಳು.\n"
+"\n"
+"ವಂದನೆಗಳೊಂದಿಗೆ,\n"
+"ಆಡಳಿತ ಮಂಡಳಿ"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "ಪಾವತಿಯಾದ ಶುಲ್ಕಗಳಿಗೆ ಇಮೇಲ್ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "ಆಯ್ದ ಶುಲ್ಕವೊಂದಕ್ಕೆ ಇಮೇಲ್ ವಿತರಣೆಯ ದಾಖಲೆ ಈಗಾಗಲೇ ಇದೆ. ಪತ್ರ ಸಂಗ್ರಹದಲ್ಲಿ ಅದರ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "ಪಟ್ಟಿಯಲ್ಲಿರುವ ಸ್ವೀಕೃತದಾರರಿಗೆ ಕಳುಹಿಸುವುದನ್ನು ದೃಢೀಕರಿಸಿ."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "ಶುಲ್ಕದ ಇಮೇಲ್‌ಗಳನ್ನು ಕಳುಹಿಸುವ ಸರದಿಗೆ ಸೇರಿಸಲಾಗಿದೆ. ಪತ್ರ ಸಂಗ್ರಹದಲ್ಲಿ ಅವುಗಳ ಸ್ಥಿತಿಯನ್ನು ನೋಡಿ."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "ಇಮೇಲ್ ಮೂಲಕ ಬಿಲ್‌ಗಳು"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "ಈ ಸಂದೇಶವನ್ನು ಮತ್ತೊಮ್ಮೆ ಕಳುಹಿಸುವ ಸರದಿಗೆ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "ಮತ್ತೆ ಕಳುಹಿಸುವುದನ್ನು ದೃಢೀಕರಿಸಿ. ಸ್ಥಿತಿ ಖಚಿತವಿಲ್ಲದಿದ್ದಾಗ ಒಂದೇ ಇಮೇಲ್ ಎರಡು ಬಾರಿ ತಲುಪಬಹುದು."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "ಶುಲ್ಕದ ಇಮೇಲ್ ಅನ್ನು ಮತ್ತೆ ಕಳುಹಿಸುವ ಸರದಿಗೆ ಸೇರಿಸಲಾಗಿದೆ"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "ಸಂದೇಶವನ್ನು ಮತ್ತೆ ಕಳುಹಿಸುವ ಸರದಿಗೆ ಸೇರಿಸಲಾಗಿದೆ."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "ಪತ್ರಗಳು ಮತ್ತು SEPA ರಫ್ತುಗಳು"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "ಶುಲ್ಕದ ಪತ್ರವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML ರಫ್ತು ಮಾಡಲಾಗಿದೆ"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML ಕಡತ ರಚಿಸಿ"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "ಫೈಲನ್ನು ಇನ್ನೂ ಸಲ್ಲಿಸಿಲ್ಲ ಅಥವಾ ಬ್ಯಾಂಕ್ ಅದನ್ನು ಪೂರ್ಣವಾಗಿ ತಿರಸ್ಕರಿಸಿದೆ ಎಂದು ದೃಢೀಕರಿಸಿ."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "ಆ್ಯಪ್‌ನಲ್ಲಿ SEPA ರಫ್ತು ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "ಆ್ಯಪ್‌ನಲ್ಲಿ ರಫ್ತನ್ನು ರದ್ದುಮಾಡಲಾಗಿದೆ. ಇದರಿಂದ ಬ್ಯಾಂಕಿಗೆ ನೀಡಿದ ಸೂಚನೆ ರದ್ದಾಗುವುದಿಲ್ಲ. ಶುಲ್ಕಗಳನ್ನು ಮತ್ತೆ ರಫ್ತು ಮಾಡಬಹುದು."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "ಕುಟುಂಬ"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "ಪೋಷಕರು"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "ತಂಡದ ನಾಯಕ"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "ಗುಂಪು"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "ಪಾತ್ರ"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "ಗುಂಪಿನ ಸದಸ್ಯರು"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA ಮುನ್ಸೂಚನೆಯನ್ನು ನಿಜವಾಗಿ ಕಳುಹಿಸಿದ ದಿನಾಂಕ. PDF ಸಿದ್ಧಪಡಿಸುವುದರಿಂದ ಮುನ್ಸೂಚನೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "ಈಗಿರುವ ಶುಲ್ಕದ ಪತ್ರ ಅಥವಾ SEPA ರಫ್ತಿನ ಕಾರಣದಿಂದ ಬದಲಾವಣೆಗಳನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "ಮುಕ್ತಾಯದ ಸಮಯ ಆರಂಭದ ಸಮಯದ ನಂತರ ಇರಬೇಕು."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "ಜನ್ಮದಿನಾಂಕ ಭವಿಷ್ಯದಲ್ಲಿ ಇರಬಾರದು."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "ಮೊತ್ತ ಋಣಾತ್ಮಕವಾಗಿರಬಾರದು."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "ಮಾನ್ಯವಾದ ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ವರ್ಷವನ್ನು ನಮೂದಿಸಿ."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "ಕಳುಹಿಸಿದ ದಿನಾಂಕ ಭವಿಷ್ಯದಲ್ಲಿ ಇರಬಾರದು."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "ಸದಸ್ಯರ ಮಾಹಿತಿ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "ಮೊದಲ ಹೆಸರು"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "ಕುಟುಂಬದ ಹೆಸರು"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "ಗುಪ್ತಪದ"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "ಕನಿಷ್ಠ 12 ಅಕ್ಷರಗಳು. ಈ ಆ್ಯಪ್‌ಗೆ ಮಾತ್ರ ಬಳಸುವ ಪ್ರತ್ಯೇಕ ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "ಸದಸ್ಯ"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "ಕ್ಲಬ್ ಲೋಗೋ"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG ಅಥವಾ WebP. ಗರಿಷ್ಠ 2 MB ಮತ್ತು 40 ಲಕ್ಷ ಪಿಕ್ಸೆಲ್‌ಗಳು. ಚಿತ್ರದ ಪಾರದರ್ಶಕತೆ ಉಳಿಯುತ್ತದೆ."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: ಮಾನ್ಯವಾದ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನೀಡಿಲ್ಲ."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "ಶುಲ್ಕದ ಇಮೇಲ್ ಕಳುಹಿಸುವ ಸರದಿಯಲ್ಲಿದೆ"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಇಮೇಲನ್ನು ಮೇಲ್ ಸರ್ವರ್ ಸ್ವೀಕರಿಸಿದೆ"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "ಶುಲ್ಕದ ಇಮೇಲ್ ತಲುಪಿದೆಯೇ ಎಂಬುದು ಖಚಿತವಿಲ್ಲ"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "ಶುಲ್ಕದ ಇಮೇಲ್ ಕಳುಹಿಸಲಿಲ್ಲ"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "ಶುಲ್ಕದ ಪತ್ರಕ್ಕೆ ಮೊತ್ತ ಸೊನ್ನೆಗಿಂತ ಹೆಚ್ಚಿರಬೇಕು."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕ ಮತ್ತು ಸದಸ್ಯರು ಒಂದೇ ಕ್ಲಬ್‌ಗೆ ಸೇರಿರಬೇಕು."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: ಅಂಚೆ ವಿಳಾಸವನ್ನು ನೀಡಿಲ್ಲ."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "ಮೊದಲು ಪತ್ರದ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಖಾತೆದಾರರು, ಕಳುಹಿಸುವವರ ವಿಳಾಸ ಮತ್ತು ಕ್ಲಬ್‌ನ IBAN ಸೇರಿಸಿ."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "ಸಿದ್ಧಪಡಿಸಿದ ಪತ್ರ ತುಂಬಾ ಉದ್ದವಾಗಿದೆ. ಪಠ್ಯವನ್ನು ಕಡಿಮೆ ಮಾಡಿ ಅಥವಾ ಪುನರಾವರ್ತಿತ ಸ್ಥಾನಪೂರಕಗಳನ್ನು ಕಡಿಮೆ ಬಳಸಿ."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA ನೇರ ಕಡಿತಕ್ಕೆ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: ಖಾತೆಯಿಂದ ಹಣ ಕಡಿತ ಮಾಡುವ ಸಕ್ರಿಯ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆ ಇಲ್ಲ."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "ಲೋಗೋದ ಗಾತ್ರ 2 MB ಮೀರಬಾರದು."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "ಲೋಗೋ 40 ಲಕ್ಷ ಪಿಕ್ಸೆಲ್‌ಗಳನ್ನು ಮೀರಬಾರದು. ಪ್ರತಿ ಬದಿಯ ಉದ್ದ ಗರಿಷ್ಠ 8192 ಪಿಕ್ಸೆಲ್‌ಗಳಾಗಿರಬೇಕು."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "ಕ್ಲಬ್ ಲೋಗೋಗೆ ಚಲಿಸದ ಚಿತ್ರವನ್ನು ಬಳಸಿ."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "ಮಾನ್ಯವಾದ PNG, JPEG ಅಥವಾ WebP ಫೈಲನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ. SVG ಮತ್ತು ಇತರ ಫೈಲ್ ಪ್ರಕಾರಗಳಿಗೆ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "ಕ್ಲಬ್ ಹೆಸರು"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "ಊರು / ಸ್ಥಳ"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "ಆಡಳಿತ"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "ಆಡಳಿತ ಮಂಡಳಿ"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "ಖಜಾಂಚಿ"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "ಕಾರ್ಯದರ್ಶಿ"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "ಕುಟುಂಬದ ಹೆಸರು"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "ಇಮೇಲ್"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "ಫೋನ್"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "ವಿಳಾಸ"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "ಜನ್ಮ ದಿನಾಂಕ"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "ಸೇರಿದ ದಿನಾಂಕ"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "ಸದಸ್ಯತ್ವ ಸಂಖ್ಯೆ"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "ಸ್ಥಿತಿ"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "ಸಕ್ರಿಯ"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "ನಿಷ್ಕ್ರಿಯ ಸದಸ್ಯ"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "ಕ್ಲಬ್ ತೊರೆದಿದ್ದಾರೆ"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "ಗುಂಪಿನ ಹೆಸರು"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "ವಿವರಣೆ"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "ಉದ್ದೇಶಿತ ಸದಸ್ಯರು"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "ಎಲ್ಲ ಸದಸ್ಯರು"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "ಶೀರ್ಷಿಕೆ"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "ಪ್ರಾರಂಭ"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "ಮುಕ್ತಾಯ"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "ವರ್ಗ"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "ಸಭೆ"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "ತರಬೇತಿ"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "ಕಾರ್ಯಕ್ರಮ"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "ಇತರೆ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "ಸ್ವೀಕರಿಸಿ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "ಬರಬಹುದು"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "ನಿರಾಕರಿಸಿ"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "ಸುದ್ದಿ ಲೇಖನ"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "ಕೆಲಸ"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "ಪಾವತಿಯ ಗಡುವು"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "ಹೊಣೆ ವಹಿಸಿದವರು"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "ಬಾಕಿಯಿದೆ"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "ಪ್ರಗತಿಯಲ್ಲಿದೆ"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "ಪೂರ್ಣಗೊಂಡಿದೆ"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "ಆದ್ಯತೆ"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "ಸಾಮಾನ್ಯ"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "ಅಧಿಕ"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "ಸಭಾ ನಡಾವಳಿಯಿಂದ"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "ಸ್ವಯಂಸೇವಾ ಕರ್ತವ್ಯ"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "ಹೊಣೆ ವಹಿಸಿದವರು"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "ದಿನಾಂಕ"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "ಸಭಾ ನಡಾವಳಿ"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "ಕರಡು"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "ಅನುಮೋದಿಸಲಾಗಿದೆ"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "ಸಂಗ್ರಹಕ್ಕೆ ಸೇರಿಸಲಾಗಿದೆ"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "ಶುಲ್ಕದ ಪ್ರಕಾರ"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "ವಾರ್ಷಿಕ ಶುಲ್ಕ (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "ಮೊತ್ತ (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "ಶುಲ್ಕದ ವರ್ಷ"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "ಪಾವತಿಸಿದ ದಿನಾಂಕ"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "ಮುನ್ಸೂಚನೆ ಕಳುಹಿಸಿದ ದಿನಾಂಕ"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "ಖಾತೆದಾರರು / ಹಣ ಸ್ವೀಕರಿಸುವವರು"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "ರಸ್ತೆ"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "ಮನೆಯ ಸಂಖ್ಯೆ"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "ಅಂಚೆ ಕೋಡ್"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "ದೇಶದ ಕೋಡ್"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (EEA ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಐಚ್ಛಿಕ)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆ"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "ಸಂಖ್ಯೆಯ ಪೂರ್ವಪ್ರತ್ಯಯ"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "ಪತ್ರದ ಮಾದರಿಯ ವಿಷಯ"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "ಪತ್ರದ ಮಾದರಿ"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "ಅಂತಿಮ ವಂದನೆ ಮತ್ತು ಕಳುಹಿಸುವವರು"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "ಪುನರಾವರ್ತಿತ (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "ಮೊದಲ ವಸೂಲಾತಿ (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "ಒಮ್ಮೆ ಮಾತ್ರ (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "ಅಂತಿಮ ವಸೂಲಾತಿ (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "ಖಾತೆದಾರರು"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "ಅನುಮತಿಯ ಉಲ್ಲೇಖ"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "ಸಹಿ ಮಾಡಿದ ದಿನಾಂಕ"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "ವಸೂಲಾತಿ ಕ್ರಮ"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "ಖಾತೆದಾರರ ರಸ್ತೆಯ ಹೆಸರು"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "ಖಾತೆದಾರರ ಊರು"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "ಒಪ್ಪಿದ ಮುನ್ಸೂಚನಾ ಅವಧಿ (ಕ್ಯಾಲೆಂಡರ್ ದಿನಗಳು)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "ಬ್ಯಾಂಕಿಗೆ ಕೊನೆಯ ಸಲ್ಲಿಕೆ"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "ಅನುಮತಿ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ ಮತ್ತು ಸಕ್ರಿಯವಾಗಿದೆ"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "ಸರದಿಯಲ್ಲಿದೆ"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "ಮೇಲ್ ಸರ್ವರ್ ಅಂಗೀಕರಿಸಿದೆ"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "ಕಳುಹಿಸಿಲ್ಲ"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "ವಿತರಣೆ ಖಚಿತವಿಲ್ಲ"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "ಕಾರ್ಯಕ್ರಮ"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕ"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "ಶುಲ್ಕದ ಪ್ರಕಾರಗಳು"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "ಮಾನ್ಯವಾದ IBAN ನಮೂದಿಸಿ."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "IBAN ಉದ್ದ ಅಥವಾ SEPA ದೇಶದ ಕೋಡ್ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "ಈ IBANನ ದೇಶೀಯ ಖಾತೆ ಭಾಗದಲ್ಲಿ ಅಂಕೆಗಳು ಮಾತ್ರ ಇರಬೇಕು."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN ಪರಿಶೀಲನಾ ಮೊತ್ತ ತಪ್ಪಾಗಿದೆ."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "ISO 9362 ಸ್ವರೂಪದ BIC ಯಲ್ಲಿ 8 ಅಥವಾ 11 ಅಕ್ಷರಗಳು ಮತ್ತು ಅಂಕೆಗಳು ಇರುತ್ತವೆ."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "ಮಾನ್ಯವಾದ ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "ಜರ್ಮನಿಯ ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆಯಲ್ಲಿ 18 ಅಕ್ಷರಗಳಿರುತ್ತವೆ."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆಯ ಪರಿಶೀಲನಾ ಮೊತ್ತ ತಪ್ಪಾಗಿದೆ."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "ಉಲ್ಲೇಖದಲ್ಲಿ SEPA ಅನುಮತಿಸಿದ 1ರಿಂದ 35 ಅಕ್ಷರಗಳು ಇರಬೇಕು. ಉಮ್ಲೌಟ್ ಇರುವ ಅಕ್ಷರಗಳು ಬೇಡ."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "ಉಲ್ಲೇಖದ ಆರಂಭ ಅಥವಾ ಕೊನೆಯಲ್ಲಿ ಖಾಲಿ ಜಾಗ ಅಥವಾ ಅಡ್ಡಗೆರೆ (/) ಇರಬಾರದು. ಮಧ್ಯದಲ್ಲಿ // ಇರಬಾರದು."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "SEPA ಪಠ್ಯದಲ್ಲಿ ಅಮಾನ್ಯ ಅಕ್ಷರಗಳಿವೆ ಅಥವಾ %(maximum)s ಅಕ್ಷರಗಳ ಮಿತಿ ಮೀರಿದೆ. ಹೆಸರು, ವಿಳಾಸ ಮತ್ತು ಪಾವತಿ ಉಲ್ಲೇಖಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "ಹಣ ಸ್ವೀಕರಿಸುವವರ ವಿಳಾಸದಲ್ಲಿ ಊರು ಮತ್ತು ISO ದೇಶದ ಕೋಡ್ ಅಗತ್ಯ."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ಈ ರಫ್ತು ಪ್ರೊಫೈಲ್‌ಗೆ ಹಣ ಸ್ವೀಕರಿಸುವವರ ಖಾತೆಯ BIC ಅಗತ್ಯ."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": ಸದಸ್ಯತ್ವ ಶುಲ್ಕವನ್ನು ಎರಡು ಬಾರಿ ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕ ಅಥವಾ ಅದರೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಯೊಂದು ಬೇರೆ ಕ್ಲಬ್‌ಗೆ ಸೇರಿದೆ."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": ಸದಸ್ಯತ್ವ ಶುಲ್ಕವನ್ನು ಈಗಾಗಲೇ ಪಾವತಿಸಲಾಗಿದೆ."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": ಸದಸ್ಯತ್ವ ಶುಲ್ಕವನ್ನು ಈಗಾಗಲೇ ರಫ್ತು ಮಾಡಲಾಗಿದೆ. ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಫೈಲನ್ನು ಮತ್ತೊಮ್ಮೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": ನೇರ ಕಡಿತದ ಮೊತ್ತ €0.01 ಮತ್ತು €999,999,999.99 ನಡುವೆ ಇರಬೇಕು."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": ಪಾವತಿಯ ದಿನಾಂಕವು ಮುಂಬರುವ TARGET ವ್ಯವಹಾರ ದಿನವಾಗಿರಬೇಕು."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": SEPA ನೇರ ಕಡಿತಕ್ಕೆ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "ಈ ಅನುಮತಿ ಬೇರೊಂದು ಕ್ಲಬ್‌ಗೆ ಸೇರಿದೆ."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "ಈ ಅನುಮತಿ ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ ಅಥವಾ ಹಿಂಪಡೆಯಲಾಗಿದೆ."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "ಈ ಒಮ್ಮೆ ಮಾತ್ರದ ಅಥವಾ ಅಂತಿಮ ನೇರ ಕಡಿತದ ಅನುಮತಿಯನ್ನು ಈಗಾಗಲೇ ರಫ್ತು ಮಾಡಲಾಗಿದೆ."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "ಖಾತೆದಾರರ ವಿಳಾಸಕ್ಕೆ ಊರು ಮತ್ತು ISO ದೇಶದ ಕೋಡ್ ಅಗತ್ಯ."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ಈ ರಫ್ತು ಪ್ರೊಫೈಲ್‌ಗೆ ಈ ಖಾತೆಯ BIC ಅಗತ್ಯ."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "ಅನುಮತಿ ನೀಡಿದ ದಿನಾಂಕ ಭವಿಷ್ಯದಲ್ಲಿದೆ."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "ಬ್ಯಾಂಕಿಗೆ ಕೊನೆಯದಾಗಿ ಸಲ್ಲಿಸಿದ ದಿನಾಂಕ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "ಅನುಮತಿಯನ್ನು ಕನಿಷ್ಠ 36 ತಿಂಗಳುಗಳಿಂದ ಬಳಸಿಲ್ಲ."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "ವಸೂಲಾತಿ ಕ್ರಮ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "ಮುನ್ಸೂಚನಾ ಅವಧಿ 1ರಿಂದ 14 ಕ್ಯಾಲೆಂಡರ್ ದಿನಗಳಾಗಿರಬೇಕು."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "ಮುನ್ಸೂಚನೆ ಕಳುಹಿಸಿದ ದಿನಾಂಕ ಇಲ್ಲ ಅಥವಾ ಅಗತ್ಯ ಮುನ್ಸೂಚನಾ ಅವಧಿಯನ್ನು ಪಾಲಿಸಿಲ್ಲ."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "ಒಂದು ಬಾರಿಯ ಅಥವಾ ಅಂತಿಮ ಡೆಬಿಟ್ ಅನುಮತಿಪತ್ರಕ್ಕೆ ಪ್ರತಿ ರಫ್ತಿನಲ್ಲಿ ಒಂದೇ ಶುಲ್ಕವನ್ನು ಸೇರಿಸಬಹುದು."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "ಬಾಕಿಯಿರುವ ಕನಿಷ್ಠ ಒಂದು ಶುಲ್ಕವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "ಪ್ರತಿ ರಫ್ತಿಗೆ ಗರಿಷ್ಠ 500 ಶುಲ್ಕಗಳು."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA ಪರಿಶೀಲನಾ ಸ್ಕೀಮಾ ಲಭ್ಯವಿಲ್ಲ ಅಥವಾ ಮಾನ್ಯವಾಗಿಲ್ಲ. ಸರ್ವರ್ ನಿರ್ವಾಹಕರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "ಫೈಲ್ DK ಪರಿಶೀಲನಾ ಸ್ಕೀಮಾಗೆ ಅನುಗುಣವಾಗಿಲ್ಲ. ಹಣ ಸ್ವೀಕರಿಸುವವರ ಮಾಹಿತಿ ಮತ್ತು ನೇರ ಕಡಿತದ ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "ನಿಯೋಜಿಸಿಲ್ಲ"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s ದಾಖಲೆ"
+msgstr[1] "%(counter)s ದಾಖಲೆಗಳು"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "ಹಲವಾರು ಸೈನ್ ಇನ್ ಪ್ರಯತ್ನಗಳಾಗಿವೆ. 15 ನಿಮಿಷಗಳ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "ಸೈನ್ ಇನ್"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "ಸೈನ್ ಇನ್ ವಿಫಲವಾಗಿದೆ"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "ಸೈನ್ ಇನ್ ಆಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಪರಿಶೀಲಿಸಿ."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "ಸೈನ್ ಔಟ್"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "ಹಲವಾರು ಪ್ರಯತ್ನಗಳಾಗಿವೆ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "ಈ ಆಹ್ವಾನ ಅಮಾನ್ಯವಾಗಿದೆ, ಅವಧಿ ಮುಗಿದಿದೆ ಅಥವಾ ಈಗಾಗಲೇ ಬಳಕೆಯಾಗಿದೆ."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "ಈ ಇಮೇಲ್ ವಿಳಾಸಕ್ಕೆ ಈಗಾಗಲೇ ಖಾತೆ ಇದೆ. ಮೊದಲು ಸೈನ್ ಇನ್ ಮಾಡಿ ನಂತರ ಆಹ್ವಾನವನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "ಈ ಇಮೇಲ್ ವಿಳಾಸಕ್ಕೆ ಈಗಾಗಲೇ ಖಾತೆ ಇದೆ. ಮೊದಲು ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "ಆಹ್ವಾನ ಸ್ವೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "ಸ್ವಾಗತ! ನಿಮಗಾಗಿ ಪ್ರವೇಶವನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗಿದೆ."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "ಪಾವತಿಸಲಾಗಿದೆ"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "ರಚಿಸಲಾಗಿದೆ"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "%(resource)s ಸಂಪಾದಿಸಿ"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "%(resource)s ರಚಿಸಿ"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "ರಫ್ತು ಮಾಡಿರುವ ಶುಲ್ಕಗಳನ್ನು ಅಳಿಸಲಾಗುವುದಿಲ್ಲ. ಸೂಕ್ತವೆನಿಸಿದರೆ ಮೊದಲು ಆ ರಫ್ತನ್ನು ಆ್ಯಪ್‌ನಲ್ಲಿ ರದ್ದುಗೊಳಿಸಿ."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "ಸದಸ್ಯರು ಕ್ಲಬ್ ತೊರೆದಿದ್ದಾರೆ"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "ಅಳಿಸಲಾಗಿದೆ"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "ಬದಲಾವಣೆ ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "ಈ ದಾಖಲೆಯನ್ನು ಇನ್ನೂ ಸದಸ್ಯತ್ವ ಶುಲ್ಕಗಳಿಗೆ ಬಳಸಲಾಗುತ್ತಿದೆ. ಆದ್ದರಿಂದ ಅದನ್ನು ಅಳಿಸಲು ಆಗುವುದಿಲ್ಲ."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "ಸದಸ್ಯರು ತೊರೆದದ್ದನ್ನು ದಾಖಲಿಸಿ"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "ಸಂಗ್ರಹಾಗಾರಕ್ಕೆ ಸೇರಿಸಿ"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "ದಾಖಲೆಯನ್ನು ಅಳಿಸಿ"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "ಕಾರ್ಯಕ್ರಮದ ಆಹ್ವಾನಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯೆ"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "ಕೆಲಸದ ಸ್ಥಿತಿಯನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · ಸಂಪರ್ಕ ವಿವರಗಳು"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "ಕ್ಲಬ್ ರಚಿಸಲಾಗಿದೆ"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "ಕ್ಲಬ್ ಹೆಸರನ್ನು ನಮೂದಿಸಿ. ದಿನಕ್ಕೆ ಗರಿಷ್ಠ ಮೂರು ಕ್ಲಬ್‌ಗಳನ್ನು ರಚಿಸಬಹುದು."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್‌ಗಳು"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "ಕ್ಲಬ್ ಮತ್ತು ಪ್ರವೇಶ"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "ಕ್ಲಬ್ ಲೋಗೋ ತೆಗೆದುಹಾಕಲಾಗಿದೆ"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "ಕ್ಲಬ್ ಲೋಗೋ ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "ಕ್ಲಬ್ ಲೋಗೋ ಬದಲಾಯಿಸಲಾಗಿದೆ"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "ಕ್ಲಬ್ ಲೋಗೋ ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "ಆಹ್ವಾನ ರಚಿಸಲಾಗಿದೆ"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "ಆಹ್ವಾನ ಹಿಂಪಡೆಯಲಾಗಿದೆ"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "ಕೊನೆಯ ನಿರ್ವಾಹಕರು ಪ್ರವೇಶ ಹೊಂದಿರಲೇಬೇಕು."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "ಪ್ರವೇಶದ ಪಾತ್ರವನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "ಪಾತ್ರವನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "ಕ್ಲಬ್ ಪ್ರವೇಶ ಹಿಂಪಡೆಯಲಾಗಿದೆ"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "ಕ್ಲಬ್ ಪ್ರವೇಶ ಕೊನೆಗೊಂಡಿದೆ. ವೈಯಕ್ತಿಕ ಖಾತೆ ಮತ್ತು ಕ್ಲಬ್‌ನ ಡೇಟಾವನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "ಕ್ಲಬ್‌ಗೆ ಪ್ರವೇಶಾಧಿಕಾರವನ್ನು ಕೊನೆಗೊಳಿಸಿ"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "ಹಲವಾರು ಪ್ರಯತ್ನಗಳಾಗಿವೆ. 15 ನಿಮಿಷಗಳ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಲಾಗಿದೆ"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ಇತರ ಸಕ್ರಿಯ ಸೆಷನ್‌ಗಳು ಕೊನೆಗೊಂಡಿವೆ."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ ಅಥವಾ ಎರಡು ಹಂತದ ದೃಢೀಕರಣವನ್ನು ಈಗಾಗಲೇ ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ ಈಗ ಸಕ್ರಿಯವಾಗಿದೆ."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "ಕೋಡ್ ಅಮಾನ್ಯವಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "ಕ್ಲಬ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಪಾತ್ರಕ್ಕೆ ಎರಡು ಹಂತದ ದೃಢೀಕರಣ ಅಗತ್ಯ."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಕೋಡ್ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "ನನ್ನ ಖಾತೆ"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "ಜನ್ಮದಿನ"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "ವಯಸ್ಸು"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "ವಿಶೇಷ ಜನ್ಮದಿನ"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "ಹೌದು"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "%(year)sರ ಜನ್ಮದಿನಗಳು"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "ರಫ್ತು ಮಾಡಿ "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "ಯಾವುದೇ ದಾಖಲೆಗಳು ಲಭ್ಯವಿಲ್ಲ."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "ಮೊದಲು ಈ ಕ್ಲಬ್‌ನ ಫೈಲನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "ಡೇಟಾ ಬದಲಾಗಿದೆ. ಫೈಲನ್ನು ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "ಆಮದು ಮಾಡಲಾಗಿದೆ"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s ಸದಸ್ಯರನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ."
+msgstr[1] "%(count)s ಸದಸ್ಯರನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "ಆಮದು ರದ್ದಾಗಿದೆ. ಯಾವುದೇ ಡೇಟಾ ಆಮದು ಆಗಿಲ್ಲ. ಸದಸ್ಯ ಸಂಖ್ಯೆ ಮತ್ತು ಇತರ ವಿವರಗಳನ್ನು ಮತ್ತೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "ಗರಿಷ್ಠ 2 MB ಗಾತ್ರದ XLSX ಫೈಲನ್ನು ಆರಿಸಿ."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "ಫೈಲನ್ನು ಬಿಚ್ಚಿದ ನಂತರ ಅದರ ಗಾತ್ರ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "ಒಂದು ಬಾರಿಗೆ ಗರಿಷ್ಠ 1,000 ಸದಸ್ಯರ ಮಾಹಿತಿಯನ್ನು ಆಮದು ಮಾಡಬಹುದು."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "ಮೊದಲ ಹೆಸರು, ಕುಟುಂಬದ ಹೆಸರು ಮತ್ತು ಸದಸ್ಯತ್ವ ಸಂಖ್ಯೆ ಕಾಲಮ್‌ಗಳು ಕಡ್ಡಾಯ."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "ಪ್ರತಿ ಆಮದಿಗೆ ಗರಿಷ್ಠ 1,000 ಸದಸ್ಯರು."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "ಸಾಲು %(line)s: ಸದಸ್ಯ ಸಂಖ್ಯೆ ಪುನರಾವರ್ತನೆಯಾಗಿದೆ."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "ಸಾಲು %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "ಫೈಲ್‌ನಲ್ಲಿ ಸದಸ್ಯರ ಮಾಹಿತಿ ಇಲ್ಲ."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "ಫೈಲನ್ನು ಓದಲಾಗಲಿಲ್ಲ. ಮಾನ್ಯವಾದ XLSX ಫೈಲ್ ಬಳಸಿ."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "ಸದಸ್ಯರನ್ನು ಆಮದು ಮಾಡಿ"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "ಕೋರಿಕೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ. ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "ಸಾರಾಂಶಕ್ಕೆ ಹಿಂತಿರುಗಿ"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "ದಾಖಲೆ ಲಭ್ಯವಿಲ್ಲ."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "ಈ ಪುಟ ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ ಅಥವಾ ನಿಮಗೆ ಇದನ್ನು ನೋಡಲು ಅನುಮತಿ ಇಲ್ಲ."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "ಆ್ಯಪ್ ಪ್ರಸ್ತುತ ಲಭ್ಯವಿಲ್ಲ."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್‌ಗೆ ಸ್ವಾಗತ"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿ ಸಂತೋಷವಾಯಿತು."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManagerಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "ಇಮೇಲ್ ವಿಳಾಸ"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "ದೃಢೀಕರಣ ಆ್ಯಪ್‌ನ ಕೋಡ್"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "ಸೈನ್ ಇನ್ ಮಾಡಿ"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "ಗುಪ್ತಪದ ಮರೆತಿರಾ?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "ಪ್ರವೇಶ ಬೇಕೇ? ನಿಮ್ಮ ಕ್ಲಬ್ ನಿರ್ವಾಹಕರಿಂದ ವೈಯಕ್ತಿಕ ಆಹ್ವಾನ ಪಡೆಯಿರಿ."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "ನಿಮ್ಮ ಇಮೇಲ್‌ಗೆ ಖಾತೆ ಇದ್ದರೆ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ಕಳುಹಿಸುತ್ತೇವೆ."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "ಲಿಂಕ್ ಕೋರಿರಿ"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "ಸೈನ್ ಇನ್ ಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಉಳಿಸಲಾಗಿದೆ."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "ಈಗ ನಿಮ್ಮ ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಉಳಿಸಿ"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "ಈ ಲಿಂಕ್ ಅಮಾನ್ಯವಾಗಿದೆ ಅಥವಾ ಅದರ ಅವಧಿ ಮುಗಿದಿದೆ."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "ಹೊಸ ಲಿಂಕ್ ಕೋರಿರಿ"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್ ಪರಿಶೀಲಿಸಿ."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "ಈ ಇಮೇಲ್ ವಿಳಾಸಕ್ಕೆ ಖಾತೆ ಇದ್ದರೆ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ನಿಮಗೆ ಬರುತ್ತದೆ. ಸ್ಪ್ಯಾಮ್ ಫೋಲ್ಡರ್ ಕೂಡ ನೋಡಿ."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"ನಿಮ್ಮ OpenClubManager ಖಾತೆಯ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಲು ಕೋರಿಕೆ ಬಂದಿದೆ.\n"
+"\n"
+"ಒಂದು ಗಂಟೆಯೊಳಗೆ ಈ ಲಿಂಕ್ ತೆರೆಯಿರಿ:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "ನೀವು ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಕೋರಿಲ್ಲವಾದರೆ ಏನನ್ನೂ ಮಾಡುವ ಅಗತ್ಯವಿಲ್ಲ."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "ನಿಮ್ಮ OpenClubManager ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಪ್ರವೇಶ"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "ಕ್ಲಬ್‌ಗೆ ಸುಸ್ವಾಗತ."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "ನಿಮ್ಮ ಪ್ರವೇಶವನ್ನು ಹೊಂದಿಸಲು ನಿಮಗೆ ಬಂದ ಆಹ್ವಾನ ಬಳಸಿ."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "ಆಹ್ವಾನ ಸ್ವೀಕರಿಸಿ"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "ಮೊದಲು ಸೈನ್ ಇನ್ ಮಾಡಿ"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "ಮತ್ತು ನಂತರ ಆಹ್ವಾನ ಲಿಂಕ್ ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "ಮುಖ್ಯ ಮೆನು"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "ಮೆನು ಮುಚ್ಚಿ"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್. ನಿಮ್ಮ ಡೇಟಾ."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "ಮುಕ್ತ ತಂತ್ರಾಂಶ · ಸ್ವಂತ ಸರ್ವರ್‌ನಲ್ಲಿ"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "ಸೈನ್ ಔಟ್ ಮಾಡಿ"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "ಮೆನು ತೆರೆಯಿರಿ"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "ಒಟ್ಟಾಗಿ ಇನ್ನಷ್ಟು ಸಾಧಿಸೋಣ."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "ಮುಕ್ತ ತಂತ್ರಾಂಶ. ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ. ನಿಮ್ಮ ನಿಯಂತ್ರಣದಲ್ಲಿ."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "ಕ್ಲಬ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಪಾತ್ರಕ್ಕೆ ಎರಡು ಹಂತದ ದೃಢೀಕರಣ ಅಗತ್ಯ. ಕ್ಲಬ್ ಡೇಟಾ ಬಳಸಲು ಅದನ್ನು ಹೊಂದಿಸಿ."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "ಇನ್ನೂ ಸಕ್ರಿಯಗೊಳಿಸಿಲ್ಲ"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "ನಿಮ್ಮ ದೃಢೀಕರಣ ಆ್ಯಪ್‌ನ ಹೆಚ್ಚುವರಿ ಕೋಡ್ ನಿಮ್ಮ ಪ್ರವೇಶವನ್ನು ರಕ್ಷಿಸುತ್ತದೆ."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "ಎರಡನೇ ದೃಢೀಕರಣ ಹಂತವು ನಿಮ್ಮ ಪ್ರವೇಶವನ್ನು ರಕ್ಷಿಸುತ್ತದೆ."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "ಪ್ರಸ್ತುತ ಪಾಸ್‌ವರ್ಡ್"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "ದೃಢೀಕರಣ ಆ್ಯಪ್ ಹೊಂದಿಸಲು QR ಕೋಡ್"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "ನಿಮ್ಮ ದೃಢೀಕರಣ ಆ್ಯಪ್ ಮೂಲಕ ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಸೆಟಪ್ ಕೀಯನ್ನು ಸುರಕ್ಷಿತ ಸ್ಥಳದಲ್ಲಿಡಿ."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "ಸೆಟಪ್ ಕೀ"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "ನಕಲಿಸಲಾಗಿದೆ"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "ದಯವಿಟ್ಟು ನಕಲಿಸಿ"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "ನಕಲಿಸಿ"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "ಆರು ಅಂಕಿಗಳ ಕೋಡ್"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "ಸಕ್ರಿಯಗೊಳಿಸುವುದನ್ನು ದೃಢೀಕರಿಸಿ"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "ದೃಢೀಕರಣ ಆ್ಯಪ್ ಹೊಂದಿಸಿ"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿದಾಗ ನಿಮ್ಮ ಇತರ ಸಕ್ರಿಯ ಸೆಷನ್‌ಗಳು ಕೊನೆಗೊಳ್ಳುತ್ತವೆ."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "ನನ್ನ ಸದಸ್ಯತ್ವಗಳು ಮತ್ತು ಕುಟುಂಬ"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ತಿದ್ದುಪಡಿ ಮಾಡಿ"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "ನಮ್ಮನ್ನು ಬೆಸೆಯುವ ಸಣ್ಣ ಕ್ಷಣಗಳು"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "%(value0)s ವರ್ಷದ ಸಾರಾಂಶ."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "ವರ್ಷ"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "ಜನ್ಮದಿನಗಳನ್ನು ಸೋಸಿ"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "ಎಲ್ಲ ಜನ್ಮದಿನಗಳು"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "ವಿಶೇಷ ಜನ್ಮದಿನಗಳು"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "ತೋರಿಸಿ"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "ಮೈಲಿಗಲ್ಲು"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "ವಯಸ್ಸು %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "%(value0)s ವರ್ಷ ತುಂಬಲಿದೆ"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s ಜನ್ಮದಿನಗಳು"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "ಯಾವುದೇ ಜನ್ಮದಿನಗಳನ್ನು ದಾಖಲಿಸಿಲ್ಲ"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "ಸದಸ್ಯರ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಜನ್ಮದಿನಾಂಕಗಳನ್ನು ಸೇರಿಸಿ."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "ಒಂದೇ ಖಾತೆ. ನಿಮ್ಮ ಎಲ್ಲ ಕ್ಲಬ್‌ಗಳು."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "ಕ್ಲಬ್ ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "ತೆರೆಯಿರಿ"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಕ್ಲಬ್‌ಗೆ ಸೇರಿಲ್ಲ. ಆಹ್ವಾನವನ್ನು ಸ್ವೀಕರಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಕ್ಲಬ್ ರಚಿಸಿ."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "ಹೊಸ ಕ್ಲಬ್ ರಚಿಸಿ"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "ಕ್ಲಬ್ ರಚಿಸಿ"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "ಸ್ವಾಗತ"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "ನಮಸ್ಕಾರ, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "ನಿಮಗೆ ಸ್ವಾಗತ. ನಿಮ್ಮ ಕ್ಲಬ್‌ನ ಸಂಕ್ಷಿಪ್ತ ಚಿತ್ರಣ ಇಲ್ಲಿದೆ."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "ಸದಸ್ಯರನ್ನು ಸೇರಿಸಿ"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "ನನ್ನ ಸದಸ್ಯತ್ವಗಳು"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s ಹೊಸದಾಗಿ"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "ಕಳೆದ 30 ದಿನಗಳಲ್ಲಿ"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "ಒಟ್ಟಾಗಿ ಕ್ಲಬ್‌ನ ಭಾಗ"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "ಮುಂಬರುವ ಕಾರ್ಯಕ್ರಮಗಳು"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "ಮುಂದಿನ ಕಾರ್ಯಕ್ರಮ %(value0)s ರಂದು"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "ಒಟ್ಟಾಗಿ ಅನುಭವ ಹಂಚಿಕೊಳ್ಳುವ ಸ್ಥಳ"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "ಬಾಕಿಯಿರುವ ಕೆಲಸಗಳು"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "ಮುಖ್ಯ ಮಾಹಿತಿ ಒಂದೇ ಕಡೆ"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "ಬಾಕಿ ಸದಸ್ಯತ್ವ ಶುಲ್ಕ"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "ಪಾವತಿಗಾಗಿ ಕಾಯುತ್ತಿದೆ"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "ಒಟ್ಟಾಗಿ"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "ನಿಮ್ಮ ಗುಂಪುಗಳು"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "ಕೈಜೋಡಿಸಿ. ಒಟ್ಟಾಗಿರಿ."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "ಎಲ್ಲ ಕಾರ್ಯಕ್ರಮಗಳು"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಕಾರ್ಯಕ್ರಮಗಳಿಲ್ಲ"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "ನಿಮ್ಮ ಮುಂದಿನ ಒಟ್ಟಿನ ಕಾರ್ಯಕ್ರಮ ಇಲ್ಲಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "ಕಾರ್ಯಕ್ರಮ ರಚಿಸಿ"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "ಕೆಲಸಗಳ ಸಾರಾಂಶ"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "ಎಲ್ಲ ಕೆಲಸಗಳು"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "%(value0)s ಪೂರ್ಣಗೊಂಡಿದೆ ಎಂದು ಗುರುತಿಸಿ"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "ಅಧಿಕ ಆದ್ಯತೆ"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "ಎಲ್ಲವೂ ಪೂರ್ಣಗೊಂಡಿದೆ"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "ನಿಮ್ಮ ಮುಂದಿನ ಕೆಲಸಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್‌ನ ಸುದ್ದಿಗಳು"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "ಎಲ್ಲ ಸುದ್ದಿಗಳು"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "ಇಲ್ಲಿ ಸಂಪರ್ಕದಲ್ಲಿರಿ"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್‌ನ ಸುದ್ದಿ ಮತ್ತು ಮಾಹಿತಿ."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "ಸುದ್ದಿ ಪ್ರಕಟಿಸಿ"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "ಮುಂಬರುವ ಜನ್ಮದಿನಗಳು"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "ಜನ್ಮದಿನಗಳನ್ನು ದಾಖಲಿಸಿದ ನಂತರ ಅವು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "ಕ್ಲಬ್ ಹಣಕಾಸು"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "ದಾಖಲಾದ ಸ್ವೀಕೃತ ಪಾವತಿಗಳು"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "ನಾನು ಮತ್ತು ನನ್ನ ಕುಟುಂಬ"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "ಸದಸ್ಯರು ಕ್ಲಬ್ ತೊರೆದಿದ್ದಾರೆ ಎಂದು ಗುರುತಿಸಲಾಗುತ್ತದೆ. ಈಗಿರುವ ಮಾಹಿತಿ ಉಳಿಯುತ್ತದೆ."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "ಸಭಾ ನಡಾವಳಿಯನ್ನು ಸಂಗ್ರಹಕ್ಕೆ ಸರಿಸಲಾಗುತ್ತದೆ."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "ಈ ದಾಖಲೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ. ಇದರೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿಯೂ ಅಳಿಯಬಹುದು."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "ರದ್ದುಮಾಡಿ"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "ಕೊನೆಯ ನವೀಕರಣ %(value0)s ರಂದು"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "ಸಂಪಾದಿಸಿ"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "ಪ್ರತಿಕ್ರಿಯೆಗಳು"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s ಮಂದಿ ಭಾಗವಹಿಸುವರು"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s ಮಂದಿ ಬರಬಹುದು"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s ಮಂದಿ ಬರುವುದಿಲ್ಲ"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "ಪ್ರತಿಕ್ರಿಯಿಸಲು ನಿಮ್ಮ ಖಾತೆ ಸದಸ್ಯತ್ವದೊಂದಿಗೆ ಸಂಪರ್ಕ ಹೊಂದಿರಬೇಕು."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "ಸ್ಥಿತಿ ಬದಲಿಸಿ"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "ಉಳಿಸಿ"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "ಕುಟುಂಬದ ಸದಸ್ಯರು"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "ಸಭಾ ನಡಾವಳಿಯಿಂದ ಪಡೆದ ಕೆಲಸಗಳು"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "ಕೆಲಸ ರಚಿಸಿ"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "ಈ ಸಭಾ ನಡಾವಳಿಯೊಂದಿಗೆ ಇನ್ನೂ ಯಾವುದೇ ಕೆಲಸಗಳನ್ನು ಜೋಡಿಸಿಲ್ಲ."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "ಬದಲಾವಣೆಗಳ ಇತಿಹಾಸ"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "ಸದಸ್ಯರ ಪಟ್ಟಿಗೆ ಹಿಂತಿರುಗಿ"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "ಈಗಿರುವ ಸದಸ್ಯರ ಪಟ್ಟಿಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಆಮದು ಮಾಡಿ."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel ಮಾದರಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s ಸದಸ್ಯರ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಡೇಟಾವನ್ನು ಆಮದು ಮಾಡಿಲ್ಲ. ಮುನ್ನೋಟ ಪರಿಶೀಲಿಸಿ ಆಮದನ್ನು ದೃಢೀಕರಿಸಿ."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "ಹೆಸರು"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "ಸಂಖ್ಯೆ"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "%(value0)s ಸದಸ್ಯರನ್ನು ಆಮದು ಮಾಡಿ"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel ಕಡತ ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "ಈ ಅಂಕಣಗಳಿರುವ ಮಾದರಿ ಅಥವಾ XLSX ಫೈಲ್ ಬಳಸಿ"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "ಮತ್ತು"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". ದಿನಾಂಕಗಳನ್ನು YYYY-MM-DD ರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ. ಒಂದು ಫೈಲ್‌ನಲ್ಲಿ ಗರಿಷ್ಠ 1,000 ಸದಸ್ಯರ ಮಾಹಿತಿ ಇರಬಹುದು. ಗಾತ್ರ 2 MB ಮೀರಬಾರದು."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "ಸದಸ್ಯರ ಪಟ್ಟಿ (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "ಫೈಲ್ ಪರಿಶೀಲಿಸಿ"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "ದೋಷ ಕಂಡುಬಂದರೆ ಸಂಪೂರ್ಣ ಆಮದು ರದ್ದಾಗುತ್ತದೆ. ನಂತರ “ಕ್ಲಬ್ ಮತ್ತು ಪ್ರವೇಶ” ವಿಭಾಗದಲ್ಲಿ ಜನರನ್ನು ಆಹ್ವಾನಿಸಬಹುದು."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "ನಿಮ್ಮ ಸುಸಂಘಟಿತ ಕ್ಲಬ್"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " “%(value0)s” ಗಾಗಿ"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "ಆಮದು ಮಾಡಿ"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "%(value0)s ರಚಿಸಿ"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "ಹಣಕಾಸು ನಿರ್ವಹಣೆ"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA ಅನುಮತಿಗಳು"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "ಪತ್ರಗಳು ಮತ್ತು ರಫ್ತುಗಳು"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "%(value0)s ಹುಡುಕಿ …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "%(value0)s ಹುಡುಕಿ"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "ಸ್ಥಿತಿಯ ಪ್ರಕಾರ ಸೋಸಿ"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "ಎಲ್ಲ ಸ್ಥಿತಿಗಳು"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "ಹುಡುಕಿ"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "ಮರುಹೊಂದಿಸಿ"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s ಸದಸ್ಯ"
+msgstr[1] "%(counter)s ಸದಸ್ಯರು"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "ಆಯ್ಕೆ"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "ದಿನಾಂಕ ಮತ್ತು ಸಮಯ"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "ಸಮಯದ ಅವಧಿ"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "ಬರೆದವರು"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "ಮೊತ್ತ"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "ವಾರ್ಷಿಕ ಶುಲ್ಕ"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "ಕ್ರಿಯೆಗಳು"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s %(value1)s ಅವರ ಸದಸ್ಯತ್ವ ಶುಲ್ಕ ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA ರಫ್ತು ಮಾಡಲಾಗಿದೆ"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "%(value0)s ತೆರೆಯಿರಿ"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "ಒಟ್ಟು %(pages)s ಪುಟಗಳಲ್ಲಿ %(current)sನೇ ಪುಟ · %(counter)s ದಾಖಲೆ"
+msgstr[1] "ಒಟ್ಟು %(pages)s ಪುಟಗಳಲ್ಲಿ %(current)sನೇ ಪುಟ · %(counter)s ದಾಖಲೆಗಳು"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "ಹಿಂದೆ"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "ಮುಂದೆ"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "ಹೊಂದಾಣಿಕೆಯಾಗುವ ದಾಖಲೆಗಳಿಲ್ಲ"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "ಇಲ್ಲಿ ಪ್ರಾರಂಭಿಸಿ"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "ಬೇರೆ ಪದ ಬಳಸಿ ಹುಡುಕಿ ಅಥವಾ ಸೋಸುಕಗಳನ್ನು ಮರುಹೊಂದಿಸಿ."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "ದಾಖಲೆಗಳನ್ನು ರಚಿಸಿದ ನಂತರ ಅವು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "ಈ ವ್ಯಕ್ತಿ ತಕ್ಷಣವೇ %(value0)s ಪ್ರವೇಶ ಕಳೆದುಕೊಳ್ಳುತ್ತಾರೆ. ಅವರ ವೈಯಕ್ತಿಕ ಖಾತೆ, ಇತರ ಕ್ಲಬ್‌ಗಳ ಪ್ರವೇಶ ಮತ್ತು ಕ್ಲಬ್‌ನ ಈಗಿರುವ ಡೇಟಾ ಉಳಿಯುತ್ತವೆ. ಪ್ರವೇಶ ಮರಳಿ ನೀಡಲು ಹೊಸ ಆಹ್ವಾನ ಬೇಕು."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "ಕ್ಲಬ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "ಮೆನು, ಕ್ಲಬ್ ಆಯ್ಕೆ ಮತ್ತು PDF ರಫ್ತುಗಳಲ್ಲಿ ನಿಮ್ಮ ಕ್ಲಬ್ ಗುರುತಿಸಲು ಪರಿಚಿತ ಲಾಂಛನ."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "ಹೊಸ ಶುಲ್ಕ ಪತ್ರಗಳಲ್ಲಿ ಪ್ರಸ್ತುತ ಲೋಗೋ ಬಳಸಲಾಗುತ್ತದೆ. ಈ ಮೊದಲು ಸಿದ್ಧಪಡಿಸಿದ ಪತ್ರಗಳ ಮೂಲ ರೂಪ ಉಳಿಯುತ್ತದೆ."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "ಲೋಗೋ ಉಳಿಸಿ"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "ಲೋಗೋ ತೆಗೆದುಹಾಕಿ"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "ಆಹ್ವಾನ ಸಿದ್ಧವಾಗಿದೆ"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "ಈ ಲಿಂಕ್ ಈಗ ಮಾತ್ರ ಕಾಣಿಸುತ್ತದೆ. ಇದು ಏಳು ದಿನ ಮಾನ್ಯವಾಗಿರುತ್ತದೆ ಮತ್ತು ಒಮ್ಮೆ ಮಾತ್ರ ಬಳಸಬಹುದು. ಆಹ್ವಾನಿತ ವ್ಯಕ್ತಿಯೊಂದಿಗೆ ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳಿ."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "ಆಹ್ವಾನ ಲಿಂಕ್"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "ವೈಯಕ್ತಿಕ ಆಹ್ವಾನಕ್ಕಾಗಿ QR ಕೋಡ್"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "ಪ್ರವೇಶಕ್ಕೆ ಆಹ್ವಾನ ನೀಡಿ"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "ವೈಯಕ್ತಿಕ ಆಹ್ವಾನದ ಮೂಲಕ ಮಾತ್ರ ಹೊಸ ಖಾತೆಗಳನ್ನು ರಚಿಸಬಹುದು."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "ಆಹ್ವಾನ ಲಿಂಕ್ ರಚಿಸಿ"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "ಬಾಕಿಯಿರುವ ಆಹ್ವಾನಗಳು"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · %(value1)s ವರೆಗೆ"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "ಹಿಂಪಡೆಯಿರಿ"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "ಬಾಕಿಯಿರುವ ಆಹ್ವಾನಗಳಿಲ್ಲ."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "ಕ್ಲಬ್ ಪ್ರವೇಶ"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "ವ್ಯಕ್ತಿ"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "ಪ್ರವೇಶ"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "%(value0)s ಅವರ ಪಾತ್ರ"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "ಪ್ರವೇಶಾಧಿಕಾರವನ್ನು ಕೊನೆಗೊಳಿಸಿ"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "ಚಟುವಟಿಕೆಗಳ ದಾಖಲೆ"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "ಇತ್ತೀಚಿನ 50 ಕ್ರಿಯೆಗಳು. ಮೂಲ ವಿಷಯ, ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಮತ್ತು ಆಹ್ವಾನದ ಲಿಂಕ್‌ಗಳನ್ನು ಇಲ್ಲಿ ಉಳಿಸುವುದಿಲ್ಲ."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಚಟುವಟಿಕೆ ಇಲ್ಲ."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ. ಪ್ರಸ್ತುತ ನಿಮ್ಮ ಕೋರಿಕೆಯನ್ನು ಪೂರೈಸಲು ಆಗಲಿಲ್ಲ."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "ಸಾರಾಂಶ ತೆರೆಯಿರಿ ಅಥವಾ ಹಿಂದಿನ ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "ಉಲ್ಲೇಖ"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "ಕ್ಲಬ್ ಹಣಕಾಸಿಗೆ ಹಿಂತಿರುಗಿ"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "ಇತ್ತೀಚಿನ 100 ಪತ್ರಗಳು ಮತ್ತು ರಫ್ತುಗಳು. ಉಳಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಪತ್ರಗಳು"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "ರಚಿಸಲಾಗಿದೆ"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "ದಸ್ತಾವೇಜು"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "ಇಮೇಲ್ ವಿತರಣೆ"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "ಮತ್ತೆ ಕಳುಹಿಸುವ ಸರದಿಗೆ ಸೇರಿಸಿ"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP ಅಂಗೀಕಾರವು ಸ್ವೀಕೃತದಾರರಿಗೆ ಸಂದೇಶ ತಲುಪಿದೆ ಎಂಬ ದೃಢೀಕರಣವಲ್ಲ. ಸ್ಥಿತಿ ಖಚಿತವಿಲ್ಲದಿದ್ದರೆ ಮೊದಲು ಇಮೇಲ್ ಪೆಟ್ಟಿಗೆ ಅಥವಾ ಮೇಲ್ ಸರ್ವರ್ ಪರಿಶೀಲಿಸಿ. ಸ್ವೀಕೃತದಾರರು, ಸಂದೇಶ ಮತ್ತು PDF ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "ಮತ್ತೆ ಕಳುಹಿಸಿ. ಹಿಂದಿನ ರವಾನೆಯ ಸ್ಥಿತಿ ಖಚಿತವಿಲ್ಲದಿದ್ದರೆ ಇಮೇಲ್ ಎರಡು ಬಾರಿ ತಲುಪಬಹುದು."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಪತ್ರಗಳನ್ನು ತಯಾರಿಸಿಲ್ಲ."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA ರಫ್ತುಗಳು"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s ನೇರ ಕಡಿತಗಳು · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "ಆ್ಯಪ್‌ನಲ್ಲಿ ರದ್ದುಪಡಿಸಲಾಗಿದೆ"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "ಆ್ಯಪ್‌ನಲ್ಲಿ ರಫ್ತನ್ನು ರದ್ದುಮಾಡಿ"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "ಇದರಿಂದ ಬ್ಯಾಂಕಿಗೆ ನೀಡಿದ ನೇರ ಕಡಿತದ ಆದೇಶ ರದ್ದಾಗುವುದಿಲ್ಲ. ಈಗಾಗಲೇ ಸಲ್ಲಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತೊಮ್ಮೆ ಸಲ್ಲಿಸಬೇಡಿ."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "ಫೈಲನ್ನು ಇನ್ನೂ ಬ್ಯಾಂಕಿಗೆ ಸಲ್ಲಿಸಿಲ್ಲ ಅಥವಾ ಬ್ಯಾಂಕ್ ಅದನ್ನು ಪೂರ್ಣವಾಗಿ ತಿರಸ್ಕರಿಸಿದೆ."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ SEPA ರಫ್ತುಗಳನ್ನು ಸೃಷ್ಟಿಸಿಲ್ಲ."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA ನೇರ ಕಡಿತ · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "ವೈಯಕ್ತಿಕ ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಪತ್ರಗಳು"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "ಪರಿಶೀಲಿಸಿ, ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ನಿಮ್ಮ ಬ್ಯಾಂಕಿನ ಆ್ಯಪ್ ಮೂಲಕ ಸಲ್ಲಿಸಿ."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "ಪ್ರತಿ ಶುಲ್ಕಕ್ಕೆ ಅದರ PDF ಪತ್ರವನ್ನು ಲಗತ್ತಿಸಿ ಪ್ರತ್ಯೇಕ ಇಮೇಲ್ ಕಳುಹಿಸಲಾಗುತ್ತದೆ."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "ಪ್ರತಿ ಸದಸ್ಯತ್ವ ಶುಲ್ಕಕ್ಕೆ ಒಂದರಂತೆ ಎಲ್ಲಾ ಪತ್ರಗಳನ್ನು ಒಂದೇ PDF ಫೈಲಿನಲ್ಲಿ ಒಟ್ಟುಗೂಡಿಸಲಾಗುತ್ತದೆ."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಮಾದರಿ"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "ಸ್ವರೂಪ pain.008.001.08 · ಯೂರೋ · CORE · ರಚನಾತ್ಮಕ ವಿಳಾಸಗಳು. ಸಲ್ಲಿಸುವ ಗಡುವು ಮತ್ತು ಸ್ವೀಕಾರಾರ್ಹ ಸ್ವರೂಪವನ್ನು ನಿಮ್ಮ ಬ್ಯಾಂಕಿನೊಂದಿಗೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಮುಂಚಿತ ಸೂಚನೆಗಳನ್ನು ಮೊದಲೇ ಕಳುಹಿಸಿರಬೇಕು. ಫೈಲ್ ರಫ್ತು ಮಾಡುವುದರಿಂದ ಹಣ ಕಡಿತವಾಗುವುದಿಲ್ಲ ಅಥವಾ ಪಾವತಿ ದಾಖಲಾಗುವುದಿಲ್ಲ."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "ಕಳುಹಿಸುವ ಮೊದಲು ಇಮೇಲ್ ವಿಳಾಸಗಳು, ವಿಷಯ ಮತ್ತು ಸಂದೇಶವನ್ನು ಪರಿಶೀಲಿಸಿ. ಪ್ರತಿ ಇಮೇಲ್‌ನಲ್ಲಿ ಆ ಸದಸ್ಯರ ಪತ್ರ ಮಾತ್ರ ಇರುತ್ತದೆ. ಈಗಿರುವ ವಿತರಣಾ ದಾಖಲೆಗಳನ್ನು ಮತ್ತೊಮ್ಮೆ ರಚಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "ಮಾದರಿಯಲ್ಲಿ ಸದಸ್ಯರ ವಿವರಗಳನ್ನು ತುಂಬಲಾಗುತ್ತದೆ. ಹಿಂದಿನ ಪತ್ರಗಳ ಸಂಖ್ಯೆ ಮತ್ತು ವಿಷಯ ಹಾಗೆಯೇ ಇರುತ್ತವೆ. PDF ರಚಿಸುವುದರಿಂದ ಮುಂಚಿತ ಸೂಚನೆ ರವಾನೆಯಾಗುವುದಿಲ್ಲ."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "ಆಯ್ಕೆ ತೆಗೆದುಹಾಕಿ"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "ಸ್ವೀಕೃತದಾರರನ್ನು ಪರಿಶೀಲಿಸಿ"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "ಸ್ವೀಕರಿಸುವವರನ್ನು ಪರಿಶೀಲಿಸಿದ್ದೇನೆ. PDF ಲಗತ್ತುಗಳೊಂದಿಗೆ ಈ ಇಮೇಲ್‌ಗಳನ್ನು ಕಳುಹಿಸಲು ಬಯಸುತ್ತೇನೆ."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "ರಫ್ತು ಫೈಲ್ ಪರಿಶೀಲಿಸಿ"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "ಮುನ್ನೋಟ ತೋರಿಸಿ"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML ಕಡತ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "ಇಮೇಲ್‌ಗಳನ್ನು ಕಳುಹಿಸಲು ಸರತಿಗೆ ಸೇರಿಸಿ"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "ಪತ್ರಗಳನ್ನು PDF ರೂಪದಲ್ಲಿ ರಚಿಸಿ"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "ರಫ್ತಿಗೆ ಸಿದ್ಧ"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "ನೇರ ಖಾತೆ ಕಡಿತಗಳು"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "ಒಟ್ಟು ಮೊತ್ತ"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "ಹಣ ಸ್ವೀಕರಿಸುವವರು"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "ಖಾತೆ"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "ವಸೂಲಾತಿಯ ದಿನಾಂಕ"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "ನೇರ ಕಡಿತದ ಅನುಮತಿ"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "ಫೈಲನ್ನು DK ಸ್ಕೀಮಾ ಬಳಸಿ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ. ಇದರಿಂದ ನಿಮ್ಮ ಬ್ಯಾಂಕಿನ ನಿರ್ದಿಷ್ಟ ನಿಯಮಗಳ ಪಾಲನೆ ಅಥವಾ ಆ ಖಾತೆಯೊಂದಿಗೆ ವಹಿವಾಟು ಸಾಧ್ಯವೆಂಬುದು ಖಚಿತವಾಗುವುದಿಲ್ಲ."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "ಪತ್ರದ ಮುನ್ನೋಟ · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · ಪಾವತಿಯ ಗಡುವು %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "ಮುನ್ಸೂಚನೆ: %(value1)s ರಂದು %(value2)s ಖಾತೆಯಿಂದ (%(value3)s) %(value0)s ವಸೂಲಿ ಮಾಡಲಾಗುತ್ತದೆ."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆ: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "ಅನುಮತಿಯ ಉಲ್ಲೇಖ: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "%(value0)s ಅವರಿಗೆ ವರ್ಗಾವಣೆ"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "ಪಾವತಿ ಉಲ್ಲೇಖ: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "ಅನುಮತಿಗಳಿಗೆ ಹಿಂತಿರುಗಿ"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "ನೀಡಲಾಗಿರುವ SEPA CORE ನೇರ ಕಡಿತದ ಅನುಮತಿಯ ನೈಜ ವಿವರಗಳು."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "ಅನುಮತಿ ಉಳಿಸಿ"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಹಣ ವಸೂಲಿ ಅನುಮತಿಗಳಿಗೆ ಸುರಕ್ಷಿತ ಸ್ಥಳ."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "ಅನುಮತಿ ರಚಿಸಿ"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "ನಿಷ್ಕ್ರಿಯ"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "ಇನ್ನೂ ಅನುಮತಿಗಳಿಲ್ಲ"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "ನೇರ ಕಡಿತದ ಮೂಲಕ ಶುಲ್ಕ ವಸೂಲಿ ಮಾಡಲು ಸಹಿ ಮಾಡಿದ ಅನುಮತಿಯನ್ನು ದಾಖಲಿಸಿ."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "ಒಬ್ಬ ಕಳುಹಿಸುವವರು, ಒಂದೇ ಮಾದರಿ. ನಿಮ್ಮ ಕ್ಲಬ್‌ಗಾಗಿ ವೈಯಕ್ತಿಕ ಪತ್ರಗಳು."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಪತ್ರಗಳು ಮತ್ತು SEPA ರಫ್ತುಗಳಿಗಾಗಿ ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "ಕ್ಲಬ್‌ನ IBAN ಉಳಿಸಲಾಗಿದೆ."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "ಮಾದರಿಯ ಸ್ಥಾನಪೂರಕಗಳು"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "ಪಠ್ಯ ಮತ್ತು ಇಲ್ಲಿ ನೀಡಿರುವ ಸ್ಥಾನಪೂರಕಗಳಿಗೆ ಮಾತ್ರ ಅನುಮತಿ ಇದೆ. ಈ ಹಿಂದಿನ ಪತ್ರಗಳು ತಮ್ಮ ಮೂಲ ಮಾದರಿಯಲ್ಲೇ ಉಳಿಯುತ್ತವೆ."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "ಮಾದರಿ ಉಳಿಸಿ"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "ಬೆಳಕಿನ ಮೋಡ್ ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "ಗಾಢ ಮೋಡ್ ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "ಗಾಢ ಮೋಡ್"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "ನಿಮ್ಮ ಕ್ಲಬ್ ಹೊಂದಿಸಿ"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "ನಿಮ್ಮ ಖಾತೆ ಸಿದ್ಧವಾಗಿದೆ. ಈಗ ಎರಡು ಹಂತದ ದೃಢೀಕರಣವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಆರಿಸಿ. ನಂತರ ದೃಢೀಕರಣ ಆ್ಯಪ್ ಬಳಸಿ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ರಕ್ಷಿಸಿ."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "ಖಾತೆ ಹೊಂದಿಸಿ"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "ಈ ಸೆಟಪ್ ಲಿಂಕ್ ಒಂದು ಗಂಟೆ ಮಾನ್ಯವಾಗಿರುತ್ತದೆ. ಒಮ್ಮೆ ಮಾತ್ರ ಬಳಸಬಹುದು."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "ಪಾಸ್‌ಕೀ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "ಪಾಸ್‌ಕೀಗಳು"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "ಪಾಸ್‌ಕೀ ಮೂಲಕ ಪಾಸ್‌ವರ್ಡ್ ಇಲ್ಲದೆ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು. YubiKey ಬಳಸಲು ಬ್ರೌಸರ್‌ನಲ್ಲಿ “ಭದ್ರತಾ ಕೀ” ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ಈ ಪಾಸ್‌ಕೀಯನ್ನು ತೆಗೆದುಹಾಕಲು ಮೊದಲು ಇನ್ನೊಂದು ಪಾಸ್‌ಕೀ ಅಥವಾ ದೃಢೀಕರಣ ಆ್ಯಪ್ ಹೊಂದಿಸಿ."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "“%(name)s” ತೆಗೆದುಹಾಕಿ"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "ತೆಗೆದುಹಾಕುವುದನ್ನು ದೃಢೀಕರಿಸಿ"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "ನಿಮ್ಮ ಪಾಸ್‌ಕೀಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಸೈನ್ ಔಟ್ ಮಾಡಿ, ನಂತರ ಪಾಸ್‌ಕೀ ಬಳಸಿ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಐದು ನಿಮಿಷಗಳೊಳಗೆ “ನನ್ನ ಖಾತೆ” ತೆರೆಯಿರಿ."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "ಪಾಸ್‌ಕೀ ಹೆಸರು"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "ಉದಾ., ನನ್ನ ಕೀಲಿಗೊಂಚಲಿನ YubiKey"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "ಪಾಸ್‌ಕೀ ಸೇರಿಸಿ"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "ಈ ಪುಟದಲ್ಲಿ ಈ ಬ್ರೌಸರ್ ಪಾಸ್‌ಕೀ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಪಾಸ್‌ಕೀಗೆ ಬೆಂಬಲ ಇರುವ ಬ್ರೌಸರ್‌ನಲ್ಲಿ HTTPS ವಿಳಾಸ ತೆರೆಯಿರಿ."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "ಪಾಸ್‌ಕೀ ದೃಢೀಕರಿಸಲು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "ಪಾಸ್‌ಕೀ ದೃಢೀಕರಣ ಆಗಲಿಲ್ಲ. ನೀವು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಬಹುದು."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "ಈ ಪಾಸ್‌ಕೀ ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಲಾಗಿದೆ."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "ಈ ಸಾಧನವು ಕೇಳಲಾದ ಪಾಸ್‌ಕೀಗೆ ಬೆಂಬಲ ನೀಡುವುದಿಲ್ಲ. PIN ಅಥವಾ ಬಯೋಮೆಟ್ರಿಕ್ ಪರಿಶೀಲನೆಯಿರುವ FIDO2 ಭದ್ರತಾ ಕೀ ಬಳಸಿ."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "ದೋಷ ಉಂಟಾಗಿದೆ. ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "ಪಾಸ್‌ಕೀ ಬಳಸಲು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ JavaScript ಸಕ್ರಿಯಗೊಳಿಸಿ."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "ಕ್ಲಬ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಪಾತ್ರಕ್ಕೆ ಎರಡು ಹಂತದ ದೃಢೀಕರಣ ಅಗತ್ಯ. ಕ್ಲಬ್ ಡೇಟಾ ಬಳಸಲು ಪಾಸ್‌ಕೀ ಅಥವಾ ದೃಢೀಕರಣ ಆ್ಯಪ್ ಹೊಂದಿಸಿ."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "ದೃಢೀಕರಣ ಆ್ಯಪ್"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು ನಿಮ್ಮ ಆ್ಯಪ್‌ನ ಕೋಡ್ ಬಳಸಿ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "ದೃಢೀಕರಣ ಆ್ಯಪ್ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ. ಮುಂದಿನ ಹಂತದಲ್ಲಿ ಪಾಸ್‌ಕೀ ಅಥವಾ ದೃಢೀಕರಣ ಆ್ಯಪ್ ಬಳಸಿ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸಿ."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "ಪ್ರಸ್ತುತ ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "ಪಾಸ್‌ಕೀ ಮೂಲಕ ಸೈನ್ ಇನ್"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "ಪಾಸ್‌ಕೀ ಸೇರಿಸಲಾಗಿದೆ"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "ಪಾಸ್‌ಕೀ ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "ಪಾಸ್‌ಕೀ ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "ದೃಢೀಕರಣ ಕೋಡ್ ಅಮಾನ್ಯವಾಗಿದೆ. ಹೊಸ ಕೋಡ್ ಬಳಸಿ."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "ನಿಮ್ಮ ಭದ್ರತಾ ಕೀಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಪಾಸ್‌ಕೀ ಬಳಸಿ ಮತ್ತೊಮ್ಮೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "ನೀವು ಈಗಾಗಲೇ ಸೈನ್ ಇನ್ ಆಗಿದ್ದೀರಿ."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "ಗರಿಷ್ಠ 80 ಅಕ್ಷರಗಳ ಹೆಸರನ್ನು ನಮೂದಿಸಿ."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "ಪಾಸ್‌ಕೀಯನ್ನು ಉಳಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ಹೊಸ ಪಾಸ್‌ಕೀ ಬಳಸಿ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "ಪಾಸ್‌ಕೀ ತೆಗೆದುಹಾಕಲಾಗಿದೆ"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "ಪಾಸ್‌ಕೀಯನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ. ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "ಈ ವಿಳಾಸದಲ್ಲಿ ಪಾಸ್‌ಕೀ ಮೂಲಕ ಸೈನ್ ಇನ್ ಲಭ್ಯವಿಲ್ಲ."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "ಪಾಸ್‌ಕೀ ಬಳಸಿ ಸೈನ್ ಇನ್ ಆಗಲಿಲ್ಲ. ಮತ್ತೊಮ್ಮೆ ಪ್ರಾರಂಭಿಸಿ."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "ಪಾಸ್‌ಕೀ ಹೊಂದಿಸಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ಮೊದಲು ಇನ್ನೊಂದು ಪಾಸ್‌ಕೀ ಅಥವಾ ದೃಢೀಕರಣ ಆ್ಯಪ್ ಹೊಂದಿಸಿ."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "ದೃಢೀಕರಣ ಆ್ಯಪ್ ಹೊಂದಿಸಲು ಪಾಸ್‌ಕೀ ಬಳಸಿ ಮತ್ತೊಮ್ಮೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "ನಿಮ್ಮ ಸೈನ್ ಇನ್ ದೃಢೀಕರಿಸಿ"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "ನಿಮ್ಮ ದೃಢೀಕರಣ ಆ್ಯಪ್‌ನಲ್ಲಿ ಈಗ ತೋರಿಸುತ್ತಿರುವ ಆರು ಅಂಕೆಯ ಕೋಡ್ ನಮೂದಿಸಿ."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "ಬೇರೆ ಖಾತೆಯನ್ನು ಬಳಸಿ"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "ಈ ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಲು ಪಾಸ್‌ಕೀ ಬಳಸಿ."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "ಸೈನ್ ಇನ್ ಪ್ರಯತ್ನದ ಅವಧಿ ಮುಗಿದಿದೆ. ಇಮೇಲ್ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತೆ ನಮೂದಿಸಿ."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "ಕ್ಲಬ್ ಖಾತೆಯ IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "EUR ಇತ್ಯಾದಿ ಮೂರು ಅಕ್ಷರಗಳ ಕರೆನ್ಸಿ ಕೋಡ್ ನಮೂದಿಸಿ."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "ಬ್ಯಾಂಕ್ ರಫ್ತು ಫೈಲ್ (CSV ಅಥವಾ CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "ಗರಿಷ್ಠ 5 MB ಮತ್ತು 10,000 ವಹಿವಾಟುಗಳು. ಲೆಕ್ಕಕ್ಕೆ ದಾಖಲಾಗಿರುವ ವಹಿವಾಟುಗಳಿಗೆ ಶಿಫಾರಸು ಮಾಡಿದ ಸ್ವರೂಪ CAMT V8 XML."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "ಫೈಲ್ ಗಾತ್ರ 5 MB ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಬೇಕು."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "ದಶಮಾಂಶ ವಿಭಜಕ"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "ಅಲ್ಪವಿರಾಮ: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "ಚುಕ್ಕೆ: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "ನೀಡಿಲ್ಲ"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "ಮೊತ್ತದ ಅಂಕಣ ಅಥವಾ ಖರ್ಚು ಮತ್ತು ಜಮಾ ಎರಡೂ ಅಂಕಣಗಳನ್ನು ಹೊಂದಿಸಿ."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "ಪ್ರತಿ CSV ಅಂಕಣವನ್ನು ಒಂದು ಕ್ಷೇತ್ರಕ್ಕೆ ಮಾತ್ರ ಹೊಂದಿಸಬಹುದು."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "ವಿಭಜಿಸಿದ ಮೊತ್ತಗಳೂ ಸೇರಿದಂತೆ ಹಳೆಯ ನಿಯೋಜನೆಗಳನ್ನು ಬದಲಿಸಿ"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "ಒಮ್ಮೆಗೆ ಗರಿಷ್ಠ 500 ವಹಿವಾಟುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "ಧನ/ಋಣ ಚಿಹ್ನೆಯೊಂದಿಗೆ ಭಾಗದ ಮೊತ್ತ"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "ಭವಿಷ್ಯದ ವಹಿವಾಟುಗಳಿಗೆ ನಿಯಮವಾಗಿ ಉಳಿಸಿ"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "ಹೊಂದಿಸಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಪಠ್ಯ (ಐಚ್ಛಿಕ)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "ಉದಾಹರಣೆಗೆ, ಒಂದೇ ಪೂರೈಕೆದಾರರು ನೀರಿಗೂ ಬಿಲ್ ಕಳುಹಿಸುತ್ತಿದ್ದರೆ “ವಿದ್ಯುತ್” ಎಂದು ನಮೂದಿಸಿ. ನಿಯಮವು ಒಂದು ವರ್ಗವನ್ನು ಸೂಚಿಸುತ್ತದೆ; ಅದನ್ನು ನೀವು ದೃಢೀಕರಿಸಬಹುದು."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "ಬ್ಯಾಂಕ್ ವಿವರಪಟ್ಟಿ ಅಥವಾ ಶಿಲ್ಕುಗಳ ಪುರಾವೆ"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "ವಿವರಪಟ್ಟಿಯಲ್ಲಿರುವ ಖಾತೆ"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "ಲೆಕ್ಕಕ್ಕೆ ದಾಖಲಿಸಿದ ದಿನಾಂಕ"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "ಮೌಲ್ಯ ದಿನಾಂಕ"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "ಜಮಾ ಮೊತ್ತಕ್ಕೆ ಪ್ರತ್ಯೇಕ ಅಂಕಣ"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "ಡೆಬಿಟ್ ಮೊತ್ತಗಳಿಗೆ ಪ್ರತ್ಯೇಕ ಕಾಲಮ್"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "ಕರೆನ್ಸಿ"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "ಎದುರು ಪಕ್ಷ"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "ಎದುರು ಪಕ್ಷದ IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "ಪಾವತಿ ಉಲ್ಲೇಖ"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "ವಹಿವಾಟಿನ ವಿವರಣೆ"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "ಬ್ಯಾಂಕ್ ಉಲ್ಲೇಖ"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "ಪಾವತಿಯ ಎಂಡ್-ಟು-ಎಂಡ್ ಉಲ್ಲೇಖ"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿನ ವರ್ಗ"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "ಮೊತ್ತ ಅಮಾನ್ಯವಾಗಿದೆ. ದಶಮಾಂಶ ವಿಭಜಕ ಮತ್ತು ಅಂಕಣಗಳ ಹೊಂದಾಣಿಕೆ ಪರಿಶೀಲಿಸಿ."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "ಮೊತ್ತ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "ಮೊತ್ತ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "ದಿನಾಂಕ ಅಮಾನ್ಯವಾಗಿದೆ. DD.MM.YYYY, DD.MM.YY, YYYY-MM-DD ಮತ್ತು DD/MM/YYYY ರೂಪಗಳನ್ನು ಬಳಸಬಹುದು."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "CSVನ ಈ ಅಕ್ಷರ ಸಂಕೇತ ಪದ್ಧತಿಗೆ ಬೆಂಬಲವಿಲ್ಲ."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "CSV ಅಥವಾ CAMT XML ಫೈಲನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSVನಲ್ಲಿ ಶೀರ್ಷಿಕೆಯ ಸಾಲು ಇರಬೇಕು. ಅಂಕಣಗಳ ಸಂಖ್ಯೆ 80 ಮೀರಬಾರದು."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV ಸಾಲುಗಳಲ್ಲಿ ಅಂಕಣಗಳ ಸಂಖ್ಯೆ ಸಮಾನವಾಗಿಲ್ಲ."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "CSV ಕ್ಷೇತ್ರವೊಂದು ತುಂಬಾ ಉದ್ದವಾಗಿದೆ."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "ಒಂದು ಬಾರಿಗೆ ಗರಿಷ್ಠ 10,000 ವಹಿವಾಟುಗಳನ್ನು ಆಮದು ಮಾಡಬಹುದು."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV ಫೈಲ್ ಖಾಲಿಯಾಗಿದೆ ಅಥವಾ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSVನಲ್ಲಿ ವಹಿವಾಟುಗಳಿಲ್ಲ."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "ವಿವರಪಟ್ಟಿಯಲ್ಲಿನ ಖಾತೆಯು ಆಯ್ದ ಕ್ಲಬ್ ಖಾತೆಗೆ ಹೊಂದುವುದಿಲ್ಲ."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "ಕರೆನ್ಸಿಯು ಕ್ಲಬ್ ಖಾತೆಯ ಕರೆನ್ಸಿಗೆ ಹೊಂದುವುದಿಲ್ಲ."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "ಖರ್ಚು ಮತ್ತು ಜಮಾ ಮೊತ್ತಗಳು ಸೊನ್ನೆಗಿಂತ ಹೆಚ್ಚಿರಬೇಕು. ಒಂದೇ ಬದಿಯಲ್ಲಿ ಮಾತ್ರ ಮೊತ್ತ ಇರಬಹುದು."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV ಸಾಲು %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "XML ಅಮಾನ್ಯ ಅಥವಾ ಅಸುರಕ್ಷಿತವಾಗಿದೆ. DTD ಮತ್ತು ಬಾಹ್ಯ ಎಂಟಿಟಿಗಳಿಗೆ ಅನುಮತಿಯಿಲ್ಲ."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "ಖಾತೆಗೆ ದಾಖಲಾದ ವಹಿವಾಟುಗಳ CAMT.053 V2 ಅಥವಾ V8 XML ರಫ್ತು ಫೈಲ್ ಆರಿಸಿ."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT ಕಡತದಲ್ಲಿ ಮೊತ್ತ ನಮೂದಿಸಿಲ್ಲ."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT ವಿವರಪಟ್ಟಿಯಲ್ಲಿ ಬೇರೆ ಕರೆನ್ಸಿ ಇದೆ."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT ಮೊತ್ತಗಳ ಮುಂದೆ ಧನ ಅಥವಾ ಋಣ ಚಿಹ್ನೆ ಇರಬಾರದು."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMTನಲ್ಲಿ ಖರ್ಚು ಅಥವಾ ಜಮಾ ಎಂಬ ಸೂಚನೆ ಇಲ್ಲ ಅಥವಾ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT ಫೈಲ್‌ನಲ್ಲಿ ಬ್ಯಾಂಕ್ ವಿವರಪಟ್ಟಿ ಇಲ್ಲ."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT ಫೈಲ್‌ನಲ್ಲಿ ಬೇರೊಂದು ಖಾತೆ ಇದೆ. ಕ್ಲಬ್‌ನ ಪ್ರತಿ ಖಾತೆಯ ಮಾಹಿತಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಆಮದು ಮಾಡಿ."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT ಫೈಲ್‌ನಲ್ಲಿ ಖಾತೆಗೆ ಇನ್ನೂ ದಾಖಲಿಸದ ವಹಿವಾಟುಗಳಿವೆ. ದಾಖಲಾದ ವಹಿವಾಟುಗಳನ್ನು ಮಾತ್ರ ರಫ್ತು ಮಾಡಿ."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "CAMT ಗುಂಪಿನಲ್ಲಿನ ಪ್ರತ್ಯೇಕ ಮೊತ್ತಗಳು ಲಭ್ಯವಿಲ್ಲ. ಪ್ರತಿ ದಾಖಲೆಯ ಮೊತ್ತವಿರುವ ರಫ್ತು ಫೈಲ್ ಬಳಸಿ."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "CAMTನ ಒಂದು ದಾಖಲೆಯಲ್ಲಿ ಬೇರೆ ಕರೆನ್ಸಿಯನ್ನು ಬಳಸಲಾಗಿದೆ."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "CAMTನ ಒಂದು ದಾಖಲೆಯಲ್ಲಿ ಮೊತ್ತ ಋಣಾತ್ಮಕವಾಗಿದೆ."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMTನ ಖರ್ಚು ಅಥವಾ ಜಮಾ ಸೂಚನೆ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMTನ ಪ್ರತ್ಯೇಕ ದಾಖಲೆಗಳ ಮೊತ್ತಗಳ ಒಟ್ಟು ಖಾತೆಗೆ ದಾಖಲಾದ ಮೊತ್ತಕ್ಕೆ ಸಮವಾಗಿಲ್ಲ."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT ಫೈಲ್‌ನಲ್ಲಿ ಖಾತೆಗೆ ದಾಖಲಾದ ವಹಿವಾಟುಗಳಿಲ್ಲ."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟುಗಳು ಮತ್ತು ವಾರ್ಷಿಕ ಲೆಕ್ಕಗಳ ಹೊಂದಾಣಿಕೆ"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "ಈ ಕ್ಲಬ್ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "ಕ್ಲಬ್ ಖಾತೆ ರಚಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "ಕ್ಲಬ್ ಖಾತೆ ಸೇರಿಸಿ"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "ವಿಭಜಿಸಿದ ವಹಿವಾಟುಗಳನ್ನು ವಹಿವಾಟಿನ ವಿವರಗಳ ಪುಟದಲ್ಲಿ ತಿದ್ದುಪಡಿ ಮಾಡಿ."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "ತ್ವರಿತ ಆಯ್ಕೆಯ ಮೂಲಕ ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿಗೆ ವರ್ಗವನ್ನು ನಿಗದಿಪಡಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "ವರ್ಗೀಕರಿಸಿದ ವಹಿವಾಟುಗಳು: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "ಹಾಗೆಯೇ ಉಳಿಸಿಕೊಂಡ ವರ್ಗೀಕರಣಗಳು: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "ಫೈಲ್ ಖಾಲಿಯಾಗಿದೆ ಅಥವಾ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "ಆಮದು ಮಾಡಬೇಕಾದ ಬ್ಯಾಂಕ್ ವಹಿವಾಟುಗಳ ಮುನ್ನೋಟ ಸಿದ್ಧವಾಗಿದೆ"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "ಈ ಫೈಲನ್ನು ಈಗಾಗಲೇ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ. ಹಿಂದೆ ಆಮದು ಮಾಡಿದ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಬಹುದು."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "ಬ್ಯಾಂಕ್ ರಫ್ತು ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "ಲಭ್ಯವಿದ್ದರೆ ಖಾತೆಗೆ ದಾಖಲಾದ ವಹಿವಾಟುಗಳ CAMT V8 XML ರಫ್ತು ಆಯ್ಕೆಮಾಡಿ. CSV-CAMT V2/V8 ಮತ್ತು CSV-MT940 ಫೈಲ್‌ಗಳ ಅಂಕಣಗಳನ್ನು ಹೊಂದಿಸಿ ಆಮದು ಮಾಡಬಹುದು. ಸರಳ ಪಠ್ಯ MT940ಗೆ ಬೆಂಬಲವಿಲ್ಲ."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "ಈ ಫೈಲನ್ನು ಈಗಾಗಲೇ ಆಮದು ಮಾಡಲಾಗಿದೆ."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "ಬ್ಯಾಂಕ್ ಆಮದಿನ ಅಂಕಣಗಳ ಹೊಂದಾಣಿಕೆಯನ್ನು ದೃಢೀಕರಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "ಮುನ್ನೋಟದಲ್ಲಿರುವ ವಹಿವಾಟುಗಳನ್ನು ಆಮದು ಮಾಡಲು ದೃಢೀಕರಿಸಿ."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "ಮೊದಲು CSV ಅಂಕಣಗಳ ಹೊಂದಾಣಿಕೆಯನ್ನು ದೃಢೀಕರಿಸಿ."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "ಮುನ್ನೋಟ ಬದಲಾಗಿದೆ. ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ದೃಢೀಕರಿಸಿ."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟುಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "ಆಮದು ಮಾಡಿದ ವಹಿವಾಟುಗಳು: %(count)s. ನಕಲು ಇರಬಹುದೆಂದು ಬಿಟ್ಟವು: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "ಆಮದು ಮಾಡುವ ಬ್ಯಾಂಕ್ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "ಬ್ಯಾಂಕಿನ ಮೂಲ ರಫ್ತು ಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "ಈ ವರ್ಗ ಈಗಾಗಲೇ ಇದೆ."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿನ ವರ್ಗವನ್ನು ಬದಲಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿನ ವರ್ಗವನ್ನು ರಚಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿನ ವರ್ಗಗಳು"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "ನಿಯಮಕ್ಕೆ ನಿಖರವಾಗಿ ಒಂದು ವರ್ಗ ಮತ್ತು ಎದುರು ಪಕ್ಷದ IBAN ಅಥವಾ ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆ ಬೇಕು."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "ನಿಯಮದ ಹೆಚ್ಚುವರಿ ಪಠ್ಯ ಈ ವಹಿವಾಟಿನಲ್ಲಿ ಇರಬೇಕು."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿಗೆ ವರ್ಗವನ್ನು ನಿಗದಿಪಡಿಸಿ ನಿಯಮವನ್ನು ರಚಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿಗೆ ವರ್ಗವನ್ನು ನಿಗದಿಪಡಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "ನಿಯೋಜನೆಯನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟನ್ನು ವರ್ಗೀಕರಿಸಿ"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟುಗಳಿಗೆ ವರ್ಗ ನಿಗದಿಪಡಿಸುವ ನಿಯಮವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟುಗಳಿಗೆ ವರ್ಗ ನಿಗದಿಪಡಿಸುವ ನಿಯಮವನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "ಬ್ಯಾಂಕಿನ ವಾರ್ಷಿಕ ತಾಳೆಗಾಗಿ ಶಿಲ್ಕುಗಳನ್ನು ದಾಖಲಿಸಲಾಗಿದೆ"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "%(year)sರ ವಾರ್ಷಿಕ ತಾಳೆ"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "ನಿಯಮವು IBAN ಅಥವಾ ಹಣ ಸ್ವೀಕರಿಸುವವರ ಗುರುತುಸಂಖ್ಯೆ, ವಹಿವಾಟಿನ ದಿಕ್ಕು ಹಾಗೂ ಸೂಚಿಸಿದ ವಿವರಣೆಯನ್ನು ಹೊಂದಿಸುತ್ತದೆ."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "ಹಲವಾರು ನಿಯಮಗಳು ಬೇರೆ ಬೇರೆ ವರ್ಗಗಳನ್ನು ಸೂಚಿಸುತ್ತಿವೆ. ಯಾವುದಾದರೂ ಒಂದು ವರ್ಗವನ್ನು ನೀವೇ ಆರಿಸಿ."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "ಸಂಭಾವ್ಯ ನಕಲು ವಹಿವಾಟು ಪ್ರತಿಯೊಂದನ್ನೂ ಆಮದು ಮಾಡಬೇಕೇ ಅಥವಾ ಬಿಟ್ಟುಬಿಡಬೇಕೇ ಎಂದು ಆಯ್ಕೆಮಾಡಿ."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "ಕನಿಷ್ಠ ಒಂದು ವರ್ಗವನ್ನು ನಿಯೋಜಿಸಿ."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "ಈ ವರ್ಗ ಬೇರೊಂದು ಕ್ಲಬ್‌ಗೆ ಸೇರಿದೆ."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "ವಿಭಜಿಸಿದ ಮೊತ್ತಗಳ ಒಟ್ಟು ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿನ ಮೊತ್ತಕ್ಕೆ ನಿಖರವಾಗಿ ಹೊಂದಬೇಕು."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "ವಿಭಜಿಸಿದ ಮೊತ್ತಗಳ ಚಿಹ್ನೆ ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿನ ಚಿಹ್ನೆಯಂತೆಯೇ ಇರಬೇಕು ಮತ್ತು ಅವು ಸೊನ್ನೆಯಾಗಿರಬಾರದು."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} ವರ್ಷದ ಸದಸ್ಯತ್ವ ಶುಲ್ಕ"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"ಪ್ರಿಯ {mitglied},\n"
+"\n"
+"ದಯವಿಟ್ಟು {jahr} ವರ್ಷದ ನಿಮ್ಮ ಸದಸ್ಯತ್ವ ಶುಲ್ಕ {betrag} ಪಾವತಿಸಿ.\n"
+"\n"
+"ಶುಲ್ಕದ ಪ್ರಕಾರ: {beitragsart}\n"
+"ಸದಸ್ಯ ಸಂಖ್ಯೆ: {mitgliedsnummer}\n"
+"ಪಾವತಿಯ ಗಡುವು: {faelligkeit}\n"
+"\n"
+"ನಮ್ಮ ಕ್ಲಬ್‌ಗೆ ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"ವಂದನೆಗಳೊಂದಿಗೆ,\n"
+"ಆಡಳಿತ ಮಂಡಳಿ"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "ಖಾತೆಯ ಹೆಸರು"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "ನೀಲಿ"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "ಹಸಿರು"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "ಹಸಿರು ಮಿಶ್ರಿತ ನೀಲಿ"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "ನೇರಳೆ"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "ಗುಲಾಬಿ"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "ಕಿತ್ತಳೆ"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "ಕೆಂಪು"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "ಬೂದು"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "ಬಣ್ಣ"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "ಸ್ವಂತ ಖಾತೆಗಳ ನಡುವೆ ವರ್ಗಾವಣೆ"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "ಕಡಿತ"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "ಜಮೆ"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "ಪಠ್ಯ: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "ಆರಂಭಿಕ ಶಿಲ್ಕು"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "ವಿವರಪಟ್ಟಿಯಲ್ಲಿನ ಕೊನೆಯ ಶಿಲ್ಕು"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "ವಿಷಯ"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "ಎದುರುಪಕ್ಷ / ಪಾವತಿ ಉಲ್ಲೇಖ"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "ನಿಯೋಜನೆ"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "ಕ್ಲಬ್"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "ಕ್ರಿಯೆ"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "ಸ್ವರೂಪ"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "ವಹಿವಾಟುಗಳು"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "ಹೊಂದಿಸಬೇಕಾದ ಮಾದರಿ"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "ಮಾನ್ಯತೆಯ ಕೊನೆಯ ದಿನ"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "ಶಿಲ್ಕು"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "ಟಿಪ್ಪಣಿ"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "%(current_year)sರ ವಾರ್ಷಿಕ ತಾಳೆ"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "ವರ್ಗವನ್ನು ನಿಯೋಜಿಸದ ವಹಿವಾಟುಗಳು ಮಾತ್ರ"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "ಸೋಸಿ"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "%(year)sರ ತಾಳೆ ನೋಡಿ"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "ಆಯ್ದ ವಹಿವಾಟುಗಳು"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "ವರ್ಗ ಆಯ್ಕೆಮಾಡಿ …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "ಆಯ್ದ ಎಲ್ಲದಕ್ಕೂ ನಿಯೋಜಿಸಿ"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "ನಿಯೋಜನೆ ಉಳಿಸಲಾಗುತ್ತಿದೆ …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "ನಿಯೋಜನೆಯನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "ಉಳಿಸಿರುವುದನ್ನು ದೃಢೀಕರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ ನಿಯೋಜನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "ಈ ಪುಟದ ಎಲ್ಲ ವಹಿವಾಟುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "%(booked_on)s ದಿನಾಂಕದ %(amount)s ಮೊತ್ತದ ವಹಿವಾಟನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "ಅಪರಿಚಿತ ಎದುರು ಪಕ್ಷ"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "%(booked_on)s ದಿನಾಂಕದ %(amount)s ಮೊತ್ತದ ವಹಿವಾಟಿನ ವರ್ಗ"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "ವಹಿವಾಟಿನ ಮೊತ್ತವನ್ನು ವಿಭಜಿಸಿ"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "ವಿವರಗಳು / ಮೊತ್ತದ ಹಂಚಿಕೆ"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "ಈ ಆಯ್ಕೆಗೆ ಹೊಂದುವ ವಹಿವಾಟುಗಳಿಲ್ಲ."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "%(num_pages)s ಪುಟಗಳಲ್ಲಿ %(number)sನೇ ಪುಟ"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "ನಿಯೋಜನೆ ನಿಯಮಗಳು"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "ನಿಯಮಗಳು ವರ್ಗಗಳನ್ನು ಸೂಚಿಸುತ್ತವೆ. ಈಗಾಗಲೇ ನಿಯೋಜಿಸಿದ ವರ್ಗಗಳು ಉಳಿಯುತ್ತವೆ."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· ರಚಿಸಿದ ಸಮಯ %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "ವಹಿವಾಟನ್ನು ವರ್ಗೀಕರಿಸುವಾಗ ಮುಂದಿನ ವಹಿವಾಟುಗಳಿಗೆ ನಿಯಮವನ್ನು ಉಳಿಸಬಹುದು."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "ಹಣಕಾಸು ನಿರ್ವಹಣೆ"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "ವಿದ್ಯುತ್, ನೀರು, ದೇಣಿಗೆ ಮತ್ತು ಇತರ ಕ್ಲಬ್ ವಹಿವಾಟುಗಳಿಗಾಗಿ ವರ್ಗಗಳು."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "ನಿಮ್ಮ ವರ್ಗಗಳು"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "ವಹಿವಾಟುಗಳಿಗೆ ನಿಗದಿಯಾದ ವರ್ಗಗಳನ್ನು ಬಣ್ಣಗಳಿಂದ ಸುಲಭವಾಗಿ ಗುರುತಿಸಬಹುದು."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "ಆದಾಯ ಮತ್ತು ವೆಚ್ಚಗಳು"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "ನಿಮ್ಮ ಮೊದಲ ವರ್ಗ ರಚಿಸಿ"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "ಉದಾಹರಣೆಗೆ “ವಿದ್ಯುತ್” ಅಥವಾ “ಸದಸ್ಯತ್ವ ಶುಲ್ಕ” ಸೇರಿಸಿ."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "ವರ್ಗ ಸಂಪಾದಿಸಿ"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "ಹೊಸ ವರ್ಗ"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "ಹೆಸರು, ಬಣ್ಣ ಮತ್ತು ಉದ್ದೇಶವನ್ನು ನವೀಕರಿಸಿ."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "ವಿವರ ನೀಡುವ ಹೆಸರು ವಹಿವಾಟುಗಳನ್ನು ವರ್ಗೀಕರಿಸಲು ಅನುಕೂಲ ಮಾಡುತ್ತದೆ."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "ವರ್ಗ ರಚಿಸಿ"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "ಮುನ್ನೋಟ ಸಿದ್ಧಪಡಿಸಿ"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "ಖಾತೆ ರಚಿಸಿ"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "ಬ್ಯಾಂಕ್ ವಿವರಪಟ್ಟಿಗಳನ್ನು ಆಮದು ಮಾಡಿ, ವಹಿವಾಟುಗಳನ್ನು ವರ್ಗೀಕರಿಸಿ, ಶಿಲ್ಕುಗಳನ್ನು ಹೊಂದಿಸಿ."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "ಕ್ಲಬ್‌ನ ಬ್ಯಾಂಕ್ ಖಾತೆಗಳು"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "ವಹಿವಾಟುಗಳನ್ನು ತೆರೆಯಿರಿ"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "ಮೊದಲು ಕ್ಲಬ್‌ನ IBAN ಬಳಸಿ ಅದರ ಖಾತೆ ರಚಿಸಿ. ನಂತರ ಬ್ಯಾಂಕ್ ರಫ್ತು ಫೈಲ್‌ಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬಹುದು."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "ಇತ್ತೀಚಿನ ಆಮದುಗಳು"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಬ್ಯಾಂಕ್ ರಫ್ತು ಫೈಲ್‌ಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿಲ್ಲ."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "ಮೂಲ ಫೈಲನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "ಆಮದು ಪೂರ್ಣಗೊಂಡಿದೆ"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "ಆಮದು ಮಾಡಿದ ವಹಿವಾಟುಗಳು: %(imported_count)s. ನಕಲು ಇರಬಹುದೆಂದು ಬಿಟ್ಟವು: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "ವಹಿವಾಟುಗಳನ್ನು ವೀಕ್ಷಿಸಿ"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. CSV ಅಂಕಣಗಳನ್ನು ಹೊಂದಿಸಿ"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "ಸೂಚಿಸಲಾದ ಅಂಕಣಗಳು ಮತ್ತು ದಶಮಾಂಶ ವಿಭಜಕವನ್ನು ಪರಿಶೀಲಿಸಿ. ಕರೆನ್ಸಿ ನೀಡಿಲ್ಲದ ಕಡೆ %(currency)s ಬಳಸಲಾಗುತ್ತದೆ."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "ಅಂಕಣಗಳ ಹೊಂದಾಣಿಕೆ ಮತ್ತು ಮೂಲ ಮುನ್ನೋಟ"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "ಅಂಕಣಗಳ ಹೊಂದಾಣಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ ಉಳಿಸಿ"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "ವಹಿವಾಟುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "%(count)s ವಹಿವಾಟುಗಳು ಕಂಡುಬಂದಿವೆ. ಮುನ್ನೋಟದಲ್ಲಿ ಮೊದಲ 200 ವಹಿವಾಟುಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ. ದೃಢೀಕರಿಸಿದ ಎಲ್ಲ ವಹಿವಾಟುಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗುತ್ತದೆ."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMT ವಿವರಪಟ್ಟಿಯ ಶಿಲ್ಕುಗಳು"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "ಅಂತಿಮ ಶಿಲ್ಕು"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s ರಂದು: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "ಈ ಶಿಲ್ಕುಗಳು ಪ್ರತ್ಯೇಕ ವಿವರಪಟ್ಟಿಗೆ ಸಂಬಂಧಿಸಿವೆ. ವಾರ್ಷಿಕ ತಾಳೆ ವಿಭಾಗದಲ್ಲಿ ವರ್ಷದ ಶಿಲ್ಕುಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ದಾಖಲಿಸಿ."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "ನಕಲು ಆಗಿರಬಹುದು"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "ವಹಿವಾಟು ಫೈಲ್‌ನಲ್ಲಿ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಬಾರಿ ಕಾಣಿಸುತ್ತದೆ"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "ಸಲಹೆ: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "ಸಂಭಾವ್ಯ ನಕಲು ವಹಿವಾಟುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "ಈ ದಾಖಲೆಗಳು ಈಗಾಗಲೇ ಆಮದು ಮಾಡಿದ ವಹಿವಾಟುಗಳನ್ನು ಹೋಲುತ್ತವೆ. ಇವು ನಿಜವಾಗಿಯೂ ಮತ್ತೆ ಮಾಡಿದ ಪಾವತಿಗಳೂ ಆಗಿರಬಹುದು."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "ಸಾಲು %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "ಕ್ರಿಯೆ ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "ಈಗಾಗಲೇ ಇದೆ — ಬಿಟ್ಟುಬಿಡಿ"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "ಪ್ರತ್ಯೇಕ ವಹಿವಾಟು — ಆಮದು ಮಾಡಿ"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "ಖಾತೆ, ಮೊತ್ತಗಳು ಮತ್ತು ಮುನ್ನೋಟವನ್ನು ಪರಿಶೀಲಿಸಿದ್ದೇನೆ. ಈ ವಹಿವಾಟುಗಳನ್ನು ಆಮದು ಮಾಡಲು ಬಯಸುತ್ತೇನೆ."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "ವಹಿವಾಟುಗಳನ್ನು ಆಮದು ಮಾಡಿ"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "ಬ್ಯಾಂಕ್ ಖಾತೆ ನಿರ್ವಹಣೆ"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "ಬ್ಯಾಂಕ್ ವಹಿವಾಟುಗಳು"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "ವರ್ಗಗಳು"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "ಎದುರು ಪಕ್ಷದ IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "ಮೌಲ್ಯ ದಿನಾಂಕ"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "ಬ್ಯಾಂಕಿನ ಮೂಲ ರಫ್ತು ಫೈಲ್"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "ವರ್ಗ ಮತ್ತು ವಿಭಜಿಸಿದ ಮೊತ್ತಗಳು"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "ವಹಿವಾಟನ್ನು ಹಲವು ವರ್ಗಗಳ ನಡುವೆ ಹಂಚಬಹುದು. ಒಟ್ಟು %(amount)s %(currency)s ಇರಬೇಕು. ಮತ್ತೊಂದು ಭಾಗ ಸೇರಿಸಲು ಹೆಚ್ಚುವರಿ ಸಾಲು ಭರ್ತಿ ಮಾಡಿ ಉಳಿಸಿ."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "ಸಲಹೆ: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "ನಿಯೋಜನೆ %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "ನಿಯೋಜನೆ ಉಳಿಸಿ"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "ಹೊಸ ವರ್ಗ ರಚಿಸಿ"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · ಲೆಕ್ಕಕ್ಕೆ ದಾಖಲಿಸಿದ ದಿನಾಂಕದ ಪ್ರಕಾರ"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "ಆಮದು ಮಾಡಿದ ವಹಿವಾಟುಗಳು"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "ವರ್ಗಾವಣೆಗಳು ಸೇರಿದಂತೆ ಒಳಹರಿವು"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "ವರ್ಗಾವಣೆಗಳು ಸೇರಿದಂತೆ ಹೊರಹರಿವು"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "ವರ್ಗವನ್ನು ನಿಯೋಜಿಸದ ವಹಿವಾಟುಗಳು"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "ಆಮದು ಮಾಡಿದ ದಾಖಲೆಗಳ ದಿನಾಂಕಗಳು: %(booked_on)s ರಿಂದ %(other_booked_on)s ವರೆಗೆ."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "ತಾಳೆ ನೋಡುವಾಗ ಮೊತ್ತಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತವೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ. ಸಂಪೂರ್ಣತೆ, ಪೂರಕ ದಾಖಲೆಗಳು, ಇತರ ಖಾತೆಗಳು ಮತ್ತು ಕೈನಗದನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪರಿಶೀಲಿಸಿ."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "ಆರಂಭದ ಶಿಲ್ಕು: %(opening_balance)s %(currency)s · ಲೆಕ್ಕದ ಪ್ರಕಾರ ಕೊನೆಯ ಶಿಲ್ಕು: %(expected)s %(currency)s · ಬ್ಯಾಂಕ್ ವಿವರಪಟ್ಟಿಯ ಕೊನೆಯ ಶಿಲ್ಕು: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "ವ್ಯತ್ಯಾಸ: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "ಖಾತೆಯ ತಾಳೆ ನೋಡಲು ಆರಂಭದ ಮತ್ತು ಕೊನೆಯ ಶಿಲ್ಕುಗಳನ್ನು ನಮೂದಿಸಿ."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "ವರ್ಗವನ್ನು ನಿಯೋಜಿಸದ ವಹಿವಾಟುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "ವರ್ಗವಾರು ಒಟ್ಟು ಮೊತ್ತ"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "ಸ್ವಂತ ಖಾತೆಗಳ ನಡುವೆ ವರ್ಗಾವಣೆ — ಪ್ರತ್ಯೇಕವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ವಹಿವಾಟುಗಳನ್ನು ವರ್ಗೀಕರಿಸಿಲ್ಲ."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "ಬ್ಯಾಂಕ್ ವಿವರಪಟ್ಟಿಯಲ್ಲಿನ ಶಿಲ್ಕುಗಳು"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "ಶಿಲ್ಕುಗಳನ್ನು ಉಳಿಸಿ ಮತ್ತು ತಾಳೆ ನೋಡಿ"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "ಸಿಸ್ಟಂ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "ಇದರ ಪ್ರಕಾರ ಕ್ರಮಗೊಳಿಸಿ"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "ಪೂರ್ವನಿಯೋಜಿತ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "ಕ್ರಮ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "ಏರಿಕೆ ಕ್ರಮ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "ಇಳಿಕೆ ಕ್ರಮ"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "ಕ್ರಮಗೊಳಿಸಿ"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಸೂಚನೆ %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕ"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "ಪಾವತಿಯ ಗಡುವು %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA ನೇರ ಡೆಬಿಟ್ ಮುಂಚಿತ ಸೂಚನೆ: %(debtor)s ಅವರ %(iban)s ಖಾತೆಯಿಂದ %(date)s ರಂದು %(amount)s ಕಡಿತಗೊಳಿಸುತ್ತೇವೆ."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "ದಯವಿಟ್ಟು %(amount)s ಮೊತ್ತವನ್ನು %(date)s ಒಳಗೆ ಈ ಖಾತೆಗೆ ವರ್ಗಾಯಿಸಿ:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "ಸದಸ್ಯತ್ವ ಶುಲ್ಕದ ಸೂಚನೆ. VAT ಅನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ತೋರಿಸಿಲ್ಲ."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · ಸದಸ್ಯತ್ವ ಶುಲ್ಕ"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "ಪುಟ %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "%(format)s ರೂಪದಲ್ಲಿ ರಫ್ತು ಮಾಡಿ"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "ಆಹ್ವಾನ"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "ಪಾಸ್‌ಕೀ"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "ಬ್ಯಾಂಕ್ ಮಾಹಿತಿ ಆಮದು"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "ವಾರ್ಷಿಕ ತಾಳೆ"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "ಸರ್ವರ್ ನಿರ್ವಾಹಕರು ಬಹುಹಂತದ ದೃಢೀಕರಣವನ್ನು ಮರುಹೊಂದಿಸಿದ್ದಾರೆ"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "ಸ್ಥಾಪನೆ ಪೂರ್ಣಗೊಂಡಿದೆ"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "ಮಾದರಿ ದತ್ತಾಂಶವನ್ನು ರಚಿಸಲಾಗಿದೆ"

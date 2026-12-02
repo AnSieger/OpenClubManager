@@ -1,6 +1,7 @@
 import secrets
 from datetime import timedelta, date
 from decimal import Decimal
+from django.utils.translation import gettext_noop
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 from django.contrib.auth import get_user_model
@@ -48,6 +49,6 @@ class Command(BaseCommand):
             FeeType.objects.create(club=club, name='Jugend', amount=Decimal('60.00'))
             for i, member in enumerate(members):
                 Payment.objects.create(club=club, member=member, fee_type=fee, amount=fee.amount, year=today.year, due=today-timedelta(days=30), paid_on=today-timedelta(days=20) if i < 18 else None)
-            Audit.objects.create(club=club, actor=user, action='Fiktive Demodaten angelegt')
+            Audit.objects.create(club=club, actor=user, action=gettext_noop('Fiktive Demodaten angelegt'))
         self.stdout.write(self.style.SUCCESS('Fiktive Demodaten angelegt. Keine echten personenbezogenen Daten.'))
         self.stdout.write(f'E-Mail: anna@example.org\nEinmalig generiertes Demo-Passwort: {password}')

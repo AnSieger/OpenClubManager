@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: am\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "አጠቃላይ እይታ"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "አባላት"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "ቤተሰቦች"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "ቡድኖች"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "ዝግጅቶች"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "የማኅበሩ ዜና"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "ተግባራት"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "የተረኝነት ሰሌዳዎች"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "የስብሰባ ቃለ ጉባኤዎች"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "የአባልነት ክፍያና ፋይናንስ"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "ልደቶች"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "መዳረሻው አልተፈቀደም"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "ገጹ አልተገኘም"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "ለጊዜው አገልግሎቱ አይገኝም"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "በጥምዝ ቅንፎች { } ውስጥ የተዘረዘሩትን ተተኪዎች ብቻ ይጠቀሙ። የቅርጸት ትዕዛዝ፣ ባህሪ ወይም ኮድ አይፈቀድም።"
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "የማኅበሩ IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "የተቀመጠውን IBAN ለማቆየት ባዶ ይተዉት።"
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "ባለሁለት ፊደል የ ISO የአገር ኮድ ያስገቡ፤ ለምሳሌ DE።"
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "ከ1 እስከ 10 ፊደላት፣ አኃዞች ወይም አጭር ሰረዞች ይጠቀሙ።"
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "የሂሳብ ባለቤቱ IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "ለአዲስ የሂሳብ መቀነሻ ፈቃድ ያስፈልጋል። የተቀመጠውን IBAN ለማቆየት ባዶ ይተዉት።"
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "ከሂሳቡ ባለቤት ጋር በአጭር የቅድመ ማሳወቂያ ጊዜ ላይ ስምምነት ተደርሷል"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "ሕጋዊ የሂሳብ መቀነሻ ፈቃድ ሲኖር ብቻ ያብሩት። የተፈረመውን ፈቃድ ለብቻው ያስቀምጡ።"
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "ለባንክ ያስገቡበትን ትክክለኛ ቀን ያስገቡ፤ ውድቅ የተደረጉ ወይም የተመለሱ ክፍያዎችንም ያካትቱ። XML ፋይሉን ማውረድ ለባንክ እንደማስገባት አይቆጠርም።"
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "ባለሁለት ፊደል የ ISO የአገር ኮድ ያስገቡ።"
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "የፈቃዱ ቀን ከዛሬ በኋላ ሊሆን አይችልም።"
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "ፈቃዱ ከተሰጠበት ቀን እስከ ዛሬ ባለው ጊዜ ውስጥ ለባንክ ያስገቡበትን ቀን ያስገቡ።"
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "ለአጭር የቅድመ ማሳወቂያ ጊዜ ስምምነት መደረሱን ያረጋግጡ።"
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "ይህ ፈቃድ ቀድሞውኑ በደብዳቤ ወይም በወጪ ፋይል ውስጥ ጥቅም ላይ ውሏል። የፈቃዱን መለያ ለመቀየር የተለየ የለውጥ ሂደት ያስፈልጋል፤ እዚህ መቀየር አይቻልም።"
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "የአባልነት ክፍያዎችን ይምረጡ"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "እስከ 500 የአባልነት ክፍያዎች ይምረጡ።"
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "በደብዳቤው የሚገለጸው የክፍያ ዘዴ"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "የባንክ ዝውውር"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "የ SEPA ቀጥታ ክፍያ / ቅድመ ማሳወቂያ"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "የኢሜይል ርዕስ"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "አጭር የኢሜይል መልእክት"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "ርዕሱ ከአንድ መስመር መብለጥ የለበትም።"
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "በአንድ ዙር በኢሜይል ለመላክ እስከ 100 ክፍያዎችን ይምረጡ።"
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "ጥቅም ላይ የዋለን የባለገንዘብ መለያ መተካት አይቻልም። ባለገንዘቡ ሲቀየር አዳዲስ የሂሳብ መቀነሻ ፈቃዶች ያስፈልጋሉ።"
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "የፋይናንስ አብነቱ ተሻሽሏል"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "የባንክ መረጃውና የደብዳቤው አብነት ተቀምጠዋል።"
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "የባንክ መረጃና የደብዳቤ አብነት"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "የ SEPA ፈቃዱ ተሻሽሏል"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "የ SEPA ፈቃዱ ተመዝግቧል"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "የ SEPA ፈቃዱ ተቀምጧል።"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "የ SEPA ፈቃድን ያርትዑ"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "የ SEPA ፈቃድ ይፍጠሩ"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "ከተመረጡት ክፍያዎች ለአንዱ ቀድሞ በሌላ የክፍያ ዘዴ የተዘጋጀ ደብዳቤ አለ። የቀድሞውን የክፍያ ዘዴ ይምረጡ።"
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "ቅድመ ዕይታ"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "የአባልነት ክፍያ ደብዳቤዎች ተዘጋጅተዋል"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "የክፍያ መጠየቂያ ይፍጠሩ"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "የእርስዎ የአባልነት ክፍያ"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"ሰላም፣\n"
+"\n"
+"የአባልነት ክፍያዎን ደብዳቤ ከዚህ መልእክት ጋር አያይዘናል። ማኅበራችንን ስለደገፉ እናመሰግናለን።\n"
+"\n"
+"ከሰላምታ ጋር፣\n"
+"የማኅበሩ ቦርድ"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "የተከፈለን ክፍያ ደብዳቤ በኢሜይል መላክ አይቻልም።"
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "ከተመረጡት ክፍያዎች ለአንዱ ኢሜይል ለመላክ ቀድሞ ተመዝግቧል። ሁኔታውን በደብዳቤ ማኅደሩ ውስጥ ይመልከቱ።"
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "ለተዘረዘሩት ተቀባዮች መላኩን ያረጋግጡ።"
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "የክፍያ ኢሜይሎቹ ለመላክ ተሰልፈዋል። ሁኔታቸውን በደብዳቤ ማኅደሩ ይመልከቱ።"
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "የክፍያ መጠየቂያዎችን በኢሜይል መላክ"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "ይህን መልእክት እንደገና ለመላክ ማሰለፍ አይቻልም።"
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "እንደገና ለመላክ ያረጋግጡ። የቀድሞው መልእክት መድረሱ ካልታወቀ ለተቀባዩ ሁለት ጊዜ ሊደርሰው ይችላል።"
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "የክፍያ ኢሜይሉ እንደገና ለመላክ ተሰልፏል"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "መልእክቱ እንደገና ለመላክ ተሰልፏል።"
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "ደብዳቤዎችና የ SEPA ወጪ ፋይሎች"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "የክፍያ ደብዳቤው ወርዷል"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "የ SEPA XML ፋይሉ ወጥቷል"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "የSEPA XML ፋይል ፍጠር"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "የ SEPA XML ፋይሉ እንደገና ወርዷል"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "ፋይሉን ለባንክ እንዳላስገቡ ወይም ባንኩ ሙሉ በሙሉ ውድቅ እንዳደረገው ያረጋግጡ።"
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "የ SEPA ወጪ ፋይሉ በመተግበሪያው ተሰርዟል"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "የወጪ ፋይሉ በመተግበሪያው ተሰርዟል። ይህ ለባንክ የተሰጠን ትዕዛዝ አይሽርም። ክፍያዎቹን እንደገና ወደ ፋይል ማውጣት ይቻላል።"
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "ቤተሰብ"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "ሞግዚቶች"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "የቡድን መሪ"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "ቡድን"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "ሚና"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "የቡድን አባላት"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "የ SEPA ቅድመ ማሳወቂያው የተላከበት ትክክለኛ ቀን። የ PDF ፋይል ማዘጋጀት ማሳወቂያውን አይልክም።"
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "ቀድሞ በተዘጋጀ የክፍያ ደብዳቤ ወይም የ SEPA ወጪ ፋይል ምክንያት መቀየር አይቻልም።"
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "መጨረሻው ከመጀመሪያው በኋላ መሆን አለበት።"
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "የልደት ቀን ከዛሬ በኋላ ሊሆን አይችልም።"
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "መጠኑ ከዜሮ በታች መሆን አይችልም።"
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "ትክክለኛ የክፍያ ዓመት ያስገቡ።"
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "የተላከበት ቀን ከዛሬ በኋላ ሊሆን አይችልም።"
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "አባሉ ትክክለኛ አይደለም።"
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "ስም"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "የቤተሰብ ስም"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "የይለፍ ቃል"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "ቢያንስ 12 ቁምፊዎችን ይጠቀሙ። ለዚህ መተግበሪያ ብቻ የሚሆን የይለፍ ቃል ይምረጡ።"
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "የይለፍ ቃሉን ያረጋግጡ"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "የይለፍ ቃሎቹ አይዛመዱም።"
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "አባል"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "የማኅበሩ አርማ"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG፣ JPEG ወይም WebP፤ እስከ 2 MB እና 4 ሚሊዮን ፒክስሎች። ግልጽ ዳራ እንዳለ ይጠበቃል።"
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s፦ ትክክለኛ የኢሜይል አድራሻ የለም።"
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "የክፍያ ኢሜይሉ ለመላክ ተሰልፏል"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "የክፍያ ኢሜይሉን የደብዳቤ አገልጋዩ ተቀብሏል"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "የክፍያ ኢሜይሉ መድረሱ አልታወቀም"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "የክፍያ ኢሜይሉ አልተላከም"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "የክፍያ ደብዳቤ ለማዘጋጀት መጠኑ ከዜሮ የበለጠ መሆን አለበት።"
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "ክፍያውና አባሉ የአንድ ማኅበር መሆን አለባቸው።"
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s፦ የፖስታ አድራሻ የለም።"
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "በቅድሚያ በደብዳቤ ቅንብሮች ውስጥ የሂሳቡን ባለቤት፣ የላኪ አድራሻና የማኅበሩን IBAN ያስገቡ።"
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "የተሞላው ደብዳቤ በጣም ረጅም ነው። ጽሑፉን ያሳጥሩ ወይም የተደጋገሙ ተተኪዎችን ይቀንሱ።"
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s፦ የ SEPA ፈቃድ የለም።"
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s፦ የሚሠራ የሂሳብ መቀነሻ ፈቃድ የለም።"
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "የባለገንዘብ መለያ የለም።"
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "አርማው ከ2 MB አይበልጥ።"
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "አርማው ከ4 ሚሊዮን ፒክስሎች፣ እያንዳንዱ ጎኑም ከ8192 ፒክስሎች አይበልጥ።"
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "ለማኅበሩ አርማ የማይንቀሳቀስ ምስል ይጠቀሙ።"
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "ትክክለኛ PNG፣ JPEG ወይም WebP ፋይል ይጫኑ። SVG እና ሌሎች የፋይል ቅርጸቶች አይፈቀዱም።"
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "የማኅበሩ ስም"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "ከተማ / ቦታ"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "አስተዳደር"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "ሥራ አስፈጻሚ ቦርድ"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "ገንዘብ ያዥ"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "ጸሐፊ"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "የቤተሰብ ስም"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "ኢሜይል"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "ስልክ"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "አድራሻ"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "የትውልድ ቀን"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "የአባልነት መጀመሪያ ቀን"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "የአባልነት ቁጥር"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "ሁኔታ"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "ንቁ"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "ተሳትፎ የሌለው"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "ከማኅበሩ የወጣ"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "የቡድን ስም"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "መግለጫ"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "ዒላማ ተደራሲያን"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "ሁሉም አባላት"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "ርዕስ"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "መጀመሪያ"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "መጨረሻ"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "ምድብ"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "ስብሰባ"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "ሥልጠና"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "ዝግጅት"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "ሌላ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "እሳተፋለሁ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "ምናልባት"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "አልሳተፍም"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "የዜና ጽሑፍ"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "ተግባር"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "የመጨረሻ ቀን"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "የተመደበለት ሰው"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "በመጠባበቅ ላይ"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "በሂደት ላይ"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "ተጠናቋል"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "ቅድሚያ"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "መደበኛ"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "ከፍተኛ"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "ከስብሰባ ቃለ ጉባኤ"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "ተረኝነት"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "የተመደበለት ሰው"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "ቀን"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "የስብሰባ ቃለ ጉባኤ"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "ረቂቅ"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "የጸደቀ"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "በማኅደር የተቀመጠ"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "የክፍያ ዓይነት"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "ዓመታዊ ክፍያ (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "መጠን (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "የክፍያ ዓመት"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "የተከፈለበት ቀን"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "ቅድመ ማሳወቂያው የተላከበት ቀን"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "የሂሳብ ባለቤት / ባለገንዘብ"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "መንገድ"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "የቤት ቁጥር"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "የፖስታ ኮድ"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "የአገር ኮድ"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (በአውሮፓ ኢኮኖሚያዊ ክልል ውስጥ አማራጭ)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "የባለገንዘብ መለያ"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "የቁጥር ቅድመ ቅጥያ"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "የአብነቱ ርዕስ"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "የደብዳቤ አብነት"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "የመዝጊያ ሰላምታና ላኪ"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "ተደጋጋሚ (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "የመጀመሪያ ክፍያ (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "አንድ ጊዜ ብቻ (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "የመጨረሻ ክፍያ (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "የሂሳብ ባለቤት"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "የሂሳብ መቀነሻ ፈቃድ ማጣቀሻ"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "የተፈረመበት ቀን"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "የገንዘብ አሰባሰብ ቅደም ተከተል"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "የሂሳቡ ባለቤት መንገድ"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "የሂሳቡ ባለቤት ከተማ"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "የተስማሙበት የቅድመ ማሳወቂያ ጊዜ (በቀናት)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "ለባንክ ለመጨረሻ ጊዜ የቀረበበት ቀን"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "የሂሳብ መቀነሻ ፈቃድ አለ፣ በሥራ ላይም ነው"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "ለመላክ ተሰልፏል"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "በመላክ ላይ"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "የኢሜይል አገልጋዩ ተቀብሏል"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "አልተላከም"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "መድረሱ አልተረጋገጠም"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "ዝግጅት"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "የአባልነት ክፍያ"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "የክፍያ ዓይነቶች"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "ትክክለኛ IBAN ያስገቡ።"
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "የ IBAN ርዝመት ወይም የ SEPA የአገር ኮድ ትክክል አይደለም።"
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "በዚህ IBAN ውስጥ ያለው አገራዊ የሂሳብ ቁጥር አኃዞችን ብቻ መያዝ አለበት።"
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "የ IBAN ማረጋገጫ ቁጥር ትክክል አይደለም።"
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC በ ISO 9362 ቅርጸት 8 ወይም 11 ቁምፊዎች አሉት።"
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "ትክክለኛ የባለገንዘብ መለያ ያስገቡ።"
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "የጀርመን የባለገንዘብ መለያ 18 ቁምፊዎች አሉት።"
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "የባለገንዘቡ መለያ ማረጋገጫ ቁጥር ስህተት ነው።"
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "ማጣቀሻዎች በ SEPA የተፈቀዱ ከ1 እስከ 35 ቁምፊዎችን መያዝ አለባቸው፤ እንደ ä፣ ö እና ü ያሉ ፊደላት አይፈቀዱም።"
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "ማጣቀሻዎች በክፍተት ወይም በሰረዝ / መጀመርም ሆነ ማለቅ አይችሉም። // መያዝም የለባቸውም።"
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "በ SEPA ጽሑፍ ውስጥ ያልተፈቀደ ቁምፊ አለ ወይም ከ%(maximum)s ቁምፊዎች በልጧል። ስሞችን፣ አድራሻዎችንና የክፍያ ማጣቀሻዎችን ያረጋግጡ።"
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "በባለገንዘቡ አድራሻ ላይ ከተማና የ ISO የአገር ኮድ ማስገባት ያስፈልጋል።"
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ለዚህ የወጪ ፋይል የባለገንዘቡ ሂሳብ BIC ያስፈልጋል።"
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr "፦ ክፍያው ሁለት ጊዜ ተመርጧል።"
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "አንዱ ክፍያ ወይም ከእሱ ጋር የተያያዘ መዝገብ የሌላ ማኅበር ነው።"
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr "፦ ክፍያው አስቀድሞ ተከፍሏል።"
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr "፦ ክፍያው ቀድሞ ወደ ፋይል ወጥቷል። ያለውን ፋይል እንደገና ያውርዱ።"
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr "፦ ከሂሳብ በቀጥታ የሚቀነሰው መጠን ከ€0.01 እስከ €999,999,999.99 መሆን አለበት።"
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr "፦ የክፍያ ቀኑ በመጪው ጊዜ ከ TARGET የሥራ ቀናት አንዱ መሆን አለበት።"
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr "፦ የ SEPA ፈቃድ የለም።"
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "ፈቃዱ የሌላ ማኅበር ነው።"
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "ፈቃዱ በሥራ ላይ አይደለም ወይም ተሽሯል።"
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "ይህ የአንድ ጊዜ ወይም የመጨረሻ ክፍያ ፈቃድ ቀድሞ ወደ ፋይል ወጥቷል።"
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "በሂሳቡ ባለቤት አድራሻ ከተማና የ ISO የአገር ኮድ ያስፈልጋሉ።"
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ለዚህ የወጪ ፋይል የዚህ ሂሳብ BIC ያስፈልጋል።"
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "የፈቃዱ ቀን ከዛሬ በኋላ ነው።"
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "ለባንክ ለመጨረሻ ጊዜ የቀረበበት ቀን ስህተት ነው።"
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "በዚህ ፈቃድ ቢያንስ ለ36 ወራት ገንዘብ አልተሰበሰበም።"
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "የገንዘብ አሰባሰብ ቅደም ተከተሉ ስህተት ነው።"
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "የቅድመ ማሳወቂያው ጊዜ ከ1 እስከ 14 የቀን መቁጠሪያ ቀናት መሆን አለበት።"
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "ቅድመ ማሳወቂያው የተላከበት ቀን የለም ወይም የማሳወቂያው ጊዜ አልተሟላም።"
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "የአንድ ጊዜ ወይም የመጨረሻ ክፍያ ፈቃድ በአንድ የወጪ ፋይል አንድ ክፍያ ብቻ መያዝ ይችላል።"
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "ቢያንስ አንድ ያልተከፈለ የአባልነት ክፍያ ይምረጡ።"
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "በአንድ የወጪ ፋይል እስከ 500 ክፍያዎች ብቻ ማካተት ይቻላል።"
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "የ SEPA ማረጋገጫ ቅርጸት የለም ወይም ተበላሽቷል። የአገልጋዩን አስተዳዳሪ ያነጋግሩ።"
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "ፋይሉ የ DK ማረጋገጫ መስፈርቶችን አያሟላም። የባለገንዘቡንና የፈቃዱን መረጃ ያረጋግጡ።"
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "ያልተመደበ"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s መዝገብ"
+msgstr[1] "%(counter)s መዝገቦች"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "የመግባት ሙከራዎች በዝተዋል። ከ15 ደቂቃ በኋላ ይሞክሩ።"
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "ወደ መለያ መግባት"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "መግባት አልተቻለም"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "መግባት አልተቻለም። ኢሜይልዎንና የይለፍ ቃልዎን ያረጋግጡ።"
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "ከመለያ መውጣት"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "ሙከራዎች በዝተዋል። ቆይተው ይሞክሩ።"
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "ግብዣው የተሳሳተ፣ የሚያገለግልበት ጊዜ ያለፈ ወይም ቀድሞ ጥቅም ላይ የዋለ ነው።"
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "ለዚህ ኢሜይል መለያ አስቀድሞ ተከፍቷል። መጀመሪያ ይግቡ፣ ከዚያም ግብዣውን እንደገና ይክፈቱ።"
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "ለዚህ ኢሜይል መለያ አስቀድሞ ተከፍቷል። መጀመሪያ ይግቡ።"
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "ግብዣው ተቀባይነት አግኝቷል"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "እንኳን ደህና መጡ! የመዳረሻ ፈቃድዎ ተዘጋጅቷል።"
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "የተከፈለ"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "ተሻሽሏል"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "ተፈጥሯል"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s ተቀምጧል።"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "%(resource)s ያርትዑ"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "%(resource)s ይፍጠሩ"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "ወደ ፋይል የወጡ ክፍያዎችን መሰረዝ አይቻልም። ተገቢ ከሆነ የወጪ ፋይሉን በቅድሚያ በመተግበሪያው ይሰርዙ።"
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "አባሉ ከማኅበሩ ወጥቷል"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "ተሰርዟል"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "ለውጡ ተቀምጧል።"
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "ይህ መዝገብ አሁንም ከክፍያዎች ጋር ስለተያያዘ ሊሰረዝ አይችልም።"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "ከማኅበር መውጣቱን ይመዝግቡ"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "ወደ ማህደር አስገባ"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "መዝገቡን ይሰርዙ"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "ለዝግጅቱ የተሰጠ መልስ"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "መልስዎ ተቀምጧል።"
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "የተግባሩ ሁኔታ ተሻሽሏል"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "የመገናኛ መረጃ ተሻሽሏል"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "የመገናኛ መረጃ ተቀምጧል።"
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · የመገናኛ መረጃ"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "ማኅበሩ ተፈጥሯል"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "የማኅበሩን ስም ያስገቡ። በቀን እስከ ሦስት ማኅበራት መፍጠር ይችላሉ።"
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "የእርስዎ ማኅበራት"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "ማኅበርና መዳረሻ"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "የማኅበሩ አርማ ተወግዷል"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "የማኅበሩ አርማ ተወግዷል።"
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "የማኅበሩ አርማ ተቀይሯል"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "የማኅበሩ አርማ ተቀምጧል።"
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "ግብዣ ተዘጋጅቷል"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "ግብዣው ተሽሯል"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "የመጨረሻው አስተዳዳሪ የመዳረሻ ፈቃዱን ማቆየት አለበት።"
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "የመዳረሻው ሚና ተሻሽሏል"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "ሚናው ተቀምጧል።"
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "የማኅበሩ የመዳረሻ ፈቃድ ተሽሯል"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "የማኅበሩ መዳረሻ አብቅቷል። የግል መለያውና የማኅበሩ መረጃ ተጠብቀዋል።"
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "የክለቡን የመዳረሻ ፈቃድ ያቋርጡ"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "ሙከራዎች በዝተዋል። ከ15 ደቂቃ በኋላ ይሞክሩ።"
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "የይለፍ ቃሉ ተቀይሯል"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "የይለፍ ቃሉ ተቀይሯል። በሌሎች መሣሪያዎች ላይ የተከፈቱ ክፍለ ጊዜዎች ተቋርጠዋል።"
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "የይለፍ ቃሉ ስህተት ነው ወይም ባለሁለት ደረጃ ማረጋገጫ ቀድሞ ነቅቷል።"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "ባለሁለት ደረጃ ማረጋገጫ ነቅቷል"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "ባለሁለት ደረጃ ማረጋገጫ አሁን ነቅቷል።"
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "ኮዱ ስህተት ነው። እንደገና ይሞክሩ።"
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "በማኅበሩ ያለዎት ሚና ባለሁለት ደረጃ ማረጋገጫ ይፈልጋል።"
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "ባለሁለት ደረጃ ማረጋገጫ ጠፍቷል"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "የይለፍ ቃሉ ወይም ኮዱ የተሳሳተ ነው።"
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "የእኔ መለያ"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "ልደት"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "ዕድሜ"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "ክብ ቁጥር የሚሞላበት ልደት"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "አዎ"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "የ%(year)s ልደቶች"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "ወደ ፋይል ማውጣት "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "ምንም መዝገቦች የሉም።"
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "በቅድሚያ ለአሁኑ ማኅበር የሚገባውን ፋይል ያረጋግጡ።"
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "መረጃው ተቀይሯል። ፋይሉን እንደገና ያረጋግጡ።"
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "ከፋይል ገብቷል"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s አባል ገብቷል።"
+msgstr[1] "%(count)s አባላት ገብተዋል።"
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "ማስገባቱ ተቋርጧል። ምንም መረጃ አልገባም። የአባል ቁጥሮችንና ሌሎች ዝርዝሮችን እንደገና ያረጋግጡ።"
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "ከ2 MB የማይበልጥ XLSX ፋይል ይምረጡ።"
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "ከታመቀበት ከተፈታ በኋላ ፋይሉ በጣም ትልቅ ነው።"
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "በአንድ ጊዜ እስከ 1,000 አባላት ከፋይል ማስገባት ይችላሉ።"
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "የስም፣ የአያት ስምና የአባል ቁጥር አምዶች ያስፈልጋሉ።"
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "በአንድ ጊዜ ከ1,000 በላይ አባላትን ማስገባት አይቻልም።"
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "ረድፍ %(line)s፦ የአባል ቁጥር ተደግሟል።"
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "ረድፍ %(line)s፦ "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "ፋይሉ የአባላት መረጃ አልያዘም።"
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "ፋይሉን ማንበብ አልተቻለም። ትክክለኛ XLSX ፋይል ይጠቀሙ።"
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "አባላትን ከፋይል ያስገቡ"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "እባክዎ እንደገና ይሞክሩ።"
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "ጥያቄውን ደህንነቱ በተጠበቀ መንገድ ማረጋገጥ አልተቻለም። ገጹን እንደገና ይጫኑና ይሞክሩ።"
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "ወደ አጠቃላይ ዕይታ ይመለሱ"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "መዝገቡን ማግኘት አልተቻለም።"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "ይህ ገጽ የለም ወይም የማየት ፈቃድ የለዎትም።"
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "መተግበሪያው በአሁኑ ጊዜ አይገኝም።"
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "ቆይተው ይሞክሩ።"
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "እንኳን ወደ ማኅበርዎ በደህና መጡ"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "ስናይዎት ደስ ብሎናል።"
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "ወደ OpenClubManager ይግቡ።"
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "የኢሜይል አድራሻ"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "የማረጋገጫ መተግበሪያ ኮድ"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "ይግቡ"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "የይለፍ ቃሉን ረሱ?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "መዳረሻ ይፈልጋሉ? ከማኅበርዎ አስተዳዳሪ የግል ግብዣ ይጠይቁ።"
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "በኢሜይልዎ የተመዘገበ መለያ ካለ የይለፍ ቃልዎን ለማደስ አገናኝ እንልክልዎታለን።"
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "አገናኝ ይጠይቁ"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "ወደ መግቢያ ይመለሱ"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "የይለፍ ቃሉ ተቀምጧል።"
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "በአዲሱ የይለፍ ቃልዎ አሁን መግባት ይችላሉ።"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "አዲስ የይለፍ ቃል"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "የይለፍ ቃሉን ያስቀምጡ"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "አገናኙ የተሳሳተ ነው ወይም ጊዜው አልፏል።"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "አዲስ አገናኝ ይጠይቁ"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "የኢሜይል ሳጥንዎን ይመልከቱ።"
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "በዚህ ኢሜይል መለያ ካለ የይለፍ ቃልዎን ለማደስ አገናኝ ይደርስዎታል። የማይፈለጉ መልእክቶች ማኅደርዎንም ይመልከቱ።"
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"ለ OpenClubManager መለያዎ የይለፍ ቃል የማደስ ጥያቄ ቀርቧል።\n"
+"\n"
+"ይህን አገናኝ በአንድ ሰዓት ውስጥ ይክፈቱ፦"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "አዲስ የይለፍ ቃል ካልጠየቁ ምንም ማድረግ አያስፈልግዎትም።"
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "የ OpenClubManager የይለፍ ቃልዎን ያድሱ"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "የግል መዳረሻዎ"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "ወደ ማኅበሩ እንኳን በደህና መጡ።"
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "ግብዣዎን ተጠቅመው መዳረሻዎን ያዘጋጁ።"
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "ግብዣውን ይቀበሉ"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "መለያ አስቀድመው አለዎት?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "መጀመሪያ ይግቡ"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "ከዚያም የግብዣ አገናኙን እንደገና ይክፈቱ።"
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "ወደ ይዘቱ ይዝለሉ"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "ዋና ማውጫ"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "ምናሌውን ይዝጉ"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "የእርስዎ ማኅበር"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "የእርስዎ ማኅበር። የእርስዎ መረጃ።"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "ክፍት ምንጭ · በራስዎ አገልጋይ"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "ይውጡ"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "ምናሌውን ይክፈቱ"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "በጋራ የበለጠ እናሳካለን።"
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "ክፍት ምንጭ። በራስዎ መሣሪያ፣ በራስዎ ቁጥጥር።"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "በማኅበሩ ያለዎት ሚና ባለሁለት ደረጃ ማረጋገጫ ይፈልጋል። የማኅበሩን መረጃ ለመድረስ ያዋቅሩት።"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "ባለሁለት ደረጃ ማረጋገጫ"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "ገና አልነቃም"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "ከማረጋገጫ መተግበሪያዎ የሚገኝ ተጨማሪ ኮድ መለያዎን ይጠብቃል።"
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "ወደ መለያዎ መግባት በሁለተኛ ደረጃ ማረጋገጫ ይጠበቃል።"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "ባለሁለት ደረጃ ማረጋገጫን ያጥፉ"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "የአሁኑ የይለፍ ቃል"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "ያጥፉ"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "ማረጋገጫውን ለማዋቀር የ QR ኮድ"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "ኮዱን በማረጋገጫ መተግበሪያዎ ይቃኙ። የማዋቀሪያውን ቁልፍ ደህንነቱ በተጠበቀ ቦታ ያኑሩ።"
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "የማዋቀሪያ ቁልፍ"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "ተቀድቷል"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "እባክዎ ይቅዱ"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "ይቅዱ"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "ባለስድስት አሃዝ ኮድ"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "ማንቃቱን ያረጋግጡ"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "የማረጋገጫ መተግበሪያ አዋቅር"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "የይለፍ ቃል ይቀይሩ"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "የይለፍ ቃልዎን ሲቀይሩ በሌሎች መሣሪያዎች የከፈቷቸው ክፍለ ጊዜዎች ይዘጋሉ።"
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "አባልነቴና ቤተሰቤ"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "የመገናኛ መረጃን ያርትዑ"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "የሚያገናኙን ትናንሽ አጋጣሚዎች"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "የ%(value0)s ዓመታዊ አጠቃላይ ዕይታ።"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "ዓመት"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "ልደቶችን ያጣሩ"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "ሁሉም ልደቶች"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "ክብ ቁጥር የሚሞላባቸው ልደቶች"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "አሳይ"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "ልዩ የዕድሜ ደረጃ"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "ዕድሜ፦ %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "%(value0)s ዓመት ይሞላዋል"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s ልደቶች"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "የተመዘገቡ ልደቶች የሉም"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "በአባላት አስተዳደር ውስጥ የልደት ቀኖችን ያክሉ።"
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "አንድ መለያ፣ ሁሉም ማኅበራትዎ።"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "ማኅበር ይምረጡ"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "ክፈት"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "ገና የአንድም ማኅበር አባል አይደሉም። ግብዣ ይቀበሉ ወይም ማኅበር ይፍጠሩ።"
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "አዲስ ማኅበር ይፍጠሩ"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "ማኅበር ይፍጠሩ"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "እንኳን በደህና መጡ"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "ሰላም፣ %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "እንኳን በደህና መጡ። የማኅበርዎን እንቅስቃሴ በአጭሩ እዚህ ይመልከቱ።"
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "አባል ያክሉ"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "የእኔ አባልነቶች"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s አዲስ"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "ባለፉት 30 ቀናት"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "በማኅበሩ ውስጥ አብረን"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "ቀጣይ ዝግጅቶች"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "ቀጣዩ ዝግጅት በ%(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "የጋራ ልምድ የሚፈጥሩበት ቦታ"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "ያልተጠናቀቁ ተግባራት"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "አስፈላጊው ሁሉ በአንድ ቦታ"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "ያልተከፈለ የአባልነት ክፍያ"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "ክፍያ በመጠበቅ ላይ"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "በጋራ"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "ቡድኖችዎ"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "ይሳተፉ፣ ይገናኙ።"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "ሁሉም ዝግጅቶች"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "እስካሁን ዝግጅቶች የሉም"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "ቀጣዩ የጋራ አጋጣሚዎ እዚህ ይጀምራል።"
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "ዝግጅት ይፍጠሩ"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "ተግባራት በአጭሩ"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "ሁሉም ተግባራት"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "%(value0)s መጠናቀቁን ምልክት ያድርጉ"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "ከፍተኛ ቅድሚያ"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "ሁሉም ተጠናቋል"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "ቀጣይ ተግባራትዎ እዚህ ይታያሉ።"
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "የማኅበርዎ ዜና"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "ሁሉም ዜናዎች"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "የማኅበሩን ዜና እዚህ ይከታተሉ"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "ለማኅበርዎ የሚሆኑ ዜናዎችና መረጃዎች።"
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "ዜና ያትሙ"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "ቀጣይ ልደቶች"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "የልደት ቀናት ሲመዘገቡ እዚህ ይታያሉ።"
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "የማኅበሩ ፋይናንስ"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "የተመዘገቡ ገቢ ክፍያዎች"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "የአባልነት ክፍያዎችን ያስተዳድሩ"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "እኔና ቤተሰቤ"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "የመገናኛ መረጃን ያስተዳድሩ"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "አባሉ ከማኅበሩ እንደወጣ ይመዘገባል። ነባሩ መረጃ ይጠበቃል።"
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "የስብሰባው ቃለ ጉባኤ ወደ ማኅደር ይገባል።"
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "ይህ መዝገብ ለዘለቄታው ይሰረዛል። ከእሱ ጋር የተያያዘ መረጃም ሊወገድ ይችላል።"
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "ይቅር"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "ለመጨረሻ ጊዜ የተሻሻለው በ%(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "ያርትዑ"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "ምላሾች"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "የሚሳተፉ፦ %(value0)s"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "ምናልባት የሚሳተፉ፦ %(value0)s"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "ያልተቀበሉ፦ %(value0)s"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "ለመመለስ መለያዎ ከአባልነት ጋር መገናኘት አለበት።"
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "ሁኔታ ይቀይሩ"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "ያስቀምጡ"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "የቤተሰብ አባላት"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "ከስብሰባ ቃለ ጉባኤ የተገኙ ተግባራት"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "ተግባር ይፍጠሩ"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "ከዚህ ቃለ ጉባኤ ጋር የተገናኙ ተግባራት እስካሁን የሉም።"
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "የለውጦች ታሪክ"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "ወደ አባላት ይመለሱ"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "ነባር የአባላት ዝርዝሮችን በደህና ከፋይል ያስገቡ።"
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "የExcel አብነት አውርድ"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "የ%(value0)s አባላት መረጃ ተረጋግጧል"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "እስካሁን ምንም መረጃ አልገባም። ቅድመ ዕይታውን ይመልከቱና ማስገባቱን ያረጋግጡ።"
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "ስም"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "ቁጥር"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "የ%(value0)s አባላትን መረጃ ያስገቡ"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "የExcel ፋይል ምረጥ"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "አብነቱን ወይም የሚከተሉትን አምዶች ያካተተ XLSX ፋይል ይጠቀሙ፦"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "እና"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "። ቀኖችን በዓመት-ወር-ቀን (YYYY-MM-DD) ቅርጸት ያስገቡ። አንድ ፋይል ከ1,000 አባላትና ከ2 MB አይበልጥ።"
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "የአባላት ዝርዝር (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "ፋይሉን ያረጋግጡ"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "ስህተት ከተገኘ ጠቅላላ መረጃውን ማስገባት ይቋረጣል። ከዚያም በ«ማኅበርና መዳረሻ» ሥር ሰዎችን መጋበዝ ይችላሉ።"
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "ማኅበርዎ በሥርዓት ተደራጅቶ"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " ለ«%(value0)s»"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "ከፋይል አስገባ"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "%(value0)s ይፍጠሩ"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "የፋይናንስ አስተዳደር"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "የ SEPA የሂሳብ መቀነሻ ፈቃዶች"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "ደብዳቤዎችና ወጪ ፋይሎች"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "%(value0)s ይፈልጉ …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "%(value0)s ይፈልጉ"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "በሁኔታ ያጣሩ"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "ሁሉም ሁኔታዎች"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "ፈልግ"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "ወደ መነሻ መልስ"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s አባል"
+msgstr[1] "%(counter)s አባላት"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "ምርጫ"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "ቀንና ሰዓት"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "የጊዜ ክፍል"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "ጸሐፊ"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "መጠን"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "ዓመታዊ ክፍያ"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "ድርጊቶች"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "ለ%(value0)s %(value1)s ክፍያውን ይምረጡ"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "የ SEPA ፋይል ወጥቷል"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "%(value0)s ይክፈቱ"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "ገጽ %(current)s ከ %(pages)s · %(counter)s መዝገብ"
+msgstr[1] "ገጽ %(current)s ከ %(pages)s · %(counter)s መዝገቦች"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "ወደ ኋላ"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "ቀጣይ"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "የሚዛመዱ መዝገቦች የሉም"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "እዚህ ይጀምሩ"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "በሌላ ቃል ይፈልጉ ወይም ማጣሪያዎቹን ወደ መነሻ ይመልሱ።"
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "መዝገቦች ሲፈጠሩ እዚህ ያገኟቸዋል።"
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "ይህ ሰው %(value0)s የመድረስ ፈቃዱን ወዲያውኑ ያጣል። የግል መለያው፣ ወደ ሌሎች ማኅበራት ያለው መዳረሻና ነባሩ የማኅበር መረጃ ይጠበቃሉ። መዳረሻውን ለመመለስ አዲስ ግብዣ ያስፈልጋል።"
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "የእርስዎ ማኅበር"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "ማኅበራትን ያስተዳድሩ"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "በማውጫው፣ በማኅበር ምርጫና በ PDF ፋይሎች ላይ የሚታይ የማኅበርዎ አርማ።"
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "አዲስ የክፍያ ደብዳቤዎች የአሁኑን አርማ ይጠቀማሉ። ቀድሞ የተዘጋጁት ደብዳቤዎች የመጀመሪያ መልካቸውን ይጠብቃሉ።"
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "አርማውን ያስቀምጡ"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "አርማውን ያስወግዱ"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "ግብዣው ዝግጁ ነው"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "አገናኙ የሚታየው አሁን ብቻ ነው። ለሰባት ቀናት ያገለግላል፣ አንድ ጊዜም ብቻ ይከፈታል። ለተጋበዘው ሰው ብቻ ያጋሩት።"
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "የግብዣ አገናኝ"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "ለግል ግብዣው የ QR ኮድ"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "ሰው ይጋብዙ"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "አዲስ መለያ መክፈት የሚቻለው በግል ግብዣ ብቻ ነው።"
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "የግብዣ አገናኝ ይፍጠሩ"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "ምላሽ የሚጠብቁ ግብዣዎች"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · እስከ %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "ፈቃድ ይሻሩ"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "ምላሽ የሚጠብቅ ግብዣ የለም።"
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "የማኅበር መዳረሻ"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "ሰው"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "መዳረሻ"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "የ%(value0)s ሚና"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "የመዳረሻ ፈቃዱን ያቋርጡ"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "የእንቅስቃሴ መዝገብ"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "የመጨረሻዎቹ 50 ድርጊቶች። ይዘት፣ የይለፍ ቃሎችና የግብዣ አገናኞች እዚህ አይቀመጡም።"
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "እስካሁን ምንም እንቅስቃሴ የለም።"
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "እባክዎ ቆይተው ይሞክሩ። በአሁኑ ጊዜ ጥያቄዎን ማስተናገድ አልተቻለም።"
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "አጠቃላይ ዕይታውን ይክፈቱ ወይም ያለፈውን ገጽ እንደገና ይጫኑ።"
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "ማጣቀሻ"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "ወደ ማኅበሩ ፋይናንስ ይመለሱ"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "የመጨረሻዎቹ 100 ደብዳቤዎችና ወጪ ፋይሎች። የተቀመጡትን ፋይሎች እንደገና ያውርዱ።"
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "የአባልነት ክፍያ ደብዳቤዎች"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "ተፈጥሯል"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "ሰነድ"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "የኢሜይል አላላክ"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF አውርድ"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "እንደገና ለመላክ ያሰልፉ"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "የ SMTP አገልጋዩ መልእክቱን መቀበሉ ለተቀባዩ መድረሱን አያረጋግጥም። ሁኔታው ግልጽ ካልሆነ መጀመሪያ የመልእክት ሳጥኑን ወይም የኢሜይል አገልጋዩን ይመልከቱ። ተቀባዩ፣ መልእክቱና PDF ፋይሉ እንዳሉ ይቆያሉ።"
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "እንደገና ይላኩ። የቀድሞው መልእክት መድረሱ ካልታወቀ ኢሜይሉ ሁለት ጊዜ ሊደርስ ይችላል።"
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "እስካሁን የተዘጋጁ ደብዳቤዎች የሉም።"
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "የ SEPA ወጪ ፋይሎች"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "ከሂሳብ የሚቀነሱ ክፍያዎች፦ %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "በመተግበሪያው ተሰርዟል"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML ያውርዱ"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "የወጪ ፋይሉን በመተግበሪያው ይሰርዙ"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "ይህ ባንኩ ከሂሳብ እንዲቀንስ የተሰጠውን ትዕዛዝ አይሽርም። ለባንኩ ቀድሞ የቀረበን ፋይል ፈጽሞ ደግመው አያስገቡ።"
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "ፋይሉ ለባንኩ አልቀረበም ወይም ባንኩ ሙሉ በሙሉ ውድቅ አድርጎታል።"
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "እስካሁን የተዘጋጁ የ SEPA ወጪ ፋይሎች የሉም።"
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "የ SEPA ቀጥታ ክፍያ · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "የግል የአባልነት ክፍያ ደብዳቤዎች"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "ያረጋግጡ፣ ያውርዱ፣ ከዚያም በባንክዎ መተግበሪያ ያስገቡ።"
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "ለእያንዳንዱ ክፍያ የራሱ PDF ፋይል የተያያዘበት የግል ኢሜይል ይላካል።"
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "ለእያንዳንዱ ክፍያ አንድ ደብዳቤ ተዘጋጅቶ ሁሉም በአንድ PDF ፋይል ይጠቃለላሉ።"
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "የባንክ መረጃና አብነት"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "ቅርጸት፦ pain.008.001.08 · ዩሮ · CORE · የተዋቀሩ አድራሻዎች። ፋይል የማቅረቢያ ጊዜንና ቅርጸቱን ባንክዎ መቀበሉን ያረጋግጡ። ቅድመ ማሳወቂያዎቹ ቀድመው መላክ አለባቸው። ፋይል ማውጣት ገንዘብ አያስከፍልም፣ ክፍያም አይመዘግብም።"
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "ከመላክዎ በፊት የኢሜይል አድራሻዎቹን፣ ርዕሱንና መልእክቱን ይከልሱ። እያንዳንዱ ኢሜይል የዚያን አባል ደብዳቤ ብቻ ይይዛል። ቀድሞ የተመዘገቡ የመላኪያ ትዕዛዞች እንደገና አይፈጠሩም።"
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "አብነቱ በአባሉ መረጃ ይሞላል። ነባር ደብዳቤዎች ቁጥራቸውንና ይዘታቸውን ይጠብቃሉ። PDF ማዘጋጀት ቅድመ ማሳወቂያ አይልክም።"
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "ሁሉንም ይምረጡ"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "ምርጫውን ያጽዱ"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "ተቀባዮችን ይከልሱ"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "ተቀባዮችን አረጋግጫለሁ፣ እነዚህን ኢሜይሎች ከ PDF አባሪዎቻቸው ጋር መላክ እፈልጋለሁ።"
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "የወጪ ፋይሉን ያረጋግጡ"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "ቅድመ ዕይታ ያሳዩ"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "የSEPA XML ፋይል አውርድ"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "ኢሜይሎቹን ለመላክ ያሰልፉ"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "ደብዳቤዎችን በPDF ፍጠር"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "ወደ ፋይል ለማውጣት ዝግጁ ነው"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "ከሂሳብ በቀጥታ የሚቀነሱ ክፍያዎች"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "ጠቅላላ መጠን"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "ባለገንዘብ"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "ሂሳብ"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "ከሂሳብ የሚቀነስበት ቀን"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "የሂሳብ መቀነሻ ፈቃድ"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "ፋይሉ ከ DK ማረጋገጫ ቅርጸት ጋር ይነጻጸራል። ይህ የእያንዳንዱን ባንክ ደንብ ወይም ሂሳቦቹን በእርግጥ መድረስ መቻሉን አያረጋግጥም።"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "የደብዳቤ ቅድመ ዕይታ · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · የሚከፈለው በ%(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "ቅድመ ማሳወቂያ፦ %(value0)s በ%(value1)s ከሂሳብ %(value2)s (%(value3)s) ይቀነሳል።"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "የባለገንዘብ መለያ፦ %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "የፈቃድ ማጣቀሻ፦ %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "ወደ %(value0)s ያስተላልፉ"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "የክፍያ ማጣቀሻ፦ %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "ወደ ፈቃዶች ይመለሱ"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "በእርግጥ ከተሰጠው የ SEPA CORE የሂሳብ መቀነሻ ፈቃድ የተወሰዱ ዝርዝሮች።"
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "ፈቃዱን ያስቀምጡ"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "የባንክ መረጃና ገንዘብ የመሰብሰብ ፈቃዶች በተጠበቀ ቦታ።"
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "የሂሳብ መቀነሻ ፈቃድ ይፍጠሩ"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "ንቁ ያልሆነ"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "እስካሁን ፈቃዶች የሉም"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "የአባልነት ክፍያዎችን ከባንክ ሂሳብ በቀጥታ ለመሰብሰብ የተፈረመ ፈቃድ ይመዝግቡ።"
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "አንድ ላኪ፣ አንድ አብነት። ለማኅበርዎ የሚሆኑ ግላዊ ደብዳቤዎች።"
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "የባንክ መረጃው ለአባልነት ክፍያ ደብዳቤዎችና ለ SEPA ወጪ ፋይሎች ይጠቅማል።"
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "የማኅበሩ IBAN ተቀምጧል።"
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "የአብነት ተተኪዎች"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "ጽሑፍና እነዚህ ተተኪዎች ብቻ ይፈቀዳሉ። ነባር ደብዳቤዎች የመጀመሪያ አብነታቸውን ያቆያሉ።"
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "አብነቱን ያስቀምጡ"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "ቋንቋ ይምረጡ"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "ብርሃን ገጽታን ያብሩ"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "ጨለማ ገጽታን ያብሩ"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "ጨለማ ገጽታ"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "ማኅበርዎን ያዋቅሩ"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "መለያዎ ዝግጁ ነው። ባለሁለት ደረጃ ማረጋገጫን አሁን ያብሩ።"
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "የይለፍ ቃል ይምረጡ። በቀጣዩ ደረጃ መለያዎን በማረጋገጫ መተግበሪያ ይጠብቁ።"
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "መለያ ያዋቅሩ"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "ይህ የማዋቀሪያ አገናኝ ለአንድ ሰዓት ያገለግላል፣ አንድ ጊዜ ብቻም ይከፈታል።"
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "በመዳረሻ ቁልፍ ይግቡ"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "የመግቢያ ቁልፎች"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "የመዳረሻ ቁልፍ ያለ የይለፍ ቃል እንዲገቡ ያስችላል። YubiKey ለመጠቀም በአሳሽዎ ውስጥ «የደህንነት ቁልፍ» ይምረጡና መመሪያዎቹን ይከተሉ።"
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ይህን ቁልፍ ለማስወገድ መጀመሪያ ሌላ የመዳረሻ ቁልፍ ወይም የማረጋገጫ መተግበሪያ ያዋቅሩ።"
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "“%(name)s”ን ያስወግዱ"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "ማስወገዱን ያረጋግጡ"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "የመዳረሻ ቁልፎችዎን ለማስተዳደር ከመለያዎ ይውጡና በመዳረሻ ቁልፍ ተመልሰው ይግቡ። በአምስት ደቂቃ ውስጥ «የእኔ መለያ» ይክፈቱ።"
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "የመዳረሻ ቁልፉ ስም"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "ለምሳሌ፣ ከቁልፎቼ ጋር የማስቀምጠው YubiKey"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "የመዳረሻ ቁልፍ ያክሉ"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "ይህ አሳሽ በዚህ ገጽ ላይ የመዳረሻ ቁልፍ መጠቀም አይችልም። የ HTTPS አድራሻውን የመዳረሻ ቁልፍ በሚደግፍ አሳሽ ይክፈቱ።"
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "የመዳረሻ ቁልፉን ለማረጋገጥ የአሳሽዎን መመሪያዎች ይከተሉ።"
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "የመዳረሻ ቁልፉ አልተረጋገጠም። እንደገና መሞከር ይችላሉ።"
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "ይህ የመዳረሻ ቁልፍ ለመለያዎ ቀድሞ ተመዝግቧል።"
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "መሣሪያው የተጠየቀውን የመዳረሻ ቁልፍ አይደግፍም። በ PIN ወይም በሰውነት መለያ የሚያረጋግጥ የ FIDO2 ደህንነት ቁልፍ ይሞክሩ።"
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "ችግር ተከስቷል። ገጹን እንደገና ይጫኑና ይሞክሩ።"
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "የመዳረሻ ቁልፍ ለመጠቀም JavaScript በአሳሽዎ ያብሩ።"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "በማኅበሩ ያለዎት ሚና ባለሁለት ደረጃ ማረጋገጫ ይፈልጋል። የማኅበሩን መረጃ ለመድረስ የመዳረሻ ቁልፍ ወይም የማረጋገጫ መተግበሪያ ያዋቅሩ።"
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "የማረጋገጫ መተግበሪያ"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "በይለፍ ቃልዎና ከመተግበሪያዎ በሚገኝ ኮድ መግባት ይችላሉ።"
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "የማረጋገጫ መተግበሪያውን አቦዝን"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "የይለፍ ቃል ይምረጡ። በቀጣዩ ደረጃ መለያዎን በመዳረሻ ቁልፍ ወይም በማረጋገጫ መተግበሪያ ይጠብቁ።"
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "የአሁኑ የይለፍ ቃል ትክክል አይደለም።"
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "በመዳረሻ ቁልፍ መግባት"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "የመዳረሻ ቁልፍ ታክሏል"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "የመዳረሻ ቁልፉ ተቀምጧል።"
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "የመዳረሻ ቁልፉ ተወግዷል።"
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "የማረጋገጫ ኮዱ ስህተት ነው። አዲስ ኮድ ይጠቀሙ።"
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "የደህንነት ቁልፎችዎን ለማስተዳደር በመዳረሻ ቁልፍ እንደገና ይግቡ።"
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "አስቀድመው ገብተዋል።"
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "ከ80 ቁምፊዎች የማይበልጥ ስም ያስገቡ።"
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "የመዳረሻ ቁልፉ ተቀምጧል። በአዲሱ ቁልፍዎ ይግቡ።"
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "የመዳረሻ ቁልፉ ተወግዷል"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "የመዳረሻ ቁልፉ ተወግዷል። እባክዎ እንደገና ይግቡ።"
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "በዚህ አድራሻ በመዳረሻ ቁልፍ መግባት አይቻልም።"
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "በመዳረሻ ቁልፍ መግባት አልተቻለም። እባክዎ እንደገና ይጀምሩ።"
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "የመዳረሻ ቁልፉን ማዋቀር አልተቻለም። እንደገና ይሞክሩ።"
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "መጀመሪያ ሌላ የመዳረሻ ቁልፍ ወይም የማረጋገጫ መተግበሪያ ያዋቅሩ።"
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "የማረጋገጫ መተግበሪያ ለማዋቀር በመዳረሻ ቁልፍ እንደገና ይግቡ።"
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "ወደ መለያዎ መግባትዎን ያረጋግጡ"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "ከማረጋገጫ መተግበሪያዎ የአሁኑን ባለስድስት አኃዝ ኮድ ያስገቡ።"
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "ሌላ መለያ ይጠቀሙ"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "ወደዚህ መለያ ለመግባት የመዳረሻ ቁልፍ ይጠቀሙ።"
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "የመግባት ሙከራዎ ጊዜ አልፎበታል። ኢሜይልዎንና የይለፍ ቃልዎን እንደገና ያስገቡ።"
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "የማኅበሩ የባንክ ሂሳብ IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "ባለሦስት ፊደል የምንዛሬ ኮድ ያስገቡ፣ ለምሳሌ EUR።"
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "ከባንክ የወጣ ፋይል (CSV ወይም CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "እስከ 5 MB እና 10,000 ግብይቶች። ለተመዘገቡ ግብይቶች የሚመከረው ቅርጸት CAMT V8 XML ነው።"
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "ፋይሉ 5 MB ወይም ከዚያ ያነሰ መሆን አለበት።"
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "የአሥርዮሽ መለያ ምልክት"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "ነጠላ ሰረዝ፦ 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "ነጥብ፦ 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "አልቀረበም"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "የመጠን አምዱን ወይም ሁለቱንም የወጪና የገቢ አምዶች ያዛምዱ።"
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "እያንዳንዱ የ CSV አምድ ከአንድ መስክ ጋር ብቻ ሊዛመድ ይችላል።"
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "የተከፋፈሉ መጠኖችን ጨምሮ ነባር ምደባዎችን ይተኩ"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "በአንድ ጊዜ እስከ 500 ግብይቶች ይምረጡ።"
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "ምልክቱን ጨምሮ የተከፈለ መጠን"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "ለቀጣይ ግብይቶች እንደ ደንብ ያስቀምጡ"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "ተዛማጅ ተጨማሪ ጽሑፍ (አማራጭ)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "ለምሳሌ አንድ አቅራቢ ለውኃና ለመብራት ሂሳብ የሚያቀርብ ከሆነ «መብራት» ያስገቡ። ደንቡ ምድብ ይጠቁማል፣ እርስዎም ያረጋግጣሉ።"
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "የባንክ ሂሳብ መግለጫ ወይም የቀሪ ሂሳብ ማስረጃ"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "በመግለጫው ላይ ያለው ሂሳብ"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "በሂሳብ መዝገብ የተመዘገበበት ቀን"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "የገንዘብ ዋጋ የሚጸናበት ቀን"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "የተለየ የገቢ አምድ"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "የተለየ የወጪ አምድ"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "ምንዛሬ"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "ሌላኛው ተገበያይ"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "የሌላኛው ተገበያይ IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "የክፍያ ማጣቀሻ"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "የግብይት መግለጫ"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "የባንክ ማጣቀሻ"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "ከላኪ እስከ ተቀባይ የግብይት ማጣቀሻ"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "የባንክ ምድብ"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "መጠኑ ስህተት ነው። የአሥርዮሽ መለያውንና የአምዶችን ማዛመድ ያረጋግጡ።"
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "መጠኑ ስህተት ነው።"
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "መጠኑ ከሚፈቀደው በላይ ነው።"
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "ቀኑ ስህተት ነው። የሚፈቀዱት ቅርጸቶች DD.MM.YYYY፣ DD.MM.YY፣ YYYY-MM-DD እና DD/MM/YYYY ናቸው።"
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "ይህ የ CSV ቁምፊ አመሳጠር አይደገፍም።"
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "የ CSV ወይም CAMT XML ፋይል ይጫኑ።"
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "የ CSV ፋይሉ ከ80 የማይበልጡ አምዶች ያሉበት የርዕስ ረድፍ መያዝ አለበት።"
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "በ CSV ረድፎች ውስጥ ያሉት የአምዶች ብዛት አይመሳሰልም።"
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "አንድ የ CSV መስክ በጣም ረጅም ነው።"
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "በአንድ ጊዜ እስከ 10,000 ግብይቶች ከፋይል ማስገባት ይችላሉ።"
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "የ CSV ፋይሉ ባዶ ነው ወይም ተበላሽቷል።"
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "የ CSV ፋይሉ ምንም ግብይቶችን አልያዘም።"
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "በመግለጫው ላይ ያለው ሂሳብ ከተመረጠው የማኅበር ሂሳብ ጋር አይዛመድም።"
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "ምንዛሬው ከማኅበሩ ሂሳብ ምንዛሬ ጋር አይዛመድም።"
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "የወጪና የገቢ መጠኖች ከዜሮ በላይ መሆን አለባቸው። መጠን ሊኖር የሚችለው በአንዱ ወገን ብቻ ነው።"
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "የ CSV ረድፍ %(row)s፦ %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "የ XML ፋይሉ የተሳሳተ ወይም ደህንነቱ ያልተጠበቀ ነው። DTD እና ውጫዊ የመረጃ ማጣቀሻዎች አይፈቀዱም።"
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "ለተመዘገቡ ግብይቶች የ CAMT.053 V2 ወይም V8 XML ወጪ ፋይል ይምረጡ።"
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "በCAMT ፋይሉ ውስጥ የገንዘቡ መጠን አልተገለጸም።"
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "የ CAMT ሂሳብ መግለጫው የተለየ ምንዛሬ ይዟል።"
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "የCAMT መጠኖች ያለ መደመር ወይም መቀነስ ምልክት መጻፍ አለባቸው።"
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "በ CAMT ውስጥ ገቢ ወይም ወጪን የሚለየው ምልክት የለም ወይም ግልጽ አይደለም።"
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "የ CAMT ፋይሉ የባንክ ሂሳብ መግለጫ አልያዘም።"
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "የ CAMT ፋይሉ የሌላ ሂሳብ መረጃ ይዟል። እያንዳንዱን የማኅበር ሂሳብ ለብቻው ያስገቡ።"
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "የ CAMT ፋይሉ በሂሳብ መዝገብ ያልገቡ ግብይቶችን ይዟል። የተመዘገቡትን ብቻ ወደ ፋይል ያውጡ።"
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "በ CAMT የግብይት ስብስብ ውስጥ የእያንዳንዱ ግብይት መጠን የለም። ዝርዝር ወጪ ፋይል ይጠቀሙ።"
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "የ CAMT ዝርዝር ግብይት የተለየ ምንዛሬ ይጠቀማል።"
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "አንድ የ CAMT ዝርዝር ግብይት ከዜሮ በታች መጠን ይዟል።"
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "የ CAMT ገቢ ወይም ወጪ መለያ ምልክት ስህተት ነው።"
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "የ CAMT ዝርዝር ግብይቶቹ ድምር ከተመዘገበው መጠን ጋር አይስማማም።"
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "የ CAMT ፋይሉ የተመዘገቡ ግብይቶችን አልያዘም።"
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "የባንክ ግብይቶችና ዓመታዊ የሂሳብ ማስታረቅ"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "ይህ የማኅበር ሂሳብ ቀድሞ ተመዝግቧል።"
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "የማኅበሩ ሂሳብ ተፈጥሯል"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "የማኅበር ሂሳብ ያክሉ"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "በምድብ የተከፋፈሉ ግብይቶችን በግብይቱ ዝርዝር ገጽ ላይ ያርትዑ።"
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "የባንክ ግብይቱ ፈጣን ምደባን በመጠቀም ተመድቧል"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "የተመደቡ ግብይቶች ብዛት፦ %(count)s።"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "እንደነበሩ የቀሩ ምደባዎች ብዛት፦ %(count)s።"
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "ፋይሉ ባዶ ነው ወይም መጠኑ በጣም ትልቅ ነው።"
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "የሚገቡት የባንክ ግብይቶች ቅድመ እይታ ተዘጋጅቷል"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "ይህ ፋይል ቀድሞ ተጭኗል። ከፋይሉ የገባውን መረጃ መመልከት ይችላሉ።"
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "ከባንክ የወጣ ፋይል ይጫኑ"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "ከተገኘ በሂሳብ የተመዘገቡ ግብይቶችን የያዘ CAMT V8 XML ፋይል ይምረጡ። የCSV-CAMT V2/V8 እና የCSV-MT940 ፋይሎችንም አምዶቻቸውን ከተገቢው መስክ ጋር በማዛመድ ማስገባት ይችላሉ። በተራ ጽሑፍ የተዘጋጀ MT940 አይደገፍም።"
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "ይህ ፋይል ቀድሞ ገብቷል።"
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "የባንክ ፋይሉ አምዶች ከመስኮቹ ጋር መዛመዳቸው ተረጋግጧል"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "በቅድመ እይታ የታዩትን ግብይቶች ማስገባት መፈለግዎን ያረጋግጡ።"
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "በመጀመሪያ የCSV አምዶች ከመስኮቹ ጋር መዛመዳቸውን ያረጋግጡ።"
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "ቅድመ እይታው ተቀይሯል። መረጃውን ከልሰው እንደገና ያረጋግጡ።"
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "የባንክ ግብይቶች ገብተዋል"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "የገቡ ግብይቶች ብዛት፦ %(count)s። የተዘለሉ ተደጋጋሚ ሊሆኑ የሚችሉ ግብይቶች ብዛት፦ %(skipped)s።"
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "የሚገባውን የባንክ መረጃ ይከልሱ"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "ከባንክ የወጣው ዋና ፋይል ወርዷል"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "ይህ ምድብ ቀድሞ አለ።"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "የባንክ ግብይት ምድብ ተቀይሯል"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "የባንክ ግብይት ምድብ ተፈጥሯል"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "የባንክ ግብይት ምድቦች"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "አንድ ደንብ አንድ ምድብ ብቻ እና የሌላኛውን ወገን IBAN ወይም የአበዳሪ መለያ ይፈልጋል።"
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "በደንቡ ላይ የተጨመረው ጽሑፍ በዚህ ግብይት ውስጥ መገኘት አለበት።"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "የባንክ ግብይቱ ተመድቧል፤ ደንቡም ተፈጥሯል"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "የባንክ ግብይቱ ተመድቧል"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "ምደባው ተቀምጧል።"
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "የባንክ ግብይቱን ይመድቡ"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "የባንክ ግብይት ምደባ ደንብ ነቅቷል"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "የባንክ ግብይት ምደባ ደንብ ቦዝኗል"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "የዓመታዊ ማስታረቂያው የባንክ ሂሳብ ቀሪ ሂሳቦች ተመዝግበዋል"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "የ%(year)s ዓመታዊ የሂሳብ ማስታረቂያ"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "ደንቡ የሚፀናው IBAN ወይም የአበዳሪ መለያ፣ የግብይቱ አቅጣጫ እና ከተገለጸም መግለጫው ሲዛመዱ ነው።"
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "ተዛማጅ ደንቦች የተለያዩ ምድቦችን ይጠቁማሉ። አንድ ምድብ በራስዎ ይምረጡ።"
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "ተደጋጋሚ ሊሆን የሚችለውን እያንዳንዱን ግብይት ማስገባት ወይም መዝለል ይምረጡ።"
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "ቢያንስ አንድ ምድብ ይመድቡ።"
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "ምድቡ የሌላ ማኅበር ነው።"
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "የተከፋፈሉት መጠኖች ድምር ከባንክ ግብይቱ መጠን ጋር በትክክል እኩል መሆን አለበት።"
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "የተከፋፈሉት መጠኖች የባንክ ግብይቱን የመደመር ወይም የመቀነስ ምልክት መከተል አለባቸው፤ ዜሮ ሊሆኑ አይችሉም።"
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "የ{jahr} የአባልነት ክፍያ"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"ውድ {mitglied}፣\n"
+"\n"
+"እባክዎ ለ{jahr} ዓመት የሚጠበቅብዎትን የአባልነት ክፍያ {betrag} ይክፈሉ።\n"
+"\n"
+"የክፍያ ዓይነት፦ {beitragsart}\n"
+"የአባል ቁጥር፦ {mitgliedsnummer}\n"
+"የመክፈያ የመጨረሻ ቀን፦ {faelligkeit}\n"
+"\n"
+"ማኅበራችንን ስለሚደግፉ እናመሰግናለን።"
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"ከሰላምታ ጋር፣\n"
+"የማኅበሩ ቦርድ"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "የሂሳብ ስም"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "ሰማያዊ"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "አረንጓዴ"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "አረንጓዴ ሰማያዊ"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "ሐምራዊ"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "ሮዝ"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "ብርቱካናማ"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "ቀይ"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "ግራጫ"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "ቀለም"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "በራስ ሂሳቦች መካከል የተላለፈ ገንዘብ"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "ከሂሳብ የተቀነሰ ገንዘብ"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "ወደ ሂሳብ የገባ ገንዘብ"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "ጽሑፍ፦ %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "የመክፈቻ ቀሪ ሂሳብ"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "በሂሳብ መግለጫው ላይ የተጠቀሰው የመዝጊያ ቀሪ ሂሳብ"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "ይዘት"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "የግብይቱ ሌላኛው ወገን / የክፍያ ማጣቀሻ"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "ምደባ"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "ማኅበር"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "ድርጊት"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "ቅርጸት"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "ግብይቶች"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "ስርዓተ ጥለት"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "የማብቂያ ቀን"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "ቀሪ ሂሳብ"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "ማስታወሻ"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "የ%(current_year)s ዓመታዊ የሂሳብ ማስታረቂያ"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "ያልተመደቡ ግብይቶች ብቻ"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "ያጣሩ"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "የ%(year)s ሂሳብን ያስታርቁ"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "የተመረጡ ግብይቶች"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "ምድብ ይምረጡ …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "ለተመረጡት ሁሉ ይመድቡ"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "የተመረጡት ብዛት፦ %(count)s"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "ምደባውን በማስቀመጥ ላይ …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "ምደባውን ማስቀመጥ አልተቻለም።"
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "ምደባው መቀመጡን ማረጋገጥ አልተቻለም። ገጹን ዳግም ጭነው ምደባውን ያረጋግጡ።"
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "በዚህ ገጽ ላይ ያሉትን ግብይቶች በሙሉ ይምረጡ"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "በ%(booked_on)s የተመዘገበውን የ%(amount)s ግብይት ይምረጡ"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "የግብይቱ ሌላኛው ወገን አልታወቀም"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "በ%(booked_on)s የተመዘገበው የ%(amount)s ግብይት ምድብ"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "የተከፋፈለ ግብይት"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "ዝርዝር / ክፍፍል"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "ከዚህ ምርጫ ጋር የሚዛመዱ ግብይቶች የሉም።"
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "ገጽ %(number)s ከ%(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "የምደባ ደንቦች"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "ደንቦች ምድቦችን ይጠቁማሉ። ቀድሞ የተደረጉ ምደባዎች እንዳሉ ይቆያሉ።"
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· የተፈጠረበት ጊዜ፦ %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "ያንቁ"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "ግብይት ሲመድቡ ለወደፊት ግብይቶች የሚያገለግል ደንብ ማስቀመጥ ይችላሉ።"
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "የፋይናንስ አስተዳደር"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "ለመብራትና ውሃ ወጪዎች፣ ለስጦታዎች እና ለሌሎች የማኅበሩ ግብይቶች የሚሆኑ ምድቦች።"
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "የእርስዎ ምድቦች"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "ቀለማት ምደባዎችን በአንድ እይታ እንዲለዩ ይረዳሉ።"
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "ገቢና ወጪ"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "የመጀመሪያውን ምድብዎን ይፍጠሩ"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "ለምሳሌ «መብራት» ወይም «የአባልነት ክፍያዎች» የሚባል ምድብ ይጨምሩ።"
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "ምድብ ያርትዑ"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "አዲስ ምድብ"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "ስሙን፣ ቀለሙንና ዓላማውን ያዘምኑ።"
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "የምድቡን ይዘት የሚገልጽ ስም ግብይቶችን ለመመደብ ይረዳል።"
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "ለውጦቹን ያስቀምጡ"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "ምድብ ይፍጠሩ"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "ቅድመ እይታ ያዘጋጁ"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "ሂሳብ ይፍጠሩ"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "የባንክ ሂሳብ መግለጫዎችን ያስገቡ፣ ግብይቶችን ይመድቡ እና ቀሪ ሂሳቦችን ያስታርቁ።"
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "የማኅበሩ የባንክ ሂሳቦች"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "ግብይቶችን ይክፈቱ"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "መጀመሪያ IBAN በመጠቀም የማኅበሩን ሂሳብ ይፍጠሩ። ከዚያ ከባንክ የወጡ ፋይሎችን መጫን ይችላሉ።"
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "በቅርቡ የገቡ ፋይሎች"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "እስካሁን ከባንክ የወጣ ፋይል አልተጫነም።"
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "ዋናውን ፋይል ያውርዱ"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "ማስገባቱ ተጠናቋል"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "የገቡ ግብይቶች ብዛት፦ %(imported_count)s። የተዘለሉ ተደጋጋሚ ሊሆኑ የሚችሉ ግብይቶች ብዛት፦ %(skipped_count)s።"
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "ግብይቶችን ይመልከቱ"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. የCSV አምዶችን ከመስኮቹ ጋር ያዛምዱ"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "የተጠቆሙትን አምዶችና የአስርዮሽ መለያውን ይከልሱ። የምንዛሬ ዓይነት ሳይጠቀስ ሲቀር %(currency)s ይወሰዳል።"
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "የአምዶች ማዛመጃና የመነሻ መረጃው ቅድመ እይታ"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "የአምዶችን ማዛመጃ ከልሰው ያስቀምጡ"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "ግብይቶችን ይከልሱ"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "የተገኙት ግብይቶች ብዛት፦ %(count)s። ቅድመ እይታው የመጀመሪያዎቹን 200 ግብይቶች ያሳያል። ያረጋገጧቸው ግብይቶች በሙሉ ይገባሉ።"
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "በCAMT የሂሳብ መግለጫ ላይ ያሉ ቀሪ ሂሳቦች"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "የመዝጊያ ቀሪ ሂሳብ"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "በ%(date)s፦ %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "እነዚህ ቀሪ ሂሳቦች የዚህ ባንክ መግለጫ ብቻ ናቸው። ዓመታዊ ቀሪ ሂሳቦችን በዓመታዊ የሂሳብ ማስታረቂያው ላይ ለብቻ ይመዝግቡ።"
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "ተደጋጋሚ ሊሆን የሚችል ግብይት"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "ግብይቱ በፋይሉ ውስጥ ብዙ ጊዜ ተጠቅሷል"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "የተጠቆመ ምድብ፦ %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "ተደጋጋሚ ሊሆኑ ስለሚችሉ ግብይቶች ይወስኑ"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "እነዚህ መዝገቦች ቀድሞ ከገቡ ግብይቶች ጋር ይመሳሰላሉ። በእርግጥ ለየብቻ የተፈጸሙ ተደጋጋሚ ክፍያዎችም ሊሆኑ ይችላሉ።"
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "ረድፍ %(source_row)s፦ %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "የሚፈጽሙትን ድርጊት ይምረጡ"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "ቀድሞ ተመዝግቧል — ይዝለሉ"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "የተለየ ግብይት ነው — ያስገቡ"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "ሂሳቡን፣ መጠኖቹንና ቅድመ እይታውን ከልሻለሁ፤ እነዚህን ግብይቶች ማስገባት እፈልጋለሁ።"
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "ግብይቶችን ያስገቡ"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "የባንክ ሂሳቦች አስተዳደር"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "የባንክ ግብይቶች"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "ምድቦች"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "የሌላኛው ተገበያይ IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "የገንዘብ ዋጋ የሚጸናበት ቀን"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "ከባንክ የወጣው ዋና ፋይል"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "ምድብ እና የተከፋፈሉ መጠኖች"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "አንድን ግብይት በተለያዩ ምድቦች መካከል መከፋፈል ይችላሉ። ድምሩ %(amount)s %(currency)s መሆን አለበት። ሌላ ክፍል ለመጨመር ተጨማሪውን ረድፍ ሞልተው ያስቀምጡ።"
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "የተጠቆመ ምድብ፦ %(name)s።"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "ምደባ %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "ምደባውን ያስቀምጡ"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "አዲስ ምድብ ይፍጠሩ"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · በሂሳብ መዝገብ በተመዘገበበት ቀን"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "የገቡ ግብይቶች"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "የገባ ገንዘብ፣ ዝውውሮችን ጨምሮ"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "የወጣ ገንዘብ፣ ዝውውሮችን ጨምሮ"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "ያልተመደቡ ግብይቶች"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "የገቡት ግብይቶች የምዝገባ ቀናት፦ ከ%(booked_on)s እስከ %(other_booked_on)s።"
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "የሂሳብ ማስታረቅ አሃዞቹ መስማማታቸውን ያረጋግጣል። የመረጃውን ሙሉነት፣ ደጋፊ ሰነዶችን፣ ሌሎች ሂሳቦችንና የጥቃቅን ወጪ ጥሬ ገንዘብን ለብቻ ያረጋግጡ።"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "የመክፈቻ ቀሪ ሂሳብ፦ %(opening_balance)s %(currency)s · በስሌት የተገኘ የመዝጊያ ቀሪ ሂሳብ፦ %(expected)s %(currency)s · በባንክ መግለጫው ላይ የተጠቀሰ የመዝጊያ ቀሪ ሂሳብ፦ %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "ልዩነት፦ %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "ሂሳቡን ለማስታረቅ የመክፈቻና የመዝጊያ ቀሪ ሂሳቦችን ያስገቡ።"
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "ያልተመደቡትን ግብይቶች ይከልሱ"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "ድምር በምድብ"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "በራስ ሂሳቦች መካከል የተላለፈ ገንዘብ — ለብቻ ይከልሱ"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "እስካሁን የተመደበ ግብይት የለም።"
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "በባንክ መግለጫው ላይ የተጠቀሱ ቀሪ ሂሳቦች"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "ቀሪ ሂሳቦቹን ያስቀምጡና ያስታርቁ"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "የስርዓት ቅንብሮች"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "የመደርደሪያ መስፈርት"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "ነባሪ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "ቅደም ተከተል"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "ሽቅብ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "ቁልቁል"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "ይደርድሩ"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "የአባልነት ክፍያ ማስታወቂያ %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "የአባልነት ክፍያ"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "የመክፈያ የመጨረሻ ቀን፦ %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "የSEPA ቀጥታ የሂሳብ መቀነሻ ቅድመ ማስታወቂያ፦ በ%(date)s ከ%(debtor)s ሂሳብ %(iban)s ላይ %(amount)s እንቀንሳለን።"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "እባክዎ %(amount)s እስከ %(date)s ድረስ ወደሚከተለው ሂሳብ ያስተላልፉ፦"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "የአባልነት ክፍያ ማስታወቂያ። የተጨማሪ እሴት ታክስ ለብቻው አልተገለጸም።"
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · የአባልነት ክፍያዎች"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "ገጽ %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "በ%(format)s ቅርጸት ወደ ፋይል ያውጡ"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "ግብዣ"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "የመዳረሻ ቁልፍ"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "የባንክ መረጃ ማስገባት"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "ዓመታዊ የሂሳብ ማስታረቂያ"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "የአገልጋዩ አስተዳዳሪ ባለብዙ ደረጃ ማንነት ማረጋገጫውን ዳግም አስጀምሯል"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "ጭነቱ ተጠናቋል"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "የናሙና መረጃ ተፈጥሯል"

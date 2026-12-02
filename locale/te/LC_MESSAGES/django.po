@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "అవలోకనం"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "సభ్యులు"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "కుటుంబాలు"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "సమూహాలు"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "కార్యక్రమాలు"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "క్లబ్ వార్తలు"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "పనులు"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "విధుల షెడ్యూల్"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "సమావేశాల వివరాలు"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "సభ్యత్వ రుసుములు మరియు ఆర్థిక వ్యవహారాలు"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "పుట్టినరోజులు"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "యాక్సెస్ అందుబాటులో లేదు"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "పుట  దొరకలేదు"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "తాత్కాలికంగా అందుబాటులో లేదు"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "{కర్లీ బ్రేసెస్} లో ఉన్న జాబితా చేయబడిన ప్లేస్‌హోల్డర్‌లు మాత్రమే అనుమతించబడతాయి. ఫార్మాటింగ్, ఆట్రిబ్యూట్‌లు లేదా కోడ్ అనుమతించబడవు."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "క్లబ్ IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "సేవ్ చేసిన IBAN ని ఉంచడానికి ఖాళీగా వదిలేయండి."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "రెండు అక్షరాల ISO దేశ కోడ్‌ను నమోదు చేయండి, ఉదాహరణకు DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1–10 అక్షరాలు, అంకెలు లేదా హైఫన్‌లను ఉపయోగించండి."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "ఖాతాదారు IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "కొత్త మాండేట్ కోసం ఇది అవసరం. సేవ్ చేసిన IBAN ని కొనసాగించడానికి ఖాళీగా వదిలేయండి."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "ఖాతాదారుడితో తక్కువ నోటిఫికేషన్ వ్యవధిని ఒప్పందం కుదుర్చుకోబడింది"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "చెల్లుబాటు అయ్యే మాండేట్ ఉంటేనే దీనిని ఎనేబుల్ చేయండి. సంతకం చేసిన మాండేట్‌ను విడిగా ఉంచండి."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "తిరస్కరించబడిన లేదా తిరిగి వచ్చిన కలెక్షన్‌లతో సహా, అసలు బ్యాంక్ సబ్మిషన్ తేదీని నమోదు చేయండి. XML డౌన్‌లోడ్ చేయడం సబ్మిషన్‌గా పరిగణించబడదు."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "రెండు అక్షరాల ISO దేశ కోడ్‌ను నమోదు చేయండి."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "మాండేట్ తేదీ భవిష్యత్తులో ఉండకూడదు."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "మాండేట్ తేదీ మరియు నేటి మధ్యలో బ్యాంక్ సబ్మిషన్ తేదీని నమోదు చేయండి."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "తక్కువ నోటిఫికేషన్ వ్యవధి కోసం ఒప్పందాన్ని ధృవీకరించండి."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "ఈ మాండేట్ ఇప్పటికే లేఖలు లేదా ఎగుమతులలో ఉపయోగించబడింది. దీని గుర్తింపులో మార్పులు చేయాలంటే ప్రత్యేక మాండేట్ మార్పు ప్రక్రియ అవసరం, ఇక్కడ చేయలేము."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "విరాళాలను ఎంచుకోండి"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "500 కంటే ఎక్కువ కంట్రిబ్యూషన్లను ఎంచుకోవద్దు."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "లేఖలో ఉన్న చెల్లింపు పద్ధతి"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "బ్యాంకు బదిలీ"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA డైరెక్ట్ డెబిట్ / ముందస్తు నోటిఫికేషన్"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "ఈమెయిల్ సబ్జెక్ట్"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "చిన్న ఈమెయిల్ సందేశం"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "సబ్జెక్ట్‌లో లైన్ బ్రేక్స్ ఉండకూడదు."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "ఈమెయిల్ బ్యాచ్‌కు 100 కంటే ఎక్కువ కంట్రిబ్యూషన్లను ఎంచుకోవద్దు."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "ఇప్పటికే ఉపయోగంలో ఉన్న క్రెడిటర్ ఐడెంటిఫైయర్‌ను ఓవర్‌రైట్ చేయలేరు. క్రెడిటర్‌ను మార్చడం అంటే కొత్త మాండేట్‌లు అవసరమవుతాయి."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "ఫైనాన్స్ టెంప్లేట్ అప్‌డేట్ చేయబడింది"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "బ్యాంక్ వివరాలు మరియు లేఖ టెంప్లేట్ సేవ్ చేయబడ్డాయి."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "బ్యాంక్ వివరాలు & లేఖ టెంప్లేట్"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA మాండేట్ అప్‌డేట్ చేయబడింది"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA మాండేట్ నమోదైంది"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA మాండేట్ సేవ్ చేయబడింది."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA మాండేట్‌ను సవరించండి"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA మాండేట్‌ను సృష్టించండి"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "ఎంపిక చేసిన విరాళానికి ఇప్పటికే వేరే చెల్లింపు పద్ధతితో ఒక లేఖ ఉంది. అసలు చెల్లింపు పద్ధతిని ఎంచుకోండి."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "ముందస్తు వీక్షణ"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "విరాళం లేఖలు రూపొందించబడ్డాయి"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "ఇన్వాయిస్ రూపొందించండి"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "మీ సభ్యత్వ రుసుము"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"నమస్కారం,\n"
+"\n"
+"మీ సభ్యత్వ రుసుముకు సంబంధించిన లేఖను ఈ ఈమెయిల్‌కు జతచేశాము. మా క్లబ్‌కు మద్దతు ఇస్తున్నందుకు ధన్యవాదాలు.\n"
+"\n"
+"శుభాకాంక్షలతో,\n"
+"కార్యవర్గం"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "చెల్లించిన విరాళాలకు ఇమెయిల్ పంపలేము."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "ఎంపిక చేసిన విరాళానికి ఇప్పటికే ఈమెయిల్ డెలివరీ ఉంది. లేఖ ఆర్కైవ్‌లో దాని స్థితిని తనిఖీ చేయండి."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "జాబితాలో ఉన్న గ్రహీతలకు పంపడాన్ని ధృవీకరించండి."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "కంట్రిబ్యూషన్ ఈమెయిల్స్ క్యూలో ఉంచబడ్డాయి. వాటి స్థితిని లెటర్ ఆర్కైవ్‌లో తనిఖీ చేయండి."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "ఈమెయిల్ ద్వారా ఇన్వాయిస్‌లు"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "ఈ డెలివరీని మళ్ళీ క్యూలో చేర్చలేము."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "మళ్ళీ పంపడాన్ని ధృవీకరించండి. డెలివరీ స్థితి అనిశ్చితంగా ఉంటే, డూప్లికేట్ ఈమెయిల్స్ వచ్చే అవకాశం ఉంది."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "విరాళం ఇమెయిల్ మళ్ళీ క్యూలో చేర్చబడింది"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "డెలివరీ మళ్ళీ క్యూలో ఉంచబడింది."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "లేఖలు & SEPA ఎగుమతులు"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "విరాళం లేఖ డౌన్‌లోడ్ చేయబడింది"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML ఎగుమతి చేయబడింది"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML ఫైల్‌ను రూపొందించండి"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML మళ్ళీ డౌన్‌లోడ్ చేయబడింది"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "ఫైల్ ఇంకా సమర్పించబడలేదని లేదా బ్యాంక్ ద్వారా పూర్తిగా తిరస్కరించబడిందని నిర్ధారించుకోండి."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "యాప్‌లో SEPA ఎగుమతి రద్దు చేయబడింది"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "యాప్‌లో ఎగుమతిని పక్కన పెట్టబడింది. ఇది బ్యాంక్ సూచనలను రద్దు చేయదు. విరాగాలను మళ్ళీ ఎగుమతి చేయవచ్చు."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "కుటుంబం"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "సంరక్షకులు"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "బృంద నాయకుడు"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "గుంపు"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "పాత్ర (Role)"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "గ్రూప్ సభ్యులు"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA ముందస్తు నోటిఫికేషన్ పంపబడిన అసలు తేదీ. PDFని జనరేట్ చేయడం వల్ల నోటిఫికేషన్ వెళ్లదు."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "ఉన్న కంట్రిబ్యూషన్ లెటర్ లేదా SEPA ఎగుమతి ద్వారా లాక్ చేయబడింది."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "ముగింపు సమయం ప్రారంభ సమయం తర్వాత ఉండాలి."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "పుట్టిన తేదీ భవిష్యత్తులో ఉండకూడదు."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "మొత్తం (amount) రుణాత్మకంగా ఉండకూడదు."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "సరైన కంట్రిబ్యూషన్ సంవత్సరాన్ని నమోదు చేయండి."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "పంపే తేదీ భవిష్యత్తులో ఉండకూడదు."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "చెల్లని సభ్యుడు."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "మొదటి పేరు"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "ఇంటి పేరు"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "పాస్‌వర్డ్"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "కనీసం 12 అక్షరాలు ఉండాలి. ఈ అప్లికేషన్ కోసం ఒక ప్రత్యేకమైన పాస్‌వర్డ్‌ను ఉపయోగించండి."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "పాస్‌వర్డ్‌ను ధృవీకరించండి"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "పాస్‌వర్డ్‌లు సరిపోలడం లేదు."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "సభ్యుడు"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "క్లబ్ లోగో"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG లేదా WebP, గరిష్టంగా 2 MB మరియు 4 మిలియన్ పిక్సెల్‌లు. ట్రాన్స్‌పరెన్సీ అలాగే ఉంటుంది."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: చెల్లుబాటు అయ్యే ఈమెయిల్ చిరునామా లేదు."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "విరాళం ఇమెయిల్ క్యూలో ఉంది"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "విరాళం ఇమెయిల్ మెయిల్ సర్వర్ ద్వారా స్వీకరించబడింది"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "విరాళం ఇమెయిల్ డెలివరీ అనిశ్చితంగా ఉంది"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "విరాళం ఇమెయిల్ పంపబడలేదు"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "విరాళం లేఖలకు సానుకూల మొత్తం అవసరం."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "విరాళం మరియు సభ్యుడు ఒకే క్లబ్‌కు చెందినవారై ఉండాలి."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: పోస్టల్ చిరునామా లేదు."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "మొదట లెటర్ సెట్టింగ్స్‌లో ఖాతాదారుడు, పంపేవారి చిరునామా మరియు క్లబ్ IBANని జోడించండి."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "పూర్తి చేసిన లేఖ చాలా పొడవుగా ఉంది. వచనాన్ని తగ్గించండి లేదా పునరావృతమయ్యే ప్లేస్‌హోల్డర్‌లను తొలగించండి."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA మాండేట్ లేదు."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: యాక్టివ్ మాండేట్ లేదు."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "రుణదాత గుర్తింపు సంఖ్య లేదు."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "లోగో పరిమాణం 2 MB కంటే ఎక్కువగా ఉండకూడదు."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "లోగో 4 మిలియన్ల పిక్సెల్‌ల కంటే ఎక్కువ ఉండకూడదు మరియు ప్రతి వైపు 8192 పిక్సెల్‌ల కంటే ఎక్కువ ఉండకూడదు."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "క్లబ్ లోగో కోసం స్టాటిక్ ఇమేజ్‌ని ఉపయోగించండి."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "సరైన PNG, JPEG లేదా WebP ఫైల్‌ను అప్‌లోడ్ చేయండి. SVG మరియు ఇతర ఫైల్ ఫార్మాట్‌లు అనుమతించబడవు."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "క్లబ్ పేరు"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "పట్టణం / ప్రాంతం"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "పరిపాలన"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "కార్యవర్గం"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "కోశాధికారి"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "కార్యదర్శి"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "కుటుంబ పేరు"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "ఇమెయిల్"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "ఫోన్"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "చిరునామా"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "పుట్టిన తేదీ"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "చేరిన తేదీ"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "సభ్యత్వ సంఖ్య"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "స్థితి"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "క్రియాశీలం"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "పాసివ్"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "క్లబ్ నుండి నిష్క్రమించారు"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "గ్రూప్ పేరు"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "వివరణ"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "శ్రోతలు"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "అన్ని సభ్యులు"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "శీర్షిక"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "ప్రారంభించండి"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "ముగింపు"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "వర్గం"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "సమావేశం"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "శిక్షణ"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "ఈవెంట్"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "ఇతరము"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "అంగీకరించండి"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "బహుశా"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "తిరస్కరించు"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "వార్తా కథనం"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "టాస్క్"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "చెల్లింపు గడువు"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "కేటాయించబడింది"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "పెండింగ్‌లో ఉంది"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "ప్రక్రియలో ఉంది"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "పూర్తయింది"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "ప్రాధాన్యం"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "సాధారణ"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "అధికం"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "మీటింగ్ నిమిషాల నుండి"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "స్వచ్ఛంద సేవా వంతు"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "కేటాయించబడింది"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "తేదీ"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "సమావేశ వివరాలు"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "డ్రాఫ్ట్"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "ఆమోదించబడింది"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "ఆర్కైవ్ చేయబడింది"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "ఫీజు రకం"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "వార్షిక రుసుము (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "మొత్తం (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "విరాళం సంవత్సరం"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "చెల్లించిన తేదీ"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "ముందస్తు నోటిఫికేషన్ పంపిన తేదీ"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "ఖాతాదారుడు / రుణదాత"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "వీధి"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "ఇంటి నంబర్"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "పిన్ కోడ్"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "దేశ కోడ్"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (EEA లో ఐచ్ఛికం)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "రుణదాత గుర్తింపు సంఖ్య"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "సంఖ్య ప్రిఫిక్స్"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "టెంప్లేట్ సబ్జెక్ట్"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "లేఖ టెంప్లేట్"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "ముగింపు మరియు పంపేవారు"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "పునరావృతమయ్యేది (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "మొదటి సేకరణ (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "వన్-ఆఫ్ (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "తుది సేకరణ (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "ఖాతాదారు"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "మాండేట్ రిఫరెన్స్"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "సంతకం చేసిన తేదీ"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "సేకరణ క్రమం"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "ఖాతాదారుని వీధి చిరునామా"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "ఖాతాదారుడి పట్టణం"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "అంగీకరించిన నోటిఫికేషన్ కాలపరిమితి (క్యాలెండర్ రోజులు)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "బ్యాంకుకు చివరిసారి పంపిన సమయం"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "మాండేట్ ఉంది మరియు చురుకుగా ఉంది"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "క్యూలో ఉంది"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "పంపిస్తోంది"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "మెయిల్ సర్వర్ ద్వారా అంగీకరించబడింది"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "పంపబడలేదు"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "డెలివరీ అనిశ్చితంగా ఉంది"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "ఈవెంట్"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "విరాళం"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "ఫీజు రకాలు"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "సరైన IBANని నమోదు చేయండి."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "చెల్లని IBAN పొడవు లేదా SEPA దేశ కోడ్."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "ఈ IBAN లోని నేషనల్ అకౌంట్ భాగంలో కేవలం అంకెలు మాత్రమే ఉండాలి."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN చెక్‌సమ్ చెల్లదు."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "ISO 9362 ఫార్మాట్‌లో BIC అనేది 8 లేదా 11 అక్షరాలను కలిగి ఉంటుంది."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "సరైన క్రెడిటర్ ఐడెంటిఫైయర్‌ను నమోదు చేయండి."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "జర్మన్ క్రెడిటర్ ఐడెంటిఫైయర్ 18 అక్షరాలను కలిగి ఉంటుంది."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "క్రెడిటర్ ఐడెంటిఫైయర్ చెక్‌సమ్ చెల్లదు."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "రిఫరెన్స్‌లకు అనుమతించబడిన 1–35 SEPA అక్షరాలు ఉండాలి (umlauts లేకుండా)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "రిఫరెన్స్‌ల ముందు లేదా చివరన స్పేస్‌లు లేదా స్లాష్‌లు ఉండకూడదు, మరియు // ఉండకూడదు."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "SEPA టెక్స్ట్‌లో చెల్లని అక్షరాలు ఉన్నాయి లేదా %(maximum)s అక్షరాలను మించిపోయింది. పేర్లు, చిరునామాలు మరియు పేమెంట్ రిఫరెన్స్‌లను తనిఖీ చేయండి."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "రుణదాత చిరునామాలో పట్టణం మరియు ISO దేశ కోడ్ ఉండాలి."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ఈ ఎగుమతి ప్రొఫైల్‌కు క్రెడిటర్ ఖాతా కోసం BIC అవసరం."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": చందాను రెండుసార్లు ఎంచుకున్నారు."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "ఒక కంట్రిబ్యూషన్ లేదా దానికి అనుసంధానించబడిన రికార్డులలో ఒకటి మరొక క్లబ్‌కు చెందినది."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": చందాను ఇప్పటికే చెల్లించారు."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": చందాను ఇప్పటికే ఎగుమతి చేశారు. ఉన్న ఫైల్‌ను మళ్ళీ డౌన్‌లోడ్ చేయండి."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": డైరెక్ట్ డెబిట్ మొత్తం €0.01 మరియు €999,999,999.99 మధ్య ఉండాలి."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": గడువు తేదీ భవిష్యత్తులోని TARGET పని దినం అయి ఉండాలి."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": SEPA మాండేట్ లేదు."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "ఈ మాండేట్ వేరొక క్లబ్‌కు చెందినది."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "మాండేట్ నిష్క్రియం చేయబడింది లేదా రద్దు చేయబడింది."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "ఈ వన్-ఆఫ్/ఫైనల్ మాండేట్ ఇప్పటికే ఎగుమతి చేయబడింది."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "ఖాతాదారుడి చిరునామాలో పట్టణం మరియు ISO దేశ కోడ్ ఉండాలి."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "ఈ ఎగుమతి ప్రొఫైల్‌కు ఈ ఖాతా కోసం BIC అవసరం."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "మాండేట్ తేదీ భవిష్యత్తులో ఉంది."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "చివరి బ్యాంక్ సబ్మిషన్ తేదీ చెల్లదు."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "ఈ మాండేట్‌ను కనీసం 36 నెలల నుండి ఉపయోగించలేదు."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "సేకరణ క్రమం చెల్లదు."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "నోటిఫికేషన్ గడువు 1–14 క్యాలెండర్ రోజులు ఉండాలి."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "ముందస్తు నోటిఫికేషన్ పంపే తేదీ లేదు లేదా నోటిఫికేషన్ గడువు తీరలేదు."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "వన్-ఆఫ్/ఫైనల్ మాండేట్‌లో ఒక ఎగుమతికి ఒక కంట్రిబ్యూషన్ మాత్రమే ఉండగలదు."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "కనీసం ఒక పెండింగ్ కంట్రిబ్యూషన్‌ను ఎంచుకోండి."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "ఒక ఎక్స్‌పోర్ట్‌కు 500 కాంట్రిబ్యూషన్ల కంటే ఎక్కువ ఉండకూడదు."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA వాలిడేషన్ స్కీమా లేదు లేదా చెల్లదు. సర్వర్ అడ్మినిస్ట్రేటర్‌ను సంప్రదించండి."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "ఫైల్ DK వాలిడేషన్ స్కీమాకు అనుగుణంగా లేదు. క్రెడిటర్ మరియు మాండేట్ వివరాలను తనిఖీ చేయండి."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "కేటాయించబడలేదు"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s నమోదు"
+msgstr[1] "%(counter)s నమోదులు"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "చాలా ఎక్కువ సైన్-ఇన్ ప్రయత్నాలు జరిగాయి. 15 నిమిషాల తర్వాత మళ్ళీ ప్రయత్నించండి."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "సైన్-ఇన్"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "సైన్ ఇన్ విఫలమైంది"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "సైన్-ఇన్ విఫలమైంది. మీ ఈమెయిల్ మరియు పాస్‌వర్డ్‌ను తనిఖీ చేయండి."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "సైన్-అవుట్"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "చాలా ఎక్కువ ప్రయత్నాలు జరిగాయి. తర్వాత మళ్ళీ ప్రయత్నించండి."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "ఈ ఆహ్వానం చెల్లదు, గడువు ముగిసింది లేదా ఇప్పటికే ఉపయోగించబడింది."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "ఈ ఈమెయిల్ కోసం ఇప్పటికే ఒక ఖాతా ఉంది. ముందుగా సైన్ ఇన్ చేసి, ఆపై ఆహ్వానాన్ని మళ్ళీ తెరవండి."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "ఈ ఈమెయిల్ కోసం ఇప్పటికే ఒక ఖాతా ఉంది. ముందుగా సైన్ ఇన్ చేయండి."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "ఆహ్వానం ఆమోదించబడింది"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "స్వాగతం! మీ యాక్సెస్ సెటప్ చేయబడింది."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "చెల్లించబడింది"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "నవీకరించబడింది"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "సృష్టించబడింది"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s సేవ్ చేయబడింది."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "%(resource)s సవరించు"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "%(resource)s సృష్టించు"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "ఎగుమతి చేసిన విరాగాలను తొలగించలేరు. తగినట్లయితే, ముందుగా యాప్‌లో ఎగుమతిని పక్కన పెట్టండి."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "సభ్యుడు నిష్క్రమించారు"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "తొలగించబడింది"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "మార్పు సేవ్ చేయబడింది."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "ఈ రికార్డు ఇంకా విరాళాల కోసం ఉపయోగించబడుతోంది, కాబట్టి దీనిని తొలగించలేము."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "నిష్క్రమణను నమోదు చేయండి"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "ఆర్కైవ్ చేయండి"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "రికార్డును తొలగించండి"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "ఈవెంట్ స్పందన"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "మీ సమాధానం సేవ్ చేయబడింది."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "టాస్క్ స్థితి నవీకరించబడింది"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "సంప్రదింపు వివరాలు నవీకరించబడ్డాయి"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "సంప్రదింపు వివరాలు సేవ్ చేయబడ్డాయి."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · సంప్రదింపు వివరాలు"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "క్లబ్ సృష్టించబడింది"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "క్లబ్ పేరును నమోదు చేయండి. మీరు రోజుకు మూడు క్లబ్‌ల వరకు సృష్టించవచ్చు."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "మీ క్లబ్‌లు"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "క్లబ్ & యాక్సెస్"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "క్లబ్ లోగో తొలగించబడింది"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "క్లబ్ లోగో తొలగించబడింది."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "క్లబ్ లోగో మార్చబడింది"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "క్లబ్ లోగో సేవ్ చేయబడింది."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "ఆహ్వానం సృష్టించబడింది"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "ఆహ్వానం రద్దు చేయబడింది"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "చివరి అడ్మినిస్ట్రేటర్ యాక్సెస్‌ను కలిగి ఉండాలి."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "యాక్సెస్ పాత్ర (role) నవీకరించబడింది"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "పాత్ర సేవ్ చేయబడింది."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "క్లబ్ యాక్సెస్ రద్దు చేయబడింది"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "క్లబ్ యాక్సెస్ ముగిసింది. వ్యక్తిగత ఖాతా మరియు క్లబ్ డేటా భద్రపరచబడ్డాయి."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "క్లబ్‌లో ప్రవేశ అనుమతిని రద్దు చేయండి"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "చాలా ఎక్కువ ప్రయత్నాలు జరిగాయి. 15 నిమిషాల తర్వాత మళ్ళీ ప్రయత్నించండి."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "పాస్‌వర్డ్ మార్చబడింది"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "పాస్‌వర్డ్ మార్చబడింది. ఇతర సెషన్లు రద్దు చేయబడ్డాయి."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "తప్పు పాస్‌వర్డ్ లేదా టూ-ఫ్యాక్టర్ అథెంటికేషన్ ఇప్పటికే ఎనేబుల్ చేయబడింది."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "టూ-ఫ్యాక్టర్ అథెంటికేషన్ ప్రారంభించబడింది"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "టూ-ఫ్యాక్టర్ అథెంటికేషన్ ఇప్పుడు ప్రారంభించబడింది."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "కోడ్ చెల్లదు. మళ్ళీ ప్రయత్నించండి."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "మీ క్లబ్ పాత్రకు టూ-ఫ్యాక్టర్ అథెంటికేషన్ అవసరం."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "టూ-ఫ్యాక్టర్ అథెంటికేషన్ నిలిపివేయబడింది"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "పాస్‌వర్డ్ లేదా కోడ్ సరైనది కాదు."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "నా ఖాతా"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "పుట్టినరోజు"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "వయస్సు"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "మైల్‌స్టోన్ పుట్టినరోజు"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "అవును"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "పుట్టినరోజులు %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "ఎగుమతి చేయండి (Export) "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "రికార్డులు ఏవీ అందుబాటులో లేవు."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "మొదట ప్రస్తుత క్లబ్ కోసం ఫైల్‌ను ధృవీకరించండి."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "డేటా మారింది. ఫైల్‌ను మళ్ళీ ధృవీకరించండి."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "ఇంపోర్ట్ చేయబడింది"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s సభ్యుడు దిగుమతి చేయబడ్డారు."
+msgstr[1] "%(count)s మంది సభ్యులు దిగుమతి చేయబడ్డారు."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "ఇంపోర్ట్ రద్దు చేయబడింది. ఎటువంటి డేటా ఇంపోర్ట్ చేయబడలేదు. సభ్యుల నంబర్లు మరియు ఇతర వివరాలను మళ్ళీ తనిఖీ చేయండి."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "2 MB కంటే ఎక్కువ పరిమాణం లేని XLSX ఫైల్‌ను ఎంచుకోండి."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "అన్‌ప్యాక్ చేసిన ఫైల్ చాలా పెద్దదిగా ఉంది."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "మీరు ఒకేసారి గరిష్టంగా 1,000 మంది సభ్యులను ఇంపోర్ట్ చేయవచ్చు."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "మొదటి పేరు, చివరి పేరు మరియు సభ్యుని సంఖ్య కాలమ్స్ తప్పనిసరి."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "ఒక ఇంపోర్ట్‌కు 1,000 మంది సభ్యుల కంటే ఎక్కువ ఉండకూడదు."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "వరుస %(line)s: డూప్లికేట్ సభ్యత్వ సంఖ్య."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "వరుస %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "ఫైల్‌లో సభ్యులు ఎవరూ లేరు."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "ఫైల్‌ను చదవలేకపోయాము. సరైన XLSX ఫైల్‌ను ఉపయోగించండి."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "సభ్యులను ఇంపోర్ట్ చేయండి"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "దయచేసి మళ్ళీ ప్రయత్నించండి."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "అభ్యర్థనను సురక్షితంగా ధృవీకరించలేకపోయాము. పేజీని రీలోడ్ చేసి మళ్ళీ ప్రయత్నించండి."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "ఓవర్‌వ్యూకి వెనక్కి"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "రికార్డు అందుబాటులో లేదు."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "ఈ పేజీ ఉనికిలో లేదు లేదా మీకు దీనికి యాక్సెస్ లేదు."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "అప్లికేషన్ ప్రస్తుతం అందుబాటులో లేదు."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "తర్వాత మళ్ళీ ప్రయత్నించండి."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "మీ క్లబ్‌కు స్వాగతం"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "మిమ్మల్ని కలవడం ఆనందంగా ఉంది."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManagerలోకి సైన్ ఇన్ చేయండి."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "ఇమెయిల్ చిరునామా"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "ప్రమాణీకరణ యాప్ కోడ్"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "సైన్ ఇన్ చేయండి"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "పాస్‌వర్డ్ మర్చిపోయారా?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "యాక్సెస్ కావాలా? వ్యక్తిగత ఆహ్వానం కోసం మీ క్లబ్ అడ్మినిస్ట్రేటర్‌ను అడగండి."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "మీ ఈమెయిల్ కోసం ఖాతా ఉంటే, మేము మీకు రీసెట్ లింక్‌ను పంపుతాము."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "అభ్యర్థన లింక్"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "సైన్ ఇన్ పేజీకి వెనక్కి"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "పాస్‌వర్డ్ సేవ్ చేయబడింది."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "మీరు ఇప్పుడు మీ కొత్త పాస్‌వర్డ్‌తో సైన్ ఇన్ చేయవచ్చు."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "కొత్త సంకేతపదం"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "పాస్‌వర్డ్‌ను సేవ్ చేయండి"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "ఈ లింక్ చెల్లదు లేదా గడువు ముగిసింది."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "కొత్త లింక్ కోసం అభ్యర్థించండి"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "మీ ఇన్‌బాక్స్‌ను తనిఖీ చేయండి."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "ఈ ఈమెయిల్ కోసం ఖాతా ఉంటే, మీకు రీసెట్ లింక్ వస్తుంది. మీ స్పామ్ ఫోల్డర్‌ను కూడా తనిఖీ చేయండి."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"మీ OpenClubManager ఖాతా కోసం పాస్‌వర్డ్ రీసెట్ అభ్యర్థించబడింది.\n"
+"\n"
+"ఈ లింక్‌ను ఒక గంటలోపు తెరవండి:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "మీరు కొత్త పాస్‌వర్డ్ కోసం అభ్యర్థించనట్లయితే, మీరు ఏమీ చేయనవసరం లేదు."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "మీ OpenClubManager పాస్‌వర్డ్‌ను రీసెట్ చేయండి"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "మీ వ్యక్తిగత యాక్సెస్"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "క్లబ్‌కు స్వాగతం."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "మీ యాక్సెస్‌ను సెటప్ చేయడానికి మీ ఆహ్వానాన్ని (invitation) ఉపయోగించండి."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "ఆహ్వానాన్ని ఆమోదించండి"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "ఇప్పటికే ఖాతా ఉందా?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "ముందుగా సైన్ ఇన్ చేయండి"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "మరియు ఆపై ఆహ్వాన లింక్‌ను తిరిగి తెరవండి."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "కంటెంట్‌కు వెళ్లండి"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "ప్రధాన నావిగేషన్"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "మెనూ మూసివేయి"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "మీ క్లబ్"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "మీ క్లబ్. మీ డేటా."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "ఓపెన్ సోర్స్ · సెల్ఫ్-హోస్టెడ్"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "సైన్ అవుట్ చేయండి"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "మెనూ తెరవండి"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "కలిసి మరింత సాధించండి."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "ఓపెన్ సోర్స్. మీ హార్డ్‌వేర్‌పై. మీ చేతుల్లో."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "మీ క్లబ్ పాత్రకు టూ-ఫ్యాక్టర్ అథెంటికేషన్ అవసరం. క్లబ్ డేటాను యాక్సెస్ చేయడానికి దానిని సెటప్ చేయండి."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "టూ-ఫ్యాక్టర్ అథెంటికేషన్"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "ఇంకా ప్రారంభించబడలేదు"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "మీ అథెంటికేటర్ యాప్ నుండి వచ్చే అదనపు కోడ్ మీ యాక్సెస్‌ను రక్షిస్తుంది."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "మీ సైన్-ఇన్ రెండవ దశ (second factor) ద్వారా రక్షించబడింది."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "టూ-ఫ్యాక్టర్ అథెంటికేషన్‌ను నిలిపివేయండి"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "ప్రస్తుత పాస్‌వర్డ్"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "నిలిపివేయి"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "అథెంటికేటర్ సెటప్ కోసం QR కోడ్"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "మీ ఆథెంటికేటర్ యాప్‌తో కోడ్‌ను స్కాన్ చేయండి. సెటప్ కీని సురక్షితమైన చోట ఉంచండి."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "సెటప్ కీ"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "కాపీ చేయబడింది"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "దయచేసి కాపీ చేయండి"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "కాపీ చేయండి"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "ఆరు అంకెల కోడ్"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "యాక్టివేషన్‌ను ధృవీకరించండి"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "ప్రామాణీకరణ యాప్‌ను సెటప్ చేయండి"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "పాస్‌వర్డ్ మార్చండి"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "మీ పాస్‌వర్డ్‌ను మార్చడం వల్ల మీ ఇతర సెషన్లు రద్దవుతాయి."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "నా సభ్యత్వాలు & కుటుంబం"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "సంప్రదింపు వివరాలను సవరించండి"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "మనల్ని కలిపే చిన్న చిన్న క్షణాలు"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "%(value0)s యొక్క వార్షిక అవలోకనం."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "సంవత్సరం"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "పుట్టినరోజులను ఫిల్టర్ చేయండి"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "అన్ని పుట్టినరోజులు"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "మైల్‌స్టోన్ పుట్టినరోజులు"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "చూపించు"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "మైలురాయి"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "వయస్సు %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "%(value0)s సార్లు"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s పుట్టినరోజులు"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "పుట్టినరోజుల వివరాలు నమోదు చేయబడలేదు"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "సభ్యుల నిర్వహణలో పుట్టిన తేదీలను జోడించండి."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "ఒకే ఖాతా. మీ క్లబ్‌లన్నీ."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "క్లబ్‌ను ఎంచుకోండి"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "తెరవండి"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "మీకు ఇంకా క్లబ్ కేటాయించబడలేదు. ఆహ్వానాన్ని అంగీకరించండి లేదా మీ క్లబ్‌ను సృష్టించండి."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "కొత్త క్లబ్‌ను సృష్టించండి"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "క్లబ్‌ను సృష్టించండి"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "స్వాగతం"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "నమస్కారం, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "మిమ్మల్ని ఇక్కడ చూడటం సంతోషంగా ఉంది. మీ క్లబ్ యొక్క సంక్షిప్త సమాచారం ఇక్కడ ఉంది."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "సభ్యుడిని జోడించు"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "నా సభ్యత్వాలు"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s కొత్తవి"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "గత 30 రోజులలో"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "క్లబ్‌లో కలిసి ఉండటం"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "రాబోయే ఈవెంట్‌లు"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "తదుపరి ఈవెంట్ %(value0)s నాడు"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "ఉమ్మడి అనుభవాల కోసం గది"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "పెండింగ్‌లో ఉన్న పనులు"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "ముఖ్యమైనవన్నీ ఒకే చోట"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "బకాయి సభ్యత్వ రుసుములు"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "చెల్లింపు కోసం వేచి ఉంది"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "కలిసి"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "మీ గ్రూపులు"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "పాల్గొనండి. కలిసి రండి."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "అన్ని ఈవెంట్‌లు"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "ఇంకా ఎటువంటి ఈవెంట్‌లు లేవు"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "మీ తదుపరి ఉమ్మడి క్షణం ఇక్కడే మొదలవుతుంది."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "ఈవెంట్‌ను సృష్టించండి"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "టాస్క్‌ల క్లుప్త సమాచారం"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "అన్ని పనులు"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "%(value0)s ను పూర్తయినట్లు గుర్తించు"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "అధిక ప్రాధాన్యత"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "అన్నీ పూర్తయ్యాయి"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "మీ తదుపరి పనులు ఇక్కడ కనిపిస్తాయి."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "మీ క్లబ్ నుండి వార్తలు"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "అన్ని వార్తలు"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "ఇక్కడ కనెక్ట్ అయి ఉండండి"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "మీ క్లబ్ కోసం వార్తలు మరియు సమాచారం."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "వార్తలను ప్రచురించండి"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "రాబోయే పుట్టినరోజులు"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "పుట్టినరోజులు నమోదు చేయబడిన తర్వాత ఇక్కడ కనిపిస్తాయి."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "క్లబ్ ఆర్థిక లావాదేవీలు"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "నమోదు చేయబడిన చెల్లింపులు అందుకున్నారు"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "విరాళాలను నిర్వహించండి"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "నేను & నా కుటుంబం"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "సంప్రదింపు వివరాలను నిర్వహించండి"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "సభ్యుడు క్లబ్ నుండి వెళ్లిపోయినట్లుగా మార్క్ చేయబడతారు. ఉన్న డేటా అలాగే ఉంటుంది."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "సమావేశ నిమిషాలు (Meeting minutes) ఆర్కైవ్‌కు తరలించబడతాయి."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "ఈ రికార్డు శాశ్వతంగా తొలగించబడుతుంది. దీనికి అనుసంధానించబడిన డేటా కూడా తొలగించబడవచ్చు."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "రద్దు చేయండి"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "చివరిగా నవీకరించబడిన తేదీ %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "సవరించు"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "ప్రతిస్పందనలు"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s హాజరవుతున్నారు"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s బహుశా"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s తిరస్కరించబడింది"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "ప్రతిస్పందించడానికి మీ ఖాతాను సభ్యత్వంతో అనుసంధానించాలి."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "స్థితిని మార్చు"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "సేవ్ చేయండి"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "కుటుంబ సభ్యులు"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "మీటింగ్ నిమిషాల నుండి టాస్క్‌లు"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "టాస్క్ సృష్టించండి"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "ఈ నిమిషాలకు (minutes) ఇంకా ఎటువంటి పనులు అనుసంధానించబడలేదు."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "మార్పుల చరిత్ర"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "సభ్యుల జాబితాకు వెనక్కి"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "ఉన్న సభ్యుల జాబితాలను సురక్షితంగా ఇంపోర్ట్ చేయండి."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel టెంప్లేట్‌ను డౌన్‌లోడ్ చేయండి"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s సభ్యులు ధృవీకరించబడ్డారు"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "ఇంకా ఎటువంటి డేటా ఇంపోర్ట్ చేయబడలేదు. ప్రివ్యూని తనిఖీ చేసి ఇంపోర్ట్‌ను ధృవీకరించండి."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "పేరు"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "సంఖ్య"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "%(value0)s సభ్యులను ఇంపోర్ట్ చేయండి"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel ఫైల్‌ను ఎంచుకోండి"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "టెంప్లేట్ లేదా ఈ కాలమ్స్‌తో ఉన్న XLSX ఫైల్‌ను ఉపయోగించండి"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "మరియు"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". YYYY-MM-DD తేదీలను ఉపయోగించండి. 1,000 మంది సభ్యులు మరియు ఫైల్ 2 MB మించకూడదు."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "సభ్యుల జాబితా (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "ఫైల్‌ను ధృవీకరించండి"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "లోపాలు తలెత్తితే, మొత్తం ఇంపోర్ట్ రద్దు చేయబడుతుంది. ఆ తర్వాత మీరు “Club & access” కింద వ్యక్తులను ఆహ్వానించవచ్చు."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "మీ క్లబ్, చక్కగా నిర్వహించబడింది"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " “%(value0)s” కోసం"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "దిగుమతి చేయి"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "%(value0)s సృష్టించు"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "ఆర్థిక నిర్వహణ"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA మాండేట్‌లు"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "లేఖలు & ఎగుమతులు"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "%(value0)s కోసం వెతుకు …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "%(value0)s కోసం వెతుకు"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "స్థితిని ఫిల్టర్ చేయండి"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "అన్ని స్టేటస్‌లు"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "వెతుకు"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "రీసెట్"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s సభ్యుడు"
+msgstr[1] "%(counter)s మంది సభ్యులు"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "ఎంపిక"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "తేదీ & సమయం"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "సమయ స్లాట్"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "రచయిత"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "మొత్తం"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "వార్షిక రుసుము"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "చర్యలు"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s %(value1)s కోసం విరాళాన్ని ఎంచుకోండి"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA ఎగుమతి చేయబడింది"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "%(value0)s తెరవు"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "మొత్తం %(pages)s పేజీలలో %(current)sవ పేజీ · %(counter)s నమోదు"
+msgstr[1] "మొత్తం %(pages)s పేజీలలో %(current)sవ పేజీ · %(counter)s నమోదులు"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "మునుపటి"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "తదుపరి"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "సరిపోలే రికార్డులు ఏవీ లేవు"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "ఇక్కడి నుండి ప్రారంభించండి"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "వేరే సెర్చ్ ప్రయత్నించండి లేదా ఫిల్టర్లను రీసెట్ చేయండి."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "రికార్డులు సృష్టించబడిన తర్వాత, మీరు వాటిని ఇక్కడ చూడవచ్చు."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "ఈ వ్యక్తికి %(value0)s కి యాక్సెస్ వెంటనే నిలిపివేయబడుతుంది. వారి వ్యక్తిగత ఖాతా, ఇతర క్లబ్‌ల యాక్సెస్ మరియు ఇప్పటికే ఉన్న క్లబ్ డేటా అలాగే ఉంటాయి. యాక్సెస్‌ను పునరుద్ధరించడానికి కొత్త ఆహ్వానం అవసరం."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "మీ క్లబ్"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "క్లబ్‌లను నిర్వహించండి"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "మీ క్లబ్ కోసం ఒక పరిచయ చిహ్నం – నావిగేషన్, క్లబ్ ఎంపిక మరియు PDF ఎగుమతులలో కనిపిస్తుంది."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "కొత్త విరాళాల లేఖలు ప్రస్తుత లోగోను ఉపయోగిస్తాయి. అంతకుముందు రూపొందించిన లేఖలు వాటి అసలు రూపాన్ని కలిగి ఉంటాయి."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "లోగోను సేవ్ చేయి"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "లోగోను తొలగించండి"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "ఆహ్వానం సిద్ధంగా ఉంది"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "ఈ లింక్ ఇప్పుడు మాత్రమే చూపబడుతుంది. ఇది ఏడు రోజుల వరకు చెల్లుబాటు అవుతుంది మరియు ఒకసారి మాత్రమే ఉపయోగించవచ్చు. దీనిని ఆహ్వానించబడిన వ్యక్తితో మాత్రమే పంచుకోండి."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "ఆహ్వాన లింక్"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "వ్యక్తిగత ఆహ్వానం కోసం QR కోడ్"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "ఆహ్వాన యాక్సెస్"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "కొత్త ఖాతాలను వ్యక్తిగత ఆహ్వానం ద్వారా మాత్రమే సృష్టించగలరు."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "ఆహ్వాన లింక్‌ను సృష్టించండి"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "పెండింగ్‌లో ఉన్న ఆహ్వానాలు"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · %(value1)s వరకు"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "రద్దు చేయండి"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "పెండింగ్‌లో ఉన్న ఆహ్వానాలు ఏవీ లేవు."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "క్లబ్ యాక్సెస్"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "వ్యక్తి"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "యాక్సెస్"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "%(value0)s కోసం పాత్ర"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "ప్రవేశ అనుమతిని రద్దు చేయండి"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "యాక్టివిటీ లాగ్"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "చివరి 50 చర్యలు. కంటెంట్, పాస్‌వర్డ్‌లు మరియు ఆహ్వాన లింక్‌లు ఇక్కడ నిల్వ చేయబడవు."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "ఇంకా ఎటువంటి కార్యకలాపాలు లేవు."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "దయచేసి మళ్ళీ ప్రయత్నించండి. మీ అభ్యర్థనను ప్రస్తుతం ప్రాసెస్ చేయలేకపోతున్నాము."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "ఓవర్‌వ్యూని తెరవండి లేదా మునుపటి పేజీని రీలోడ్ చేయండి."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "రిఫరెన్స్"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "క్లబ్ ఆర్థిక లావాదేవీలకు వెనక్కి"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "చివరి 100 లేఖలు మరియు ఎగుమతులు. సేవ్ చేసిన ఫైల్‌లను మళ్ళీ డౌన్‌లోడ్ చేయండి."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "విరాళం లేఖలు"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "సృష్టించబడింది"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "పత్రం"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "ఈమెయిల్ డెలివరీ"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF డౌన్‌లోడ్ చేయండి"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "మళ్ళీ క్యూలో ఉంచండి"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP అంగీకారం అంటే సందేశం అందిందని అర్థం కాదు. స్థితిపై సందేహం ఉంటే, ముందుగా మెయిల్ బాక్స్ లేదా మెయిల్ సర్వర్‌ను తనిఖీ చేయండి. గ్రహీత, సందేశం మరియు PDF మారవు."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "మళ్ళీ పంపండి; స్థితి అనిశ్చితంగా ఉంటే డూప్లికేట్ ఈమెయిల్స్ వచ్చే అవకాశం ఉంది."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "ఇంకా ఎటువంటి లేఖలు రూపొందించబడలేదు."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA ఎగుమతులు"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s డైరెక్ట్ డెబిట్లు · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "యాప్‌లో పారవేసినవి"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML డౌన్‌లోడ్ చేయండి"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "యాప్‌లో ఎగుమతిని పక్కన పెట్టండి"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "ఇది బ్యాంకులో డైరెక్ట్ డెబిట్‌ను రద్దు చేయదు. ఇప్పటికే సమర్పించిన ఫైళ్లను మళ్ళీ సమర్పించవద్దు."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "ఫైల్ సమర్పించబడలేదు లేదా బ్యాంక్ ద్వారా పూర్తిగా తిరస్కరించబడింది."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "ఇంకా ఎటువంటి SEPA ఎగుమతులు సృష్టించబడలేదు."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA డైరెక్ట్ డెబిట్ · కోర్"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "వ్యక్తిగత విరాళాల లేఖలు"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "ధృవీకరించండి, డౌన్‌లోడ్ చేయండి మరియు ఆపై మీ బ్యాంకింగ్ అప్లికేషన్ ద్వారా సమర్పించండి."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "ప్రతి విరాళానికి ఒక వ్యక్తిగత ఈమెయిల్ మరియు దానికి సంబంధించిన PDF జత చేయబడింది."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "ప్రతి కంట్రిబ్యూషన్‌కు ఒక లేఖ, ఇవన్నీ కలిపి ఒకే PDF ఫైల్‌లో ఉంటాయి."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "బ్యాంక్ వివరాలు & టెంప్లేట్"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Format pain.008.001.08 · Euro · CORE · structured addresses. సమర్పణ గడువులను మరియు ఫార్మాట్ ఆమోదాన్ని మీ బ్యాంకుతో ధృవీకరించుకోండి. ప్రీ-నోటిఫికేషన్లు ఇప్పటికే పంపబడి ఉండాలి. ఎగుమతి అనేది డబ్బును సేకరించదు లేదా చెల్లింపును నమోదు చేయదు."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "పంపే ముందు ఇమెయిల్ చిరునామాలు, సబ్జెక్ట్ మరియు సందేశాన్ని సమీక్షించండి. ప్రతి ఇమెయిల్ ఈ సభ్యుని లేఖను మాత్రమే కలిగి ఉంటుంది. ఇప్పటికే పంపినవి మళ్ళీ సృష్టించబడవు."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "టెంప్లేట్ సభ్యుల వివరాలతో నింపబడింది. ఇప్పటికే ఉన్న లేఖలు వాటి నంబర్ మరియు కంటెంట్‌ను కలిగి ఉంటాయి. PDFని జనరేట్ చేయడం వల్ల ముందస్తు నోటిఫికేషన్ వెళ్లదు."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "అన్నీ ఎంచుకో"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "ఎంపికను తుడిచివేయి"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "స్వీకర్తలను సమీక్షించండి"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "నేను గ్రహీతలను సమీక్షించాను మరియు ఈ ఈమెయిల్స్‌ను PDF అటాచ్‌మెంట్లతో పంపాలనుకుంటున్నాను."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "ఎగుమతిని ధృవీకరించండి"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "ముందుచూపును చూపించు"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML ఫైల్‌ను డౌన్‌లోడ్ చేయండి"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "పంపడానికి ఈమెయిల్‌లను క్యూలో ఉంచండి"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "లేఖలను PDF రూపంలో రూపొందించండి"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "ఎగుమతి చేయడానికి సిద్ధంగా ఉంది"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "నేరుగా ఖాతా నుంచి వసూళ్లు"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "మొత్తం విలువ"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "రుణదాత"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "ఖాతా"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "సేకరణ తేదీ"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "మాండేట్"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "ఫైల్ DK స్కీమా ప్రకారం ధృవీకరించబడింది. ఇది బ్యాంక్-నిర్దిష్ట నియమాలను లేదా ఖాతా అందుబాటులో ఉందో లేదో నిర్ధారించదు."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "లేఖ ముసాయిదా · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · %(value1)s గడువు"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "ముందస్తు నోటిఫికేషన్: %(value0)s అనేది %(value2)s ఖాతా (%(value3)s) నుండి %(value1)s నాడు వసూలు చేయబడుతుంది."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "రుణదాత గుర్తింపు సంఖ్య: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "మాండేట్ రిఫరెన్స్: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "%(value0)s కి బదిలీ చేయండి"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "పేమెంట్ రిఫరెన్స్: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "మ్యాండేట్‌లకు తిరిగి వెళ్ళు"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "నిజంగా మంజూరు చేయబడిన SEPA CORE డైరెక్ట్ డెబిట్ మాండేట్ వివరాలు."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "మాండేట్‌ను సేవ్ చేయి"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "బ్యాంక్ వివరాలు మరియు వసూలు అనుమతులు సురక్షితమైన చోట భద్రపరచబడ్డాయి."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "మాండేట్‌ను సృష్టించు"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "నిష్క్రియం"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "ఇంకా ఎటువంటి ఆదేశాలు (mandates) లేవు"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "డైరెక్ట్ డెబిట్ ద్వారా విరాగాలను సేకరించడానికి సంతకం చేసిన మాండేట్‌ను నమోదు చేయండి."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "ఒక పంపేవారు, ఒక టెంప్లేట్. మీ క్లబ్ కోసం వ్యక్తిగత లేఖలు."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "విరాళాల లేఖలు మరియు SEPA ఎగుమతుల కోసం బ్యాంక్ వివరాలు ఉపయోగించబడతాయి."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "క్లబ్ IBAN సేవ్ చేయబడింది."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "టెంప్లేట్ ప్లేస్‌హోల్డర్‌లు"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "కేవలం టెక్స్ట్ మరియు ఈ ప్లేస్‌హోల్డర్‌లు మాత్రమే అనుమతించబడతాయి. ఉన్న అక్షరాలు వాటి అసలు టెంప్లేట్‌లోనే ఉంటాయి."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "టెంప్లేట్‌ను సేవ్ చేయండి"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "భాషను ఎంచుకోండి"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "లైట్ మోడ్‌ను ఎనేబుల్ చేయండి"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "డార్క్ మోడ్‌ను ఎనేబుల్ చేయండి"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "డార్క్ మోడ్"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "మీ క్లబ్‌ను సెటప్ చేయండి"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "మీ ఖాతా సిద్ధంగా ఉంది. ఇప్పుడే టూ-ఫ్యాక్టర్ అథెంటికేషన్‌ను ప్రారంభించండి."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "మీ పాస్‌వర్డ్‌ను ఎంచుకోండి. తర్వాత, ఆథెంటికేటర్ యాప్‌తో మీ ఖాతాను సురక్షితం చేసుకోండి."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "ఖాతాను సెటప్ చేయండి"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "ఈ సెటప్ లింక్ ఒక గంట వరకు మాత్రమే చెల్లుబాటు అవుతుంది మరియు ఒకసారి మాత్రమే ఉపయోగించవచ్చు."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "పాస్‌కీతో సైన్ ఇన్ చేయండి"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "పాస్‌కీలు"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "పాస్‌కీ మీకు పాస్‌వర్డ్ లేకుండా సైన్ ఇన్ చేయడానికి అనుమతిస్తుంది. YubiKeyని ఉపయోగించడానికి, మీ బ్రౌజర్‌లో “Security key”ని ఎంచుకుని సూచనలను అనుసరించండి."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ఈ పాస్‌కీని తొలగించడానికి, ముందుగా మరొక పాస్‌కీని లేదా అథెంటికేటర్ యాప్‌ను సెటప్ చేయండి."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "“%(name)s” తొలగించండి"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "తొలగింపును నిర్ధారించండి"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "మీ పాస్‌కీలను నిర్వహించడానికి, సైన్ అవుట్ అయ్యి మళ్ళీ పాస్‌కీతో సైన్ ఇన్ చేయండి. ఆ తర్వాత ఐదు నిమిషాల లోపు “My account”ను తెరవండి."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "పాస్‌కీ పేరు"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "ఉదాహరణకు నా కీ రింగ్‌పై ఉన్న YubiKey"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "పాస్‌కీని జోడించండి"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "ఈ బ్రౌజర్ ఈ పేజీలో పాస్‌కీలను ఉపయోగించలేదు. పాస్‌కీలను సపోర్ట్ చేసే బ్రౌజర్‌లో HTTPS అడ్రస్‌ను తెరవండి."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "పాస్‌కీని ధృవీకరించడానికి మీ బ్రౌజర్ సూచనలను అనుసరించండి."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "పాస్‌కీ ధృవీకరించబడలేదు. మీరు మళ్ళీ ప్రయత్నించవచ్చు."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "ఈ పాస్‌కీ ఇప్పటికే మీ ఖాతాకు రిజిస్టర్ చేయబడింది."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "ఈ పరికరం కోరబడిన పాస్‌కీకి మద్దతు ఇవ్వదు. PIN లేదా బయోమెట్రిక్ వెరిఫికేషన్‌తో కూడిన FIDO2 సెక్యూరిటీ కీని ప్రయత్నించండి."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "ఏదో తప్పు జరిగింది. పేజీని రీలోడ్ చేసి మళ్ళీ ప్రయత్నించండి."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "పాస్‌కీలను ఉపయోగించడానికి మీ బ్రౌజర్‌లో జావాస్క్రిప్ట్‌ను ఎనేబుల్ చేయండి."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "మీ క్లబ్ పాత్రకు టూ-ఫ్యాక్టర్ అథెంటికేషన్ అవసరం. క్లబ్ డేటాను యాక్సెస్ చేయడానికి పాస్‌కీ లేదా అథెంటికేటర్ యాప్‌ను సెటప్ చేయండి."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "అథెంటికేటర్ యాప్"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "మీరు మీ పాస్‌వర్డ్ మరియు మీ యాప్ నుండి వచ్చే కోడ్‌తో సైన్ ఇన్ చేయవచ్చు."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "ప్రామాణీకరణ యాప్‌ను నిలిపివేయండి"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "మీ పాస్‌వర్డ్‌ను ఎంచుకోండి. తదుపరి దశలో, పాస్‌కీ లేదా ఆథెంటికేటర్ యాప్‌తో మీ ఖాతాను సురక్షితం చేసుకోండి."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "ప్రస్తుత పాస్‌వర్డ్ తప్పు."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "పాస్‌కీ సైన్-ఇన్"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "పాస్‌కీ జోడించబడింది"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "పాస్‌కీ సేవ్ చేయబడింది."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "పాస్‌కీ తొలగించబడింది."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "అథెంటికేటర్ కోడ్ చెల్లదు. దయచేసి కొత్త కోడ్‌ని ఉపయోగించండి."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "మీ సెక్యూరిటీ కీలను నిర్వహించడానికి పాస్‌కీతో మళ్ళీ సైన్ ఇన్ చేయండి."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "మీరు ఇప్పటికే సైన్ ఇన్ అయ్యారు."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "80 అక్షరాల వరకు పేరును నమోదు చేయండి."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "పాస్‌కీ సేవ్ చేయబడింది. మీ కొత్త పాస్‌కీతో సైన్ ఇన్ చేయండి."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "పాస్‌కీ తొలగించబడింది"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "పాస్‌కీ తొలగించబడింది. దయచేసి మళ్ళీ సైన్ ఇన్ చేయండి."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "ఈ అడ్రస్‌లో పాస్‌కీ సైన్-ఇన్ అందుబాటులో లేదు."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "పాస్‌కీ సైన్-ఇన్ విఫలమైంది. దయచేసి మళ్ళీ ప్రయత్నించండి."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "పాస్‌కీని సెటప్ చేయలేకపోయాము. దయచేసి మళ్ళీ ప్రయత్నించండి."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "ముందుగా మరొక పాస్‌కీ లేదా ఆథెంటికేటర్ యాప్‌ను సెటప్ చేయండి."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "అథెంటికేటర్ యాప్‌ను సెటప్ చేయడానికి పాస్‌కీతో మళ్ళీ సైన్ ఇన్ చేయండి."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "మీ సైన్-ఇన్‌ను ధృవీకరించండి"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "మీ అథెంటికేటర్ యాప్ నుండి ప్రస్తుత ఆరు అంకెల కోడ్‌ను నమోదు చేయండి."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "వేరే ఖాతాను ఉపయోగించండి"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "ఈ ఖాతాలోకి సైన్ ఇన్ చేయడానికి పాస్‌కీని ఉపయోగించండి."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "మీ సైన్-ఇన్ ప్రయత్నం గడువు ముగిసింది. మీ ఈమెయిల్ మరియు పాస్‌వర్డ్‌ను మళ్ళీ నమోదు చేయండి."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "క్లబ్ ఖాతా IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "EUR వంటి మూడు అక్షరాల కరెన్సీ కోడ్‌ను నమోదు చేయండి."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "బ్యాంక్ ఎగుమతి (CSV లేదా CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "గరిష్టంగా 5 MB మరియు 10,000 లావాదేవీలు. సిఫార్సు చేయబడిన ఫార్మాట్: బుక్ చేసిన లావాదేవీల కోసం CAMT V8 XML."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "ఫైల్ 5 MB లేదా అంతకంటే తక్కువ పరిమాణంలో ఉండాలి."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "దశాంశ సంఖ్యను వేరు చేయడానికి"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "కామా: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "వ్యవధి: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "అందించబడలేదు"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "మొత్తం నిలువు వరుసను లేదా డెబిట్ మరియు క్రెడిట్ నిలువు వరుసలను రెండింటినీ మ్యాప్ చేయండి."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "ప్రతి CSV నిలువును కేవలం ఒక ఫీల్డ్‌కు మాత్రమే మ్యాప్ చేయవచ్చు."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "విభజించిన మొత్తాలతో సహా ప్రస్తుత కేటాయింపులను మార్చడం"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "ఒకేసారి 500 లావాదేవీలను ఎంచుకోండి."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "గుర్తుతో మొత్తాన్ని విభజించండి"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "భవిష్యత్తు లావాదేవీల కోసం నియమంగా సేవ్ చేయండి"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "సరిపోల్చడానికి అదనపు టెక్స్ట్ (ఐచ్ఛికం)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "ఉదాహరణకు, ఒకే సరఫరాదారు నీటి బిల్లులు కూడా తీసుకుంటే, \"విద్యుత్\" అని నమోదు చేయండి. ఈ నియమం మీకు నిర్ధారించడానికి ఒక వర్గాన్ని సూచిస్తుంది."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "బ్యాంక్ స్టేట్‌మెంట్ లేదా బ్యాలెన్స్ రుజువు"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "స్టేట్‌మెంట్‌లో ఖాతా"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "ఖాతాలో నమోదు చేసిన తేదీ"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "విలువ తేదీ"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "ప్రత్యేక క్రెడిట్ నిలువు వరుస"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "ప్రత్యేక డెబిట్ నిలువు వరుస"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "కరెన్సీ"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "లావాదేవీకి సంబంధించిన వ్యక్తి"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "కంట్రాపార్టీ IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "చెల్లింపు సూచన"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "లావాదేవీ వివరణ"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "బ్యాంక్ సూచన"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "సమగ్ర సూచన"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "బ్యాంక్ వర్గం"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "చెల్లని మొత్తం. దశాంశాన్ని మరియు నిలువు వరుసల మ్యాపింగ్‌ను తనిఖీ చేయండి."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "చెల్లని మొత్తం."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "మొత్తం చాలా పెద్దది."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "చెల్లని తేదీ. మద్దతు ఉన్న ఫార్మాట్‌లు DD.MM.YYYY, DD.MM.YY, YYYY-MM-DD మరియు DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "ఈ CSV క్యారెక్టర్ ఎన్‌కోడింగ్ మద్దతు లేదు."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "CSV లేదా CAMT XML ఫైల్‌ను అప్‌లోడ్ చేయండి."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV ఫైల్‌లో 80 కంటే ఎక్కువ నిలువు వరుసలు ఉండకూడదు, మరియు ఒక హెడర్ రో ఉండాలి."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV వరుసలలో వేర్వేరు సంఖ్యలో నిలువు వరుసలు ఉన్నాయి."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "CSV ఫీల్డ్ చాలా పొడవుగా ఉంది."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "మీరు ఒకేసారి 10,000 లావాదేవీలను దిగుమతి చేసుకోవచ్చు."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV ఫైల్ ఖాళీగా ఉంది లేదా చెల్లదు."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV ఫైల్‌లో ఎటువంటి లావాదేవీలు లేవు."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "స్టేట్‌మెంట్‌లో పేర్కొన్న ఖాతా, ఎంచుకున్న క్లబ్ ఖాతాతో సరిపోలడం లేదు."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "కరెన్సీ క్లబ్ ఖాతాతో సరిపోలడం లేదు."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "డెబిట్ మరియు క్రెడిట్ మొత్తాలు సానుకూలంగా ఉండాలి. ఒకే వైపున మాత్రమే మొత్తం ఉండగలదు."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV వరుస %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "చెల్లని లేదా సురక్షితం కాని XML. DTDలు మరియు బాహ్య సంస్థలు అనుమతించబడవు."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "బుక్ చేసిన లావాదేవీల CAMT.053 V2 లేదా V8 XML ఎగుమతిని ఎంచుకోండి."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT ఫైల్‌లో మొత్తం లేదు."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT స్టేట్‌మెంట్‌లో వేరే కరెన్సీ ఉంది."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT మొత్తాలకు ముందు ప్లస్ లేదా మైనస్ గుర్తు ఉండకూడదు."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMT డెబిట్ లేదా క్రెడిట్ సూచిక లేదు లేదా అస్పష్టంగా ఉంది."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT ఫైల్‌లో బ్యాంక్ స్టేట్‌మెంట్ లేదు."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT ఫైల్‌లో మరొక ఖాతా ఉంది. ప్రతి క్లబ్ ఖాతాను విడిగా దిగుమతి చేయండి."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT ఫైల్‌లో బుక్ చేయని లావాదేవీలు ఉన్నాయి. కేవలం బుక్ చేయబడిన లావాదేవీలను మాత్రమే ఎగుమతి చేయండి."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "ఒక CAMT బ్యాచ్‌లో వ్యక్తిగత మొత్తాలు లేవు. ఒక వివరణాత్మక ఎగుమతిని ఉపయోగించండి."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "ఒక CAMT లైన్ ఐటమ్ వేరే కరెన్సీని ఉపయోగిస్తుంది."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "ఒక CAMT లైన్ ఐటమ్‌లో ప్రతికూల మొత్తం ఉంది."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMT డెబిట్ లేదా క్రెడిట్ సూచిక చెల్లదు."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT లైన్ అంశాలు బుక్ చేసిన మొత్తానికి సమానం కాదు."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT ఫైల్‌లో బుక్ చేయబడిన లావాదేవీలు ఏవీ లేవు."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "బ్యాంక్ లావాదేవీలు & వార్షిక సర్దుబాటు"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "ఈ క్లబ్ ఖాతా ఇప్పటికే ఉంది."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "సృష్టించబడిన క్లబ్ ఖాతా"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "క్లబ్ ఖాతాను జోడించండి"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "లావాదేవీ వివరాల పేజీలో విభజించిన లావాదేవీలను సవరించండి."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "త్వరిత కేటాయింపును ఉపయోగించి బ్యాంక్ లావాదేవీలను వర్గీకరించండి"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "వర్గీకరించబడిన లావాదేవీలు: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "ప్రస్తుతం ఉన్న పనులు: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "ఫైల్ ఖాళీగా ఉంది లేదా చాలా పెద్దది."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "బ్యాంక్ దిగుమతి యొక్క ముసాయిదా సృష్టించబడింది"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "ఈ ఫైల్ ఇప్పటికే అప్‌లోడ్ చేయబడింది. మీరు దాని ప్రస్తుత దిగుమతిని సమీక్షించవచ్చు."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "బ్యాంక్ ఎగుమతిని అప్‌లోడ్ చేయండి"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "అందుబాటులో ఉంటే, బుక్ చేసిన లావాదేవీల CAMT V8 XML ఎగుమతిని ఎంచుకోండి. మీరు వాటి నిలువు వరుసలను మ్యాప్ చేయడం ద్వారా CSV-CAMT V2/V8 మరియు CSV-MT940 లను కూడా దిగుమతి చేసుకోవచ్చు. సాధారణ టెక్స్ట్ MT940 మద్దతు లేదు."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "ఈ ఫైల్ ఇప్పటికే దిగుమతి చేయబడింది."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "బ్యాంక్ దిగుమతి నిలువు వరుస మ్యాపింగ్ నిర్ధారించబడింది"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "మీరు దిగుమతి చేయాలనుకుంటున్న లావాదేవీలను నిర్ధారించండి."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "మొదట CSV నిలువు వరుస మ్యాపింగ్‌ను నిర్ధారించండి."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "ప్రివ్యూ మార్చబడింది. దాన్ని సమీక్షించి, మళ్లీ నిర్ధారించండి."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "బ్యాంక్ లావాదేవీలు దిగుమతి చేయబడ్డాయి"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "దిగుమతి చేసిన లావాదేవీలు: %(count)s. సాధ్యమయ్యే నకిలీ రికార్డులు దాటవేయబడ్డాయి: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "బ్యాంక్ దిగుమతిని సమీక్షించడం"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "అసలైన బ్యాంక్ ఎగుమతి డౌన్‌లోడ్ చేయబడింది"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "ఈ వర్గం ఇప్పటికే ఉంది."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "బ్యాంక్ వర్గం మార్చబడింది"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "బ్యాంక్ వర్గం సృష్టించబడింది"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "బ్యాంక్ వర్గాలు"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "ఒక నియమానికి ఒకే వర్గంతో పాటు లావాదేవీలోని అవతలి పక్షం IBAN లేదా రుణదాత గుర్తింపు సంఖ్య అవసరం."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "నియమం కోసం అదనపు వచనం ఈ లావాదేవీలో ఉండాలి."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "బ్యాంక్ లావాదేవీలను వర్గీకరించి, నియమం సృష్టించండి"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "బ్యాంక్ లావాదేవీలను వర్గీకరించండి"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "కేటాయింపు సేవ్ చేయబడింది."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "బ్యాంక్ లావాదేవీని వర్గీకరించండి"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "బ్యాంక్ కేటాయింపు నియమం ప్రారంభించబడింది"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "బ్యాంక్ కేటాయింపు నియమం నిలిపివేయబడింది"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "వార్షిక బ్యాంక్ రీకన్సిలేషన్ బ్యాలెన్స్ నమోదు చేయబడింది"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "సంవత్సరపు సర్దుబాటు %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "ఒక నియమం IBAN లేదా రుణదాత ID, లావాదేవీ దిశ మరియు ఏదైనా పేర్కొన్న వివరణకు సరిపోతుంది."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "వివిధ నియమాలు వేర్వేరు వర్గాలను సూచిస్తున్నాయి. దయచేసి ఒక వర్గాన్ని మాన్యువల్‌గా ఎంచుకోండి."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "ప్రతి సాధ్యమైన నకిలీని దిగుమతి చేయాలా లేదా దాటవేయాలా అని ఎంచుకోండి."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "కనీసం ఒక వర్గాన్ని కేటాయించండి."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "ఈ వర్గం మరొక క్లబ్‌కు చెందినది."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "విభజించిన మొత్తాలు ఖచ్చితమైన బ్యాంక్ లావాదేవీ మొత్తానికి సమానంగా ఉండాలి."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "విభజించిన మొత్తాలు బ్యాంక్ లావాదేవీకి సమానంగా ఉండాలి మరియు సున్నాగా ఉండకూడదు."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} సంవత్సరానికి సభ్యత్వ రుసుము"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"ప్రియమైన {mitglied},\n"
+"\n"
+"దయచేసి {jahr} సంవత్సరానికి మీ సభ్యత్వ రుసుము {betrag} చెల్లించండి.\n"
+"\n"
+"రుసుము రకం: {beitragsart}\n"
+"సభ్యత్వ సంఖ్య: {mitgliedsnummer}\n"
+"చెల్లింపు గడువు: {faelligkeit}\n"
+"\n"
+"మా క్లబ్‌కు మీరు అందిస్తున్న సహకారానికి ధన్యవాదాలు."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"భవదీయులు,\n"
+"కమిటీ"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "ఖాతా పేరు"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "బ్లూ"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "ఆకుపచ్చ"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "టీల్"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "ఊదా"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "గులాబీ రంగు"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "నారింజ"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "ఎరుపు"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "బూడిద రంగు"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "రంగు"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "స్వంత ఖాతాల మధ్య బదిలీ"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "ఖాతా నుంచి తగ్గింపు"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "జమ"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "టెక్స్ట్: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "ప్రారంభ నిల్వ"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "స్టేట్‌మెంట్‌లో చివరి బ్యాలెన్స్"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "కంటెంట్"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "లావాదేవీకి సంబంధించిన వ్యక్తి / చెల్లింపు సూచన"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "కేటాయింపు"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "క్లబ్"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "చర్య"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "ఫార్మాట్"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "లావాదేవీలు"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "నమూనా"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "చెల్లుబాటు అయ్యే వరకు"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "బ్యాలెన్స్"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "గమనిక"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "సంవత్సరపు సర్దుబాటు %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "కేవలం కేటాయించని లావాదేవీలు మాత్రమే"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "వడపోత"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "సమతుల్యం %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "ఎంచుకున్న లావాదేవీలు"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "ఒక వర్గాన్ని ఎంచుకోండి…"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "ఎంచుకున్న వారందరికీ కేటాయించండి"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s ఎంచుకున్న"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "కేటాయింపును సేవ్ చేయడం…"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "కేటాయింపును సేవ్ చేయలేము."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "సేవ్ చేయడం సాధ్యం కాలేదు. పేజీని రీలోడ్ చేసి, కేటాయింపును తనిఖీ చేయండి."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "ఈ పేజీలోని అన్ని లావాదేవీలను ఎంచుకోండి"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "%(booked_on)s న నమోదైన %(amount)s విలువైన లావాదేవీని ఎంచుకోండి"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "తెలియని ఖాతాదారు"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "విత్ట్రాన్ యొక్క తేదీ ఆధారంగా వర్గం %(booked_on)s కొరకు %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "లావాదేవీని విభజించండి"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "వివరాలు / విభజన"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "ఈ ఎంపికకు సరిపోయే లావాదేవీలు ఏవీ లేవు."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "పేజీ %(number)s గురించి %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "కేటాయింపు నియమాలు"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "నియమాలు వర్గాలను సూచిస్తాయి. ప్రస్తుతం ఉన్న కేటాయింపులు అలాగే ఉంటాయి."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· %(created_at)s వద్ద సృష్టించబడింది"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "ప్రారంభించు"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "లావాదేవీని వర్గీకరించేటప్పుడు, భవిష్యత్తు లావాదేవీల కోసం ఒక నియమాన్ని మీరు సేవ్ చేయవచ్చు."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "ఆర్థిక నిర్వహణ"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "యుటిలిటీలు, విరాళాలు మరియు ఇతర క్లబ్ లావాదేవీల కోసం వర్గాలు."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "మీ వర్గాలు"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "రంగులు మీకు పనులను తక్షణమే గుర్తించడంలో సహాయపడతాయి."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "ఆదాయం మరియు ఖర్చులు"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "మీ మొదటి వర్గాను సృష్టించండి"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "ఉదాహరణకు, \"విద్యుత్\" లేదా \"సభ్యత్వ రుసుము\" వంటివి జోడించండి."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "వర్గాన్ని సవరించండి"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "కొత్త వర్గం"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "పేరు, రంగు మరియు ఉద్దేశాన్ని నవీకరించండి."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "వివరణాత్మక పేరుతో లావాదేవీలను వర్గీకరించడం సులభం అవుతుంది."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "మార్పులను సేవ్ చేయండి"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "వర్గాన్ని సృష్టించండి"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "ముసాయిదాను సిద్ధం చేయడం"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "ఖాతాను సృష్టించు"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "బ్యాంక్ స్టేట్‌మెంట్‌లను దిగుమతి చేయడం, లావాదేవీలను వర్గీకరించడం మరియు బ్యాలెన్స్‌లను సరిపోల్చడం."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "క్లబ్ బ్యాంక్ ఖాతాలు"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "లావాదేవీలను తెరవండి"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "మొదట, దాని IBAN ఉపయోగించి క్లబ్ ఖాతాను సృష్టించండి. ఆపై మీరు బ్యాంక్ ఎగుమతులను అప్‌లోడ్ చేయవచ్చు."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "ఇటీవలి దిగుమతులు"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "ఇంకా ఏ బ్యాంకు లావాదేవీలు అప్‌లోడ్ చేయబడలేదు."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "అసలైన ఫైల్‌ను డౌన్‌లోడ్ చేయండి"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "దిగుమతి పూర్తయింది"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "దిగుమతి చేసిన లావాదేవీలు: %(imported_count)s. సాధ్యమయ్యే నకిలీ లావాదేవీలను దాటవేయడం: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "లావాదేవీలను చూడండి"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. మ్యాప్ CSV నిలువు వరుసలు"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "ప్రతిపాదిత నిలువు వరుసలను మరియు దశాంశ సంఖ్యను సమీక్షించండి. తప్పిపోయిన కరెన్సీలు డిఫాల్ట్‌గా %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "నిలువు వరుసల మ్యాపింగ్ మరియు అసలు వీక్షణ"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "నిలువు వరుసల మ్యాపింగ్‌ను సమీక్షించి, సేవ్ చేయండి."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "లావాదేవీలను సమీక్షించండి"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "గుర్తించిన లావాదేవీలు: %(count)s. ఈ ప్రివ్యూ మొదటి 200 లావాదేవీలను చూపుతుంది. అన్ని ధృవీకరించబడిన లావాదేవీలు దిగుమతి చేయబడతాయి."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMT స్టేట్‌మెంట్ నుండి బ్యాలెన్స్"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "ముగింపు నిల్వ"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "పై %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "ఈ బ్యాలెన్స్‌లు వ్యక్తిగత స్టేట్‌మెంట్‌కు వర్తిస్తాయి. వార్షిక సర్దుబాటులో, వార్షిక బ్యాలెన్స్‌లను విడిగా నమోదు చేయండి."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "సాధ్యమయ్యే నకిలీలు"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "ఫైల్‌లో లావాదేవీ అనేకసార్లు కనిపిస్తుంది"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "సూచన: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "సాధ్యమయ్యే నకిలీలను పరిష్కరించండి"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "ఈ రికార్డులు ఇప్పటికే దిగుమతి చేసిన లావాదేవీలను పోలి ఉంటాయి. ఇవి నిజమైన పునరావృత చెల్లింపులు కూడా కావచ్చు."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "వరుస %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "ఒక చర్యను ఎంచుకోండి."
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "ఇప్పటికే ఉంది - దాటవేయండి"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "ప్రత్యేక లావాదేవీ - దిగుమతి"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "నేను ఖాతా, మొత్తాలను మరియు ముందస్తు వీక్షణను సమీక్షించాను, మరియు ఈ లావాదేవీలను దిగుమతి చేయాలనుకుంటున్నాను."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "లావాదేవీలను దిగుమతి చేయండి"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "బ్యాంక్ ఖాతా నిర్వహణ"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "బ్యాంక్ లావాదేవీలు"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "వర్గాలు"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "కంట్రాపార్టీ IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "విలువ తేదీ"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "అసలైన బ్యాంక్ ఎగుమతి"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "వర్గం మరియు మొత్తాలను విభజించండి"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "మీరు లావాదేవీని వివిధ వర్గాలుగా విభజించవచ్చు. మొత్తం విలువ సమానంగా ఉండాలి. %(amount)s %(currency)sమరింత విభజనను జోడించడానికి, అదనపు వరుసను నింపండి మరియు సేవ్ చేయండి."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "సూచన: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "కేటాయింపు %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "కేటాయింపును సేవ్ చేయండి"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "కొత్త వర్గాన్ని సృష్టించండి"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · ఖాతాలో నమోదు చేసిన తేదీ ప్రకారం"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "దిగుమతి చేసిన లావాదేవీలు"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "బదిలీలతో సహా రాకపోకలు"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "బదిలీలతో సహా నిష్క్రమణలు"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "కేటాయించని లావాదేవీలు"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "దిగుమతి చేసిన లావాదేవీల నమోదు తేదీలు: %(booked_on)s నుంచి %(other_booked_on)s వరకు."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "రీకన్సిలేషన్ తత్సమాలు ఉన్నాయో లేదో తనిఖీ చేస్తుంది. పూర్తితను, సహాయక పత్రాలను, ఇతర ఖాతాలను మరియు చిన్న మొత్తాల నగదును విడివిడిగా తనిఖీ చేయండి."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "ప్రారంభ బ్యాలెన్స్: %(opening_balance)s %(currency)s · లెక్కించిన ముగింపు బ్యాలెన్స్: %(expected)s %(currency)s · స్టేట్‌మెంట్‌లో ముగింపు బ్యాలెన్స్: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "వ్యత్యాసం: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "ఖాతాను సరిచేయడానికి ప్రారంభ మరియు చివరి బ్యాలెన్స్‌లను నమోదు చేయండి."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "కేటాయించని లావాదేవీలను సమీక్షించండి"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "వర్గం వారీగా మొత్తం"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "స్వంత ఖాతాల మధ్య బదిలీ - విడిగా సమీక్షించండి"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "ఇంకా ఏ లావాదేవీలను వర్గీకరించబడలేదు."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "బ్యాంక్ స్టేట్‌మెంట్ నుండి బ్యాలెన్స్"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "బ్యాలెన్స్‌ను సేవ్ చేసి, సరిపోల్చండి"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "సిస్టమ్ సెట్టింగ్‌లు"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "ద్వారా క్రమబద్ధీకరించు"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "డిఫాల్ట్"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "అంతరము"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "ఆరోహణ క్రమంలో"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "అవరోహణ క్రమంలో"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "క్రమబద్ధీకరించు"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "సభ్యత్వ రుసుము నోటీసు %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "సభ్యత్వ రుసుము"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "చెల్లింపు గడువు %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA డైరెక్ట్ డెబిట్ ముందస్తు ప్రకటన: మేము సేకరిస్తాము %(amount)s పై %(date)s ఖాతా నుండి %(iban)s, కలిగి ఉంది %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "దయచేసి బదిలీ చేయండి %(amount)s చేయడం ద్వారా %(date)s కు:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "సభ్యత్వ రుసుము నోటీసు. ఎటువంటి VAT వివరాలు ఇవ్వలేదు."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · సభ్యత్వ రుసుములు"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "పేజీ %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "ఎగుమతి %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "ఆహ్వానం"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "పాస్‌కీ"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "బ్యాంక్ దిగుమతి"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "వార్షిక సరిపోలిక"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "సర్వర్ నిర్వాహకుడు రీసెట్ చేసిన మల్టీ-ఫాక్టర్ ప్రామాణీకరణ"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "సంస్థాపన పూర్తయింది"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "నమూనా డేటా సృష్టించబడింది"

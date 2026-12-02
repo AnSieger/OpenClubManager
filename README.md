@@ -1,6 +1,6 @@
 # OpenClubManager
 
-Eine selbst hostbare Vereinsverwaltung auf Deutsch und Englisch mit klarer Oberfläche, echten Benutzerkonten und serverseitiger Zugriffskontrolle. Open Source unter **AGPL-3.0-only**. Keine externen Schriftarten, Trackingdienste oder Cloud-Abhängigkeiten im Betrieb.
+Eine mehrsprachige, selbst hostbare Vereinsverwaltung mit klarer Oberfläche, echten Benutzerkonten und serverseitiger Zugriffskontrolle. Open Source unter **AGPL-3.0-only**. Keine externen Schriftarten, Trackingdienste oder Cloud-Abhängigkeiten im Betrieb.
 
 ## Einblick in die Oberfläche
 
@@ -22,7 +22,7 @@ Alle Screenshots zeigen ausschließlich fiktive Demo-Daten.
 
 - **Mitglieder:** Stammdaten, Nummern, Eintritt, Status, Suche, Gruppen und Änderungsprotokoll. Ein Austritt archiviert die Mitgliedschaft, statt Beiträge und Verknüpfungen zu zerstören.
 - **Familien:** Mitglieder zusammenfassen; zugeordnete Erziehungsberechtigte ändern ausschließlich die Kontaktdaten ihrer Familie und geben Terminrückmeldungen für sie ab.
-- **Zugänge:** Einmalige, sieben Tage gültige Einladungslinks mit QR-Code, Passwortanmeldung, Passwortwechsel, SMTP-Passwortreset und TOTP-Zwei-Faktor-Anmeldung. Keine öffentliche Registrierung und keine voreingestellten Passwörter.
+- **Zugänge:** Persönliche Einladungslinks mit QR-Code gelten sieben Tage. Bei der Passwortanmeldung gibst du zuerst E-Mail-Adresse und Passwort ein. Stimmen beide und ist für dein Konto eine Authenticator-App eingerichtet, wirst du anschließend nach dem sechsstelligen Code gefragt. Du kannst dich auch passwortlos mit einem FIDO2-Passkey anmelden, etwa auf einem YubiKey. Für privilegierte Rollen ist in Produktion ein zweiter Faktor vorgeschrieben.
 - **Vereinslogo:** Administration und Vorstand können unter **Verein & Zugänge** ein Logo hochladen, ersetzen oder entfernen. Es erscheint im Vereinsumschalter, in der Vereinsauswahl, im Seitenkopf und Browser-Tab sowie auf PDF-Listen und neuen Beitragsschreiben. PNG, JPEG und WebP bis 2 MB und 4 Millionen Pixel; Bilder werden sicher geprüft und als PNG normalisiert. Bestehende Beitragsschreiben behalten ihr ursprüngliches Logo.
 - **Gruppen:** Mitgliedschaften, Beschreibung und Gruppenleitung; Gruppenfreigaben für Termine und News.
 - **Termine:** Zeitraum, Ort, Kategorie, Zielrolle und Gruppe; Zusage, Vielleicht und Absage je Mitglied. Organisatoren sehen die Rückmeldungen.
@@ -31,7 +31,7 @@ Alle Screenshots zeigen ausschließlich fiktive Demo-Daten.
 - **Beiträge:** Beitragsarten, Beträge, Beitragsjahr, Fälligkeit und Zahlungseingänge. Mehrfachauswahl, bearbeitbare Briefvorlage, nummerierte PDF-Beitragsschreiben und Archiv.
 - **Beitragsrechnungen per E-Mail:** Bis zu 100 Beiträge auswählen, Betreff und Begleittext bearbeiten, Empfänger und Schreiben prüfen und den Versand bestätigen. Jedes Mitglied erhält eine eigene E-Mail mit ausschließlich seinem PDF-Anhang. Verschlüsselte Warteschlange, Schutz gegen doppelte Versandaufträge und Versandstatus im Archiv. Der Docker-Dienst `mailer` verarbeitet die Aufträge automatisch über die vorhandene SMTP-Konfiguration. Siehe [Bedienung und Versandbetrieb](docs/INVOICE_EMAIL.md).
 - **SEPA:** Verschlüsselte Vereins-/Mandats-IBANs, Mandatsverwaltung, Vorabinformationen und lokal geprüfter CORE-Export `pain.008.001.08`. Schutz vor doppelten Exporten. Bankeinreichung und tatsächliche Zahlungsbuchung erfolgen separat. Siehe [SEPA-Recherche und Bedienung](docs/SEPA.md).
-- **Bankumsätze:** CSV mit automatischen Spaltenvorschlägen und speicherbarer Zuordnung sowie CAMT-XML V2/V8. Vorschau, ausdrückliche Dublettenentscheidung, Kategorien, aufteilbare Buchungen und lokale Zuordnungsregeln nach IBAN/Gläubiger-ID. Jahresabgleich mit Anfangs-/Endbestand und offenen Zuordnungen als Vorbereitung der Kassenprüfung. Die neuen Bankseiten sind zunächst deutschsprachig; Prüfberichte und Jahresabschluss folgen später. Siehe [Bedienung und Importformate](docs/BANKING.md).
+- **Bankumsätze:** CSV mit automatischen Spaltenvorschlägen und speicherbarer Zuordnung sowie CAMT-XML V2/V8. Vorschau, ausdrückliche Dublettenentscheidung, Kategorien, aufteilbare Buchungen und lokale Zuordnungsregeln nach IBAN/Gläubiger-ID. Jahresabgleich mit Anfangs-/Endbestand und offenen Zuordnungen als Vorbereitung der Kassenprüfung. Prüfberichte und Jahresabschluss folgen später. Siehe [Bedienung und Importformate](docs/BANKING.md).
 - **Protokolle:** Entwurf, Freigabe und Archivierung. Aufgaben mit Protokollen verknüpfen.
 - **Dienstpläne:** Dienste mit Veranstaltung, Zeitfenster und Zuständigkeit.
 - **Aufgaben:** Fristen, Zuständigkeit, Priorität, Status und Erledigen über das Dashboard.
@@ -40,9 +40,15 @@ Alle Screenshots zeigen ausschließlich fiktive Demo-Daten.
 - **Mehrere Vereine:** Ein Konto kann unterschiedliche Rollen in mehreren Vereinen haben.
 - **Mobil:** Responsive Oberfläche und App-Manifest. Vertrauliche Daten werden bewusst nicht offline gespeichert.
 - **Darstellung:** Hell- und Dunkelmodus mit Umschalter oben rechts, auch auf der Anmeldeseite. Ohne eigene Auswahl gilt die Systemeinstellung; die Auswahl wird lokal im Browser gespeichert und zwischen Tabs synchronisiert.
-- **Sprache:** Dropdown oben rechts mit „Deutsch“ und „English“, ohne Flaggen und auch vor der Anmeldung. Die Sprache wechselt direkt nach der Auswahl; ohne JavaScript kann sie mit „Speichern“ übernommen werden. Die Auswahl gilt für Navigation, Formulare, Validierungen, Meldungen, Passwortreset-E-Mails und Listenexporte. Sie bleibt per Cookie ein Jahr in diesem Browser gespeichert. Ohne Auswahl gilt die unterstützte Browsersprache, sonst Deutsch. Vereinsdaten, gespeicherte Briefvorlagen und archivierte Beitragsschreiben behalten ihren Inhalt.
+- **Sprache** – Standardmäßig übernimmt die App die bevorzugte Sprache des Browsers bzw. des Systems. Das Menü oben rechts bietet auch vor der Anmeldung 50 Sprachen und Regionalvarianten unter ihrem jeweiligen eigenen Namen. Eine manuelle Auswahl gilt ein Jahr für diesen Browser. „Systemeinstellung“ aktiviert wieder die automatische Auswahl. Wenn der Browser keine unterstützte Sprache meldet, erscheint die App auf Deutsch. Für Arabisch, Hebräisch, Persisch, Urdu und Punjabi in Shahmukhi-Schrift wechselt die Schreibrichtung auf Rechts-nach-links. Eigene Vereinsinhalte und individuell bearbeitete Brieftexte behalten ihre Sprache.
 
-Dies ist eine erste funktionsfähige Version, keine vollständige Funktionskopie von Vereinio. Automatische Bankeinreichung, B2B-Lastschriften, native Apps, E-Mail-Newsletter, allgemeine Dateianhänge und Passkeys sind nicht enthalten. Das Projekt beansprucht keine Sicherheitszertifizierung oder abgeschlossene externe Prüfung.
+Dies ist eine erste funktionsfähige Version, keine vollständige Funktionskopie von Vereinio. Automatische Bankeinreichung, B2B-Lastschriften, native Apps, E-Mail-Newsletter und allgemeine Dateianhänge sind nicht enthalten. Das Projekt beansprucht keine Sicherheitszertifizierung oder abgeschlossene externe Prüfung.
+
+### Mit einem YubiKey anmelden
+
+1. Wie gewohnt anmelden und unter **Mein Konto** einen Passkey hinzufügen. Gib dem Schlüssel einen erkennbaren Namen und bestätige die Einrichtung.
+2. Im Browser **Sicherheitsschlüssel** wählen, den FIDO2-Schlüssel verbinden und der Aufforderung für PIN oder Fingerabdruck und Berührung folgen.
+3. Bei der nächsten Anmeldung **Mit Passkey anmelden** wählen und den Schlüssel bestätigen. Du kannst im Konto weitere Schlüssel hinterlegen und verlorene Schlüssel entfernen.
 
 ## Selbsthosting mit Docker Compose
 
@@ -146,15 +152,19 @@ Technik: Django 5.2 LTS, serverseitig gerenderte Templates, PostgreSQL 17, Gunic
 
 ## Übersetzungen pflegen
 
-Englische Übersetzungen stehen in `locale/en/LC_MESSAGES/django.po`; die kompilierte
-`django.mo` wird ebenfalls versioniert und im Docker-Image mitgeliefert. Im Betrieb
+Die Anwendung verwendet deutsche Quelltexte und gettext-Kataloge unter
+`locale/<Sprache>/LC_MESSAGES/`. Zu jeder `django.po` gehört eine kompilierte
+`django.mo`, die mit dem Docker-Image ausgeliefert wird. In `config/locales.py`
+stehen die unterstützten Sprach- und Regionscodes. Ergänzungen zu Djangos eigenen
+Formularmeldungen und Kalenderbezeichnungen stehen in `config/framework_locale/`.
+Im Betrieb
 werden keine Texte an Übersetzungsdienste übertragen. Zum Aktualisieren wird GNU
 gettext benötigt (z. B. `brew install gettext` oder `apt install gettext`):
 
 ```bash
-DJANGO_DEBUG=1 .venv/bin/python manage.py makemessages -l en --ignore=.venv --ignore=staticfiles --ignore=.test-artifacts --no-wrap
-# Neue msgstr-Einträge in django.po übersetzen, dann:
-DJANGO_DEBUG=1 .venv/bin/python manage.py compilemessages -l en --ignore=.venv
+DJANGO_DEBUG=1 .venv/bin/python manage.py makemessages --all --exclude=de --ignore=.venv --ignore=staticfiles --ignore=.test-artifacts --no-wrap
+# Neue Einträge in den betroffenen Katalogen übersetzen und anschließend kompilieren.
+DJANGO_DEBUG=1 .venv/bin/python manage.py compilemessages --ignore=.venv
 DJANGO_DEBUG=1 .venv/bin/python manage.py test club
 ```
 

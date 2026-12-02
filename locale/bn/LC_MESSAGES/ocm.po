@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: bn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "একটি মান প্রদান করুন।"
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "কোনো কন্ট্রোল ক্যারেক্টার ছাড়া একটি মাত্র লাইন লিখুন।"
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "অবৈধ কনফিগারেশন এন্ট্রি।"
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "একটি ইনস্টলেশন, ব্যাকআপ বা আপডেট ইতিমধ্যে চলছে।"
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 বা তার পরবর্তী ভার্সন প্রয়োজন।"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Compose সহ Docker ইনস্টল করুন: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age ইনস্টল করুন। Debian অথবা Ubuntu-এ, %(command)s কমান্ডটি চালান।"
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s পাওয়া যায়নি। %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose পাওয়া যায়নি। Compose 2.24.4 বা তার পরবর্তী ভার্সন ইনস্টল করুন।"
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 অথবা তার পরবর্তী ভার্সন প্রয়োজন।"
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker-এ পৌঁছানো যাচ্ছে না। Docker চালু করুন এবং ইউজারের পারমিশন চেক করুন।"
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "সেটআপ পাওয়া যায়নি বা অবৈধ। %(install_command)s রান করুন।"
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "দৈনিক ব্যাকআপের জন্য ডিরেক্টরি (একটি মাউন্ট করা ব্যাকআপ ড্রাইভও সমর্থিত)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "ব্যাকআপের জন্য আপনার কাছে কি ইতিমধ্যে একটি পাবলিক age key আছে?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "পাবলিক চাবি (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "পাবলিক age key টি সঠিক নয়।"
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "সেটআপ করার পর, recovery key টি একটি আলাদা ডিভাইসে সংরক্ষণ করুন।"
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Recovery kit সংরক্ষণের ডিরেক্টরি (বিদ্যমান ফাইলগুলো অপরিবর্তিত থাকবে)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "বিদ্যমান recovery key টিতে নিরাপদ permission নেই। কোনো ফাইল পরিবর্তন করা হয়নি।"
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "বিদ্যমান recovery key টি পুনরায় ব্যবহার করা হচ্ছে।"
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Recovery key তৈরি করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Public key পড়া সম্ভব হয়নি।"
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager রিকভারি\n"
+"\n"
+"এই সম্পূর্ণ ডিরেক্টরিটি একটি আলাদা ডিভাইসে কপি করে নিরাপদে সংরক্ষণ করুন।\n"
+"এরপর প্রোডাকশন সার্ভার থেকে প্রাইভেট কি (private key) সরিয়ে ফেলুন।\n"
+"আপনার ব্যাকআপগুলো ডিক্রিপ্ট করার জন্য আপনার %(key_file)s প্রয়োজন হবে।\n"
+"\n"
+"পাশাপাশি সম্পূর্ণ ব্যাকআপ ডিরেক্টরিগুলো একটি আলাদা ডিভাইসে কপি করে রাখুন।\n"
+"প্রজেক্ট ডিরেক্টরি থেকে, %(check_command)s কমান্ডটি চালান\n"
+"যদি সার্ভারটি হারিয়ে যায়, তবে নতুন ইনস্টলেশনে এটি চালান: %(restore_command)s\n"
+"বিস্তারিত দেখুন %(install_doc)s এবং %(production_doc)s-এ।\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"রিকভারি কিট: %(folder)s\n"
+"পাবলিক ব্যাকআপ রিসিভেন্ট: %(recipient)s\n"
+"এটি এখনই আলাদাভাবে সংরক্ষণ করুন। প্রাইভেট কি (private key) প্রোডাকশন কনফিগারেশনে সংরক্ষণ করা হয় না।"
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "ক্লাব ডোমেইন (%(scheme)s বাদ দিয়ে)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "আউটগোয়িং ইমেলের জন্য SMTP server"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP পোর্ট"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "আপনার প্রোভাইডার কি implicit TLS ব্যবহার করে (সাধারণত port 465-এ)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP username (authorized relay-এর জন্য খালি রাখুন)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP পাসওয়ার্ড"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "প্রেরকের ইমেল ঠিকানা"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s বিস্তারিত দেখে আবার চেষ্টা করুন।"
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "অকার্যকর release metadata।"
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s digest যুক্ত একটি pinned release image প্রয়োজন।"
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "ডোমেইনটি এখনও DNS-এ রেজলভ হচ্ছে না। এর DNS record গুলো এই সার্ভারে পয়েন্ট করুন এবং আবার চেষ্টা করুন।"
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s ইতিমধ্যে ব্যবহৃত হচ্ছে। ইনস্টলেশনের আগে বিদ্যমান web server চেক করুন।"
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "1 GiB এর কম ফ্রি স্পেস রয়েছে। ইমেজ এবং ডেটার জন্য জায়গা খালি করুন।"
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "ক্লাবের নাম"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "আপনার প্রথম নাম"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "প্রয়োগ"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Administrator ইমেল ঠিকানা"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "একটি সঠিক ইমেল ঠিকানা এবং ছোট নাম প্রদান করুন।"
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "সেটআপ ইতিমধ্যে সম্পন্ন হয়েছে। কোনো নতুন সেটআপ লিঙ্ক তৈরি করা হবে না।"
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"এক ঘণ্টার মধ্যে এই একবার ব্যবহারযোগ্য লিঙ্কটি ওপেন করুন:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"আপনার পাসওয়ার্ড নির্বাচন করুন এবং two-factor authentication চালু করুন। তারপর %(check_command)s রান করুন।"
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "সেটআপ স্ট্যাটাস পড়া সম্ভব হয়নি।"
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "উইজার্ডটির জন্য একটি interactive terminal প্রয়োজন। সরাসরি %(command)s রান করুন।"
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager সেটআপ করুন\n"
+"আপনার এই সার্ভারকে পয়েন্ট করে এমন একটি ডোমেইন এবং ইন্টারনেট থেকে অ্যাক্সেসযোগ্য 80 এবং 443 পোর্ট প্রয়োজন।"
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "বিদ্যমান production configuration পুনরায় ব্যবহার করা হচ্ছে।"
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "এই ইনস্টলেশনের production configuration পাওয়া যাচ্ছে না। ব্যাকআপ থেকে এটি রিস্টোর করুন। কোনো নতুন key তৈরি করা হয়নি।"
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker volumes ইন্সপেক্ট করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "প্রোডাকশন ডেটা ইতিমধ্যে বিদ্যমান, কিন্তু এর কনফিগারেশন পাওয়া যাচ্ছে না। একটি নতুন সার্ভারে %(restore_command)s কমান্ডটি চালান।"
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "বিদ্যমান ইনস্টলেশনটি ভিন্ন একটি ইমেজ ব্যবহার করছে। ভার্সন পরিবর্তন করতে %(update_command)s ব্যবহার করুন।"
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "রিলিজ ইমেজ ডাউনলোড করা হচ্ছে এবং সার্ভিসগুলো চালু করা হচ্ছে …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "সোর্স থেকে ইনস্টল করা হচ্ছে: অ্যাপ্লিকেশন তৈরি করা হচ্ছে এবং সার্ভিসগুলো চালু করা হচ্ছে …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "পাবলিক HTTPS অ্যাক্সেস পরীক্ষা করা হচ্ছে …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "প্রথম এনক্রিপ্টেড ব্যাকআপ তৈরি করা হয়েছে: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "প্রতিদিন রাত ০৩:১৫ মিনিটে একটি স্বয়ংক্রিয় ব্যাকআপ শিডিউল করবেন (এর জন্য sudo প্রয়োজন)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "অটোমেটিক ব্যাকআপ এখনো শিডিউল করা হয়নি। Linux-এ, %(schedule_command)s চালান। অন্যান্য সিস্টেমে, টাস্ক শিডিউলারের মাধ্যমে %(backup_command)s শিডিউল করুন।"
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"এই ইনস্টলেশনটি ইতিমধ্যে সেট আপ করা হয়েছে: %(scheme)s%(domain)s\n"
+"এটি যাচাই করতে %(check_command)s চালান।"
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "টাস্ক শিডিউলারের জন্য পাথটি সঠিক নয়।"
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "অটোমেটিক শিডিউলিংয়ের জন্য systemd সহ Linux প্রয়োজন। এই সিস্টেমের টাস্ক শিডিউলারের সাথে %(backup_command)s যুক্ত করুন।"
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "সার্ভিস অ্যাকাউন্টটি systemd এর সাথে ব্যবহার করা যাবে না।"
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "আরেকটি OpenClubManager ব্যাকআপ সার্ভিস ইতিমধ্যে ইনস্টল করা আছে। বিদ্যমান শিডিউলটি পরীক্ষা করুন। এটি ওভাররাইট করা হবে না।"
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "ব্যাকআপ টাইমার ইনস্টল করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd রিলোড করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "ব্যাকআপ টাইমারটি চালু করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "দৈনিক ব্যাকআপ চালু করা হয়েছে। সম্পূর্ণ ব্যাকআপ ডিরেক্টরিগুলো আলাদা স্টোরেজেও কপি করুন।"
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "এই রিলিজ ইমেজটি ইতিমধ্যে কনফিগার করা আছে। ইনস্টলেশন যাচাই করতে %(check_command)s রান করুন।"
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "আপডেটের আগে ব্যাকআপ পরীক্ষা করা হচ্ছে এবং রিকভারি টেস্ট করা হচ্ছে …"
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "আলাদা বা মাউন্ট করা স্টোরেজে থাকা প্রাইভেট রিকভারি কী-এর পাথ"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "রিলিজ ইমেজটি ডাউনলোড করা সম্ভব হয়নি। চলমান ইনস্টলেশনটি সংরক্ষণ করা হয়েছে।"
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "আপডেট শুরু হওয়ার পর ব্যর্থ হয়েছে। ব্যাকআপ: %(snapshot)s। পূর্ববর্তী কনফিগারেশন: %(config)s। ডাটাবেস মাইগ্রেশন ইতিমধ্যে সম্পন্ন হয়ে থাকতে পারে। %(restore_command)s ব্যবহার করে একটি নতুন ইনস্টলেশনে রিকভার করুন।"
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "আপডেট সম্পন্ন হয়েছে। HTTPS, মাল্টি-ফ্যাক্টর অথেন্টিকেশন এবং ডেটা যাচাই করা হয়েছে।"
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "রিকভারি কি অবশ্যই 600 পারমিশন মোড বিশিষ্ট একটি রেগুলার ফাইল হতে হবে।"
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "ব্যাকআপ কনফিগারেশন ডিক্রিপ্ট করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "ব্যাকআপ কনফিগারেশনটি অনেক বড়।"
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "অকার্যকর ব্যাকআপ কনফিগারেশন।"
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "অকার্যকর ডাটাবেস ইমেজ।"
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "ইমেল ওয়ার্কার ইতিমধ্যে চালু করা আছে।"
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "একটি পুরনো ব্যাকআপে ইনভয়েসগুলো কিউতে (queued) থাকা অবস্থায় দেখা যেতে পারে, যদিও সেগুলো ইতিমধ্যে পাঠানো হয়ে গেছে। প্রথমে কিউ-এর সাথে SMTP ডেলিভারি রেকর্ড তুলনা করে নিন। দেখুন %(doc)s।"
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "আপনি কি কিউ যাচাই করেছেন এবং এখন কি ইমেল ওয়ার্কার চালু করতে চান?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "ইমেল ওয়ার্কার চালু করা হয়েছে।"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "রিকভারি করার জন্য কোনো কনফিগারেশন ছাড়া একটি নতুন ইনস্টলেশন ডিরেক্টরি প্রয়োজন। বিদ্যমান ইনস্টলেশনগুলো সংরক্ষিত থাকবে।"
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "প্রোডাকশন ভলিউমটি ইতিমধ্যে বিদ্যমান। নতুন একটি সার্ভারে রিকভারি করুন।"
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "রিকভারি টার্গেট ডাটাবেসটি খালি নয়।"
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "সম্পূর্ণ ডাটাবেসটি রিস্টোর করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "ব্যাকআপ রিসিভিয়েন্ট নির্ধারণ করা সম্ভব হয়নি।"
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "রিকভারি সম্পন্ন হয়েছে। DNS এই সার্ভারে পয়েন্ট করুন। ইমেল ওয়ার্কারটি পজ করা আছে। কিউ (queue) এর সাথে SMTP ডেলিভারি রেকর্ড তুলনা করুন, তারপর %(mailer_command)s, %(check_command)s, এবং %(schedule_command)s রান করুন।"
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "রিকভারি ব্যর্থ হয়েছে। টার্গেটটি বন্ধ করা হয়েছে এবং ব্যাকআপটি সংরক্ষিত রাখা হয়েছে। পুনরায় চেষ্টা করতে একটি নতুন সার্ভার ব্যবহার করুন।"
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager ইনস্টল এবং পরিচালনা করুন।"
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "গাইডেড সেটআপ শুরু করুন অথবা একটি বাধাগ্রস্ত ইনস্টলেশন পুনরায় শুরু করুন"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "%(digest)s দিয়ে পিন করা প্রকাশিত রিলিজ ইমেজ"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "সার্ভিস, HTTPS এবং ব্যাকআপ পরীক্ষা করুন"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "প্রোডাকশন রেডিনেস চেকগুলো রান করুন"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "প্রাথমিক সেটআপ সম্পন্ন হওয়ার আগে একটি মেয়াদোত্তীর্ণ সেটআপ লিঙ্ক পরিবর্তন করুন"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "একটি এনক্রিপ্টেড ব্যাকআপ তৈরি করুন"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux-এ ডেইলি ব্যাকআপ টাইমার চালু করুন"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "রিকভারি এবং ডেলিভারি ভেরিফিকেশনের পর ইমেল ওয়ার্কার পুনরায় শুরু করুন"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "আপনার নিজস্ব ইনবক্সে একটি টেস্ট ইমেল পাঠান"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "ব্যাকআপ নেওয়া এবং রিকভারি পরীক্ষা করার পর একটি রিলিজ ইমেজ ইনস্টল করুন"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "একটি নতুন সার্ভারে রিকভার করুন"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "আইসোলেটেড রিসোর্স ব্যবহার করে একটি ব্যাকআপ পরীক্ষা করুন"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP সার্ভার টেস্ট ইমেলটি গ্রহণ করেছে। আপনার ইনবক্স চেক করুন।"
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "রিকভারির পর ইমেল ওয়ার্কারটি পজ করা হয়েছে। ডেলিভারি যাচাই করার পর, %(mailer_command)s কমান্ডটি চালান।"
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "ইমেল ডেলিভারি যাচাই করুন এবং প্রোডাকশন রেডিনেস চেক সম্পন্ন করতে ইমেল ওয়ার্কারটি চালু করুন।"
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "সার্ভিস, HTTPS এবং ব্যাকআপগুলো ঠিক আছে: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "দৈনিক ব্যাকআপ টাইমার কনফিগার করা হয়েছে।"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "দৈনিক ব্যাকআপ টাইমার এখনও কনফিগার করা হয়নি।"
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "প্রোডাকশন রেডিনেস চেকগুলো অসম্পূর্ণ। উপরের মেসেজগুলো পর্যালোচনা করুন।"
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "অপারেশন বাতিল করা হয়েছে, টুলটি পাওয়া যাচ্ছে না, অথবা ফাইলটি অ্যাক্সেস করা যাচ্ছে না। স্ট্যাটাস এবং কনফিগারেশন চেক করুন। বাধাগ্রস্ত ইনস্টলেশন পুনরায় শুরু করতে %(install_command)s ব্যবহার করুন।"
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "ভ্যারিয়েবল এক্সপ্যানশন এবং ইনভ্যালিড কোটেশন মার্কস অনুমোদিত নয়।"
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "প্রোডাকশন কনফিগারেশনে ইনভ্যালিড এস্কেপ সিকোয়েন্স (Invalid escape sequence) পাওয়া গেছে।"
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "কনফিগারেশনে অজানা, ডুপ্লিকেট বা ইনভ্যালিড এন্ট্রি রয়েছে।"
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "প্রোডাকশন কনফিগারেশনে ভেরিয়েবল এক্সপ্যানশন (Variable expansion) এবং কন্ট্রোল ক্যারেক্টার ব্যবহার করা অনুমোদিত নয়।"
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "প্রোটোকল, পোর্ট বা পাথ ছাড়া একটি সঠিক ডোমেইন লিখুন।"
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "ডেমো বা উদাহরণ ডোমেইনের পরিবর্তে আপনার আসল প্রোডাকশন ডোমেইনটি লিখুন।"
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "র‍্যান্ডম ইনস্টলেশন কী প্রয়োজন। %(script)s ব্যবহার করুন।"
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP হোস্ট কনফিগার করা হয়নি।"
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "ইনভ্যালিড SMTP পোর্ট।"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "ঠিক একটি SMTP এনক্রিপশন মোড সক্ষম করুন: STARTTLS অথবা SSL।"
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP-এর জন্য একটি সঠিক প্রেরকের ঠিকানা (sender address) লিখুন।"
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP ইউজারনেম এবং পাসওয়ার্ড অবশ্যই একসাথে সেট করতে হবে।"
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "অকার্যকর কন্টেইনার ইমেজ রেফারেন্স।"
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "প্রোডাকশন কনফিগারেশনটি অবশ্যই বর্তমান ব্যবহারকারীর মালিকানাধীন একটি রেগুলার ফাইল হতে হবে এবং এর পারমিশন হতে হবে 600।"
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "প্রোডাকশন কনফিগারেশন ফাইলটি অনেক বড়।"
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "প্রোডাকশন কনফিগারেশনটি পাওয়া যাচ্ছে না বা পড়া যাচ্ছে না। অনুগ্রহ করে আলাদাভাবে %(config)s তৈরি করুন এবং পূরণ করুন।"
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "ব্যাকআপ বা রিপোর্ট ডিরেক্টরি অবশ্যই বর্তমান ব্যবহারকারীর মালিকানাধীন হতে হবে এবং এর পারমিশন হতে হবে 700।"
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "%(project)s ফরম্যাটে একটি ডেডিকেটেড প্রোডাকশন প্রজেক্ট নাম ব্যবহার করুন।"
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker অপারেশন %(command)s ব্যর্থ হয়েছে। বিস্তারিত জানতে সার্ভার চেক করুন। কনফিগারেশন ভ্যালুগুলো প্রিন্ট করা হচ্ছে না।"
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "অকার্যকর Docker Compose কনফিগারেশন।"
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "অপ্রত্যাশিত প্রোডাকশন সার্ভিসসমূহ।"
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Debug mode অথবা বাধ্যতামূলক multi-factor authentication অনিরাপদভাবে কনফিগার করা হয়েছে।"
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker ভিন্ন ইনস্টলেশন কী (key) দিয়ে কনফিগার করা হয়েছে।"
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS এবং domain সেটিংস মিলছে না।"
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Application isolation, database isolation, অথবা container permissions অনিরাপদ।"
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Email worker অনিরাপদ অথবা এর কনফিগারেশন মিলছে না।"
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Production database অবশ্যই demo অথবা application role ব্যবহার করে initialize করা যাবে না।"
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "Network authentication-এর জন্য PostgreSQL-এ অবশ্যই SCRAM প্রয়োজন হতে হবে।"
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Production volumes-এ অবশ্যই external demo volumes ব্যবহার করা যাবে না।"
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "ব্যাকআপ তৈরি করার জন্য application এবং database চালু থাকতে হবে।"
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Container image শনাক্ত করা সম্ভব হয়নি।"
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "রিলিজ ইমেজ রেফারেন্সগুলো শনাক্ত করা সম্ভব হয়নি।"
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "চলমান ইনস্টলেশনের কনফিগারেশন যাচাই করা সম্ভব হয়নি।"
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "চলমান কন্টেইনার এবং প্রোডাকশন কনফিগারেশনে ভিন্ন ভিন্ন কী (key) ব্যবহার করা হয়েছে। ব্যবহারযোগ্য ব্যাকআপ তৈরি করা সম্ভব নয়।"
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "হোস্টে অবশ্যই age ইনস্টল করা থাকতে হবে।"
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "একটি পাবলিক age রিসিভেন্ট কী (recipient key) প্রদান করুন।"
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "এনক্রিপ্টেড ডাটাবেস ব্যাকআপ ব্যর্থ হয়েছে।"
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "ইনস্টলেশন কনফিগারেশন এনক্রিপ্ট করা সম্ভব হয়নি।"
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "এনক্রিপ্টেড ব্যাকআপ সম্পন্ন হয়েছে: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "ব্যাকআপটি অসম্পূর্ণ অথবা এর চেকসাম (checksums) মিলছে না।"
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "লোকালি তৈরি করা একটি ব্যাকআপ ইমেজ পাওয়া যাচ্ছে না। %(command)s ব্যবহার করে সেভ করা ইমেজগুলো ইমপোর্ট করুন।"
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "ব্যাকআপ ইমেজ ডাউনলোড করা সম্ভব হয়নি।"
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "ব্যাকআপ ইমেজটি মিলছে না। একই সার্ভার আর্কিটেকচার এবং সংরক্ষিত ইমেজ ব্যবহার করুন।"
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "600 পারমিশনসহ একটি প্রাইভেট age কী (key) প্রদান করুন।"
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "ব্যাকআপ করা কনফিগারেশনটি অনেক বড়।"
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "ব্যাকআপ করা কনফিগারেশনটি ডিক্রিপ্ট করা সম্ভব হয়নি।"
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "রিকভারি টেস্ট ব্যর্থ হয়েছে: %(command)s।"
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "অস্থায়ী টেস্ট প্রজেক্টটি ইতিমধ্যে ব্যবহৃত হচ্ছে।"
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "রিকভারি টার্গেটটি খালি নয়।"
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "ডেটাবেস রিকভারি বা ডিক্রিপশন ব্যর্থ হয়েছে।"
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "আইসোলেটেড টেস্ট প্রজেক্টে রিকভারি, মাইগ্রেশন, মাল্টি-ফ্যাক্টর অথেন্টিকেশন এবং ডিক্রিপশন সফল হয়েছে।"
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "এক্সটার্নাল HTTPS, সার্টিফিকেট বা হেলথ চেক ব্যর্থ হয়েছে।"
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "অন্তত একটি প্রোডাকশন কন্টেইনার অনুপস্থিত বা আনহেলদি (unhealthy)।"
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "কোনো সম্পূর্ণ এনক্রিপ্টেড ব্যাকআপ পাওয়া যায়নি।"
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "অকার্যকর ব্যাকআপ টাইমস্ট্যাম্প।"
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "সর্বশেষ সম্পূর্ণ ব্যাকআপটি অনেক পুরনো অথবা এর টাইমস্ট্যাম্প অকার্যকর।"
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "অকার্যকর অ্যালার্ট প্রাপকের ইমেল ঠিকানা।"
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: প্রোডাকশন হেলথ চেক ব্যর্থ হয়েছে"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "একটি কন্টেইনার, ব্যাকআপ, অথবা HTTPS চেক ব্যর্থ হয়েছে। লোকাল প্রোডাকশন লগগুলো পর্যালোচনা করুন। এই মেসেজটিতে কোনো মেম্বারশিপ ডেটা বা ক্রেডেনশিয়াল নেই।"
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP-এর মাধ্যমে অ্যালার্ট পাঠানো সম্ভব হয়নি। লোকাল লগগুলো পরীক্ষা করুন।"
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager-এর প্রোডাকশন অপারেশন।"
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "প্রোডাকশন কনফিগারেশন পরীক্ষা করা হয়েছে: ডেডিকেটেড ভলিউম, ডিবাগ মোড অফ, মাল্টি-ফ্যাক্টর অথেন্টিকেশন অন, এবং TLS সহ SMTP। কোনো সার্ভিস শুরু করা হয়নি।"
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "অনুমোদিত Compose অ্যাকশনসমূহ: %(commands)s। ভলিউমগুলো স্বয়ংক্রিয়ভাবে মুছে ফেলা হয় না।"
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "এই ইনস্টলেশন কী ব্যবহার করে গত সাত দিনের মধ্যে একটি সফল রিকভারি টেস্ট সম্পন্ন করা প্রয়োজন।"
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS, অ্যাকাউন্টস, ব্যাকআপ এবং রিকভারি ভেরিফিকেশনের জন্য প্রোডাকশন চেক সফল হয়েছে। এছাড়াও SMTP ডেলিভারি পরীক্ষা করুন এবং একটি এক্সটার্নাল সিকিউরিটি রিভিউ গ্রহণ করুন।"
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "কন্টেইনার, ব্যাকআপ এবং HTTPS সচল রয়েছে।"
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "অপারেশন টুলটি উপলব্ধ নেই অথবা কোনো ফাইল অ্যাক্সেস করা সম্ভব হয়নি।"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "ব্যবহারবিধি: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "পজিশনাল আর্গুমেন্টসমূহ"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "অপশনাল আর্গুমেন্টসমূহ"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "অপশনসমূহ"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "সাবকমান্ডসমূহ"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "এই সাহায্য বার্তাটি দেখান এবং প্রস্থান করুন"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "আর্গুমেন্ট %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "অপরিচিত আর্গুমেন্ট: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "নিম্নলিখিত আর্গুমেন্টগুলো প্রয়োজন: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "একটি আর্গুমেন্ট প্রত্যাশিত ছিল"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "অস্পষ্ট অপশন: %(option)s এর সাথে %(matches)s মিলে যেতে পারে"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "উপেক্ষিত স্পষ্ট আর্গুমেন্ট %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "অকার্যকর %(type)s মান: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "অকার্যকর পছন্দ: %(value)r (%(choices)s থেকে বেছে নিন)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "অজানা পার্সার %(parser_name)r (পছন্দসমূহ: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: ত্রুটি: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "হ্যাঁ"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "না"

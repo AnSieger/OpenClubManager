@@ -1,1 +1,31 @@
-{% extends 'base.html' %}{% load i18n %}{% load static %}{% block content %}<section class="auth-card"><img class="auth-brand-mark" src="{% static 'icons/flechtband-192.png' %}" alt="" width="52" height="52"><div class="eyebrow">{% translate 'WILLKOMMEN IN DEINEM VEREIN' %}</div><h1>{% translate 'Schön, dich zu sehen.' %}</h1><p>{% translate 'Melde dich bei OpenClubManager an.' %}</p>{% if error %}<div class="message error" role="alert">{{ error }}</div>{% endif %}<form method="post" class="record-form">{% csrf_token %}<div class="field"><label for="email">{% translate 'E-Mail-Adresse' %}</label><input type="email" id="email" name="email" value="{{ entered.email }}" autocomplete="username" maxlength="254" placeholder="you@example.org" required></div><div class="field"><label for="password">{% translate 'Passwort' %}</label><input type="password" id="password" name="password" value="{{ entered.password }}" autocomplete="current-password" maxlength="128" required></div><div class="field"><label for="otp">{% translate 'Authenticator-Code' %} <span class="muted">{% translate '(wenn aktiviert)' %}</span></label><input id="otp" name="otp" value="{{ entered.otp }}" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" placeholder="000000"></div><button class="button primary full-width">{% translate 'Anmelden' %}</button></form><a class="text-link auth-help" href="{% url 'password_reset' %}">{% translate 'Passwort vergessen?' %}</a><div class="auth-note">{% translate 'Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung.' %}</div></section>{% endblock %}
+{% extends 'base.html' %}
+{% load i18n static %}
+{% block content %}
+<section class="auth-card">
+  <img class="auth-brand-mark" src="{% static 'icons/flechtband-192.png' %}" alt="" width="52" height="52">
+  <div class="eyebrow">{% translate 'WILLKOMMEN IN DEINEM VEREIN' %}</div>
+  <h1>{% translate 'Schön, dich zu sehen.' %}</h1>
+  <p>{% translate 'Melde dich bei OpenClubManager an.' %}</p>
+  {% if error %}<div id="login-error" class="message error" role="alert">{{ error }}</div>{% endif %}
+  <form id="password-login" method="post" class="record-form">
+    {% csrf_token %}
+    <input type="hidden" name="focus_field" value="{{ focus_field|default:'password' }}">
+    <div class="field">
+      <label for="email">{% translate 'E-Mail-Adresse' %}</label>
+      <input type="email" id="email" name="email" value="{{ entered.email }}" autocomplete="username" maxlength="254" placeholder="you@example.org" {% if focus_field == 'email' %}autofocus aria-describedby="login-error" {% endif %}required>
+    </div>
+    <div class="field">
+      <label for="password">{% translate 'Passwort' %}</label>
+      <input type="password" id="password" name="password" value="{{ entered.password }}" autocomplete="current-password" maxlength="128" {% if focus_field == 'password' %}autofocus aria-describedby="login-error" {% endif %}required>
+    </div>
+    <button class="button primary full-width">{% translate 'Anmelden' %}</button>
+  </form>
+  <form id="passkey-login" class="passkey-login" method="post" action="{% url 'passkey_login_begin' %}" data-passkey="get" data-finish="{% url 'passkey_login_finish' %}" hidden>
+    {% csrf_token %}
+    <button type="submit" class="button secondary full-width">{% translate 'Mit Passkey anmelden' %}</button>
+  </form>
+  {% include 'includes/passkey_status.html' %}
+  <a class="text-link auth-help" href="{% url 'password_reset' %}">{% translate 'Passwort vergessen?' %}</a>
+  <div class="auth-note">{% translate 'Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung.' %}</div>
+</section>
+{% endblock %}

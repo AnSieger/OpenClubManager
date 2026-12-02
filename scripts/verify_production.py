@@ -100,13 +100,21 @@ def main():
             assert status == 302 and b'VERIFY-001' not in body
             status, headers, body = request('/anmelden/')
             assert status == 200 and 'httponly' in headers and 'secure' in headers and 'samesite=lax' in headers
+            assert b'name="password"' in body and b'name="otp"' not in body
             token = re.search(rb'name="csrfmiddlewaretoken" value="([^"]+)"', body).group(1).decode()
             data = {'email': 'verification@fixture.invalid', 'password': fixture['password'], 'csrfmiddlewaretoken': token}
-            assert request('/anmelden/', data)[0] == 200  # Password alone cannot log in.
-            assert request('/mitglieder/')[0] == 302
-            import pyotp
-            data['otp'] = pyotp.TOTP(fixture['otp_secret']).now()
+            status, _, body = request('/anmelden/', {**data, 'password': 'incorrect-fixture-password'})
+            assert status == 200 and b'name="password"' in body and b'name="otp"' not in body
             status, headers, _ = request('/anmelden/', data)
+            assert status == 302 and 'location: /anmelden/code/' in headers.splitlines()
+            assert request('/mitglieder/')[0] == 302
+            status, _, body = request('/anmelden/code/')
+            assert status == 200 and b'name="otp"' in body and b'name="password"' not in body
+            token = re.search(rb'name="csrfmiddlewaretoken" value="([^"]+)"', body).group(1).decode()
+            import pyotp
+            status, headers, _ = request('/anmelden/code/', {
+                'csrfmiddlewaretoken': token, 'otp': pyotp.TOTP(fixture['otp_secret']).now(),
+            })
             assert status == 302
             session_cookie = next(line for line in headers.splitlines() if line.startswith('set-cookie: sessionid='))
             assert 'httponly' in session_cookie and 'secure' in session_cookie and 'samesite=lax' in session_cookie

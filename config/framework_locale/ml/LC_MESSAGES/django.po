@@ -1,0 +1,47 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s എന്നത് %(current_timezone)s ടൈം സോണിൽ കൃത്യമായി വ്യാഖ്യാനിക്കാൻ കഴിഞ്ഞില്ല; ഇത് അവ്യക്തമോ അല്ലെങ്കിൽ നിലവിലില്ലാത്തതോ ആകാം."
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "“%(name)s” എന്ന നിബന്ധന ലംഘിക്കപ്പെട്ടു."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "ഈ മൂല്യം %(offset)s മുതൽ തുടങ്ങുന്ന %(limit_value)s എന്ന സ്റ്റെപ്പ് സൈസിന്റെ ഗുണിതമാണെന്ന് ഉറപ്പാക്കുക, ഉദാഹരണത്തിന്: %(offset)s, %(valid_value1)s, %(valid_value2)s, അങ്ങനെ."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "ഈ മൂല്യം %(limit_value)s എന്ന സ്റ്റെപ്പ് സൈസിന്റെ ഗുണിതമാണെന്ന് ഉറപ്പാക്കുക."
+
+msgid "The two password fields didn’t match."
+msgstr "രണ്ട് പാസ്‌വേഡ് ഫീൽഡുകളും തമ്മിൽ യോജിക്കുന്നില്ല."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "ഈ പാസ്‌വേഡ് വളരെ ചെറുതാണ്. ഇതിൽ കുറഞ്ഞത് %d അക്ഷരമെങ്കിലും ഉണ്ടായിരിക്കണം."
+msgstr[1] "ഈ പാസ്‌വേഡ് വളരെ ചെറുതാണ്. ഇതിൽ കുറഞ്ഞത് %d അക്ഷരമെങ്കിലും ഉണ്ടായിരിക്കണം."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "നിങ്ങളുടെ പാസ്‌വേഡ് സാധാരണയായി ഉപയോഗിക്കുന്ന ഒന്നാകാൻ പാടില്ല."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "നിങ്ങളുടെ പാസ്‌വേഡ് പൂർണ്ണമായും അക്കങ്ങൾ മാത്രമുള്ളതാകാൻ പാടില്ല."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "നിങ്ങളുടെ പാസ്‌വേഡ് നിങ്ങളുടെ മറ്റ് വ്യക്തിഗത വിവരങ്ങളോട് വളരെയധികം സാമ്യമുള്ളതാകാൻ പാടില്ല."
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” എന്നത് സാധുവായ ഒരു മൂല്യമല്ല."

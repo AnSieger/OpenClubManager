@@ -1,0 +1,138 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(datetime)s को समय क्षेत्र %(current_timezone)s में व्याख्या नहीं की जा सकती; यह अस्पष्ट हो सकता है या मौजूद नहीं हो सकता है।"
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(field_label)s के लिए अद्वितीय होना चाहिए %(date_field_label)s %(lookup_type)s."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "इस %(field_labels)s के साथ %(model_name)s पहले से ही मौजूद है।"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "कंस्ट्रेंट \"%(name)s\" का उल्लंघन किया गया है।"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "यह सुनिश्चित करें कि %(max)s दशक से अधिक स्थान नहीं है।"
+msgstr[1] "यह सुनिश्चित करें कि %(max)s दसवीं स्थानों से अधिक नहीं है।"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "यह सुनिश्चित करें कि दसवीं बिंदु से पहले %(max)s अंक से अधिक नहीं है।"
+msgstr[1] "यह सुनिश्चित करें कि दसवीं बिंदु से पहले %(max)s से अधिक संख्याएं नहीं हैं।"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "यह सुनिश्चित करें कि कुल में %(max)s अंक से अधिक नहीं है।"
+msgstr[1] "यह सुनिश्चित करें कि कुल में %(max)s से अधिक संख्याएं नहीं हैं।"
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "सुनिश्चित करें कि इस फ़ाइल नाम में अधिकतम %(max)d अक्षर हैं (इसमें %(length)d है)।"
+msgstr[1] "सुनिश्चित करें कि इस फ़ाइल नाम में अधिकतम %(max)d अक्षर हैं (इसमें %(length)d है)।"
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "यह सुनिश्चित करें कि इस मूल्य में कम से कम %(limit_value)d वर्ण हैं (इसमें %(show_value)d है)।"
+msgstr[1] "यह सुनिश्चित करें कि इस मूल्य में कम से कम %(limit_value)d अक्षर हैं (इसमें %(show_value)d है)।"
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "यह सुनिश्चित करें कि इस मूल्य में अधिकतम %(limit_value)d वर्ण हैं (इसमें %(show_value)d है)।"
+msgstr[1] "यह सुनिश्चित करें कि इस मूल्य में अधिकतम %(limit_value)d अक्षर हैं (इसमें %(show_value)d है)।"
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "यह मूल्य एक कदम आकार %(limit_value)s का एक बहुल है, जो %(offset)s से शुरू होता है, उदाहरण के लिए, %(offset)s, %(valid_value1)s, %(valid_value2)s, आदि।"
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "इस मूल्य को सुनिश्चित करें, यह चरण आकार %(limit_value)s का एक बहुआयामी है।"
+
+msgid "Enter new password"
+msgstr "नया पासवर्ड दर्ज करें"
+
+msgid "Enter the same password as before, for verification."
+msgstr "सत्यापन के लिए, पहले जैसा ही पासवर्ड दर्ज करें।"
+
+msgid "Null characters are not allowed."
+msgstr "शून्य चरित्र की अनुमति नहीं है।"
+
+msgid "Password change"
+msgstr "पासवर्ड बदलें"
+
+msgid "Password change successful"
+msgstr "पासवर्ड परिवर्तन सफल"
+
+msgid "Password reset"
+msgstr "पासवर्ड रीसेट करें"
+
+msgid "Password reset complete"
+msgstr "पासवर्ड रीसेट पूरा"
+
+msgid "Password reset sent"
+msgstr "पासवर्ड रीसेट भेजा गया"
+
+msgid "Password reset unsuccessful"
+msgstr "पासवर्ड रीसेट करने में विफल।"
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "पासवर्ड %(verbose_name)s के बहुत समान है।"
+
+msgid "The two password fields didn’t match."
+msgstr "दोनों पासवर्ड फ़ील्ड मेल नहीं खाते हैं।"
+
+msgid "This password is entirely numeric."
+msgstr "यह पासवर्ड पूरी तरह से संख्यात्मक है।"
+
+msgid "This password is too common."
+msgstr "यह पासवर्ड बहुत आम है।"
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "यह पासवर्ड बहुत छोटा है। इसमें कम से कम %d अक्षर होने चाहिए।"
+msgstr[1] "यह पासवर्ड बहुत छोटा है। इसमें कम से कम %d अक्षर होने चाहिए।"
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "मूल्य %(value)r एक वैध विकल्प नहीं है।"
+
+msgid "Your password can’t be a commonly used password."
+msgstr "आपका पासवर्ड एक सामान्य रूप से इस्तेमाल किए जाने वाले पासवर्ड नहीं हो सकता।"
+
+msgid "Your password can’t be entirely numeric."
+msgstr "आपका पासवर्ड पूरी तरह से संख्यात्मक नहीं हो सकता।"
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "आपका पासवर्ड आपके अन्य व्यक्तिगत जानकारी से बहुत अधिक समान नहीं होना चाहिए।"
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "आपके पासवर्ड में कम से कम %(min_length)d अक्षर होने चाहिए।"
+msgstr[1] "आपके पासवर्ड में कम से कम %(min_length)d अक्षर होने चाहिए।"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s\"यह एक वैध मूल्य नहीं है।"

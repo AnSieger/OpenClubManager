@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Áttekintés"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Tagok"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Családok"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Csoportok"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Események"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Klubhírek"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Feladatok"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Szolgálati beosztások"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Ülési jegyzőkönyvek"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Tagdíjak és pénzügyek"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Születésnapok"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Hozzáférés nem elérhető"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Nincs ilyen oldal"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "ideiglenesen nem elérhető"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Csak a {cull braces}ben felsorolt helytartók engedélyezettek. Nincs formázás, attribútumok vagy kódok."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "Klub IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Ha üresen hagyja, az eredeti IBAN-t megőrzi."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Írja be egy két betű ISO országkódot, például DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1-10 betű, számjegy vagy hyphens használata."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "A számlatulajdonos IBAN-száma"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Szükséges egy új mandátumhoz. Ha üresen hagyja, az eredeti IBAN-t megőrzi."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "A rövidebb értesítési időt a fiókjogosultral megállapodtak"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Csak akkor engedélyezze, ha érvényes mandátum létezik. Tartsa a aláírt mandátumot külön."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Írja be a tényleges bank benyújtási dátumot, beleértve a visszautasított vagy visszaküldött gyűjteményeket. Az XML letöltése nem számít benyújtásnak."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Írja be a két betű ISO országkódot."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "A felhatalmazás dátuma nem eshet a jövőbe."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Adjon meg egy banki átutalási dátumot, amely a megállapodás dátuma és a jelenlegi dátum között van."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Ellenőrizze a rövidebb értesítési időszakra vonatkozó megállapodást."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Ez a megbízás már használatba vett levélen vagy exportban. Az azonosítójának megváltoztatása külön megbízás-változtatási folyamatot igényel, és nem lehet itt megváltoztatni."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Válassza ki a tagsági díjakat"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Legyen a tagsági díjak száma maximum 500."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Fizetési mód a levelezésben"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Banki átutalás"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA közvetlen adózási / előzetes értesítés"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "E-mail témák"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Rövid e-mail üzenet"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "A téma nem tartalmazhat vonalszakadékokat."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Legyen a megküldött e-mailekben maximum 100 tagsági díj."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Ha egy már használatban lévő adós azonosítóval találkozunk, azt nem lehet felülírni. Az adós változtatása új授权 (hatókör) igényt igényel."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "A pénzügyi szabvány frissítése"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Banki adatok és levelezési sablon megőrzve."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Bank adatai és levelezési minták"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "A SEPA utasítás frissítve"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "A SEPA utasítás rögzítve"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "A SEPA utasítás mentve"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Szerkessze egy SEPA utasítást"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Hozzon létre egy SEPA utasítást"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "A kiválasztott tagsági díjhoz már van egy levél, amely más fizetési módot tartalmaz. Válassza ki a eredeti fizetési módot."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Előnézet"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Tagsági díj értesítések generálva"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Számla kiállítása"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Tagdíja"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Üdvözlöm!\n"
+"\n"
+"A tagdíjról szóló levelet mellékeltük. Köszönjük, hogy támogatja klubunkat.\n"
+"\n"
+"Üdvözlettel:\n"
+"A vezetőség"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "A tagsági díjakat nem lehet e-mailben átutalt."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Már létezik egy e-mail cím, amely a kiválasztott tagsági díjhoz tartozik. Ellenőrizze a levél archívban."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Ellenőrizze, hogy a megadott címekre elküldve."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "A tagsági díjakat tartalmazó e-mailek a sorban vannak. Ellenőrizze állapotukat a levélynaplóban."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Számlák e-mailben"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Ez a szállítás nem lehet újra megerősíteni."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Ellenőrizze, hogy újra elküldje. Ha a szállítási állapot nem egyértelmű, akkor duplázott e-mailek is lehetségesek."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "A tagdíjra küldött e-mail újra a sorban van."
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "A szállítás ismét megerősített."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "SEPA és SEPA export"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Tagsági díj értesítés letöltve"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML exportált"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML-fájl létrehozása"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "Újra letölthető a SEPA XML"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Ellenőrizze, hogy a fájl nem lett a bank által elutasítva, vagy teljes mértékben elküldve."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "A SEPA export törölve az alkalmazásban"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Az alkalmazásban elutasított exportot elvégezhet. Ez nem törli a banki utasítást. A tagsági díjakat újra exportálhatja."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "család"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Őrök"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Csoportvezető"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Csoport"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "szerep"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Csoporttagok"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "A SEPA előzetes értesítés tényleges elküldésének dátuma. A PDF létrehozása nem küldi el az értesítést."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "A jelenlegi tagsági díj vagy a SEPA export miatt zárolva."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "A véget a kezdet után kell elérni."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "A születési dátum nem lehet a jövőben."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "A mennyiség nem lehet negatív."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Adjon meg egy érvényes tagsági díj évszámot."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "A küldés időpontja nem lehet a jövőben."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Érvénytelen tag."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Utónév"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Családi név"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Jelszó"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Legalább 12 karakter. Használjon egy egyedi jelszót ehhez az alkalmazáshoz."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Jelszó megerősítése"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "A jelszavak nem egyeznek."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Tag"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Klub logó"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG vagy WebP, legfeljebb 2 MB és 4 millió pixel."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Egy érvényes e-mail cím hiányzik."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "A tagdíjra küldött e-mail a sorban van."
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "A tagdíjra küldött e-mail elfogadva a postai szerver által."
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "A tagdíjra küldött e-mail átvitele bizonytalan."
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "A tagdíjra küldött e-mail nem lett elküldve."
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "A tagsági díj értesítéseknek pozitív összeget kell tartalmaznia."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "A tagdíj és a tag ugyanazt a klubhoz kell tartozniuk."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: A postai cím hiányzik."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Először adja meg a levél beállításainál a számlatulajdonost, a feladó címét és a klub IBAN-számát."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "A befejezett levél túl hosszú. rövidítse le a szöveget vagy ismételten helyezkedik el."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: A SEPA mandátum hiányzik."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Nincs aktív mandátum."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "A hitelezői azonosító hiányzik."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "A logó nem lehet nagyobb, mint 2 MB."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "A logó nem haladhatja meg a 4 millió pixelet és 8192 pixelet oldalonként."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Használjon egy állandó képet a klub logójának."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Helyezze fel egy érvényes PNG, JPEG vagy WebP fájlt. SVG és egyéb fájlformátumok nem engedélyezettek."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Klub neve"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Város / Helyszín"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Adminisztráció"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Elnökség"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Pénztáros"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Titkár"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Családi név"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "E-mail"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Telefon"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Cím"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Születési dátum"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Belépés dátuma"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Tagsági szám"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Állapot"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Aktív"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "passzív"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Kilépett az egyesületből"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Csoport neve"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "leírás"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "közönség"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Minden tag"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "cím"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Kezdőoldal"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Véget ér"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Kategória"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "találkozó"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "képzés"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "esemény"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Egyéb"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "elfogadása"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Lehet, hogy"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Elutasítás"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Hírek cikk"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Feladat"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Fizetési határidő"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "kijelölték"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Nyitott"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "előrehaladás"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Kész"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Prioritás"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "normális"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "magas"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Az ülés jegyzőkönyvéből"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Önkéntes szolgálat"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "kijelölték"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "dátum"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Ülési jegyzőkönyv"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Tervezés"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Elfogadva"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Archívum"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Tagdíj típusa"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Éves díj (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "A szám (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Tagsági díj év"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Fizetés dátuma:"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Előzetes értesítés küldött"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Számlázó / hitelező"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Utca"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Házszám"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Postai kód"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Ország kód"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (opcionális az EGT-n belül)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "hitelezők azonosítása"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Előzetes szám"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Template témák"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Template levél"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "záró és küldő"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Ismétlődő beszedés (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Első beszedés (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Egyszeri beszedés (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Utolsó beszedés (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Számlatulajdonos"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Engedély referenciája"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "aláírt"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Beszedés típusa"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "A számla tartójának utcája"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Számvevőszék városa"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Megegyezett értesítési idő (napok)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Az utolsó benyújtás a bankhoz"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Az engedély érvényes és aktív."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Sorba állítva"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "küldés"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Megfogadott mail server"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Nincs elküldve"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Bizonytalan szállítás"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "esemény"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Tagdíjas"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Díj típusok"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Helyezzen be egy érvényes IBAN-t."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "Az IBAN hosszának vagy a SEPA országkódjának érvénytelenítése."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Az IBAN nemzeti számla része csak számjegyeket tartalmazhat."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "Az IBAN cseksszáma érvénytelen."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "A BIC 8 vagy 11 karaktert tartalmaz az ISO 9362 formátumban."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Adjon meg érvényes hitelezői azonosítót."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "A német hitelező azonosítója 18 karaktert tartalmaz."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "A hitelező azonosító cseksszáma érvénytelennek bizonyul."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "A referenciák 1–35 engedélyezett SEPA karaktert igényelnek (nem törlés)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "A hivatkozások nem vezethetnek vagy nyomtathatnak téreket vagy csapadékokat, vagy nem tartalmaznak //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Az SEPA-szöveg tartalmazhat helytelen karaktereket, vagy meghal %(maximum)s karaktert. Ellenőrizze a neveket, címeket és a fizetési referencia adatokat."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "A hitelező címéhez városi és ISO országkód szükséges."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Ez az export profil a hitelező fiókjához BIC-t igényel."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr "Duplán kiválasztott tagsági díj."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "A tagsági díj vagy annak egy kapcsolódó bejegyzése egy másik csapathoz tartozik."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr "Tagsági díj már kiegyenlítve."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": A tagsági díj már exportálva lett. Kérjük, töltse le újra a meglévő fájlt."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr "A közvetlen adózási összegnek 0,01 és 999,999,999 euró között kell lennie."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Az esedékesség dátumának egy jövőbeli TARGET-munkanapra kell esnie."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Nincs SEPA-beszedési felhatalmazás."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Az 授权 egy másik klubhoz tartozik."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Az engedély nem érvényes, vagy érvénytelen."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Ez a egyszeri/végleges engedély már exportálva lett."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "A fióktartó címének városi és ISO országkódja szükséges."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Ez az export profil egy BIC-t igényel erre a számlára."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Az engedély dátuma a jövőben van."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "A banki benyújtás utolsó időpontja érvénytelen."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Az engedély legalább 36 hónap óta nem használt."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "A gyűjtemény sorrendje érvénytelen."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "A bejelentési időtartamnak 1–14 naptári napnak kell lennie."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Hiányzik az előzetes értesítés elküldésének dátuma, vagy nem tartották be az értesítési határidőt."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Egy egyszeri/végleges engedély csak egy tagsági díjat tartalmazhat egy export során."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Válasszon legalább egy érvényes tagsági díjat."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Legfeljebb 500 tagsági díj exportálható egyszer."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Az SEPA validációs sablon hiányos vagy érvénytelen. Kérjük, lépjen kapcsolatba a szerver rendszergazdájával."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "A fájl nem megfelel a DK (DK) validációs szabványnak. Ellenőrizze a hitelező és a mandátum részleteit."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Nem kijelölt"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s bejegyzés"
+msgstr[1] "%(counter)s bejegyzés"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Túl sok belépési kísérlet. Próbálja újra 15 perc múlva."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Bejelentkezés"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Sikertelen bejelentkezés"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Bejelentkezés sikertelen. Ellenőrizze az e-mail címét és a jelszavát."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Kijelentkezés"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Túl sok próbálkozás, próbáld meg újra később."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Ez az űrlap érvénytelen, lejárt, vagy már felhasználásra került."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Már létezik egy fiókkal ez az e-mail cím. Kérjük, először jelentkezzen be, majd nyissa meg újra az meghívást."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Ez az e-mail cím már rendelkezésre áll. Kínáljon bejelentkezést először."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Ajánlat elfogadva"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Üdvözöljük! Az hozzáférését beállítottuk."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Fizetve"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "frissítés"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Létrehozva"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s mentve."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Színes szerkesztés %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Összesen %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Az exportált tagsági díjakat nem lehet törölni. Ha szükséges, először törölje az exportot az alkalmazásban."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Tagok távoznak"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Törölve"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Módosítva."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Ez a rekord továbbra is használatos a tagsági díjakhoz, és nem távolítható."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Kilépés rögzítése"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Archiválás"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Bejegyzés törlése"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "esemény válasz"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Válasza elmentve."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Aktualizált feladatállapot"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Kapcsolatinformációk frissítés"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Kapcsolattartási adatok megőrzve."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Kapcsolatrészletek"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Klub létrehozása"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Írja be a klub nevét. Naponta legfeljebb három klubot hozhat létre."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Klubjaid"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Klub és hozzáférés"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Klub logó eltávolítva"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Klub logó eltávolítva."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Megváltozott a klub logója"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Klub logó mentve."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Invitáció létrehozva"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Invitáció visszavonva"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Az utolsó rendszergazdának meg kell őriznie a hozzáférést."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Hozzáférés szere megtartva"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Ról szerep mentve."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Klubhoz való hozzáférés visszavonása"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "A klubhoz való hozzáférés megszűnt. Az személyes fiókot és a klub adatokat megőrizzük."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Klubhozzáférés megszüntetése"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Túl sok próbálkozás, próbálj meg újra 15 perc alatt."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Jelszó megváltoztatva"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Jelszó megváltoztatva. Az előző üzemeltetések érvénytelenül lettek."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Rossz jelszó vagy a kétfaktoros autentikáció már be van állítva."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Kétfaktoros hitelesítés engedélyezve"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "A kétfaktorális hitelesítés most engedélyezve."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "A kód érvénytelen, próbálkozzon újra!"
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Az Ön klubi pozíció kétfaktoros hitelesítést igényel."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "A kétfaktorális hitelesítés kikapcsolva"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Érvénytelen jelszó vagy kód."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Saját fiók"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "születésnap"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "Időkor"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Kerek születésnap"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Igen"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Születésnapok %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "export "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Nincs elérhető rekord."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Ellenőrizze először egy fájlt a jelenlegi klub számára."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Az adatok megváltoztak. Kérjük, ellenőrizze a fájlt újra."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "importált"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s tag importálva."
+msgstr[1] "%(count)s tag importálva."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Import törlésre került. Nincs adat importálásra. Ellenőrizze a tagszámokat és egyéb részleteket újra."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Válasszon egy XLSX fájlt, amely nem haladja meg a 2 MB-t."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "A csomagolatlan fájl túl nagy."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Egyszerre akár 1000 tagot is importálhat."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Az első név, az utolsó név és a tagszám oszlopok szükségesek."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Nem több, mint 1000 tag importonként."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "%(line)s. sor: ismétlődő tagsági szám."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "%(line)s. sor: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "A fájl nem tartalmaz tagokat."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "A fájl nem olvasható. használjon érvényes XLSX fájlt."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Import tagok"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Kérjük, próbáld meg újra!"
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "A kérést nem sikerült biztonságosan ellenőrizni. Frissítse a lapot, és próbálja újra."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Vissza a felülvizsgálathoz"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Nem elérhető rekordok."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Ez a oldal nem létezik, vagy nincs hozzáférés ehhez."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "A kérelem jelenleg nem elérhető."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Próbáld meg újra később."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Üdvözöljük a klubban"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Örülünk, hogy látunk."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Célja OpenClubManager-be."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "E-mail-cím"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "A hitelesítő alkalmazás kódja"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Bejelentkezés"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Elfelejtetted a jelszavad?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Szüksége van hozzáférésre? Kérjen egy személyes meghívást a klub igazgatóságától."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Ha ez az e-mail címhez már létezik egy fió, akkor egy visszaállítási hivatkozást küldünk."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Link kérés"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Vissza a bejelentkezéshez."
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Jelszó mentve."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Most már bejelentkezhet új jelszóval."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Új jelszó"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Jelszó mentése"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Ez a link érvénytelen vagy lejár."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Új linket kérünk"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Ellenőrizze a bejegyzési dobozát."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Ha ez az e-mail címhez már létezik egy fió, akkor egy visszaállítási hivatkozást fog kapni. Ellenőrizze a \"spammer\" mappáját is."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"Jelszó-visszaállítást kértek az OpenClubManager-fiókodhoz.\n"
+"\n"
+"Egy órán belül nyisd meg ezt a hivatkozást:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Ha nem kért új jelszót, nem kell semmit tenni."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Változtassa meg az OpenClubManager jelszavát."
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "AZ ÖN SZEMÉLYES JOGHOZ JUTÁS"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Üdvözlünk a klubban!"
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Használja az egyedi kódot, hogy beállítsa a hozzáférést."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Ajánlat elfogadás"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Már van számlája?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Belépjen először"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "és majd újra nyissa meg az űrlap linket."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Ugrás a tartalomra"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Fő navigáció"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Közel menü"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "A klubod"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "A klub, az Ön adatait."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Nyílt forrás · önszállító"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Kijelentkezés"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Nyitott menü"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Tegyünk többet együtt!"
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Nyitott forrás. a hardveredben. a kezedben."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Az Ön klubi pozíció kétfaktoros hitelesítést igényel. Állítsa be a hozzáférést a klub adataihoz."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Kétfaktoros hitelesítés"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Még nem engedélyezett"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Az autentikációs alkalmazásból származó egyedi kód biztosítja az Ön hozzáférését."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Bejelentkezése egy második tényezővel védett."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Kapcsolja le a kétfaktorális hitelesítést"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Jelenlegi jelszó"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Kikapcsolás"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "QR-kód az autentikációs beállításokhoz"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Használja az autentikációs alkalmazást a kód szkenneléséhez. Tartsa a beállítási kulcsot biztonságos helyen."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "A kulcs beállítása"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "másolat"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Kérjük, másolja"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "másolat"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Hatjegyű kód"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Aktiválás megerősítése"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Hitelesítő alkalmazás beállítása"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Jelszó módosítása"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "A jelszó megváltoztatása érvényteleníti az összes korábbi bejelentkezést."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "A család és a tagok"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Edit kapcsolattartási adatok"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "A kis pillanatok, amelyek összekapcsolják"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Az éves áttekintés %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "Év"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Születésnapok szűrő"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Minden születésnap"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Kerek születésnapok"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Megjelenítés"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Évforduló"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Időjárás %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Betölti a(z) %(value0)s. életévét"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s születésnapok"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Születési dátumok nem rögzítettek"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "A születési dátumok hozzáadása a tag menedzsmentben."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Egy számla, minden klubod!"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Válassza ki a klubot"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Megnyitás"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Még nincs csapáshoz tartozó fiók. Fogadjon meg egy meghívást, vagy hozzon létre saját csapatt."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Új klub létrehozása"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Klub létrehozása"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "Üdvözlet"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Üdvözlöm, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Jó, hogy itt van, itt van a klubod egy pillantásra."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Tag hozzáadása"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "A tagjaim"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s új"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "Az elmúlt 30 napban"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "A klub egy része"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Jövő események"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Következő bejegyzésKövetkező bejegyzésKövetkező bejegyzés %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Szoba a megosztott élményekhez"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Nyílt feladatok"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Minden fontos egy helyen"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Befizetetlen tagdíjak"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Fizetés várva"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Együtt"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "A csoportok"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Légy részt! jöjjön össze"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Minden esemény"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Még nem történt esemény"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "A következő közös pillanat itt kezdődik."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "rendezvény létrehozása"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Feladatok egy pillantásra"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Minden feladat"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "%(value0)s megjelölése késznek"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Magas prioritás"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Minden megtörtént"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "A következő feladatai itt jelennek meg."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Hírek a klubtól"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Minden hír"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "maradjon itt összekapcsolva"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Hírek és információk a klubodnak."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Hírek közzététel"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Következő születésnapok"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "A születésnapok itt jelennek meg, amint rögzítették."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Klub pénzügyek"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Rögzített befizetések"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Kezelje a tagsági díjakat"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "A családom és én"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Kapcsolatrészletek kezelése"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "A tagot úgy jelöljük meg, mint a megmaradt adatokat."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "A találkozó jegyzőkönyve az archívumra kerül."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Ez az adat örökre törlődik. A kapcsolódó adatok is eltávolíthatók."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Mégse"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Utolsó frissítés: %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Szerkesztés"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Válaszok"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s megtekintés"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s lehetséges"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s elutasította az meghívást"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "A fiókot köteles csatlakozni a taghoz, hogy válaszoljon."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Állapot módosítása"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Mentés"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Családtagok"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Az ülés jegyzőkönyvében szereplő feladatok"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Task létrehozása"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "A feladatok még nem kapcsolódnak ezekhez a percekhez."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Változás történelem"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Vissza a tagokhoz"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Biztonságos a meglévő taglisták bevezetésével."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel-sablon letöltése"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s tagok megerősítve"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Még nem importált adatok. Ellenőrizze a előnézetet és megerősítse az importálást."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Név"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "szám"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Bevezetés %(value0)s tag"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel-fájl kiválasztása"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Használja a sablon vagy XLSX fájlt a oszlopokkal"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "és"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". Használja a YYYY-MM-DD dátumokat. Nem több, mint 1000 tag és 2 MB fájlonként."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "A tagok listája (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Ellenőrizze a fájlt."
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Ha hibák lépnek fel, az egész importálás törlik. Ezt követően a \"Klub ésHozzáférés\" menüben lehet új tagokat bevonni."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "A klub szervezett"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " A „%(value0)s” címet viseli."
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Importálás"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Összesen %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Pénzügyi menedzsment"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA utasítások"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Levél és export"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Keresés %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Keresés %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Filter állapot"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Minden státusz"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Keresés"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Újraindítás"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s tag"
+msgstr[1] "%(counter)s tag"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "kiválasztás"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "dátum és idő"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Időjárás slot"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Írva a"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "összeg"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Éves díj"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Akciók"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Válassza ki a tagsági díjat a %(value0)s-hez tartozó %(value1)s-hez."
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA exportálása"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Nyitott %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "%(current)s. oldal, összesen %(pages)s · %(counter)s bejegyzés"
+msgstr[1] "%(current)s. oldal, összesen %(pages)s · %(counter)s bejegyzés"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Előző"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Következő"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Nem összeegyeztethető rekordok"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Kezdje itt"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Próbálja meg egy másik keresést, vagy állítsa vissza a szűrőket."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Ha a felvételek elkészülnek, itt találod őket."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Ez az személy azonnal elveszíti a hozzáférést %(value0)s. Az ő személyes fiókja, valamint a hozzáférés más klubokhoz és az eddigi klubadatokhoz megmarad. Új bejelentkezés szükséges a hozzáférés helyreállításához."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "A klubod"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Klubok menedzsmentje"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Ismeretes szimbólum a klub számára – a navigációban, a klubválasztásban és a PDF exportokban."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Az új tagsági díjakat tartalmazó levelek a jelenlegi logót használják. A korábban generált levelek eredeti megjelenítésüket megőrzik."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Logó mentése"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Logó eltávolítása"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Invitáció elkészítve"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Ez a link csak most jelenik meg. Hét napig érvényes, és egyszer használható. Csak megosztja a meghívott személyrel."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Invitáció link"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "QR-kód a személyes meghíváshoz"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Hozzáférés engedélyezése"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Új fiókok csak személyes meghívás útján hozhatók létre."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Invitáció link létrehozása"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Váratlan meghívások"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · legfeljebb %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Visszavonás"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Nincs várakozó meghívás."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Klubhoz való hozzáférés"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "személy"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Hozzáférés"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "A felvétel %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Hozzáférés megszüntetése"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Tevékenységnapló"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Az utolsó 50 tevékenység. Az információk, jelszavak és az űrlapok nem tárolódnak itt."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Egyelőre nincs tevékenység."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Kérjük, próbálja meg újra később. a kérés nem tudott feldolgozni most."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Nyissa meg a felülvizsgálatot vagy töltse fel az előző oldalt."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Referencia"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Vissza a klub pénzügyekhez"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Az utolsó 100 levél és export. Kérjük, töltse le újra a mentett fájlokat."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Tagdíjértesítők"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Létrehozva"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Dokumentumok"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "e-mail szállítás"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF letöltése"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Ismét a küldési sorba állítás"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "Az SMTP-es visszaigazolás nem jelzi a fogadást. Ha az állapot bizonytalan, először ellenőrizze az e-mail postaboxot vagy a mail-szervert. A címzett, a üzenet és a PDF változat változatlan marad."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Újra küldjön; duplikált e-mailek lehetnek, ha a státus bizonytalan."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Még nem született levelek."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA export"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "Beszedések száma: %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Az alkalmazásban törölve"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML letöltés"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Export törlése az alkalmazásban"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Ez a művelet nem törli a banknál a beszedési megbízást. Soha ne nyújtson be újra olyan fájlt, amelyet már benyújtott a banknak."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "A dokumentumot nem nyújtották be, vagy a bank teljes mértékben elutasította."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "A SEPA export még nem jött létre."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA közvetlen adósság · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "SZEMÉLYES tagsági díjok"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Ellenőrizze, töltse le, majd küldje el a banki alkalmazásán keresztül."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Minden tagsági díjhoz egy személyes e-mail tartozik, amelyhez egy PDF-fájl is csatolva van."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Egy tagsági díj egy PDF fájlban, amelyben minden tagsági díj külön szerepel."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Bank adatai és templomok"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Formátum: pain.008.001.08 · Euro · CORE · strukturált címek. Ellenőrizze a bankkal a beadási határidőket és a formátum elfogadását. A előzetes értesítések már elküldve legyenek. Az export nem gyűjti össze a pénzt, sem pedig nem rögzíti a fizetést."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Küldés előtt ellenőrizze az e-mail-címeket, a tárgyat és az üzenetet. Minden e-mail csak az adott tag levelét tartalmazza. A már meglévő küldési feladatok nem jönnek létre újból."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "A sablont a rendszer a tag adataival tölti ki. A meglévő levelek száma és tartalma változatlan marad. A PDF létrehozása nem küld előzetes értesítést."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Összes kijelölése"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Kiválasztás törlése"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Címzettek ellenőrzése"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Megvizsgáltam a címzetteket, és szeretném elküldeni ezeket az e-maileket PDF-kkal."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Ellenőrizze az exportot."
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Show előzetes"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML-fájl letöltése"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "E-mailek küldéséhez"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Levelek létrehozása PDF-ben"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Készen áll exportra"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Csoportos beszedések"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Összes összeg"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Hitelező"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "Számlák"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Beszedés dátuma"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Direkt banki átutalás授权"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "A fájl a DK szabványnak megfelel. Ez nem jelzi a bank-specifikus szabályokat vagy a tényleges fiók elérhetőséget."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "Előző bejegyzés: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · fizetendő: %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Előrejelzés: %(value0)s összegyűjtött lesz a %(value1)s számlájára %(value2)s számlájáról (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "hitelezői azonosító: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Engedély referenciája: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "A szállítás a %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Fizetési referencia: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Vissza a jogosultságokhoz"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Az SEPA CORE közvetlen fizetési megrendelés ténylegesen jóváhagyva."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Mentse el az engedélyt."
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Bank adatai és a megszerzési engedélyek egy védett helyen."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "授权 létrehozása"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Inaktív"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Jelenleg nincs ilyen"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Rögzítse az aláírt felhatalmazást, hogy a tagdíjakat beszedési megbízással szedhesse be."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Egy küldő, egy mintát. személyes levelek a klubod számára."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "A banki adatok a tagsági díjakat tartalmazó levelekhez és az SEPA exportokhoz használatosak."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "A klub IBAN-ja meg van tárolva."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Template helyezők"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Csak a szöveg és ezek a helytartók megengedettek. A meglévő betűk megtartják eredeti sablonukat."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Mentés sabomként"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Nyelv kiválasztása"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Megerősíti a fény módot"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "sötét mód"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "sötét mód"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Készítsd fel klubodat"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "A fióka készen áll. Engedje be a kétfaktoros hitelesítést most."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Válassza meg a jelszavát. Következő lépésként, védenie kell a fiókját egy ellenőrző alkalmazással."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "- számla létrehozása"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Ez a beállítás hivatkozás érvényes egy órán át, és egyszer használható."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Bejelentkezés hozzáférési kulccsal"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Jelkulcsok"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "A hozzáférési kulccsal jelszó nélkül jelentkezhet be. A YubiKey használatához válassza a böngészőben a „Biztonsági kulcs” lehetőséget, és kövesse az utasításokat."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "A hozzáférési kulcs eltávolítása előtt állítson be másik hozzáférési kulcsot vagy hitelesítő alkalmazást."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "„%(name)s” eltávolítása"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Eltávolítás megerősítése"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "A hozzáférési kulcsok kezeléséhez jelentkezzen ki, majd jelentkezzen be újra hozzáférési kulccsal. Ezután öt percen belül nyissa meg a „Fiókom” oldalt."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Jelszó neve"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "E.g. YubiKey a kulcs ringemre"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Jelszó hozzáadása"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Ez a böngésző nem használhat passkey-eket ebben az oldalon. Nyissa meg az HTTPS címet egy olyan böngészőben, amely támogatja a passkey-eket."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "A hozzáférési kulcs megerősítéséhez kövesse a böngésző utasításait."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "A hozzáférési kulcsot nem erősítette meg. Próbálja újra."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Ez a kulcs már regisztrálva van a fiókodhoz."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Ez a eszköz nem támogatja a kért kulcsot. Próbáljon egy FIDO2 biztonsági kulcsot PIN-nel vagy biometrikus ellenőrzéssel."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Valami rosszul ment. töltse fel az oldalt, és próbáljon újra."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Engedje be a JavaScript-et a böngészőjében, hogy használhassa a passkey-eket."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "A szerepköréhez kétlépcsős azonosítás szükséges. A klub adatainak eléréséhez állítson be hozzáférési kulcsot vagy hitelesítő alkalmazást."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Aláírási alkalmazás"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Bejelentkezhet a jelszó és egy az alkalmazásból kapott kód segítségével."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Hitelesítő alkalmazás kikapcsolása"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Válasszon jelszót. A következő lépésben védje fiókját hozzáférési kulccsal vagy hitelesítő alkalmazással."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "A jelenlegi jelszó helytelen."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Kulcsalap-alapú bejelentkezés"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Jelszó hozzáadva"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Jelszó mentve."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Jelszó eltávolítva."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Az ellenőrző kód érvénytelen. Kérjük, használjon egy új kódot."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Jelentkezzen be újra hozzáférési kulccsal a biztonsági kulcsok kezeléséhez."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Ön már aláírt."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Írja be a név akár 80 karaktert."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Jelszó mentve. Jelentkezzen a új jelszójával."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Jelszó eltávolítva"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Jelszó eltávolítva. Kérjük, jelentkezzen újra."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Ezen a címen nem lehet hozzáférési kulccsal bejelentkezni."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Nem sikerült bejelentkezni a hozzáférési kulccsal. Kezdje újra."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Nem sikerült beállítani a hozzáférési kulcsot. Próbálja újra."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Előbb állítson be másik hozzáférési kulcsot vagy hitelesítő alkalmazást."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Jelentkezzen be újra hozzáférési kulccsal a hitelesítő alkalmazás beállításához."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Kérjük, erősítse bejelentkezését"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Adja meg a jelenlegi 6 számjegyű kódot, amelyet az alkalmazásában használt autentikációs eszközről kapta."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Egy másik számla használata"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Jelentkezzen be ebbe a fiókba hozzáférési kulccsal."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Az előző bejelentkezési kísérlet lejárt. Kérjük, adja meg újra az e-mail címét és a jelszavát."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "Klub számla IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Írja be a háromnyelvű pénznem kódját, például az EUR-t."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Bank export (CSV vagy CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Maximum 5 MB és 10 000 tranzakció. Ajánlott formátum: CAMT V8 XML a foglalott tranzakciókhoz."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "A fájlnak 5 MB vagy kisebbnek kell lennie."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Decimális szétválasztó"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Összesen: 1 234 56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Időjárás: 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Nem biztosított"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Térkép a mennyiségi oszlop vagy mind a debit és a hitel oszlopok."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Minden CSV oszlop csak egy mezőre mappázható."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "A meglévő feladatok helyettesítése, beleértve a megosztott összegeket is"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Válasszon akár 500 tranzakciót egyszerre."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Előjeles részösszeg"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Mentse el szabályként a jövőbeli tranzakciókhoz"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "További szöveg a megfeleléshez (opcionális)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Például, ha ugyanaz a beszállító egyszerre számlázza az elektromos áramot és a vizet, akkor írja be \"elektromos áramot\". A rendszer javasolja egy kategóriát, amelyet Önnek meg kell erősítenie."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Bank nyilatkozat vagy egyensúly bizonyítéka"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "A kivonaton szereplő számla"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Könyvelési dátum"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Érték dátum"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Külön hitel oszlop"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Külön adó oszlop"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Pénznem"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Tranzakciós partner"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "Az IBAN ellenzéki"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Fizetési közlemény"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Transzakció leírása"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Bank referenciák"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Végponttól végpontig tartó hivatkozás"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Bank kategóriák"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "A szétválasztó és a oszlopok mappázása."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Érvénytelen összeg."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "A mennyiség túl nagy."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "A támogatott formátumok DD.MM.YYY, DD.MM-YY, YYY-MM-DD és DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Ez a CSV karakter kódolás nem támogatott."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "A CSV vagy CAMT XML fájl feltöltéséhez."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "A CSV-nek nem kell több mint 80 oszlopot tartalmazó címsorozatnak lennie."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "A CSV sorok különböző oszlopok számát tartalmaznak."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "A CSV mező túl hosszú."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Egyszerre akár 10 000 tranzakciót is importálhat."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "A CSV fájl üres vagy érvénytelen."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "A CSV nem tartalmaz tranzakciókat."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "A nyilatkozaton szereplő számla nem felel meg a kiválasztott klub számlájának."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "A pénznem nem felel meg a klub számlájának."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "A hitel és a betéti összegek pozitívak, csak egy félnek lehetnek."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV sor %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Hibaes vagy biztonságos XML. DTD-k és külső szervezetek tilosak."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Válasszon egy CAMT.053 V2 vagy V8 XML export a foglalott tranzakciók."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "Hiányzik az összeg a CAMT-fájlból."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "A CAMT nyilatkozat egy másik pénznemet tartalmaz."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "A CAMT-fájlban az összegeket előjel nélkül kell megadni."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "A CAMT-díj vagy hitelmutató hiányzik vagy kétértelmű."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "A CAMT fájl nem tartalmaz banki nyilatkozatot."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "A CAMT fájl tartalmaz egy másik fiókot. Importáljuk az egyes klubok fiókját külön."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "A CAMT fájl tartalmazza a nem foglalott tranzakciókat. export csak foglalott tranzaktációkat."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "A CAMT-csomagnak nincs egyedi összeg. használjon egy elemzett exportot."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "A CAMT vonal elem egy másik pénznemet használ."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "A CAMT vonal elem negatív összeget tartalmaz."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "A CAMT adósság vagy hitelmutató nem érvényes."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "A CAMT vonal elemek nem adnak hozzá a megrendelt összeget."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "A CAMT fájl nem tartalmaz foglalott tranzakciókat."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Bank tranzakciók · Éves banki egyeztetés"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "A klub számlája már létezik."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Klubfiók létrehozása"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Klub számla hozzáadása"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "A tranzakció részleteinek szerkesztése a tranzakcióinformációk oldalán."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Bank tranzakciókat osztályozott gyors megbízás"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "A tranzakciók kategóriája: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Meglévő feladatok tartva: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "A fájl üres vagy túl nagy."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Bank Import Preview létrehozott"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Ez a fájl már feltöltött. megtekintheti a meglévő import."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Bank export"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Válasszon egy CAMT V8 XML export a foglalott tranzakciók, ha elérhető. Ön is importálhatja CSV-CAMT V2/V8 és CSV-MT940 mappázásával oszlopok."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Ez a fájl már importált."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Banki adat importálás: a kolumnák közötti párosítás megerősítve"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Ellenőrizze, hogy szeretné importálni a megtekintett tranzakciókat."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Ellenőrizze először a CSV oszlopok közötti megfelezést."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "A előnézet megváltozott. Kérjük, ellenőrizze és újra megerősítse."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Bank tranzakciók bevezetés"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Az importált tranzakciók száma: %(count)s. A lehetséges duplikátumok eltávolítása: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Bank Import áttekintése"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Az eredeti bank export letöltés"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Ez a kategória már létezik."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Bankkategória változás"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Bank kategória létrehozása"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Bank kategóriák"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "A szabálynak pontosan egy kategóriát és az ellenfél IBAN-t vagy hitelezői azonosítóját kell igénybe venni."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "A szabály kiegészítő szövege jelen kell lennie ebben a tranzakcióban."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Bank tranzakciókat osztályozott és szabály létrehozott"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Bank tranzakciókat osztályozva"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "A hozzárendelés mentve."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Bank tranzakciókat osztályoz"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Banki tranzakciók besorolási szabálya bekapcsolva"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Banki tranzakciók besorolási szabálya kikapcsolva"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "A bankok éves kiegyenlítésének mérlegét"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Éves banki egyeztetés · %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "A szabály megfelel az IBAN vagy hitelező azonosító, a tranzakció irányának és minden meghatározott leírását."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Több szabály különböző kategóriákat javasol. Válasszon egy kategóriát kézi."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Válassza ki, hogy importálni vagy elhagyni minden lehetséges duplikátumot."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Legalább egy kategóriát kell felvenni."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "A klub egy másik klubhoz tartozik."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "A megosztott összegeket a banki tranzakció pontos összegéhez kell hozzáadni."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "A megosztott összegeknek ugyanazoknak a jeleknek kell lenniük, mint a banki tranzakció, és nem lehetnek nulla."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Tagdíj {jahr}-ra"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Kedves {mitglied}!\n"
+"\n"
+"Kérjük, fizesse be a {jahr}. évre szóló tagdíját, amelynek összege {betrag}.\n"
+"\n"
+"A díj típusa: {beitragsart}\n"
+"Tagsági szám: {mitgliedsnummer}\n"
+"Fizetési határidő: {faelligkeit}\n"
+"\n"
+"Köszönjük, hogy támogatja klubunkat!"
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Jó nézőpontok,\n"
+"A tanács"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Számla neve"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "kék"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Zöld"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Teal"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Purple"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "rózsaszín"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Orange"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Vörös"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Szürke"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "színek"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "átutalás saját számláink között"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Terhelés"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Jóváírás"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Szöveg: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Nyitó egyenleg"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "A záró egyensúly a nyilatkozaton"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Tartalom"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Fizetésre kapott/fizetésre vonatkozó referencia"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "elosztás"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Egyesület"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Művelet"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "formátum"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "tranzakciók"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "minták"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "érvényes, amíg"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Egyensúly"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "jegyzetek"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Éves banki egyeztetés · %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Csak a nem elrendelt tranzakciók"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Szűrő"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Összefoglaló %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Válogatott tranzakciók"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Válasszon egy kategóriát..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Minden kiválasztotthoz hozzárendelve"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s kiválasztott"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Megtakarítás feladatok..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "A hozzárendelést nem sikerült menteni."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "A mentés nem sikerült. Frissítse a lapot és ellenőrizze a hozzárendelést."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Válassza ki az összes tranzakciót ezen az oldalon"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Válassza ki a tranzakciót dátum %(booked_on)s Azért, hogy %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Ismeretlen ellenfelek"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "A tranzakció kategóriája: %(booked_on)s a %(amount)s-ra"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Felosztott tranzakció"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Részletek / Split"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Nincs tranzakció, amely megfelel a kiválasztásnak."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Oldal %(number)s a %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Elosztási szabályok"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "A szabályok kategóriákat jelentenek. a meglévő feladatok megtartása."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "• létrehozott %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Bekapcsolás"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Amikor egy tranzakciót kategóriába sorol, létrehozhat egy szabályt, amely a jövőbeli tranzakciókra vonatkozik."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Pénzügyi menedzsment"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Kategóriák a szolgáltatások, adományok és egyéb klub tranzakciók."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "A kategóriák"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "A színek segítenek felismerni a feladatok egy pillantásra."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Bevételek és kiadások"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Hozza létre az első kategóriát"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Például: \"Elektricitás\" vagy \"Tagdíjak\" hozzáadására."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Edit kategóriák"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Új kategória"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "A név, a szín és a cél frissítése."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "A leíró név megkönnyíti a tranzakciók kategorizálását."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Mentse el a változtatásokat"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Kategória létrehozása"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Előrejelzés készítése"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Hozzon létre fiókot"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "A bankok bevitelét, a tranzakciókat és a kiegyensúlyozott egyensúlyt osztják ki."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Klub banki számlák"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Nyitott tranzakciók"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Először létrehozza a klub fiókját IBAN használatával, majd felveheti a bankok exportját."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "A közelmúlt importja"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "A bankok exportjait még nem emelték fel."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Az eredeti fájl letöltése"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Teljes import"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Az importált tranzakciók száma: %(imported_count)s. A lehetséges duplikátumok eltávolítása: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Üzletek megtekintése"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. Térkép CSV oszlopok"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "A javasolt oszlopok és a decimális szétválasztó felülvizsgálata. hiányzó pénznemek %(currency)s-re kerülnek."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Tömegképezés és eredeti előzetes"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Nézze át és mentse a oszlopok hozzárendelési beállítása."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Üzletvizsgálat"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Talált tranzakciók: %(count)s. A előnézet a 200 első tranzakciót mutatja. Az összes megerősített tranzakció importálásra kerül."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "A CAMT nyilatkozatból származó egyensúly"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Záró egyenleg"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Ezeket az egyedi jelentést alkalmazza.A éves mérlegeket külön-külön rögzítik az éves megbékélésben."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Lehetséges duplikáció"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "A tranzakció többször jelenik meg a fájlban"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Megjegyzések száma: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "A lehetséges duplikációk megoldása"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Ezek az adatok hasonlónak tűnnek a már importált tranzakcióknak. Lehet, hogy valós ismétlődő fizetések is."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Rózsaszín %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Válasszon egy akciót"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Már létezik — kihagyás"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Külön tranzakció - import"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Megvizsgáltam a számlát, a számlákat és a előrejelzést, és szeretnék importálni ezeket a tranzakciókat."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Import tranzakciók"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Banki számlák kezelése"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Bank tranzakciók"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Kategóriák"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "Az IBAN ellenzéki"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Érték dátum"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "eredeti bank export"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Kategória és osztott összegek"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Egy tranzakciót különböző kategóriákra lehet osztani. Az összegnek %(amount)s %(currency)s-nek kell lennie. Ha egy új osztást szeretne, töltse ki a további sort, majd mentse el."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "A felhívás száma: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Személyi felvétel %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Hozzárendelés mentése"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Új kategóriát hoz létre"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · könyvelési dátum szerint"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Importált tranzakciók"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Bejövő összegek az átvezetésekkel együtt"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Kimenő összegek az átvezetésekkel együtt"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Nem elismert tranzakciók"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Importált foglalási dátumok: %(booked_on)s és %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "A megbékélés ellenőrzi, hogy a számok egyetértenek-e. Ellenőrizze a teljességet, a dokumentumokat, más számlákat és a kis pénzt külön."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Nyitó- és záró-térkép: %(opening_balance)s %(currency)s · Számított záró- és tartalék: %(expected)s %(currency)s · Nyitó‐ és tartalék nyilatkozat szerint: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Különbség: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Írja be a nyitó és záró mérlegeket, hogy megbékélje a számlát."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "A nem elrendelt tranzakciók áttekintése"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Összes kategóriák szerint"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "A saját számlák közötti átutalás – külön felülvizsgálat"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "A tranzakciókat még nem osztályozták."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "A bank nyilatkozatának egyensúlyát"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Mentse el és egyeztesse az egyenlegeket"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Rendszerbeállítások"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Soros a"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Default"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Sorrend"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Növekvő"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Csökkenő"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Rendezés"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Tagadási értesítés a tagsági díjról: %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Tagdíjas"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Kifizetendő %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit előzetes értesítés: A %(date)s számláján %(amount)s számlát gyűjtünk a %(iban)s számlájáról, amelyet %(debtor)s tart."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Kérjük, továbbítsa a %(amount)s %(date)s-ra a következő címen:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Tagadási értesítés a tagsági díjról. Az ÁFA tételesen nem szerepel."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Tagsági díjak"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "oldal %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "Kínálat %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Ajánlat"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Jelszó"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Bank import"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Éves banki egyeztetés"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "A szerveradminisztrátor által visszaállított többfaktoros hitelesítés"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Befejezett telepítés"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "A létrehozott adatminták"

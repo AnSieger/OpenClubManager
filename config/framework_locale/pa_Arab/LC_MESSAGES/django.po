@@ -1,0 +1,490 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: pa_Arab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(current_timezone)s دے ویلے مطابق %(datetime)s دا پتا نہیں لگ سکیا۔ ایہہ ویلا دُہرایا گیا ہو سکدا اے یا موجود ای نہیں۔"
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(date_field_label)s دے %(lookup_type)s لئی %(field_label)s وکھرا ہونا چاہیدا اے۔"
+
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "ایس %(field_label)s والا %(model_name)s پہلاں ای موجود اے۔"
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "ایہناں %(field_labels)s والا %(model_name)s پہلاں ای موجود اے۔"
+
+msgid "Change"
+msgstr "بدلو"
+
+msgid "Clear"
+msgstr "صاف کرو"
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "«%(name)s» دی شرط پوری نہیں ہوئی۔"
+
+msgid "Currently"
+msgstr "ایس ویلے"
+
+msgid "Email"
+msgstr "ای میل"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "اعشاریے توں بعد %(max)s توں ودھ ہندسے نہ ہون۔"
+msgstr[1] "اعشاریے توں بعد %(max)s توں ودھ ہندسے نہ ہون۔"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "اعشاریے توں پہلاں %(max)s توں ودھ ہندسے نہ ہون۔"
+msgstr[1] "اعشاریے توں پہلاں %(max)s توں ودھ ہندسے نہ ہون۔"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "کُل %(max)s توں ودھ ہندسے نہ ہون۔"
+msgstr[1] "کُل %(max)s توں ودھ ہندسے نہ ہون۔"
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "فائل دے ناں وچ ودھ توں ودھ %(max)d حرف ہو سکدے نیں (ایس وچ %(length)d نیں)۔"
+msgstr[1] "فائل دے ناں وچ ودھ توں ودھ %(max)d حرف ہو سکدے نیں (ایس وچ %(length)d نیں)۔"
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ایس قدر وچ گھٹ توں گھٹ %(limit_value)d حرف ہونے چاہیدے نیں (ایس وچ %(show_value)d نیں)۔"
+msgstr[1] "ایس قدر وچ گھٹ توں گھٹ %(limit_value)d حرف ہونے چاہیدے نیں (ایس وچ %(show_value)d نیں)۔"
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ایس قدر وچ ودھ توں ودھ %(limit_value)d حرف ہو سکدے نیں (ایس وچ %(show_value)d نیں)۔"
+msgstr[1] "ایس قدر وچ ودھ توں ودھ %(limit_value)d حرف ہو سکدے نیں (ایس وچ %(show_value)d نیں)۔"
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "ایہہ قدر %(offset)s توں شروع ہو کے %(limit_value)s دے وقفیاں وچ ودھنی چاہیدی اے، جیویں %(offset)s، %(valid_value1)s، %(valid_value2)s تے اگّے۔"
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "ایہہ قدر %(limit_value)s دی پوری ضرِب ہونی چاہیدی اے۔"
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "ایہہ قدر %(limit_value)s دے برابر یا اوس توں وڈّی ہونی چاہیدی اے۔"
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "ایہہ قدر %(limit_value)s دے برابر یا اوس توں چھوٹی ہونی چاہیدی اے۔"
+
+msgid "Enter a list of values."
+msgstr "قدراں دی فہرست درج کرو۔"
+
+msgid "Enter a number."
+msgstr "کوئی عدد درج کرو۔"
+
+msgid "Enter a valid date."
+msgstr "درست تاریخ درج کرو۔"
+
+msgid "Enter a valid date/time."
+msgstr "درست تاریخ تے وقت درج کرو۔"
+
+msgid "Enter a valid email address."
+msgstr "درست ای میل پتہ درج کرو۔"
+
+msgid "Enter a valid integer."
+msgstr "درست پورا عدد درج کرو۔"
+
+msgid "Enter a valid time."
+msgstr "درست وقت درج کرو۔"
+
+msgid "Enter a valid value."
+msgstr "درست قدر درج کرو۔"
+
+msgid "Enter a whole number."
+msgstr "پورا عدد درج کرو۔"
+
+msgid "Enter new password"
+msgstr "نواں پاس ورڈ درج کرو"
+
+msgid "Enter the same password as before, for verification."
+msgstr "تصدیق لئی اوہی پاس ورڈ فیر لکھو۔"
+
+msgid "New password"
+msgstr "نواں پاس ورڈ"
+
+msgid "New password confirmation"
+msgstr "نویں پاس ورڈ دی تصدیق کرو"
+
+msgid "No"
+msgstr "نہیں"
+
+msgid "No file was submitted."
+msgstr "کوئی فائل نئیں بھیجی گئی۔"
+
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "کوئی فائل جمع نہیں کرائی گئی۔ فارم دی انکوڈنگ دی قسم ویکھو۔"
+
+msgid "Null characters are not allowed."
+msgstr "نَل حرف دی اجازت نہیں۔"
+
+msgid "Old password"
+msgstr "پرانا پاس ورڈ"
+
+msgid "Password"
+msgstr "پاس ورڈ"
+
+msgid "Password change"
+msgstr "پاس ورڈ دی تبدیلی"
+
+msgid "Password change successful"
+msgstr "پاس ورڈ بدل گیا اے"
+
+msgid "Password confirmation"
+msgstr "پاس ورڈ دی تصدیق کرو"
+
+msgid "Password reset"
+msgstr "پاس ورڈ مُڑ سیٹ کرو"
+
+msgid "Password reset complete"
+msgstr "پاس ورڈ مُڑ سیٹ ہو گیا اے"
+
+msgid "Password reset sent"
+msgstr "پاس ورڈ مُڑ سیٹ کرن دا سنیہا بھیج دِتا گیا اے"
+
+msgid "Password reset unsuccessful"
+msgstr "پاس ورڈ مُڑ سیٹ نہیں ہو سکیا"
+
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "یا تے فائل جمع کراؤ یا صاف کرن والے خانے تے نشان لاؤ۔ دونویں کم اکٹھے نہیں ہو سکدے۔"
+
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "درست چُون کرو۔ %(value)s دستیاب چوناں وچ شامل نہیں۔"
+
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "درست چُون کرو۔ ایہہ دستیاب چوناں وچ شامل نہیں۔"
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "پاس ورڈ %(verbose_name)s نال بہُتا ملدا اے۔"
+
+msgid "The submitted file is empty."
+msgstr "بھیجی گئی فائل خالی اے۔"
+
+msgid "The two password fields didn’t match."
+msgstr "دونویں پاس ورڈ آپس وچ نئیں رلدے۔"
+
+msgid "This field cannot be blank."
+msgstr "ایہ خانہ خالی نئیں چھڈ سکدے۔"
+
+msgid "This field cannot be null."
+msgstr "ایس خانے دی قدر نَل نہیں ہو سکدی۔"
+
+msgid "This field is required."
+msgstr "ایہ خانہ بھرنا ضروری اے۔"
+
+msgid "This password is entirely numeric."
+msgstr "ایہ پاس ورڈ صرف ہندسیاں دا بنیا اے۔"
+
+msgid "This password is too common."
+msgstr "ایہ پاس ورڈ بہت عام اے۔"
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "ایہہ پاس ورڈ بہُت چھوٹا اے۔ ایس وچ گھٹ توں گھٹ %d حرف ہونا چاہیدا اے۔"
+msgstr[1] "ایہہ پاس ورڈ بہُت چھوٹا اے۔ ایس وچ گھٹ توں گھٹ %d حرف ہونے چاہیدے نیں۔"
+
+msgid "Unknown"
+msgstr "پتا نہیں"
+
+msgid "Upload a valid image. The file you uploaded was either not an image or a corrupted image."
+msgstr "درست تصویر چڑھاؤ۔ جیہڑی فائل تسیں چڑھائی اے اوہ تصویر نہیں سی یا خراب تصویر سی۔"
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "%(value)r درست چُون نہیں اے۔"
+
+msgid "Yes"
+msgstr "ہاں"
+
+msgid "Your old password was entered incorrectly. Please enter it again."
+msgstr "پرانا پاس ورڈ غلط اے۔ مہربانی کرکے فیر درج کرو۔"
+
+msgid "Your password can’t be a commonly used password."
+msgstr "تہاڈا پاس ورڈ عام ورتیا جان والا پاس ورڈ نہیں ہونا چاہیدا۔"
+
+msgid "Your password can’t be entirely numeric."
+msgstr "تہاڈے پاس ورڈ وچ صرف ہندسے نہیں ہونے چاہیدے۔"
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "تہاڈا پاس ورڈ تہاڈی ہور ذاتی جانکاری نال بہُتا ملدا نہیں ہونا چاہیدا۔"
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "تہاڈے پاس ورڈ وچ گھٹ توں گھٹ %(min_length)d حرف ہونا چاہیدا اے۔"
+msgstr[1] "تہاڈے پاس ورڈ وچ گھٹ توں گھٹ %(min_length)d حرف ہونے چاہیدے نیں۔"
+
+msgid "and"
+msgstr "تے"
+
+msgid "email address"
+msgstr "ای میل پتہ"
+
+msgid "first name"
+msgstr "پہلا ناں"
+
+msgid "last name"
+msgstr "خاندانی ناں"
+
+msgid "midnight"
+msgstr "ادھی رات"
+
+msgid "noon"
+msgstr "دوپہر"
+
+msgid "username"
+msgstr "ورتن والے دا ناں"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "«%(pk)s» درست قدر نہیں اے۔"
+
+msgid "Monday"
+msgstr "پیر"
+
+msgid "Mon"
+msgstr "پیر"
+
+msgid "Tuesday"
+msgstr "منگل"
+
+msgid "Tue"
+msgstr "منگل"
+
+msgid "Wednesday"
+msgstr "بُدھ"
+
+msgid "Wed"
+msgstr "بُدھ"
+
+msgid "Thursday"
+msgstr "جمعرات"
+
+msgid "Thu"
+msgstr "جمعرات"
+
+msgid "Friday"
+msgstr "جمعہ"
+
+msgid "Fri"
+msgstr "جمعہ"
+
+msgid "Saturday"
+msgstr "ہفتہ"
+
+msgid "Sat"
+msgstr "ہفتہ"
+
+msgid "Sunday"
+msgstr "اتوار"
+
+msgid "Sun"
+msgstr "اتوار"
+
+msgid "January"
+msgstr "جنوری"
+
+msgid "jan"
+msgstr "جنوری"
+
+msgctxt "alt. month"
+msgid "January"
+msgstr "جنوری"
+
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "جنوری"
+
+msgid "February"
+msgstr "فروری"
+
+msgid "feb"
+msgstr "فروری"
+
+msgctxt "alt. month"
+msgid "February"
+msgstr "فروری"
+
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "فروری"
+
+msgid "March"
+msgstr "مارچ"
+
+msgid "mar"
+msgstr "مارچ"
+
+msgctxt "alt. month"
+msgid "March"
+msgstr "مارچ"
+
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "مارچ"
+
+msgid "April"
+msgstr "اپریل"
+
+msgid "apr"
+msgstr "اپریل"
+
+msgctxt "alt. month"
+msgid "April"
+msgstr "اپریل"
+
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "اپریل"
+
+msgid "May"
+msgstr "مئ"
+
+msgid "may"
+msgstr "مئ"
+
+msgctxt "alt. month"
+msgid "May"
+msgstr "مئ"
+
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "مئ"
+
+msgid "June"
+msgstr "جون"
+
+msgid "jun"
+msgstr "جون"
+
+msgctxt "alt. month"
+msgid "June"
+msgstr "جون"
+
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "جون"
+
+msgid "July"
+msgstr "جولائی"
+
+msgid "jul"
+msgstr "جولائی"
+
+msgctxt "alt. month"
+msgid "July"
+msgstr "جولائی"
+
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "جولائی"
+
+msgid "August"
+msgstr "اگست"
+
+msgid "aug"
+msgstr "اگست"
+
+msgctxt "alt. month"
+msgid "August"
+msgstr "اگست"
+
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "اگست"
+
+msgid "September"
+msgstr "ستمبر"
+
+msgid "sep"
+msgstr "ستمبر"
+
+msgctxt "alt. month"
+msgid "September"
+msgstr "ستمبر"
+
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "ستمبر"
+
+msgid "October"
+msgstr "اکتوبر"
+
+msgid "oct"
+msgstr "اکتوبر"
+
+msgctxt "alt. month"
+msgid "October"
+msgstr "اکتوبر"
+
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "اکتوبر"
+
+msgid "November"
+msgstr "نومبر"
+
+msgid "nov"
+msgstr "نومبر"
+
+msgctxt "alt. month"
+msgid "November"
+msgstr "نومبر"
+
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "نومبر"
+
+msgid "December"
+msgstr "دسمبر"
+
+msgid "dec"
+msgstr "دسمبر"
+
+msgctxt "alt. month"
+msgid "December"
+msgstr "دسمبر"
+
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "دسمبر"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "a.m."
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "p.m."
+msgstr "PM"

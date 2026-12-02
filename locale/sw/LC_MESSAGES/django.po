@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Muhtasari"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Wanachama"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Familia"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Vikundi"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Matukio"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Habari za klabu"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Kazi"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Ratiba za zamu"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Mihutasari ya vikao"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Ada na fedha"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Siku za kuzaliwa"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Ufikiaji haupatikani"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Ukurasa haukupatikana"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Haipatikani kwa muda"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Tumia tu vishikilia nafasi vilivyoorodheshwa ndani ya mabano ya aina { }. Uumbizaji, sifa na msimbo haviruhusiwi."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "IBAN ya klabu"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Acha wazi ili kutumia IBAN iliyohifadhiwa."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Weka msimbo wa nchi wa ISO wenye herufi mbili, kama vile DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Tumia herufi, tarakimu au vistari, jumla ya vibambo 1–10."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN ya mwenye akaunti"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Inahitajika kwa idhini mpya. Acha wazi ili kutumia IBAN iliyohifadhiwa."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Muda mfupi zaidi wa kutoa taarifa umekubaliwa na mwenye akaunti"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Washa chaguo hili ikiwa kuna idhini halali pekee. Hifadhi idhini iliyotiwa saini kando."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Weka tarehe halisi ambayo makato yaliwasilishwa benki, hata kama yalikataliwa au kurejeshwa. Kupakua XML hakuhesabiki kama kuwasilisha benki."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Weka msimbo wa nchi wa ISO wenye herufi mbili."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "Tarehe ya idhini haiwezi kuwa ya baadaye."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Weka tarehe ya kuwasilisha benki iliyo kati ya tarehe ya idhini na leo."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Thibitisha makubaliano ya kutumia muda mfupi zaidi wa kutoa taarifa."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Idhini hii tayari inatumika katika barua au faili zilizotolewa. Kubadili taarifa zinazoitambulisha kunahitaji utaratibu tofauti wa kubadili idhini na hakuwezi kufanywa hapa."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Chagua michango"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Chagua michango isiyozidi 500."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Njia ya malipo kwenye barua"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Uhamisho wa fedha kupitia benki"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "Makato ya moja kwa moja ya SEPA / taarifa ya mapema"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "Mada ya barua pepe"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Ujumbe mfupi wa barua pepe"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "Mada lazima iwe katika mstari mmoja."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Chagua michango isiyozidi 100 kwa kila kundi la barua pepe."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Kitambulisho cha mdai kinachotumika hakiwezi kubadilishwa. Kubadili mdai kunahitaji idhini mpya."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Kiolezo cha fedha kimesasishwa"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Taarifa za benki na kiolezo cha barua vimehifadhiwa."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Taarifa za benki na kiolezo cha barua"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "Idhini ya SEPA imesasishwa"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "Idhini ya SEPA imerekodiwa"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "Idhini ya SEPA imehifadhiwa."
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Hariri idhini ya SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Unda idhini ya SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "Mchango uliochaguliwa tayari una barua iliyotaja njia nyingine ya malipo. Chagua njia ya awali ya malipo."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Hakikisho"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Barua za michango zimeandaliwa"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Tengeneza ankara"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Ada yako ya uanachama"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Habari,\n"
+"\n"
+"Tumeambatisha barua yako ya mchango. Asante kwa kuunga mkono klabu yetu.\n"
+"\n"
+"Kwa heshima,\n"
+"Bodi ya klabu"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Barua pepe haziwezi kutumwa kwa michango iliyolipwa."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Barua pepe tayari imeandaliwa kwa mmoja wa michango iliyochaguliwa. Kagua hali yake kwenye jalada la barua."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Thibitisha kwamba unataka kutuma kwa wapokeaji walioorodheshwa."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Barua pepe za michango zimewekwa kwenye foleni ya kutumwa. Kagua hali yake kwenye jalada la barua."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Ankara kwa barua pepe"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Barua pepe hii haiwezi kuwekwa tena kwenye foleni."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Thibitisha kutuma tena. Ikiwa hali ya uwasilishaji haijulikani, mpokeaji anaweza kupata barua pepe mara mbili."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "Barua pepe ya mchango imewekwa tena kwenye foleni"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "Barua pepe imewekwa tena kwenye foleni ya kutumwa."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Barua na faili zilizotolewa za SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Barua ya mchango imepakuliwa"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "Faili la SEPA XML limetolewa"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Tengeneza faili la XML la SEPA"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "Faili la SEPA XML limepakuliwa tena"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Thibitisha kwamba faili halijawasilishwa au benki ililikataa lote."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "Faili la SEPA lililotolewa limebatilishwa katika programu"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "Faili lililotolewa limebatilishwa katika programu. Agizo lolote lililotumwa benki bado linatumika. Michango inaweza kujumuishwa tena katika faili jipya."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Familia"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Walezi"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Kiongozi wa kikundi"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Kikundi"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "Jukumu"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Wanachama wa kikundi"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "Tarehe halisi ya kutuma taarifa ya mapema ya SEPA. Kuandaa PDF hakutumi taarifa hiyo."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Imefungwa kwa sababu inatumika katika barua ya mchango au faili la SEPA lililotolewa."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "Mwisho lazima uwe baada ya mwanzo."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "Tarehe ya kuzaliwa haiwezi kuwa ya baadaye."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "Kiasi hakiwezi kuwa chini ya sifuri."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Weka mwaka halali wa mchango."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "Tarehe ya kutuma haiwezi kuwa ya baadaye."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Mwanachama si halali."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Jina la kwanza"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Jina la ukoo"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Nenosiri"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Angalau vibambo 12. Tumia nenosiri la kipekee kwa programu hii."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Thibitisha nenosiri"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Manenosiri hayalingani."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Mwanachama"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Nembo ya klabu"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG au WebP, hadi MB 2 na pikseli milioni 4. Sehemu za uwazi wa picha zinahifadhiwa."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: Anwani halali ya barua pepe haipo."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "Barua pepe ya mchango imewekwa kwenye foleni"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "Seva ya barua pepe imekubali barua pepe ya mchango"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Haijathibitishwa kama barua pepe ya mchango iliwasilishwa"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "Barua pepe ya mchango haikutumwa"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Kiasi kwenye barua ya mchango lazima kiwe kikubwa kuliko sifuri."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Mchango na mwanachama lazima wawe wa klabu moja."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: Anwani ya posta haipo."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Kwanza, katika mipangilio ya barua ongeza jina la mwenye akaunti, anwani ya mtumaji na IBAN ya klabu."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Barua iliyojazwa ni ndefu kupita kiasi. Fupisha maandishi au punguza vishikilia nafasi vinavyojirudia."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: Idhini ya SEPA haipo."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Hakuna idhini inayotumika."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "Kitambulisho cha mdai hakipo."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Nembo lazima isizidi MB 2."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Nembo lazima isizidi pikseli milioni 4 kwa jumla na pikseli 8192 kwa kila upande."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Tumia picha isiyosogea kwa nembo ya klabu."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Pakia picha halali ya PNG, JPEG au WebP. SVG na miundo mingine haikubaliki."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Jina la klabu"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Mji / mahali"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Usimamizi"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Bodi"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Mweka hazina"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Katibu"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Jina la familia"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "Barua pepe"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Simu"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Anwani"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Tarehe ya kuzaliwa"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Tarehe ya kujiunga"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Nambari ya mwanachama"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "Hali"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Inatumika"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Asiyeshiriki kikamilifu"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "Amejiondoa"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Jina la kikundi"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Maelezo"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "Walengwa"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Wanachama wote"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Kichwa"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Mwanzo"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Mwisho"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Kundi"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "Mkutano"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Mafunzo"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "Tukio"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Nyingine"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "Kubali"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Labda"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Kataa"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Makala ya habari"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Kazi"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Tarehe ya mwisho ya malipo"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "Imekabidhiwa kwa"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "Inasubiri"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "Inaendelea"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Imekamilika"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Kipaumbele"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "Kawaida"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "Juu"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Kutoka kwenye kumbukumbu za mkutano"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Zamu"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "Imekabidhiwa kwa"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Tarehe"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Muhtasari wa kikao"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Rasimu"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Imeidhinishwa"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Imehifadhiwa kwenye jalada"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Aina ya ada"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Ada ya mwaka (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Kiasi (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Mwaka wa mchango"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Tarehe ya malipo"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Tarehe ya kutuma taarifa ya mapema"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Mwenye akaunti / mdai"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Mtaa"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Namba ya nyumba"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Msimbo wa posta"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Msimbo wa nchi"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (si lazima ndani ya Eneo la Kiuchumi la Ulaya)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Kitambulisho cha mdai"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Kiambishi awali cha namba"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Mada ya kiolezo"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Kiolezo cha barua"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Salamu za mwisho na mtumaji"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Makato yanayojirudia (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Makato ya kwanza (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Mara moja (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Makato ya mwisho (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Mwenye akaunti"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Namba ya kumbukumbu ya idhini"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "Tarehe ya kutia saini"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Mpangilio wa makato"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Mtaa wa mwenye akaunti"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Mji wa mwenye akaunti"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Muda wa kutoa taarifa uliokubaliwa (siku za kalenda)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Tarehe ya mwisho ya kuwasilisha benki"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Idhini ipo na inatumika"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "Imewekwa kwenye foleni"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "Inatumwa"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Imekubaliwa na seva ya barua pepe"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Haikutumwa"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Haijathibitishwa kama imewasilishwa"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "Tukio"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Mchango"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Aina za ada"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Weka IBAN halali."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "Urefu wa IBAN au msimbo wa nchi ya SEPA si sahihi."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "Sehemu ya namba ya akaunti ya ndani ya nchi katika IBAN hii lazima iwe na tarakimu pekee."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "Tarakimu za uhakiki za IBAN si sahihi."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC ina vibambo 8 au 11 kulingana na muundo wa ISO 9362."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Weka kitambulisho halali cha mdai."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Kitambulisho cha mdai cha Ujerumani kina vibambo 18."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "Tarakimu za uhakiki za kitambulisho cha mdai si sahihi."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Kumbukumbu lazima iwe na vibambo 1–35 vinavyoruhusiwa na SEPA, bila herufi zenye alama za umlauti."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Kumbukumbu haipaswi kuanza au kuisha kwa nafasi au mkwaju (/), na hairuhusiwi kuwa na //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Maandishi ya SEPA yana vibambo visivyoruhusiwa au yanazidi vibambo %(maximum)s. Kagua majina, anwani na kumbukumbu za malipo."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "Anwani ya mdai lazima iwe na mji na msimbo wa nchi wa ISO."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Mpangilio huu wa kutoa faili unahitaji BIC ya akaunti ya mdai."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Mchango umechaguliwa mara mbili."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Mchango au rekodi inayohusiana nao ni ya klabu nyingine."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Mchango umeshalipwa."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": Mchango umeshajumuishwa katika faili la kutumwa nje. Pakua tena faili lililopo."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": Kiasi cha makato lazima kiwe kati ya €0.01 na €999,999,999.99."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": Tarehe ya mwisho ya malipo lazima iwe siku ya kazi ya TARGET iliyo mbele."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Hakuna idhini ya SEPA."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Idhini hii ni ya klabu nyingine."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Idhini hii haitumiki au imebatilishwa."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Idhini hii ya makato ya mara moja au ya mwisho imeshajumuishwa kwenye faili lililotolewa."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "Anwani ya mwenye akaunti lazima iwe na mji na msimbo wa nchi wa ISO."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Mpangilio huu wa kutoa faili unahitaji BIC ya akaunti hii."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "Tarehe ya idhini ni ya baadaye."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "Tarehe ya mwisho ya kuwasilisha benki si halali."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Idhini hii haijatumika kwa angalau miezi 36."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "Mpangilio wa makato si halali."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "Muda wa kutoa taarifa lazima uwe kati ya siku 1 na 14 za kalenda."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "Tarehe ya kutuma taarifa ya mapema haipo au muda unaohitajika wa kutoa taarifa haujatimizwa."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Idhini ya makato ya mara moja au ya mwisho inaweza kuwa na mchango mmoja tu katika kila faili linalotolewa."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Chagua angalau mchango mmoja ambao haujalipwa."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Kila faili linalotolewa linaweza kuwa na hadi michango 500."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Skimu ya uhakiki ya SEPA haipo au si halali. Wasiliana na msimamizi wa seva."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Faili halifuati skimu ya uhakiki ya DK. Kagua taarifa za mdai na za idhini."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Bado haijaainishwa"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "Rekodi %(counter)s"
+msgstr[1] "Rekodi %(counter)s"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Umejaribu kuingia mara nyingi mno. Jaribu tena baada ya dakika 15."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Kuingia"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Imeshindikana kuingia"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Imeshindikana kuingia. Kagua barua pepe na nenosiri lako."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Kuondoka kwenye akaunti"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Umejaribu mara nyingi mno. Jaribu tena baadaye."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Mwaliko huu si halali, muda wake umeisha au umeshatumika."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Tayari kuna akaunti ya barua pepe hii. Ingia kwanza kisha ufungue tena mwaliko."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Tayari kuna akaunti ya barua pepe hii. Ingia kwanza."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Mwaliko umekubaliwa"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Karibu! Akaunti yako iko tayari kutumiwa."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Imelipwa"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Imesasishwa"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Imeundwa"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s imehifadhiwa."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Hariri %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Unda %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Michango iliyojumuishwa katika faili lililotolewa haiwezi kufutwa. Ikifaa, kwanza batilisha faili hilo katika programu."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Mwanachama amejiondoa"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Imefutwa"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Badiliko limehifadhiwa."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Rekodi hii bado inatumika kwa michango na haiwezi kufutwa."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Rekodi kuondoka kwa mwanachama"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Hifadhi kwenye kumbukumbu"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Futa rekodi"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Jibu kuhusu kuhudhuria tukio"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Jibu lako limehifadhiwa."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Hali ya kazi imesasishwa"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Taarifa za mawasiliano zimesasishwa"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Taarifa za mawasiliano zimehifadhiwa."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · Taarifa za mawasiliano"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Klabu imeundwa"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Weka jina la klabu. Unaweza kuunda hadi klabu tatu kwa siku."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Vilabu vyako"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Klabu na ufikiaji"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Nembo ya klabu imeondolewa"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Nembo ya klabu imeondolewa."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Nembo ya klabu imebadilishwa"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Nembo ya klabu imehifadhiwa."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Mwaliko umeundwa"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Mwaliko umebatilishwa"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "Msimamizi pekee aliyebaki lazima aendelee kuwa na ufikiaji."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Jukumu la ufikiaji limesasishwa"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Jukumu limehifadhiwa."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Ruhusa ya kufikia klabu imeondolewa"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "Ufikiaji wa klabu umesitishwa. Akaunti binafsi na taarifa za klabu zimehifadhiwa."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Sitisha ufikiaji wa klabu"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Umejaribu mara nyingi mno. Jaribu tena baada ya dakika 15."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Nenosiri limebadilishwa"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Nenosiri limebadilishwa. Vipindi vingine vya kuingia vimesitishwa."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Nenosiri si sahihi au uthibitishaji wa hatua mbili tayari umewashwa."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Uthibitishaji wa hatua mbili umewashwa"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "Uthibitishaji wa hatua mbili umewashwa."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Msimbo si sahihi. Jaribu tena."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Jukumu lako katika klabu linahitaji uthibitishaji wa hatua mbili."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "Uthibitishaji wa hatua mbili umezimwa"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Nenosiri au msimbo si sahihi."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Akaunti yangu"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "Siku ya kuzaliwa"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "Umri"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Siku ya kuzaliwa ya umri maalumu"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Ndiyo"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Siku za kuzaliwa za mwaka %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "Toa faili "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Hakuna rekodi zilizopo."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Hakiki kwanza faili la klabu ya sasa."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Taarifa zimebadilika. Hakiki faili tena."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "Imeingizwa"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "Mwanachama %(count)s ameletwa."
+msgstr[1] "Wanachama %(count)s wameletwa."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Uingizaji umeghairiwa. Hakuna taarifa iliyoingizwa. Kagua tena namba za wanachama na taarifa nyingine."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Chagua faili la XLSX lisilozidi MB 2."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Faili ni kubwa kupita kiasi baada ya kufunguliwa kutoka kwenye mbano."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Unaweza kuingiza hadi wanachama 1,000 kwa wakati mmoja."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Safuwima za jina la kwanza, jina la ukoo na namba ya mwanachama zinahitajika."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Unaweza kuingiza wanachama wasiozidi 1,000 kwa wakati mmoja."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Safu ya %(line)s: Namba ya mwanachama imerudiwa."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Safu ya %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Faili halina wanachama."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Imeshindikana kusoma faili. Tumia faili halali la XLSX."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Ingiza wanachama"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Tafadhali jaribu tena."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "Imeshindikana kuthibitisha ombi kwa usalama. Pakia ukurasa upya kisha ujaribu tena."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Rudi kwenye muhtasari"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Rekodi haipatikani."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Ukurasa huu haupo au huna ruhusa ya kuufikia."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "Programu haipatikani kwa sasa."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Jaribu tena baadaye."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "KARIBU KWENYE KLABU YAKO"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Tumefurahi kukuona."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Ingia kwenye OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "Anwani ya barua pepe"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Msimbo wa programu ya uthibitishaji"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Ingia"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Umesahau nenosiri lako?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Unahitaji kuingia? Omba mwaliko binafsi kutoka kwa msimamizi wa klabu yako."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Tutakutumia kiungo cha kuweka nenosiri upya ikiwa kuna akaunti ya anwani yako ya barua pepe."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Omba kiungo"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Rudi kwenye ukurasa wa kuingia"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Nenosiri limehifadhiwa."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Sasa unaweza kuingia kwa nenosiri lako jipya."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Nenosiri jipya"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Hifadhi nenosiri"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Kiungo hiki si halali au muda wake umeisha."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Omba kiungo kipya"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Kagua kisanduku chako cha barua pepe."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Ikiwa kuna akaunti ya anwani hii ya barua pepe, utapokea kiungo cha kuweka nenosiri upya. Kagua pia folda ya barua taka."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"Kuna ombi la kuweka upya nenosiri la akaunti yako ya OpenClubManager.\n"
+"\n"
+"Fungua kiungo hiki ndani ya saa moja:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Ikiwa hukuomba nenosiri jipya, huhitaji kufanya chochote."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Weka upya nenosiri lako la OpenClubManager"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "UFIKIAJI WAKO BINAFSI"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Karibu kwenye klabu."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Tumia mwaliko wako kusanidi ufikiaji wa akaunti yako."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Kubali mwaliko"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Tayari una akaunti?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Ingia kwanza"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "kisha ufungue tena kiungo cha mwaliko."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Ruka hadi kwenye maudhui"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Menyu kuu"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Funga menyu"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "KLABU YAKO"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Klabu yako. Taarifa zako."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Chanzo huria · Unaendesha kwenye seva yako"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Ondoka"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Fungua menyu"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Tufanikishe zaidi pamoja."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Programu yenye chanzo huria. Kwenye vifaa vyako. Chini ya udhibiti wako."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Jukumu lako katika klabu linahitaji uthibitishaji wa hatua mbili. Washa uthibitishaji huo ili kufikia taarifa za klabu."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Uthibitishaji wa hatua mbili"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Bado haijawashwa"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Msimbo wa ziada kutoka kwenye programu ya uthibitishaji hulinda akaunti yako."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Akaunti yako inalindwa kwa njia ya pili ya uthibitishaji unapoingia."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Zima uthibitishaji wa hatua mbili"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Nenosiri la sasa"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Zima"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "Msimbo wa QR wa kusanidi programu ya uthibitishaji"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Changanua msimbo kwa programu yako ya uthibitishaji. Tunza ufunguo wa kusanidi mahali salama."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Ufunguo wa kusanidi"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "Imenakiliwa"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Tafadhali nakili"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Nakili"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Msimbo wa tarakimu sita"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Thibitisha kuwasha"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Sanidi programu ya uthibitishaji"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Badilisha nenosiri"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Ukibadili nenosiri lako, vipindi vyako vingine vya kuingia vitasitishwa."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Uanachama wangu na familia yangu"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Hariri taarifa za mawasiliano"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "NYAKATI NDOGO ZINAZOTUUNGANISHA"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Muhtasari wa mwaka %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "Mwaka"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Chuja siku za kuzaliwa"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Siku zote za kuzaliwa"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Siku za kuzaliwa za umri maalumu"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Onyesha"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Hatua muhimu"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "Umri: %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Atatimiza miaka %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "Siku za kuzaliwa: %(value0)s"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Hakuna siku za kuzaliwa zilizorekodiwa"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Ongeza tarehe za kuzaliwa katika usimamizi wa wanachama."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Akaunti moja kwa klabu zako zote."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Chagua klabu"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Fungua"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Bado hujahusishwa na klabu. Kubali mwaliko au uunde klabu yako."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Unda klabu mpya"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Unda klabu"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "karibu"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Habari, %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Karibu! Huu ni muhtasari wa klabu yako."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Ongeza mwanachama"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Uanachama wangu katika klabu"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s wapya"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "katika siku 30 zilizopita"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Pamoja kama wanachama wa klabu"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Matukio yajayo"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Tukio linalofuata ni tarehe %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Nafasi ya kushiriki matukio pamoja"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Kazi ambazo hazijakamilika"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "Mambo yote muhimu mahali pamoja"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Ada za uanachama ambazo hazijalipwa"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "Inasubiri malipo"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Pamoja"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Vikundi vyako"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Shiriki. Tuwe pamoja."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Matukio yote"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Bado hakuna matukio"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Tukio lenu lijalo la pamoja linaanzia hapa."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Unda tukio"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Muhtasari wa kazi"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Kazi zote"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Weka alama ya kukamilika kwa %(value0)s"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Kipaumbele cha juu"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Kazi zote zimekamilika"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Kazi zako zinazofuata zitaonekana hapa."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Habari kutoka kwenye klabu yako"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Habari zote"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Endelea kuwasiliana nasi hapa"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Habari na taarifa za klabu yako."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Chapisha habari"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Siku za kuzaliwa zinazokaribia"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Siku za kuzaliwa zitaonekana hapa baada ya kurekodiwa."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Fedha za klabu"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Malipo yaliyopokelewa na kurekodiwa"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Simamia michango"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Mimi na familia yangu"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Simamia taarifa za mawasiliano"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Mwanachama atawekewa alama kuwa amejiondoa. Taarifa zilizopo zitahifadhiwa."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Kumbukumbu za mkutano zitahamishiwa kwenye jalada."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Rekodi hii itafutwa kabisa. Taarifa zinazohusiana nayo zinaweza pia kuondolewa."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Ghairi"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Mara ya mwisho kusasishwa: %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Hariri"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Majibu"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "Watakaohudhuria: %(value0)s"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "Ambao hawajaamua: %(value0)s"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "Waliokataa: %(value0)s"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Ili kujibu, akaunti yako lazima ihusishwe na uanachama."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Badili hali"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Hifadhi"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Wanafamilia"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Kazi kutoka kwenye kumbukumbu za mikutano"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Unda kazi"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Bado hakuna kazi zilizohusishwa na kumbukumbu hizi za mkutano."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Historia ya mabadiliko"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Rudi kwa wanachama"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Ingiza kwa usalama orodha za wanachama ulizo nazo."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Pakua kiolezo cha Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "Wanachama waliohakikiwa: %(value0)s"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Bado hakuna taarifa iliyoingizwa. Kagua hakikisho na uthibitishe uingizaji."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Jina"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "Namba"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Ingiza wanachama %(value0)s"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Chagua faili la Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Tumia kiolezo au faili la XLSX lenye safuwima"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "na"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". Tumia tarehe za muundo wa YYYY-MM-DD. Kila faili linaweza kuwa na hadi wanachama 1,000 na ukubwa wa MB 2."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Orodha ya wanachama (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Hakiki faili"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "Hitilafu ikitokea, uingizaji wote utasitishwa. Baadaye unaweza kualika watu kupitia “Klabu na ufikiaji”."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "KLABU YAKO KWA MPANGILIO MZURI"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " kwa “%(value0)s”"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Ingiza"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Unda %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Usimamizi wa fedha"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "Idhini za SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Barua na faili zilizotolewa"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Tafuta %(value0)s …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Tafuta %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Chuja kwa hali"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Hali zote"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Tafuta"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Weka upya"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "Mwanachama %(counter)s"
+msgstr[1] "Wanachama %(counter)s"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Vilivyochaguliwa"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Tarehe na saa"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Kipindi cha muda"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Imeandikwa na"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Kiasi"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Ada ya mwaka"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Vitendo"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Chagua mchango wa %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "Faili la SEPA limetolewa"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Fungua %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Ukurasa %(current)s kati ya %(pages)s · Rekodi %(counter)s"
+msgstr[1] "Ukurasa %(current)s kati ya %(pages)s · Rekodi %(counter)s"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Iliyotangulia"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Inayofuata"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Hakuna rekodi zinazolingana"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Anza hapa"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Jaribu kutafuta kwa maneno mengine au uweke vichujio upya."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Rekodi zitaonekana hapa baada ya kuundwa."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Mtu huyu atapoteza mara moja ufikiaji wa %(value0)s. Akaunti yake binafsi, ufikiaji wa klabu nyingine na taarifa zilizopo za klabu zitahifadhiwa. Ili kumpa ufikiaji tena, mtumie mwaliko mpya."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Klabu yako"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Simamia klabu"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Nembo inayotambulisha klabu yako kwenye menyu, orodha ya klabu na faili za PDF."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Barua mpya za michango zinatumia nembo ya sasa. Barua zilizoandaliwa awali zinabaki na mwonekano wake wa awali."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Hifadhi nembo"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Ondoa nembo"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Mwaliko uko tayari"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Kiungo hiki kinaonyeshwa sasa pekee. Kinafaa kwa siku saba na kinaweza kutumiwa mara moja tu. Mpe mtu aliyealikwa pekee."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Kiungo cha mwaliko"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "Msimbo wa QR wa mwaliko binafsi"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Alika mtu kujiunga"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "Akaunti mpya zinaweza kufunguliwa kwa mwaliko binafsi pekee."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Unda kiungo cha mwaliko"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Mialiko inayosubiri majibu"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · hadi %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Batilisha"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Hakuna mialiko inayosubiri majibu."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Ufikiaji wa klabu"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "Mtu"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Ufikiaji"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Jukumu la %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Sitisha ufikiaji"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Kumbukumbu za shughuli"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Vitendo 50 vya mwisho. Maudhui, manenosiri na viungo vya mialiko havihifadhiwi hapa."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Bado hakuna shughuli."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Tafadhali jaribu tena baadaye. Ombi lako halikuweza kushughulikiwa kwa sasa."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Fungua muhtasari au upakie upya ukurasa uliotangulia."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Kumbukumbu"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Rudi kwenye fedha za klabu"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Barua na faili 100 za mwisho zilizotolewa. Unaweza kupakua tena faili zilizohifadhiwa."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Barua za michango"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Imeundwa"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Hati"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "Uwasilishaji wa barua pepe"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "Pakua PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Weka tena kwenye foleni ya kutumwa"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "Seva ya SMTP ikikubali barua pepe, hilo halithibitishi kuwa mpokeaji ameipata. Ikiwa hali haijulikani, kagua kwanza kisanduku cha barua au seva ya barua pepe. Mpokeaji, ujumbe na PDF havibadilishwi."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Tuma tena. Ikiwa hali ya uwasilishaji haijulikani, mpokeaji anaweza kupata barua pepe mara mbili."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Bado hakuna barua iliyoandaliwa."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "Faili zilizotolewa za SEPA"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "Makato ya moja kwa moja: %(value0)s · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Imebatilishwa ndani ya programu"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "Pakua XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Batilisha faili lililotolewa katika programu"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Hatua hii haighairi makato ya moja kwa moja benki. Usiwasilishe tena faili ambalo tayari liliwasilishwa."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Faili halijawasilishwa au benki ililikataa lote."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "Bado hakuna faili la SEPA lililotolewa."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "MAKATO YA MOJA KWA MOJA YA SEPA · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "BARUA BINAFSI ZA MICHANGO"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Hakiki, pakua, kisha uwasilishe kupitia programu yako ya benki."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Barua pepe binafsi kwa kila mchango, pamoja na kiambatisho chake cha PDF."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Barua moja kwa kila mchango; barua zote huunganishwa kwenye faili moja la PDF."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Taarifa za benki na kiolezo"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Muundo pain.008.001.08 · Euro · CORE · anwani zenye sehemu maalumu. Thibitisha na benki yako tarehe za mwisho za kuwasilisha na kama inakubali muundo huu. Taarifa za mapema lazima ziwe zimetumwa tayari. Kutoa faili hakukati fedha wala kurekodi malipo."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Kagua anwani za barua pepe, mada na ujumbe kabla ya kutuma. Kila barua pepe ina barua ya mwanachama husika pekee. Barua pepe ambazo tayari zimeandaliwa hazitaundwa tena."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Kiolezo hujazwa taarifa za mwanachama. Barua zilizopo hubaki na namba na maudhui yake. Kuunda PDF hakutumi taarifa ya mapema."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Chagua zote"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Ondoa uteuzi"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Kagua wapokeaji"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "Nimekagua wapokeaji na ninataka kutuma barua pepe hizi pamoja na viambatisho vya PDF."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Hakiki faili la kutoa"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Onyesha hakikisho"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "Pakua faili la XML la SEPA"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "Weka barua pepe kwenye foleni ya kutumwa"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Tengeneza barua katika muundo wa PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Tayari kutoa faili"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Makato ya moja kwa moja"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Jumla ya kiasi"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Mdai"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "Akaunti"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Tarehe ya kukata fedha"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Idhini ya makato"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Faili linahakikiwa kwa skimu ya DK. Hatua hii haithibitishi masharti ya kila benki au kama akaunti inaweza kupokea muamala."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "HAKIKISHO LA BARUA · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · tarehe ya mwisho ya malipo %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Taarifa ya mapema: Kiasi cha %(value0)s kitakatwa tarehe %(value1)s kutoka akaunti %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Kitambulisho cha mdai: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Kumbukumbu ya idhini: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Hamisha kwenda %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Kumbukumbu ya malipo: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Rudi kwenye idhini za makato"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Taarifa kutoka kwenye idhini halisi iliyotolewa ya makato ya moja kwa moja ya SEPA CORE."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Hifadhi idhini"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Taarifa za benki na idhini za kukata fedha zimewekwa mahali salama."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Unda idhini ya makato"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Haitumiki"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Bado hakuna idhini za makato"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Rekodi idhini iliyotiwa saini ili kukusanya michango kwa makato ya moja kwa moja."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Mtumaji mmoja, kiolezo kimoja. Barua za kila mwanachama wa klabu yako."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Taarifa za benki hutumika katika barua za michango na faili za SEPA."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "IBAN ya klabu imehifadhiwa."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Vishikilia nafasi vya kiolezo"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Maandishi na vishikilia nafasi hivi pekee vinaruhusiwa. Barua zilizopo zinaendelea kutumia kiolezo chake cha awali."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Hifadhi kiolezo"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Chagua lugha"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "Washa mandhari meupe"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "Washa mandhari meusi"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Mandhari meusi"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Sanidi klabu yako"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Akaunti yako iko tayari. Washa sasa uthibitishaji wa hatua mbili."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Chagua nenosiri lako. Kisha linda akaunti yako kwa programu ya uthibitishaji."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Sanidi akaunti"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Kiungo hiki cha kusanidi kinatumika kwa saa moja na kinaweza kutumiwa mara moja tu."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Ingia kwa kutumia ufunguo wa kuingia"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Funguo za kuingia"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Ufunguo wa kuingia hukuwezesha kuingia bila nenosiri. Ili kutumia YubiKey, chagua “Ufunguo wa usalama” katika kivinjari chako kisha ufuate maelekezo."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Ili kuondoa ufunguo huu, sanidi kwanza ufunguo mwingine wa kuingia au programu ya uthibitishaji."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Ondoa “%(name)s”"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Thibitisha uondoaji"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Ili kusimamia funguo zako za kuingia, ondoka katika akaunti kisha uingie tena kwa ufunguo wa kuingia. Kisha fungua “Akaunti yangu” ndani ya dakika tano."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Jina la ufunguo wa kuingia"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "mfano: YubiKey iliyo kwenye kishikio changu cha funguo"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Ongeza ufunguo wa kuingia"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Kivinjari hiki hakiwezi kutumia funguo za kuingia kwenye ukurasa huu. Fungua anwani ya HTTPS katika kivinjari kinachotumia funguo za kuingia."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Fuata maelekezo ya kivinjari chako ili kuthibitisha ufunguo wa kuingia."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "Ufunguo wa kuingia haukuthibitishwa. Unaweza kujaribu tena."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Ufunguo huu wa kuingia tayari umesajiliwa kwenye akaunti yako."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Kifaa hiki hakitumii ufunguo wa kuingia ulioombwa. Jaribu ufunguo wa usalama wa FIDO2 wenye PIN au uthibitishaji wa kibayometriki."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Hitilafu imetokea. Pakia ukurasa upya kisha ujaribu tena."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Washa JavaScript katika kivinjari chako ili kutumia funguo za kuingia."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Jukumu lako katika klabu linahitaji uthibitishaji wa hatua mbili. Sanidi ufunguo wa kuingia au programu ya uthibitishaji ili kufikia taarifa za klabu."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Programu ya uthibitishaji"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Unaweza kuingia kwa kutumia nenosiri lako na msimbo kutoka kwenye programu yako."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Zima programu ya uthibitishaji"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Chagua nenosiri lako. Katika hatua inayofuata, linda akaunti yako kwa ufunguo wa kuingia au programu ya uthibitishaji."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Nenosiri la sasa si sahihi."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Kuingia kwa ufunguo wa kuingia"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Ufunguo wa kuingia umeongezwa"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Ufunguo wa kuingia umehifadhiwa."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Ufunguo wa kuingia umeondolewa."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Msimbo wa uthibitishaji si sahihi. Tumia msimbo mpya."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Ingia tena kwa ufunguo wa kuingia ili kusimamia funguo zako za usalama."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Tayari umeingia."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Weka jina lisilozidi vibambo 80."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Ufunguo wa kuingia umehifadhiwa. Ingia kwa ufunguo wako mpya."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Ufunguo wa kuingia umeondolewa"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Ufunguo wa kuingia umeondolewa. Tafadhali ingia tena."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "Huwezi kutumia ufunguo wa kuingia ukiwa kwenye anwani hii."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "Imeshindikana kuingia kwa kutumia ufunguo wako. Tafadhali anza tena."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Imeshindikana kusanidi ufunguo wa kuingia. Tafadhali jaribu tena."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Kwanza sanidi ufunguo mwingine wa kuingia au programu ya uthibitishaji."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Ingia tena kwa ufunguo wa kuingia ili kusanidi programu ya uthibitishaji."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Thibitisha kuwa ni wewe unayeingia"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Weka msimbo wa sasa wa tarakimu sita kutoka kwenye programu yako ya uthibitishaji."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Tumia akaunti nyingine"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Tumia ufunguo wa kuingia katika akaunti hii."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Muda wa jaribio lako la kuingia umeisha. Weka tena barua pepe na nenosiri lako."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "IBAN ya akaunti ya klabu"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Weka msimbo wa sarafu wenye herufi tatu, kama vile EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Faili kutoka benki (CSV au CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "Ukomo ni MB 5 na miamala 10,000. Muundo unaopendekezwa ni CAMT V8 XML kwa miamala iliyorekodiwa na benki."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Faili lazima lisizidi MB 5."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Kitenganishi cha desimali"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Koma: 1.234,56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Nukta: 1,234.56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Haikutolewa"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Oanisha safuwima ya kiasi, au oanisha safuwima zote mbili za fedha zilizotoka na zilizoingia."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Kila safuwima ya CSV inaweza kuoanishwa na sehemu moja tu."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Badilisha makundi yaliyowekwa awali, pamoja na kiasi cha kila sehemu"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Chagua hadi miamala 500 kwa wakati mmoja."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Kiasi cha sehemu pamoja na alama ya kujumlisha au kutoa"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Hifadhi kama kanuni ya miamala ijayo"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Maandishi ya ziada ya kulinganisha (si lazima)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Kwa mfano, weka “umeme” ikiwa mtoa huduma huyo pia anakutoza maji. Kanuni itapendekeza kundi ili ulithibitishe."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Taarifa ya benki au uthibitisho wa masalio"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Akaunti iliyo kwenye taarifa ya benki"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Tarehe ya kurekodi muamala"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Tarehe ya thamani ya muamala"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Safuwima tofauti ya fedha zilizoingia"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Safuwima tofauti ya fedha zilizotoka"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Sarafu"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Mhusika mwingine katika muamala"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "IBAN ya mhusika mwingine"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Kumbukumbu ya malipo"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Maelezo ya muamala"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Kumbukumbu ya benki"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "Namba ya kumbukumbu ya muamala kutoka mwanzo hadi mwisho"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Kundi la miamala ya benki"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Kiasi si sahihi. Kagua kitenganishi cha desimali na uoanishaji wa safuwima."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Kiasi si sahihi."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Kiasi ni kikubwa kupita kiasi."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Tarehe si sahihi. Miundo inayokubalika ni DD.MM.YYYY, DD.MM.YY, YYYY-MM-DD na DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Usimbaji huu wa herufi za CSV hautumiki."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Pakia faili la CSV au CAMT XML."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV lazima iwe na safu ya vichwa isiyozidi safuwima 80."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "Safu za CSV zina idadi tofauti ya safuwima."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Sehemu moja katika CSV ni ndefu kupita kiasi."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Unaweza kuingiza hadi miamala 10,000 kwa wakati mmoja."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "Faili la CSV ni tupu au si halali."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV haina miamala."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Akaunti iliyo kwenye taarifa ya benki hailingani na akaunti ya klabu iliyochaguliwa."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "Sarafu hailingani na sarafu ya akaunti ya klabu."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Kiasi cha fedha zilizotoka au zilizoingia lazima kiwe kikubwa kuliko sifuri. Jaza kiasi katika upande mmoja tu."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "Safu ya %(row)s ya CSV: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "Faili la XML si halali au si salama. DTD na entiti za nje haziruhusiwi."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Chagua faili la CAMT.053 V2 au V8 XML lenye miamala iliyorekodiwa na benki."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "Kiasi hakijaandikwa katika faili la CAMT."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "Taarifa ya CAMT ina sarafu tofauti."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "Kiasi katika faili la CAMT lazima kiandikwe bila alama ya kuongeza au kutoa."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "Alama ya fedha kuingia au kutoka kwenye CAMT haipo au haieleweki."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "Faili la CAMT halina taarifa ya benki."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "Faili la CAMT lina akaunti nyingine. Ingiza kila akaunti ya klabu kando."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "Faili la CAMT lina miamala ambayo benki haijarekodi. Toa faili lenye miamala iliyorekodiwa tu."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "Kundi la miamala ya CAMT halina kiasi cha kila muamala. Tumia faili lenye maelezo ya kila muamala."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Moja ya vipengele katika CAMT kinatumia sarafu tofauti."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "Moja ya vipengele katika CAMT kina kiasi kilicho chini ya sifuri."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "Alama ya fedha kuingia au kutoka kwenye CAMT si halali."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "Jumla ya vipengele vya CAMT hailingani na kiasi kilichorekodiwa."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "Faili la CAMT halina miamala iliyorekodiwa na benki."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Miamala ya benki na ulinganishaji wa salio la mwaka"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Akaunti hii ya klabu tayari ipo."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Akaunti ya klabu imeundwa"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Ongeza akaunti ya klabu"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Hariri mgawanyo wa muamala kwenye ukurasa wa maelezo yake."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Muamala wa benki umeainishwa kwa uteuzi wa haraka"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Miamala iliyowekwa katika makundi: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Mipangilio ya makundi iliyohifadhiwa kama ilivyokuwa: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Faili ni tupu au kubwa kupita kiasi."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Hakikisho la taarifa za benki za kuingiza limeandaliwa"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Faili hili limekwisha kupakiwa. Unaweza kukagua uingizaji wake uliopo."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Pakia faili kutoka benki"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Ikiwezekana, chagua faili la CAMT V8 XML lenye miamala iliyorekodiwa na benki. Unaweza pia kuingiza CSV-CAMT V2/V8 na CSV-MT940 kwa kuoanisha safuwima zake. MT940 ya maandishi ya kawaida haikubaliki."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Faili hili limekwisha kuingizwa."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Uoanishaji wa safuwima za faili la benki umethibitishwa"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Thibitisha kwamba unataka kuingiza miamala iliyoonyeshwa katika hakikisho."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Thibitisha kwanza uoanishaji wa safuwima za CSV."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "Hakikisho limebadilika. Likague na ulithibitishe tena."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Miamala ya benki imeingizwa"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Miamala iliyoingizwa: %(count)s. Miamala inayoweza kuwa nakala iliyorukwa: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Kagua taarifa za benki zitakazoingizwa"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Faili asili kutoka benki limepakuliwa"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Kundi hili tayari lipo."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "Kundi la miamala ya benki limebadilishwa"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Kundi la miamala ya benki limeundwa"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Makundi ya miamala ya benki"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Kanuni inahitaji kundi moja tu na IBAN au kitambulisho cha mdai cha mhusika mwingine katika muamala."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Maandishi ya ziada ya kanuni lazima yapatikane kwenye muamala huu."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Muamala wa benki umeainishwa na kanuni imeundwa"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Muamala wa benki umeainishwa"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Uainishaji umehifadhiwa."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Ainisha muamala wa benki"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Kanuni ya kuainisha miamala ya benki imewashwa"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Kanuni ya kuainisha miamala ya benki imezimwa"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Masalio ya ulinganishaji wa mwaka yamerekodiwa"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Ulinganishaji wa salio la mwaka %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Kanuni hulinganisha IBAN au kitambulisho cha mdai, kama fedha zinaingia au zinatoka, na maandishi yoyote yaliyobainishwa."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Kanuni kadhaa zinapendekeza makundi tofauti. Chagua kundi mwenyewe."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Kwa kila muamala ambao huenda ni nakala, chagua kuuingiza au kuuruka."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Chagua angalau kundi moja."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "Kundi hili ni la klabu nyingine."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Jumla ya kiasi cha kila sehemu lazima ilingane kikamilifu na kiasi cha muamala wa benki."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Kiasi cha kila sehemu lazima kiwe na alama inayolingana na ya muamala wa benki na hakiwezi kuwa sifuri."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Ada ya uanachama kwa mwaka {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Ndugu {mitglied},\n"
+"\n"
+"Tafadhali lipa ada yako ya uanachama ya {betrag} kwa mwaka {jahr}.\n"
+"\n"
+"Aina ya ada: {beitragsart}\n"
+"Namba ya mwanachama: {mitgliedsnummer}\n"
+"Tarehe ya mwisho ya malipo: {faelligkeit}\n"
+"\n"
+"Asante kwa kuunga mkono klabu yetu."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Kwa heshima,\n"
+"Bodi ya klabu"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Jina la akaunti"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Buluu"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Kijani"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Kijani kibichi chenye samawati"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Zambarau"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Waridi"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Rangi ya chungwa"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Nyekundu"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Kijivu"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "Rangi"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Uhamisho kati ya akaunti zetu"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Fedha zilizokatwa"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Fedha zilizoingia"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Maandishi: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Salio la mwanzo"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Salio la mwisho kwenye taarifa ya benki"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "Maudhui"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Mhusika mwingine / kumbukumbu ya malipo"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Uainishaji"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Klabu"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Kitendo"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Muundo"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Miamala"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "Kiolezo"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "Inatumika hadi"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Salio"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Dokezo"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Ulinganishaji wa salio la mwaka %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Miamala ambayo bado haijaainishwa pekee"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Chuja"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Linganisha salio la mwaka %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Miamala iliyochaguliwa"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Chagua kundi …"
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Tumia kwa zote zilizochaguliwa"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "Vilivyochaguliwa: %(count)s"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Uainishaji unahifadhiwa …"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "Imeshindikana kuhifadhi uainishaji."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "Imeshindikana kuthibitisha kwamba mabadiliko yamehifadhiwa. Pakia ukurasa upya kisha ukague kundi la muamala."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Chagua miamala yote kwenye ukurasa huu"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Chagua muamala wa tarehe %(booked_on)s wa kiasi cha %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Mhusika mwingine hajulikani"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Kundi la muamala wa tarehe %(booked_on)s wa kiasi cha %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Gawa muamala"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Maelezo / mgawanyo"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Hakuna miamala inayolingana na chaguo hili."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Ukurasa wa %(number)s kati ya %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Kanuni za uainishaji"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Kanuni zinapendekeza makundi. Miamala ambayo tayari imeainishwa inabaki katika makundi yake."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· imeundwa %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Washa"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Unapoainisha muamala, unaweza kuhifadhi kanuni ya kutumia kwa miamala ijayo."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "USIMAMIZI WA FEDHA"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Makundi ya gharama za huduma, michango ya hiari na miamala mingine ya klabu."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Makundi yako"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Rangi hukusaidia kutambua makundi ya miamala kwa haraka."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Mapato na matumizi"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Unda kundi lako la kwanza"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Kwa mfano, ongeza “Umeme” au “Ada za uanachama”."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Hariri kundi"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Kundi jipya"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Sasisha jina, rangi na madhumuni."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Jina linaloeleweka hurahisisha kuainisha miamala."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Hifadhi mabadiliko"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Unda kundi"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Andaa hakikisho"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Fungua akaunti"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Ingiza taarifa za benki, ainisha miamala na linganisha salio."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Akaunti za benki za klabu"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Fungua miamala"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Kwanza, unda akaunti ya klabu ukitumia IBAN yake. Kisha unaweza kupakia faili kutoka benki."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Uingizaji wa hivi karibuni"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Bado hakuna faili kutoka benki lililopakiwa."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Pakua faili asili"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Uingizaji umekamilika"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Miamala iliyoingizwa: %(imported_count)s. Miamala inayoweza kuwa nakala iliyorukwa: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Tazama miamala"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. Oanisha safuwima za CSV"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Kagua safuwima zilizopendekezwa na kitenganishi cha desimali. Ikiwa sarafu haijatajwa, %(currency)s itatumika."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Uoanishaji wa safuwima na hakikisho la awali"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Kagua na uhifadhi uoanishaji wa safuwima"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Kagua miamala"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Miamala iliyopatikana: %(count)s. Hakikisho linaonyesha miamala 200 ya kwanza. Miamala yote utakayothibitisha itaingizwa."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Masalio kutoka kwenye taarifa ya CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Salio la mwisho"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "tarehe %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Masalio haya yanahusu taarifa hii ya benki pekee. Rekodi masalio ya mwaka kando katika ulinganishaji wa mwaka."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Huenda ni nakala"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "Muamala umeorodheshwa zaidi ya mara moja kwenye faili"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Pendekezo: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Kagua miamala ambayo huenda ni nakala"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Miamala hii inafanana na ile iliyoingizwa tayari. Inawezekana pia ni malipo tofauti yanayojirudia."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Safu ya %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Chagua kitendo"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Tayari ipo — ruka"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Ni muamala tofauti — ingiza"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "Nimekagua akaunti, kiasi na hakikisho, na ninataka kuingiza miamala hii."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Ingiza miamala"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Usimamizi wa akaunti za benki"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Miamala ya benki"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Makundi"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "IBAN ya mhusika mwingine"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Tarehe ya thamani ya muamala"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Faili asili kutoka benki"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Kundi na kiasi cha kila sehemu"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Unaweza kugawa muamala katika makundi kadhaa. Jumla lazima ilingane na %(amount)s %(currency)s. Ili kuongeza mgawanyo, jaza safu ya ziada kisha uhifadhi."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Pendekezo: %(name)s."
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Uainishaji %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Hifadhi uainishaji"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Unda kundi jipya"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · kwa tarehe ya kurekodi muamala"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Miamala iliyoingizwa"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Fedha zilizoingia, pamoja na uhamisho"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Fedha zilizotoka, pamoja na uhamisho"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Miamala ambayo haijaainishwa"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Tarehe za kurekodi miamala iliyoingizwa: %(booked_on)s hadi %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Ulinganishaji hukagua ikiwa takwimu zinalingana. Kagua pia ukamilifu wa taarifa, nyaraka za uthibitisho, akaunti nyingine na fedha taslimu za matumizi madogo."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Salio la mwanzo: %(opening_balance)s %(currency)s · Salio la mwisho lililokokotolewa: %(expected)s %(currency)s · Salio la mwisho kwenye taarifa ya benki: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Tofauti: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Weka salio la mwanzo na la mwisho ili kulinganisha akaunti."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Kagua miamala ambayo haijaainishwa"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Jumla kwa kila kundi"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Uhamisho kati ya akaunti zetu — ukague kando"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Bado hakuna muamala ulioainishwa."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Masalio kwenye taarifa ya benki"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Hifadhi na ulinganishe masalio"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Mipangilio ya mfumo"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Panga kwa"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Chaguomsingi"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Mpangilio"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Kuanzia ndogo hadi kubwa"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Kuanzia kubwa hadi ndogo"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Panga"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Taarifa ya ada ya uanachama %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Ada ya uanachama"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Lipa kufikia %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "Taarifa ya mapema ya makato ya moja kwa moja ya SEPA: Tutakata %(amount)s tarehe %(date)s kutoka akaunti %(iban)s ya %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Tafadhali hamisha %(amount)s kabla ya au mnamo %(date)s kwenda:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Taarifa ya ada ya uanachama. Kodi ya ongezeko la thamani haijaonyeshwa kando."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Ada za uanachama"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Ukurasa wa %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "Toa faili la %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Mwaliko"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Ufunguo wa kuingia"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Uingizaji wa taarifa za benki"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Ulinganishaji wa salio la mwaka"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Msimamizi wa seva ameweka upya uthibitishaji wa hatua kadhaa"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Usakinishaji umekamilika"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Taarifa za mfano zimeundwa"

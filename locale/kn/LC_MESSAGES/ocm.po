@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "ಮೌಲ್ಯವನ್ನು ನಮೂದಿಸಿ."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "ನಿಯಂತ್ರಣ ಅಕ್ಷರಗಳಿಲ್ಲದ (control characters) ಏಕೈಕ ಸಾಲನ್ನು ನಮೂದಿಸಿ."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "ಅಮಾನ್ಯ ಕಾನ್ಫಿಗರೇಶನ್ ಎಂಟ್ರಿ."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "ಇನ್‌ಸ್ಟಾಲೇಶನ್, ಬ್ಯಾಕಪ್ ಅಥವಾ ಅಪ್‌ಡೇಟ್ ಈಗಾಗಲೇ ನಡೆಯುತ್ತಿದೆ."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 ಅಥವಾ ನಂತರದ ಆವೃತ್ತಿ ಅಗತ್ಯವಿದೆ."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Compose ನೊಂದಿಗೆ Docker ಅನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "age ಅನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ. Debian ಅಥವಾ Ubuntu ನಲ್ಲಿ, %(command)s ಅನ್ನು ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s ಇಲ್ಲPack. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose ಇಲ್ಲPack. Compose 2.24.4 ಅಥವಾ ನಂತರದ ಆವೃತ್ತಿಯನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 ಅಥವಾ ನಂತರದ ಆವೃತ್ತಿ ಅಗತ್ಯವಿದೆ."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Docker ಅನ್ನು ತಲುಕಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. Docker ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ಬಳಕೆದಾರರ permissions ಪರಿಶೀಲಿಸಿ."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Setup ಇಲ್ಲPack ಅಥವಾ ಅಮಾನ್ಯವಾಗಿದೆ. %(install_command)s ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "ದೈನಂದಿನ ಬ್ಯಾಕಪ್‌ಗಳಿಗಾಗಿ ಡೈರೆಕ್ಟರಿ (ಮೌಂಟ್ ಮಾಡಲಾದ ಬ್ಯಾಕಪ್ ಡ್ರೈವ್ ಕೂಡ ಬೆಂಬಲಿತವಾಗಿದೆ)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "ಬ್ಯಾಕಪ್‌ಗಳಿಗಾಗಿ ನಿಮ್ಮ ಬಳಿ ಈಗಾಗಲೇ public age key ಇದೆಯೇ?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "ಪಬ್ಲಿಕ್ ಕೀ (age1…)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Public age key ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "ಸೆಟಪ್ ಆದ ನಂತರ, recovery key ಅನ್ನು ಪ್ರತ್ಯೇಕ ಸಾಧನದಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Recovery kit ಗಾಗಿ ಡೈರೆಕ್ಟರಿ (ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಫೈಲ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತದೆ)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ recovery key ಸುರಕ್ಷಿತ permissions ಹೊಂದಿಲ್ಲ. ಯಾವುದೇ ಫೈಲ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಲಾಗಿಲ್ಲ."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ recovery key ಅನ್ನು ಮರುಬಳಕೆ ಮಾಡಲಾಗುತ್ತಿದೆ."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Recovery key ಅನ್ನು ರಚಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Public key ಅನ್ನು ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager ರಿಕವರಿ\n"
+"\n"
+"ಈ ಸಂಪೂರ್ಣ ಡೈರೆಕ್ಟರಿಯನ್ನು ಪ್ರತ್ಯೇಕ ಸಾಧನಕ್ಕೆ ಕಾಪಿ ಮಾಡಿ ಮತ್ತು ಅದನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹಿಸಿ.\n"
+"ನಂತರ ಪ್ರೊಡಕ್ಷನ್ ಸರ್ವರ್‌ನಿಂದ ಪ್ರೈವೇಟ್ ಕೀಯನ್ನು ತೆಗೆದುಹಾಕಿ.\n"
+"ನಿಮ್ಮ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಡೀಕ್ರಿಪ್ಟ್ ಮಾಡಲು ನಿಮಗೆ %(key_file)s ಅಗತ್ಯವಿದೆ.\n"
+"\n"
+"ಅಲ್ಲದೆ ಸಂಪೂರ್ಣ ಬ್ಯಾಕಪ್ ಡೈರೆಕ್ಟರಿಗಳನ್ನು ಪ್ರತ್ಯೇಕ ಸಾಧನಕ್ಕೆ ಕಾಪಿ ಮಾಡಿ.\n"
+"ಪ್ರಾಜೆಕ್ಟ್ ಡೈರೆಕ್ಟರಿಯಿಂದ, %(check_command)s ರನ್ ಮಾಡಿ\n"
+"ಸರ್ವರ್ ಕಳೆದುಹೋದರೆ, ಹೊಸ ಇನ್‌ಸ್ಟಾಲೇಶನ್‌ನಲ್ಲಿ ಇದನ್ನು ರನ್ ಮಾಡಿ: %(restore_command)s\n"
+"%(install_doc)s ಮತ್ತು %(production_doc)s ನೋಡಿ.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"ರಿಕವರಿ ಕಿಟ್: %(folder)s\n"
+"ಪಬ್ಲಿಕ್ ಬ್ಯಾಕಪ್ ರಿಸೀಪಿಯೆಂಟ್: %(recipient)s\n"
+"ಇದನ್ನು ಈಗ ಪ್ರತ್ಯೇಕವಾಗಿ ಉಳಿಸಿ. ಪ್ರೈವೇಟ್ ಕೀಯನ್ನು ಪ್ರೊಡಕ್ಷನ್ ಕಾನ್ಫಿಗರೇಶನ್‌ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾಗಿಲ್ಲ."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "ಕ್ಲಬ್ ಡೊಮೇನ್ ( %(scheme)s ಅನ್ನು ಬಿಟ್ಟುಬಿಡಿ)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "ಹೊರಹೋಗುವ ಇಮೇಲ್‌ಗಾಗಿ SMTP server"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP ಪೋರ್ಟ್"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "ನಿಮ್ಮ ಪ್ರೊವೈಡರ್ implicit TLS ಅನ್ನು ಬಳಸುತ್ತಾರೆಯೇ (ಸಾಮಾನ್ಯವಾಗಿ port 465 ರಲ್ಲಿ)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP username (ಅಧಿಕೃತ relay ಗಾಗಿ ಖಾಲಿ ಬಿಡಿ)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP ಪಾಸ್‌ವರ್ಡ್"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "ಕಳುಹಿಸುವ ಇಮೇಲ್ ವಿಳಾಸ"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "ಅಮಾನ್ಯ release metadata."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "%(digest)s ಹೊಂದಿರುವ pinned release image ಅಗತ್ಯವಿದೆ."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Domain ಇನ್ನೂ DNS ನಲ್ಲಿ ರೆಸಲ್ವ್ ಆಗುತ್ತಿಲ್ಲ. ಅದರ DNS records ಅನ್ನು ಈ server ಗೆ ಪಾಯಿಂಟ್ ಮಾಡಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s ಈಗಾಗಲೇ ಬಳಕೆಯಲ್ಲಿದೆ. ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಮಾಡುವ ಮೊದಲು ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ web server ಅನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "1 GiB ಗಿಂತ ಕಡಿಮೆ ಮುಕ್ತ ಸ್ಥಳವಿದೆ. images ಮತ್ತು data ಗಾಗಿ ಜಾಗವನ್ನು ಮಾಡಿಕೊಳ್ಳಿ."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "ಕ್ಲಬ್ ಹೆಸರು"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "ನಿಮ್ಮ ಮೊದಲ ಹೆಸರು"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "ಆಡಳಿತ"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Administrator email ವಿಳಾಸ"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು ಚಿಕ್ಕದಾದ ಹೆಸರುಗಳನ್ನು ನಮೂದಿಸಿ."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "ಸೆಟಪ್ ಈಗಾಗಲೇ ಪೂರ್ಣಗೊಂಡಿದೆ. ಯಾವುದೇ ಹೊಸ ಸೆಟಪ್ ಲಿಂಕ್ ಅನ್ನು ರಚಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"ಈ ಏಕ-ಬಳಕೆಯ ಲಿಂಕ್ ಅನ್ನು ಒಂದು ಗಂಟೆಯೊಳಗೆ ತೆರೆಯಿರಿ:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಎರಡು-ಹಂತದ ದೃಢೀಕರಣವನ್ನು (two-factor authentication) ಸಕ್ರಿಯಗೊಳಿಸಿ. ನಂತರ %(check_command)s ಅನ್ನು ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "ಸೆಟಪ್ ಸ್ಥಿತಿಯನ್ನು ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "ವಿಜಾರ್ಡ್ (wizard) ಗೆ ಇಂಟರಾಕ್ಟಿವ್ ಟರ್ಮಿನಲ್ ಅಗತ್ಯವಿದೆ. %(command)s ಅನ್ನು ನೇರವಾಗಿ ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"OpenClubManager ಅನ್ನು ಸೆಟಪ್ ಮಾಡಿ\n"
+"ಈ ಸರ್ವರ್ ಅನ್ನು ಪಾಯಿಂಟ್ ಮಾಡುವ ಡೊಮೈನ್ ಮತ್ತು ಇಂಟರ್ನೆಟ್‌ನಿಂದ ತಲುಪಬಹುದಾದ ಪೋರ್ಟ್ 80 ಮತ್ತು 443 ಅಗತ್ಯವಿದೆ."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಪ್ರೊಡಕ್ಷನ್ ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಮರುಬಳಕೆ ಮಾಡಲಾಗುತ್ತಿದೆ."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "ಈ ಇನ್‌ಸ್ಟಾಲೇಶನ್‌ನ ಪ್ರೊಡಕ್ಷನ್ ಕಾನ್ಫಿಗರೇಶನ್ ಕಾಣೆಯಾಗಿದೆ. ಅದನ್ನು ಬ್ಯಾಕಪ್‌ನಿಂದ ಮರುಸ್ಥಾಪಿಸಿ. ಯಾವುದೇ ಹೊಸ ಕೀಗಳನ್ನು (keys) ರಚಿಸಲಾಗಿಲ್ಲ."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Docker volumes ಅನ್ನು ಪರೀಕ್ಷಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Production data ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ, ಆದರೆ ಅದರ configuration ಇಲ್ಲPack. ಹೊಸ server ಮೇಲೆ %(restore_command)s ಅನ್ನು ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ installation ಒಂದು ವಿಭಿನ್ನ image ಅನ್ನು ಬಳಸುತ್ತಿದೆ. version ಬದಲಾಯಿಸಲು, %(update_command)s ಬಳಸಿ."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Release images ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ ಮತ್ತು services ಪ್ರಾರಂಭವಾಗುತ್ತಿವೆ …"
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Source ನಿಂದ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗುತ್ತಿದೆ: application ಅನ್ನು build ಮಾಡಲಾಗುತ್ತಿದೆ ಮತ್ತು services ಪ್ರಾರಂಭವಾಗುತ್ತಿವೆ …"
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Public HTTPS access ಅನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ …"
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "ಮೊದಲ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಬ್ಯಾಕಪ್ ರಚನೆಯಾಗಿದೆ: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "ದಿನನಿತ್ಯ 03:15 ಕ್ಕೆ ಸ್ವಯಂಚಾಲಿತ ಬ್ಯಾಕಪ್ ಅನ್ನು ಶೆಡ್ಯೂಲ್ ಮಾಡಬೇಕೆ (ಇದಕ್ಕೆ sudo ಅಗತ್ಯವಿದೆ)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "ಸ್ವಯಂಚಾಲಿತ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಇನ್ನೂ ಶೆಡ್ಯೂಲ್ ಮಾಡಲಾಗಿಲ್ಲ. Linux ನಲ್ಲಿ, %(schedule_command)s ಅನ್ನು ರನ್ ಮಾಡಿ. ಇತರ ಸಿಸ್ಟಮ್‌ಗಳಲ್ಲಿ, ಟಾಸ್ಕ್ ಶೆಡ್ಯೂಲರ್‌ನಲ್ಲಿ %(backup_command)s ಅನ್ನು ಶೆಡ್ಯೂಲ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"ಈ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಈಗಾಗಲೇ ಸಿದ್ಧವಾಗಿದೆ: %(scheme)s%(domain)s\n"
+"ಇದನ್ನು ಪರಿಶೀಲಿಸಲು %(check_command)s ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "task scheduler ಗಾಗಿ ಅಮಾನ್ಯವಾದ path."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "ಸ್ವಯಂಚಾಲಿತ ಶೆಡ್ಯೂಲಿಂಗ್ ಮಾಡಲು systemd ಹೊಂದಿರುವ Linux ಅಗತ್ಯವಿದೆ. ಈ ಸಿಸ್ಟಮ್‌ನ ಟಾಸ್ಕ್ ಶೆಡ್ಯೂಲರ್‌ಗೆ %(backup_command)s ಅನ್ನು ಸೇರಿಸಿ."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "service account ಅನ್ನು systemd ಜೊತೆಗೆ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "ಮತ್ತೊಂದು OpenClubManager ಬ್ಯಾಕಪ್ ಸೇವೆ ಈಗಾಗಲೇ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದೆ. ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಶೆಡ್ಯೂಲ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ. ಇದನ್ನು ಓವರ್‌ರೈಟ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "ಬ್ಯಾಕಪ್ timer ಅನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "systemd ಅನ್ನು ರಿಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "ಬ್ಯಾಕಪ್ ಟೈಮರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "ದೈನಂದಿನ ಬ್ಯಾಕಪ್‌ಗಳು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ. ಪೂರ್ಣಗೊಂಡ ಬ್ಯಾಕಪ್ ಡೈರೆಕ್ಟರಿಗಳನ್ನು ಪ್ರತ್ಯೇಕ ಸ್ಟೋರೇಜ್‌ಗೆ ಸಹ ಕಾಪಿ ಮಾಡಿ."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "ಈ ರಿಲೀಸ್ ಇಮೇಜ್ ಈಗಾಗಲೇ ಕಾನ್ಫಿಗರ್ ಆಗಿದೆ. ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಅನ್ನು ಪರಿಶೀಲಿಸಲು %(check_command)s ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "ಅಪ್‌ಡೇಟ್‌ಗೆ ಮೊದಲು ಬ್ಯಾಕಪ್ ಮತ್ತು ರಿಕವರಿ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತಿದೆ ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "ಪ್ರತ್ಯೇಕ ಅಥವಾ ಮೌಂಟ್ ಮಾಡಲಾದ ಸ್ಟೋರೇಜ್‌ನಲ್ಲಿರುವ ಪ್ರೈವೇಟ್ ರಿಕವರಿ ಕೀ ನ ಪಾತ್"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "ರಿಲೀಸ್ ಇಮೇಜ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಚಾಲನೆಯಲ್ಲಿರುವ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಅನ್ನು ಸಂರಕ್ಷಿಸಲಾಗಿದೆ."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "ಅಪ್‌ಡೇಟ್ ಪ್ರಾರಂಭವಾದ ನಂತರ ವಿಫಲವಾಯಿತು. ಬ್ಯಾಕಪ್: %(snapshot)s. ಹಿಂದಿನ ಕಾನ್ಫಿಗರೇಶನ್: %(config)s. ಡೇಟಾಬೇಸ್ ಮೈಗ್ರೇಷನ್‌ಗಳು ಈಗಾಗಲೇ ರನ್ ಆಗಿರಬಹುದು. %(restore_command)s ಬಳಸಿ ಹೊಸ ಇನ್‌ಸ್ಟಾಲೇಶನ್‌ಗೆ ರಿಕವರಿ ಮಾಡಿ."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "ಅಪ್‌ಡೇಟ್ ಪೂರ್ಣಗೊಂಡಿದೆ. HTTPS, ಮಲ್ಟಿ-ಫ್ಯಾಕ್ಟರ್ ಅಥೆಂಟಿಕೇಶನ್ ಮತ್ತು ಡೇಟಾವನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "ರಿಕವರಿ ಕೀ (recovery key) 600 permissions ಹೊಂದಿರುವ ಸಾಮಾನ್ಯ ಫೈಲ್ ಆಗಿರಲೇಬೇಕು."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "ಬ್ಯಾಕಪ್ ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಡಿಕ್ರಿಪ್ಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "ಬ್ಯಾಕಪ್ ಕಾನ್ಫಿಗರೇಶನ್ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "ಅಮಾನ್ಯವಾದ ಬ್ಯಾಕಪ್ ಕಾನ್ಫಿಗರೇಶನ್."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "ಅಮಾನ್ಯವಾದ ಡೇಟಾಬೇಸ್ ಇಮೇಜ್."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "ಇಮೇಲ್ ವರ್ಕರ್ ಈಗಾಗಲೇ ಸಕ್ರಿಯವಾಗಿದೆ."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "ಹಳೆಯ ಬ್ಯಾಕಪ್‌ನಲ್ಲಿ ಇನ್‌ವಾಯ್ಸ್‌ಗಳು ಈಗಾಗಲೇ ಕಳುಹಿಸಲ್ಪಟ್ಟಿದ್ದರೂ ಸಹ ಅವು ಕ್ಯೂನಲ್ಲಿ (queued) ಇವೆ ಎಂದು ತೋರಿಸಬಹುದು. ಮೊದಲು ಕ್ಯೂ ಅನ್ನು SMTP ಡೆಲಿವರಿ ರೆಕಾರ್ಡ್‌ಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ ನೋಡಿ. %(doc)s ನೋಡಿ."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "ನೀವು ಕ್ಯೂ ಅನ್ನು ಪರಿಶೀಲಿಸಿದ್ದೀರಾ ಮತ್ತು ಈಗ ಇಮೇಲ್ ವರ್ಕರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ಬಯಸುವಿರಾ?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "ಇಮೇಲ್ ವರ್ಕರ್ ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "ಮರುಪಡೆಯಲು (Recovery) ಯಾವುದೇ ಕಾನ್ಫಿಗರೇಶನ್ ಇಲ್ಲದ ಹೊಸ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಡೈರೆಕ್ಟರಿಯ ಅಗತ್ಯವಿದೆ. ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಇನ್‌ಸ್ಟಾಲೇಶನ್‌ಗಳನ್ನು ಸಂರಕ್ಷಿಸಲಾಗುತ್ತದೆ."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "ಪ್ರೊಡಕ್ಷನ್ ವಾಲ್ಯೂಮ್ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ. ಹೊಸ ಸರ್ವರ್‌ನಲ್ಲಿ ಮರುಪಡೆಯಿರಿ (Recover)."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "ಮರುಪಡೆಯುವ ಗುರಿ ಡೇಟಾಬೇಸ್ (recovery target database) ಖಾಲಿ ಇಲ್ಲ."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "ಸಂಪೂರ್ಣ ಡೇಟಾಬೇಸ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲು (restore) ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "ಬ್ಯಾಕಪ್ ಸ್ವೀಕರಿಸುವವರನ್ನು (backup recipient) ನಿರ್ಧರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "ಮರುಪಡೆಯುವಿಕೆ ಪೂರ್ಣಗೊಂಡಿದೆ. DNS ಅನ್ನು ಈ ಸರ್ವರ್‌ಗೆ ಪಾಯಿಂಟ್ ಮಾಡಿ. ಇಮೇಲ್ ವರ್ಕರ್ ಅನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಾಗಿದೆ. ಕ್ಯೂ (queue) ಅನ್ನು SMTP ಡೆಲಿವರಿ ರೆಕಾರ್ಡ್‌ಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ, ನಂತರ %(mailer_command)s, %(check_command)s, ಮತ್ತು %(schedule_command)s ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "ಮರುಪಡೆಯುವಿಕೆ ವಿಫಲವಾಗಿದೆ. ಗುರಿಯನ್ನು (target) ನಿಲ್ಲಿಸಲಾಗಿದೆ ಮತ್ತು ಬ್ಯಾಕಪ್ ಅನ್ನು ಸಂರಕ್ಷಿಸಲಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು ಹೊಸ ಸರ್ವರ್ ಬಳಸಿ."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "OpenClubManager ಅನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "ಮಾರ್ಗದರ್ಶಿತ ಸೆಟಪ್ ಪ್ರಾರಂಭಿಸಿ ಅಥವಾ ಮಧ್ಯದಲ್ಲಿ ನಿಂತಿರುವ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಅನ್ನು ಪುನರಾರಂಭಿಸಿ"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "%(digest)s ರೊಂದಿಗೆ ಪಿನ್ ಮಾಡಲಾದ ಪ್ರಕಟಿತ ರಿಲೀಸ್ ಇಮೇಜ್"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "ಸೇವೆಗಳು, HTTPS ಮತ್ತು ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "ಎಲ್ಲಾ ಪ್ರೊಡಕ್ಷನ್ ರೆಡಿનેસ ಚೆಕ್‌ಗಳನ್ನು ಚಲಾಯಿಸಿ"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "ಆರಂಭಿಕ ಸೆಟಪ್ ಪೂರ್ಣಗೊಳ್ಳುವ ಮೊದಲು ಅವಧಿ ಮುగిഞ്ഞ ಸೆಟಪ್ ಲಿಂಕ್ ಅನ್ನು ಬದಲಾಯಿಸಿ"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಬ್ಯಾಕಪ್ ಅನ್ನು ರಚಿಸಿ"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Linux ನಲ್ಲಿ ದೈನಂದಿನ ಬ್ಯಾಕಪ್ ಟೈಮರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "ರಿಕವರಿ ಮತ್ತು ಡೆಲಿವರಿ ಪರಿಶೀಲನೆಯ ನಂತರ ಇಮೇಲ್ ವರ್ಕರ್ ಅನ್ನು ಪುನರಾರಂಭಿಸಿ"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "ನಿಮ್ಮ ಸ್ವಂತ ಇನ್‌ಬಾಕ್ಸ್‌ಗೆ ಪರೀಕ್ಷಾ ಇಮೇಲ್ ಕಳುಹಿಸಿ"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "ಬ್ಯಾಕಪ್ ಮತ್ತು ರಿಕವರಿ ಪರೀಕ್ಷೆಯ ನಂತರ ರಿಲೀಸ್ ಇಮೇಜ್ ಅನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "ಹೊಸ ಸರ್ವರ್‌ನಲ್ಲಿ ರಿಕವರಿ ಮಾಡಿ"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "ಪ್ರತ್ಯೇಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಬಳಸಿ ಬ್ಯಾಕಪ್ ಅನ್ನು ಪರೀಕ್ಷಿಸಿ"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP ಸರ್ವರ್ ಪರೀಕ್ಷಾ ಇಮೇಲ್ ಅನ್ನು ಸ್ವೀಕರಿಸಿದೆ. ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್ ಪರಿಶೀಲಿಸಿ."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "ರಿಕವರಿ ನಂತರ ಇಮೇಲ್ ವರ್ಕರ್ ಸ್ಥಗಿತಗೊಂಡಿದೆ. ಡೆಲಿವರಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿದ ನಂತರ, %(mailer_command)s ರನ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "ಇಮೇಲ್ ಡೆಲಿವರಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಪ್ರೊಡಕ್ಷನ್ ರೆಡಿનેસ ಚೆಕ್ ಪೂರ್ಣಗೊಳಿಸಲು ಇಮೇಲ್ ವರ್ಕರ್ ಅನ್ನು ಎನೇಬಲ್ ಮಾಡಿ."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "ಸೇವಿಸಸ್, HTTPS, ಮತ್ತು ಬ್ಯಾಕಪ್‌ಗಳು ಆರೋಗ್ಯಕರವಾಗಿವೆ: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "ದೈನಂದಿನ ಬ್ಯಾಕಪ್ ಟೈಮರ್ ಅನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿದೆ."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "ದೈನಂದಿನ ಬ್ಯಾಕಪ್ ಟೈಮರ್ ಅನ್ನು ಇನ್ನೂ ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "ಪ್ರೊಡಕ್ಷನ್ ರೆಡಿનેસ ಚೆಕ್‌ಗಳು ಅಪೂರ್ಣವಾಗಿವೆ. ಮೇಲಿನ ಸಂದೇಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "ಕಾರ್ಯಾಚರಣೆಯನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ, ಟೂಲ್ ಲಭ್ಯವಿಲ್ಲ ಅಥವಾ ಫೈಲ್ ಅನ್ನು ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸ್ಟೇಟಸ್ ಮತ್ತು ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ. ಮಧ್ಯದಲ್ಲಿ ನಿಂತ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಅನ್ನು ಪುನರಾರಂಭಿಸಲು %(install_command)s ಬಳಸಿ."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Variable expansion ಮತ್ತು ಅಮಾನ್ಯವಾದ quotation marks ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "ಪ್ರೊಡಕ್ಷನ್ ಕಾನ್ಫಿಗರೇಶನ್‌ನಲ್ಲಿ ಅಮಾನ್ಯ ಎಸ್ಕೇಪ್ ಸೀಕ್ವೆನ್ಸ್ ಇದೆ."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "ಕಾನ್ಫಿಗರೇಶನ್‌ನಲ್ಲಿ ಅಜ್ಞಾತ, ಪುನರಾವರ್ತಿತ ಅಥವಾ ಅಮಾನ್ಯ ಎಂಟ್ರಿಗಳಿವೆ."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "ಪ್ರೊಡಕ್ಷನ್ ಕಾನ್ಫಿಗರೇಶನ್‌ನಲ್ಲಿ ವೇರಿಯೇಬಲ್ ಎಕ್ಸ್‌ಪ್ಯಾನ್ಶನ್ ಮತ್ತು ಕಂಟ್ರೋಲ್ ಕ್ಯಾರೆಕ್ಟರ್‌ಗಳನ್ನು ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "ಪ್ರೊಟೊಕಾಲ್, ಪೋರ್ಟ್ ಅಥವಾ ಪಾತ್ ಇಲ್ಲದ ಮಾನ್ಯ ಡೊಮೇನ್ ಅನ್ನು ನಮೂದಿಸಿ."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "ಡೆಮೊ ಅಥವಾ ಉದಾಹರಣೆಯ ಡೊಮೇನ್ ಬದಲಿಗೆ ನಿಮ್ಮ ನೈಜ ಪ್ರೊಡಕ್ಷನ್ ಡೊಮೇನ್ ಅನ್ನು ನಮೂದಿಸಿ."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "ರಾಂಡಮ್ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಕೀಗಳು ಅಗತ್ಯವಿದೆ. %(script)s ಬಳಸಿ."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP ಹೋಸ್ಟ್ ಅನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "ಅಮಾನ್ಯ SMTP ಪೋರ್ಟ್."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "ಕೇವಲ ಒಂದು SMTP ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಮೋಡ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ: STARTTLS ಅಥವಾ SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "SMTP ಗಾಗಿ ಮಾನ್ಯ ಸೆಂಡರ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP ಬಳಕೆದಾರರ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಒಟ್ಟಿಗೆ ಹೊಂದಿಸಬೇಕು."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "ಅಮಾನ್ಯವಾದ container image reference."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "production configuration ಎಂಬುದು ಪ್ರಸ್ತುತ ಬಳಕೆದಾರರ ಮಾಲೀಕತ್ವದ ಸಾಮಾನ್ಯ ಫೈಲ್ ಆಗಿರಬೇಕು ಮತ್ತು ಅದಕ್ಕೆ 600 permissions ಇರಬೇಕು."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "production configuration file ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "production configuration ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ ಅಥವಾ ಓದಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. %(config)s ಅನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ರಚಿಸಿ ಮತ್ತು ಭರ್ತಿ ಮಾಡಿ."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "backup ಅಥವಾ report directory ಪ್ರಸ್ತುತ ಬಳಕೆದಾರರ ಮಾಲೀಕತ್ವದಲ್ಲಿರಬೇಕು ಮತ್ತು ಅದಕ್ಕೆ 700 permissions ಇರಬೇಕು."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "%(project)s ರೂಪದಲ್ಲಿ ಮೀಸಲಾದ production project ಹೆಸರನ್ನು ಬಳಸಿ."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker operation %(command)s ವಿಫಲವಾಗಿದೆ. ವಿವರಗಳಿಗಾಗಿ ಸರ್ವರ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ. Configuration values ಗಳನ್ನು ಪ್ರಿಂಟ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "ಅಮಾನ್ಯವಾದ Docker Compose configuration."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "ಅನಿರೀಕ್ಷಿತ production services."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Debug mode ಅಥವಾ ಕಡ್ಡಾಯವಾದ multi-factor authentication ಅನ್ನು ಅಸುರಕ್ಷಿತವಾಗಿ ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿದೆ."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker ಅನ್ನು ವಿಭಿನ್ನ installation keys ಗಳೊಂದಿಗೆ ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿದೆ."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS ಮತ್ತು domain ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Application isolation, database isolation, ಅಥವಾ container permissions ಅಸುರಕ್ಷಿತವಾಗಿವೆ."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Email worker ಅಸುರಕ್ಷಿತವಾಗಿದೆ ಅಥವಾ ಅದರ ಕಾನ್ಫಿಗರೇಶನ್ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Production database ಅನ್ನು demo ಅಥವಾ application role ಬಳಸಿ ಇನಿಶಿಯಲೈಸ್ ಮಾಡಬಾರದು."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQLು network authentication ಗಾಗಿ SCRAM ಅನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸಬೇಕು."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Production volumes ಗಳನ್ನು ಬಾಹ್ಯ demo volumes ಗಳ ಮೂಲಕ ಬಳಸಬಾರದು."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Backup ರಚಿಸಲು application ಮತ್ತು database ಚಾಲನೆಯಲ್ಲಿರಬೇಕು."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Container image ಅನ್ನು ಗುರುತಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "ರಿಲೀಸ್ ಇಮೇಜ್ ರೆಫರೆನ್ಸ್‌ಗಳನ್ನು ಗುರುತಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "ಚಾಲನೆಯಲ್ಲಿರುವ ಇನ್‌ಸ್ಟಾಲೇಶನ್‌ನ ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "ಚಾಲನೆಯಲ್ಲಿರುವ ಕಂಟೇನರ್ ಮತ್ತು ಪ್ರೊಡಕ್ಷನ್ ಕಾನ್ಫಿಗರೇಶನ್ ವಿಭಿನ್ನ ಕೀಗಳನ್ನು ಬಳಸುತ್ತಿವೆ. ಬಳಸಬಹುದಾದ ಬ್ಯಾಕಪ್ ಅನ್ನು ರಚಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "ಹೋಸ್ಟ್‌ನಲ್ಲಿ age ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿರಲೇಬೇಕು."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "ಸಾರ್ವಜನಿಕ age ರಿಸೀಪಿಯೆಂಟ್ ಕೀ ಅನ್ನು ಒದಗಿಸಿ."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಡೇಟಾಬೇಸ್ ಬ್ಯಾಕಪ್ ವಿಫಲವಾಗಿದೆ."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಬ್ಯಾಕಪ್ ಪೂರ್ಣಗೊಂಡಿದೆ: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "ಬ್ಯಾಕಪ್ ಅಪೂರ್ಣವಾಗಿದೆ ಅಥವಾ ಅದರ ಚೆಕ್‌ಸಮ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "ಸ್ಥಳೀಯವಾಗಿ ನಿರ್ಮಿಸಲಾದ ಬ್ಯಾಕಪ್ ಇಮೇಜ್ ಕಾಣೆಯಾಗಿದೆ. %(command)s ಬಳಸಿ ಉಳಿಸಿದ ಇಮೇಜ್‌ಗಳನ್ನು ಇಂಪೋರ್ಟ್ ಮಾಡಿ."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "ಬ್ಯಾಕಪ್ ಇಮೇಜ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "ಬ್ಯಾಕಪ್ ಇಮೇಜ್ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ. ಒಂದೇ ಸರ್ವರ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಮತ್ತು ಉಳಿಸಲಾದ ಇಮೇಜ್‌ಗಳನ್ನು ಬಳಸಿ."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "600 permissions ಹೊಂದಿರುವ ಖಾಸಗಿ age ಕೀ ಅನ್ನು ಒದಗಿಸಿ."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "ಬ್ಯಾಕಪ್ ಮಾಡಲಾದ ಕಾನ್ಫಿಗರೇಶನ್ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "ಬ್ಯಾಕಪ್ ಮಾಡಲಾದ ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಡಿಕ್ರಿಪ್ಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "ರಿಕವರಿ ಪರೀಕ್ಷೆ ವಿಫಲವಾಗಿದೆ: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "ತಾತ್ಕಾಲಿಕ ಪರೀಕ್ಷಾ ಪ್ರಾಜೆಕ್ಟ್ ಈಗಾಗಲೇ ಬಳಕೆಯಲ್ಲಿದೆ."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "ರಿಕವರಿ ಟಾರ್ಗೆಟ್ ಖಾಲಿ ಇಲ್ಲ."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "ಡೇಟಾಬೇಸ್ ರಿಕವರಿ ಅಥವಾ ಡಿಕ್ರಿಪ್ಶನ್ ವಿಫಲವಾಗಿದೆ."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "ಐಸೊಲೇಟೆಡ್ ಟೆಸ್ಟ್ ಪ್ರಾಜೆಕ್ಟ್‌ನಲ್ಲಿ ರಿಕವರಿ, ಮೈಗ್ರೇಷನ್, ಮಲ್ಟಿ-ಫ್ಯಾಕ್ಟರ್ ಅಥೆಂಟಿಕೇಶನ್ ಮತ್ತು ಡಿಕ್ರಿಪ್ಶನ್ ಯಶಸ್ವಿಯಾಗಿದೆ."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "ಎಕ್ಸ್‌ಟರ್ನಲ್ HTTPS, ಸರ್ಟಿಫಿಕೇಟ್ ಅಥವಾ ಹೆಲ್ತ್ ಚೆಕ್ ವಿಫಲವಾಗಿದೆ."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "ಕನಿಷ್ಠ ಒಂದು ಪ್ರೊಡಕ್ಷನ್ ಕಂಟೇನರ್ ಕಾಣೆಯಾಗಿದೆ ಅಥವಾ ಅನ್-ಹೆಲ್ತಿ ಆಗಿದೆ."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "ಯಾವುದೇ ಸಂಪೂರ್ಣ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಲಾದ ಬ್ಯಾಕಪ್ ಕಂಡುಬಂದಿಲ್ಲ."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "ಅಮಾನ್ಯವಾದ ಬ್ಯಾಕಪ್ ಟೈಮ್‌ಸ್ಟ್ಯಾಂಪ್."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "ಇತ್ತೀಚಿನ ಸಂಪೂರ್ಣ ಬ್ಯಾಕಪ್ ತುಂಬಾ ಹಳೆಯದಾಗಿದೆ ಅಥವಾ ಅದರ ಟೈಮ್‌ಸ್ಟ್ಯಾಂಪ್ ಅಮಾನ್ಯವಾಗಿದೆ."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "ಅಮಾನ್ಯವಾದ ಅಲರ್ಟ್ ಸ್ವೀಕರಿಸುವವರ ಇಮೇಲ್ ವಿಳಾಸ."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: ಪ್ರೊಡಕ್ಷನ್ ಹೆಲ್ತ್ ಚೆಕ್ ವಿಫಲವಾಗಿದೆ"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "ಕಂಟೇನರ್, ಬ್ಯಾಕಪ್, ಅಥವಾ HTTPS ಚೆಕ್ ವಿಫಲವಾಗಿದೆ. ಸ್ಥಳೀಯ ಪ್ರೊಡಕ್ಷನ್ ಲಾಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ಈ ಸಂದೇಶವು ಯಾವುದೇ ಸದಸ್ಯತ್ವದ ಡೇಟಾ ಅಥವಾ ಕ್ರೆಡೆನ್ಶಿಯಲ್‌ಗಳನ್ನು ಒಳಗೊಂಡಿಲ್ಲ."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "SMTP ಮೂಲಕ ಅಲರ್ಟ್ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಸ್ಥಳೀಯ ಲಾಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "OpenClubManager ಗಾಗಿ ಪ್ರೊಡಕ್ಷನ್ ಕಾರ್ಯಾಚರಣೆಗಳು."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "ಪ್ರೊಡಕ್ಷನ್ ಕಾನ್ಫಿಗರೇಶನ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ: ಮೀಸಲಾದ ವೋಲ್ಯೂಮ್‌ಗಳು, ಡಿಬಗ್ ಮೋಡ್ ಆಫ್, ಮಲ್ಟಿ-ಫ್ಯಾಕ್ಟರ್ ಅಥೆಂಟಿಕೇಶನ್ ಆನ್, ಮತ್ತು TLS ನೊಂದಿಗೆ SMTP. ಯಾವುದೇ ಸೇವೆಗಳನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗಿಲ್ಲ."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "ಅನುಮತಿಸಲಾದ Compose ಕ್ರಮಗಳು: %(commands)s. ವಾಲ್ಯೂಮ್‌ಗಳನ್ನು (Volumes) ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "ಈ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಕೀ ಬಳಸಿ ಯಶಸ್ವಿ ರಿಕವರಿ ಪರೀಕ್ಷೆಯನ್ನು ಕಳೆದ ಏಳು ದಿನಗಳೊಳಗೆ ಮಾಡುವುದು ಅಗತ್ಯವಾಗಿದೆ."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "HTTPS, ಖಾತೆಗಳು, ಬ್ಯಾಕಪ್‌ಗಳು ಮತ್ತು ರಿಕವರಿ ಪರಿಶೀಲನೆಗಾಗಿ ಪ್ರೊಡಕ್ಷನ್ ಪರಿசோதனೆಗಳು ಯಶಸ್ವಿಯಾಗಿವೆ. SMTP ವಿತರಣೆಯನ್ನು ಸಹ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಬಾಹ್ಯ ಭದ್ರತಾ ವಿಮರ್ಶೆಯನ್ನು ಪಡೆಯಿರಿ."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Containers, ಬ್ಯಾಕಪ್‌ಗಳು ಮತ್ತು HTTPS ಆರೋಗ್ಯಕರವಾಗಿವೆ."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "ಆಪರೇಷನ್ಸ್ ಟೂಲ್ ಲಭ್ಯವಿಲ್ಲ ಅಥವಾ ಫೈಲ್ ಅನ್ನು ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "ಬಳಕೆ: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "ಸ್ಥಳೀಯ ಆರ್ಗ್ಯುಮೆಂಟ್‌ಗಳು (positional arguments)"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "ಐಚ್ಛಿಕ ಆರ್ಗ್ಯುಮೆಂಟ್‌ಗಳು (optional arguments)"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "ಆಪ್ಶನ್‌ಗಳು (options)"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "ಸಬ್-ಕಮಾಂಡ್‌ಗಳು (subcommands)"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "ಈ ಸಹಾಯ ಸಂದೇಶವನ್ನು ತೋರಿಸಿ ಮತ್ತು ಹೊರಬನ್ನಿ"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "ಆರ್ಗ್ಯುಮೆಂಟ್ %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "ಗುರುತ unrecognized ಆರ್ಗ್ಯುಮೆಂಟ್‌ಗಳು: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "ಈ ಕೆಳಗಿನ ಆರ್ಗ್ಯುಮೆಂಟ್‌ಗಳು ಅಗತ್ಯವಾಗಿವೆ: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "ಒಂದು ಆರ್ಗ್ಯುಮೆಂಟ್ ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "ಅಸ್ಪಷ್ಟ ಆಯ್ಕೆ: %(option)s ಎಂಬುದು %(matches)s ಗೆ ಹೊಂದಿಕೆಯಾಗಬಹುದು"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "ಸ್ಪಷ್ಟವಾಗಿ ನೀಡಲಾದ ಆರ್ಗ್ಯುಮೆಂಟ್ %r ಅನ್ನು ನಿರ್ಲಕ್ಷಿಸಲಾಗಿದೆ"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "ಅಮಾನ್ಯ %(type)s ಮೌಲ್ಯ: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "ಅಮಾನ್ಯ ಆಯ್ಕೆ: %(value)r (%(choices)s ಇವುಗಳಲ್ಲಿಂದ ಆಯ್ಕೆ ಮಾಡಿ)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "ಅಪರಿಚಿತ ಪಾರ್ಸರ್ %(parser_name)r (ಆಯ್ಕೆಗಳು: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: ದೋಷ: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "ಹೌದು"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "ಇಲ್ಲ"

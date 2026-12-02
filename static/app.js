@@ -1,4 +1,18 @@
 'use strict';
+const passwordLogin = document.getElementById('password-login');
+if (passwordLogin) {
+  const password = passwordLogin.elements.password;
+  if (password.autofocus && (document.activeElement === document.body || document.activeElement === password)) {
+    password.focus();
+    const end = password.value.length;
+    password.setSelectionRange(end, end);
+  }
+  passwordLogin.addEventListener('focusin', ({ target }) => {
+    if (target.name === 'email' || target.name === 'password') {
+      passwordLogin.elements.focus_field.value = target.name;
+    }
+  });
+}
 document.querySelectorAll('.language-switch select[name="language"]').forEach(select => {
   select.addEventListener('change', () => select.form.requestSubmit());
 });

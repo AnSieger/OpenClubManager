@@ -1,0 +1,3809 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "جائزہ"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "اراکین"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "خاندان"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "گروپ"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "تقریبات"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "کلب کی خبریں"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "کام"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "ڈیوٹی کا شیڈول"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "اجلاسوں کی کارروائیاں"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "رکنیت کی فیس اور مالیات"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "سالگرہ"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "رسائی دستیاب نہیں"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "صفحہ نھیں ملا"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "موقتاً غیر دستیاب"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "صرف درج کردہ پلیس ہولڈر {خم دار قوسین} میں استعمال کیے جا سکتے ہیں۔ فارمیٹنگ، اوصاف یا کوڈ کی اجازت نہیں ہے۔"
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "کلب کا IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "محفوظ IBAN کو برقرار رکھنے کے لیے خالی چھوڑ دیں۔"
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "ایک دو حروف ISO ملک کوڈ درج کریں، مثال کے طور پر DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1-10 حروف، اعداد و شمار یا ہفینز کا استعمال کریں."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "کھاتہ دار کا IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "ایک نئے اختیار کے لیے ضروری۔ збере ہوئے IBAN کو برقرار رکھنے کے لیے خالی چھوڑ دیں۔"
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "ایک مختصر نوٹس کی مدت اکاؤنٹ کے مالک کے ساتھ اتفاق کیا گیا ہے"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "صرف اس کو فعال کریں اگر ایک معتبر ہدایت موجود ہو۔، علیحدہ طور پر دستخط شدہ ہدایت کو محفوظ رکھیں۔"
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "حقیقی بینک کی پیشکش کی تاریخ درج کریں، اس میں رد یا واپسی کے مجموعات شامل ہیں۔ XML ڈاؤن لوڈ کرنے کو پیشکش کے طور پر شمار نہیں کیا جاتا ہے۔"
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "ایک دو حروف ISO ملک کوڈ درج کریں."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "تاریخ مستقبل کی نہیں ہو سکتی۔"
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "ایک بینک ڈپازٹ کی تاریخ درج کریں جو کہ ہدایت کی تاریخ اور آج کے درمیان ہو۔"
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "مختصر نوٹیفیکیشن کی مدت کے لیے اتفاق کی تصدیق کریں۔"
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "یہ حکم پہلے سے ہی خطوط یا تصدیدی دستاویزات میں استعمال کیا گیا ہے۔ اس کی شناخت میں تبدیلی کے لیے ایک علیحدہ حکم تبدیلی کی ضرورت ہے اور یہ یہاں نہیں کی جا سکتی۔"
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "عضویت کی رسوم کا انتخاب کریں"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "زیادہ سے زیادہ 500 عضویت کی فیس کا انتخاب کریں۔"
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "خط میں ادائیگی کا طریقہ"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "بینک منتقلی"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA براہ راست ادائیگی / پیش اطلاع"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "ای میل موضوع"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "مختصر ای میل پیغام"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "موضوع لائن خرابیوں کو شامل نہیں ہونا چاہئے."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "ہر ایمیلbatch میں زیادہ سے زیادہ 100 عضویت کی فیس کا انتخاب کریں۔"
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "ایک موجودہ کریڈिटर کی شناخت کو تبدیل نہیں کیا جا سکتا۔ کریڈिटर کو تبدیل کرنے کے لیے نئے آرڈر کی ضرورت ہے۔"
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "مالیاتی نمونے اپ ڈیٹ"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "بینک کی تفصیلات اور خط کا پیشاور محفوظ ہے۔"
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "بینک کی تفصیلات اور خط نمونہ"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA کی ہدایت کو اپ ڈیٹ کریں۔"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA کی ہدایت کا ریکارڈ۔"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA کی ہدایت کو محفوظ کریں۔"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA کی ہدایت میں ترمیم کریں۔"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA کی ہدایت بنائیں"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "منتخب رکنیت کی رسوم کے ساتھ پہلے سے ہی ایک خط موجود ہے۔ اصل ادائیگی کا طریقہ منتخب کریں۔"
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "پیش منظر"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "عضویت کی رسوم کے خط بنائے گئے"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "انوائس بنائیں"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "آپ کی عضویت کی رسوم"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"السلام علیکم،\n"
+"\n"
+"آپ کی رکنیت کی فیس سے متعلق خط اس ای میل کے ساتھ منسلک ہے۔ ہمارے کلب کی حمایت کا شکریہ۔\n"
+"\n"
+"نیک تمناؤں کے ساتھ،\n"
+"انتظامی بورڈ"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "پہلے سے ادا شدہ رکنیت فیس کے لیے ای میل نہیں بھیجی جا سکتی۔"
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "منتخب رکنیت کی رسوم کے لیے پہلے سے ہی ایک ای میل موجود ہے۔ خط کے آرکائی میں اس کی حیثیت چیک کریں۔"
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "درج کردہ وصول کنندگان کو منتقل کرنے کی تصدیق کریں۔"
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "ممبر십 فیس کے ای میلز کو ترتیب دیا گیا ہے۔ انہیں خطوں کے آرکائی میں چیک کریں۔"
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "ای میل کے ذریعے اکاؤنٹ"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "یہ تحویل دوبارہ نہیں کر سکتے ہیں."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "دوبارہ ارسال کرنے کی تصدیق کریں۔ اگر تحویل کی حالت غیر یقینی ہے، تو دوہری ای میل ممکن ہیں۔"
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "عضویت کی فیس کا ای میل دوبارہ queued ہے۔"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "اس کے بعد دوبارہ ترسیل کی گئی ہے."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "زمرہ:سفید اور SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "عضویت کی رسوم کا خط ڈاؤن لوڈ کیا گیا"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML کا استعمال کرتے ہوئے"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML فائل بنائیں"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML دوبارہ ڈاؤن لوڈ"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "تصدیق کریں کہ فائل ابھی جمع نہیں کرائی گئی یا بینک نے پوری فائل مسترد کر دی تھی۔"
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "ایپ میں SEPA برآمد کا ریکارڈ منسوخ کر دیا گیا"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "ایپ میں برآمد کا ریکارڈ منسوخ کر دیا گیا ہے۔ اس سے بینک کو دی گئی کوئی ہدایت منسوخ نہیں ہوتی۔ رکنیت فیس کا ڈیٹا دوبارہ برآمد کیا جا سکتا ہے۔"
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "خاندان"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "گارڈن"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "گروپ کا سربراہ"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "گروپ"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "کردار"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "گروپ کے ارکان"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA کی پیشگی اطلاع بھیجنے کی اصل تاریخ۔ صرف PDF بنانے سے اطلاع نہیں بھیجی جاتی۔"
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "موجودہ رکنیت کی رسیدی یا SEPA ایکسپورٹ کے ذریعے قفل ہو گیا ہے۔"
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "شروع کے بعد ختم ہونا چاہئے."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "مستقبل میں پیدائش کا تاریخ نہیں ہوسکتا"
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "رقم منفی نہیں ہوسکتی"
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "ایک معتبر عضویت فیس کا سال درج کریں۔"
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "مستقبل میں بھیجنے کی تاریخ نہیں ہوسکتی."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "معذور افراد کے لیے"
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "پہلا نام"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "خاندانی نام"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "پاس ورڈ"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "کم از کم 12 حرف۔ اس ایپلیکیشن کے لیے ایک منفرد پاس ورڈ استعمال کریں۔"
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "پاس ورڈ کی تصدیق کریں"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "پاس ورڈ مطابقت نہیں ہیں۔"
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "رکن"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "کلب لوڈ"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG، JPEG یا WebP، 2 MB اور 4 ملین پیکسل تک."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: ایک درست ای میل ایڈریس غائب ہے."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "عضویت کی فیس کا ای میل queued ہے۔"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "عضویت کی فیس کا ای میل، مییل سرور کے ذریعے قبول ہوا۔"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "عضویت کی فیس کا ای میل ارسال کرنا غیر یقینی ہے۔"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "عضویت کی فیس کا ای میل ارسال نہیں ہوا۔"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "رکنیت فیس کے خط میں رقم صفر سے زیادہ ہونی چاہیے۔"
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "عضویت کی فیس اور رکن ایک ہی کلب کے membro ہونی چاہیے۔"
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s: پوسٹ ایڈریس گم ہو گیا ہے."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "سب سے پہلے اکاؤنٹ کے مالک، بھیجنے والے ایڈریس اور کلب IBAN کو خط کی ترتیبات میں شامل کریں۔"
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "مکمل خط بہت طویل ہے ۔ مختصر متن یا تکرار کردہ جگہ رکھنے والے کو چھوڑ دیں ۔"
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA اختیار موجود نہیں."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: کوئی فعال اختیار نہیں."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "کریڈٹ کی شناختی فہرست کم ہو گئی ہے"
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "اس کے علاوہ، یہ لوڈ، اتارنا 2 MB سے زیادہ نہیں ہونا چاہئے."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "اس کے علاوہ، یہ لوگو 4 ملین پیکسل اور 8192 پیکسل کے ساتھ نہیں ہونا چاہئے."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "ایک مسلسل تصویر کا استعمال کلب کے لوگو کے طور پر."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "ایک قابل اعتماد PNG، JPEG یا WebP فائل اپ لوڈ کریں۔ SVG اور دیگر فائل فارمیٹس کی اجازت نہیں ہے۔"
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "کلب کا نام"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "شہر / جگہ"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "انتظامیہ"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "مجلس انتظامیہ"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "خزانچی"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "سیکریٹری"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "خاندان کا نام"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "ای میل"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "فون"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "پتہ"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "تاریخ پیدائش"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "شمولیت کی تاریخ"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "رکنیت نمبر"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "حالت"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "فعال"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "پاسوٹک"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "کلب چھوڑ چکا ہے"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "گروپ کا نام"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "بیانات"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "سماعت"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "تمام ارکان"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "عنوان"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "شروع کریں"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "ختم ہو گیا"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "زمرہ"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "ملاقاتیں"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "تربیت"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "واقعہ"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "دوسرے"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "قبول کریں"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "شاید"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "انکار کریں"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "اخبارات کا مضمون"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "کام"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "ادائیگی کی آخری تاریخ"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "مندرجہ ذیل میں"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "زیر التوا"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "آگے بڑھتے ہیں"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "مکمل"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "ترجیح"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "معمولی"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "اعلی"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "ملاقات کے منٹ"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "رضاکارانہ ڈیوٹی"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "مندرجہ ذیل میں"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "تاریخ"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "اجلاس کی کارروائی"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "منصوبہ بندی"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "منظور"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "آرکائیو"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "فیس کا نوع"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "سالانہ رسوم (یورو)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "رقم (€) کے لئے"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "عضویت کی رسوم کا سال"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "ادا کیا گیا"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "پیشہ ورانہ نوٹس بھیجیں"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "اکاؤنٹ کے مالک / قرض دہندہ"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "گلی"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "گھر کا نمبر"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "پوسٹ کوڈ"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "ملک کا کوڈ"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (EEA کے اندر اختیاری)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "کریڈٹ کا نام"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "نمبر پیشہ ورانہ"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "موضوعات Template"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "نمونہ لکھا"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "بند اور بھیجنے کے لئے"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "بار بار وصولی (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "پہلا مجموعہ (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "ایک آؤٹ (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "آخری جمع (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "کھاتہ دار"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "اختیار کا حوالہ"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "پر دستخط"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "مجموعہ کے سلسلے"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "اکاؤنٹ کے مالک کی سڑک"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "اکاؤنٹ کے مالک کا شہر"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "اعلان کی مدت (کالینڈر دن)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "آخری پیغام بینک کے لئے"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "اختیار موجود ہے اور فعال ہے۔"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "کوئٹہ"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "بھیجنا"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "ای میل سرور کی طرف سے قبول"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "نہیں بھیجیں"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "ناقابل یقین تحویل"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "واقعہ"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "عضویت کی فیس"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "فیس کے نوع"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "ایک قابل اعتماد IBAN درج کریں."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "غیر معیاری IBAN طویل یا SEPA ملک کا کوڈ."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "اس IBAN کے قومی اکاؤنٹ کا حصہ صرف اعداد و شمار پر شامل ہونا چاہئے."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN چیکسوم ناممکن ہے."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "ایک BIC ISO 9362 فارمیٹ میں 8 یا 11 کاراکتر ہے."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "ایک قابل اعتماد کریڈٹ کی شناخت درج کریں."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "ایک جرمن کریڈٹ کی شناخت 18 کارڈوں پر مشتمل ہے."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "قرض دہندہ کی شناخت چیکسوم ناممکن ہے."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "مندرجہ ذیل صفحات میں 1 سے 35 اجازت یافتہ SEPA کارڈز کی ضرورت ہوتی ہے (غیر مندرجہ بالا)۔"
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "ملاحظہ کریں یا ملاحظہ نہ کریں یا مندرجہ ذیل جگہوں یا چمکوں کو ہدایت یا ٹریک نہیں کر سکتے ہیں، یا // شامل نہیں ہیں."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "ایک SEPA ٹیکسٹ میں غیر قانونی کردار موجود ہوتے ہیں یا یہ مطلوبہ حد سے زیادہ ہو جاتے ہیں۔ %(maximum)s نام، پتہ اور ادائیگی کے حوالے سے معلومات کی تصدیق کریں۔"
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "قرض دہندہ کا ایڈریس ایک شہر اور ISO ملک کا کوڈ کی ضرورت ہوتی ہے."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "اس برآمد پروفائل کو قرض دہندہ کے اکاؤنٹ کے لئے ایک BIC کی ضرورت ہوتی ہے."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": رکنیت کی فیس دو بار منتخب کی گئی."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "ایک رکنیت کی رسیدی یا اس سے منسلک کردہ کسی بھی ریکارڈ کا تعلق کسی دوسرے کلب سے ہے۔"
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": رکنیت کی فیس پہلے ہی ادا کر دی جا چکی ہے۔"
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": رکنیت کی فیس پہلے ہی منتقل کر دی جا چکی ہے۔ موجودہ فائل کو دوبارہ ڈاؤن لوڈ کریں۔"
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": براہ راست ڈپٹ کی رقم 0.01 اور 999.999.99 کے درمیان ہونا چاہئے."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": ادائیگی کی آخری تاریخ مستقبل کا ایسا دن ہونا چاہیے جس دن TARGET نظام میں کاروبار ہوتا ہو۔"
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": کوئی SEPA ہدایت موجود نہیں ہے۔"
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "یہ ہدایت کسی اور کلب کی ہے۔"
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "یہ ہدایت غیر فعال یا منسوخ ہے۔"
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "یہ ایک بار کا/آخر کا حکم پہلے سے ہی تصدیق شدہ ہے۔"
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "اکاؤنٹ کے مالک کا ایڈریس شہر اور ISO ملک کا کوڈ کی ضرورت ہوتی ہے."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "اس برآمد پروفائل کو اس اکاؤنٹ کے لئے ایک BIC کی ضرورت ہوتی ہے."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "اختیار کی تاریخ مستقبل میں ہے۔"
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "آخری بینک کی درخواست کی تاریخ ناممکن ہے."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "مذکورہ اختیار کم از کم 36 مہینوں سے استعمال نہیں کیا گیا ہے۔"
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "مجموعہ کی ترتیب ناممکن ہے."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "نوٹس کی مدت 1-14 تقویم دنوں کے درمیان ہونا چاہئے."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "پیش اطلاع دینے کی تاریخ غائب ہے یا اطلاع دینے کی مدت پورا نہیں ہوئی ہے۔"
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "ایک بار کی/آخرین ہدایات میں صرف ایک عضویت فیس شامل ہو سکتی ہے۔"
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "کم از کم ایک مفت عضویت کی فیس کا انتخاب کریں۔"
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "ہر بار 500 سے زیادہ عضویت کی فیس۔"
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA تصدیق کرنے کا طریقہ کار موجود نہیں ہے یا غیر درست ہے۔ سرور کے адміністраٹر سے رابطہ کریں۔"
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "یہ فائل DK تصدیق کے شیما سے مطابقت نہیں رکھتی۔ کریڈिटर اور مینڈેટ کی تفصیلات چیک کریں۔"
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "بے ترتیب"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s اندراج"
+msgstr[1] "%(counter)s اندراجات"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "بہت زیادہ لاگ ان کرنے کی کوششیں۔ 15 منٹ بعد دوبارہ کوشش کریں۔"
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "لاگ ان"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "سائن اِن ناکام رہا"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "لاگ ان میں ناکام۔ اپنے ای میل اور پاس ورڈ چیک کریں۔"
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "آنلاگ آؤ"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "بہت زیادہ کوشش کریں، پھر دوبارہ کوشش کریں"
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "یہ دعوت نام کی ہے، ختم ہو چکی ہے، یا پہلے سے ہی استعمال ہو چکی ہے۔"
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "یہ ای میل کے لیے پہلے سے ہی ایک اکاؤنٹ موجود ہے۔ پہلے لاگ ان کریں، پھر دعوت کو دوبارہ کھولیں۔"
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "اس ای میل کے لیے پہلے سے ہی ایک اکاؤنٹ موجود ہے۔ پہلے لاگ ان کریں۔"
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "دعوت قبول"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "خوش آمد! آپ کی رسائی ترتیب دے دی گئی ہے۔"
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "ادا شدہ"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "اپ ڈیٹ"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "پیدا کیا گیا"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s محفوظ."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "↑ انگریزی ویکیپیڈیا کے مشارکین۔ %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "%(resource)sء کی تاسیسات"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "ایکسپورٹ کی گئی ممبرشیپ کی فیس کو حذف نہیں کیا جا سکتا۔ اگر مناسب ہو تو پہلے ایپ میں ایکسپورٹ کو حذف کریں۔"
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "ارکان سے باہر"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "حذف"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "تبدیل کر دیا گیا۔"
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "یہ ریکارڈ ابھی بھی ممبرشیپ فیس کے لیے استعمال ہو رہا ہے اور اسے حذف نہیں کیا جا سکتا۔"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "ریکارڈ سفر"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "محفوظات میں منتقل کریں"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "ریکارڈ حذف کریں"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "واقعات کا جواب"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "آپ کا جواب محفوظ ہو گیا ہے۔"
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "کام کی حالت اپ ڈیٹ"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "رابطہ کی تفصیلات اپ ڈیٹ"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "رابطہ کی تفصیلات محفوظ ہیں۔"
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · رابطہ کی تفصیلات"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "کلب کی تخلیق"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "ایک کلب کا نام درج کریں۔ آپ روزانہ تین کلب تک پیدا کر سکتے ہیں۔"
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "آپ کے کلب"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "کلب اور رسائی"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "کلب کا لوگو ہٹا دیا گیا"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "کلب کا لوگو ہٹا دیا گیا."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "کلب کے لوگو بدل گئے"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "کلب کا لوگو محفوظ کیا گیا."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "دعوت تخلیق"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "دعوت کو معطل کریں"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "آخری адміністратор کو رسائی برقرار رکھنی چاہیے۔"
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "رسائی کا کردار اپ ڈیٹ کر دیا گیا ہے"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "کردار محفوظ۔"
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "کلب کی رسائی معطل"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "کلب کا رسائی ختم ہو گئی ہے۔ ذاتی اکاؤنٹ اور کلب کے ڈیٹا کو محفوظ رکھا گیا ہے۔"
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "کلب تک رسائی ختم کریں"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "بہت زیادہ کوشش کریں، 15 منٹ میں دوبارہ کوشش کریں."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "پاس ورڈ تبدیل کیا گیا"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "پاس ورڈ تبدیل کیا گیا۔ دیگر سیشنز کو غیر فعال کیا گیا ہے۔"
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "پاس ورڈ غلط ہے یا دو مرحلوں والی تصدیق پہلے ہی فعال ہے۔"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "دو مرحلے کی تصدیق فعال"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "اب دو مرحلے کی تصدیق فعال ہے۔"
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "یہ کاپی رائٹ غیر فعال ہے، پھر دوبارہ کوشش کریں"
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "آپ کی کلب کی ذمہ داری کے لیے دو مرحلے کی تصدیق کی ضرورت ہے۔"
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "دو مرحلے کی تصدیق غیر فعال"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "پاس ورڈ یا کوڈ درست نہیں ہے۔"
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "میرا اکاؤنٹ"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "پیدائشیں"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "عمر کے"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "مہاجرین کی سالگرہ"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "ہاں"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "سالگرہ %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "برآمدات "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "کوئی دستاویزات دستیاب نہیں ہیں"
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "پہلے موجودہ کلب کے لیے ایک فائل کو تصدیق کریں۔"
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "ڈیٹا تبدیل ہو چکا ہے۔ فائل کو دوبارہ تصدیق کریں۔"
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "واردات"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s رکن درآمد کیا گیا۔"
+msgstr[1] "%(count)s ارکان درآمد کیے گئے۔"
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "انٹرویو منسوخ کیا گیا. کوئی اعداد و شمار نہیں آئے. ارکان کے اعداد و اعداد و شرائط اور دیگر تفصیلات دوبارہ چیک کریں."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "ایک XLSX فائل کا انتخاب کریں جو 2 MB سے زیادہ نہیں ہے."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "فائل کا نام بہت بڑا ہے."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "آپ ایک بار میں 1000 افراد تک داخل کر سکتے ہیں."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "پہلا نام، آخری نام اور رکن نمبر ستونوں کی ضرورت ہوتی ہے."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "1،000 سے زائد افراد کی طرف سے درآمد نہیں کیا جاتا ہے."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "لائن %(line)s: دوہری رکن نمبر."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "روڈ %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "فائل میں کوئی رکن نہیں ہے."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "فائل پڑھنے کے قابل نہیں تھا. ایک قابل اعتماد XLSX فائل کا استعمال کریں."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "واردات کے ارکان"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "براہ مہربانی دوبارہ کوشش کریں."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "درخواست کو محفوظ طریقے سے تصدیق نہیں کیا جا سکا۔ صفحہ کو دوبارہ لوڈ کریں اور دوبارہ کوشش کریں۔"
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "واپس نظر آنا"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "ریکارڈ دستیاب نہیں ہے"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "یہ صفحہ موجود نہیں ہے یا آپ کے پاس اس تک رسائی نہیں ہے۔"
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "درخواست ابھی تک دستیاب نہیں ہے."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "بعد میں دوبارہ کوشش کریں"
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "آپ کے کلب میں خوش آمدید"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "آپ کو دیکھ کر خوشی ہوئی۔"
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManager میں لاگ ان کریں۔"
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "ای میل پتہ"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "تصدیقی ایپ کا کوڈ"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "سائن ان کریں"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "پاس ورڈ بھول گئے؟"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "اگر آپ کوaccesso کی ضرورت ہے، تو اپنے کلب کے انتظامی سے ذاتی دعوت طلب کریں۔"
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "اگر آپ کے ای میل کے لیے کوئی اکاؤنٹ موجود ہے، تو ہم آپ کو ایک ریసెٹ لنک بھیج دیں گے۔"
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "درخواست لنک"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "دوبارہ لاگ ان کرنے پر جائیں"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "پاس ورڈ محفوظ"
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "آپ اب اپنے نئے پاس ورڈ کے ساتھ لاگ ان کر سکتے ہیں۔"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "نیا لفظ اجازت"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "پاس ورڈ محفوظ کریں"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "یہ لنک غیر فعال ہے یا ختم ہو چکا ہے."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "ایک نیا لنک کی درخواست"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "انکوائری کے لئے چیک کریں"
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "اگر اس ای میل کے لیے کوئی اکاؤنٹ موجود ہے، تو آپ کو ایک ریసెٹ لنک مل جائے گا۔ اپنے اسپم فولڈر کو بھی چیک کریں۔"
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"آپ کے OpenClubManager اکاؤنٹ کے لیے پاس ورڈ کی دوبارہ تنظیم کرنے کا مطالبہ کیا گیا ہے۔\n"
+"\n"
+"یہ لنک ایک گھنٹے کے اندر کھولیں:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "اگر آپ نے نیا پاس ورڈ نہیں طلب کیا ہے، تو آپ کو کچھ کرنے کی ضرورت نہیں ہے۔"
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "اپنے OpenClubManager پاس ورڈ کو دوبارہ ترتیب دیں۔"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "آپ کی ذاتی رسائی"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "کلب میں خوش آمدید۔"
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "اپنے دعوتنامے کا استعمال کرکے اپنی رسائی ترتیب دیں۔"
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "دعوت کو قبول کریں"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "اب آپ کے پاس ایک اکاؤنٹ ہے؟"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "پہلے لاگ ان کریں"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "اور پھر دعوت کے لنک کو دوبارہ کھولیں۔"
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "کھیلیں Content"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "بنیادی ناوبری"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "قریب مینو"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "آپ کا کلب"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "آپ کا کلب، آپ کے اعداد و شمار"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "مفت ذریعہ · خود میزبان"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "سائن آؤٹ کریں"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "کھولنے کا مینو"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "ایک ساتھ زیادہ حاصل کریں"
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "آپ کے ہارڈ ویئر پر، آپ کے ہاتھوں میں"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "آپ کی کلب کی ذمہ داری کے لیے دو مرحلے کی تصدیق کی ضرورت ہے۔ اسے ترتیب دیں تاکہ کلب کے ڈیٹا تک رسائی حاصل کی جا سکے۔"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "دو مرحلے کی تصدیق"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "ابھی تک اجازت نہیں دی گئی"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "آپ کا آؤتھنٹیکేٹر ایپ سے ملنے والا اضافی کوڈ آپ کے رسائی کو محفوظ رکھتا ہے۔"
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "آپ کا لاگ ان ایک دوسرے مرحلے سے محفوظ ہے۔"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "دو مرحلے کی تصدیق کو غیر فعال کریں۔"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "موجودہ پاس ورڈ"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "غیر فعال کریں"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "تصدیق کے لیے QR کوڈ"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "اپنے تصدیق کرنے والے ایپ کے ساتھ کوڈ کو اسکن کریں۔ سیٹ اپ کی کلید کو محفوظ جگہ پر رکھیں۔"
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "کلید قائم کریں"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "کپی کریں"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "براہ مہربانی کاپی کریں"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "کاپی کریں"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "چھ ہندسوں کا کوڈ"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "فعال کرنے کی تصدیق کریں"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "توثیقی ایپ ترتیب دیں"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "پاس ورڈ تبدیل کریں"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "آپ کا پاس ورڈ تبدیل کرنا آپ کے دیگر سیشنز کو غیر فعال کر دے گا۔"
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "میرے خاندان اور خاندان"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "رابطہ کی تفصیلات کو ترمیم کریں"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "چھوٹی باتیں جو ہمیں منسلک کرتی ہیں"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "سالانہ تجزیہ %(value0)s کے لئے."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "سال کے"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "فیلٹر کی پیدائشیں"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "تمام سالگرہ"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "مہاجرین کی سالگرہ"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "دکھائیں"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "مہاجرین"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "عمر: %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "زمرہ:پہلے %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s پیدائشیں"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "کوئی پیدائش کا دن نہیں لکھا گیا"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "مندرجہ ذیل صفحات میں پیدائش کی تاریخ شامل کریں."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "ایک اکاؤنٹ، آپ کے تمام کلب"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "منتخب کریں کلب"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "کھولیں"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "ابھی آپ کو کسی کلب سے منسلک نہیں کیا گیا ہے۔ ایک دعوت کو قبول کریں یا اپنا کلب بنائیں."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "ایک نئے کلب بنائیں"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "کلب بنائیں"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "خوش آمدید"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "ہا ہا ہائی %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "آپ کو یہاں رہنے کے لئے بہت اچھا ہے.یہاں آپ کے کلب ایک نظر میں ہے."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "شامل کریں"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "میری رکنیت"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s نئے"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "گزشتہ 30 دنوں میں"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "ایک ساتھ کلب کا حصہ"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "اگلے واقعات"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "اگلا مضمونپہلے %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "مشترکہ تجربات کے لئے کمرے"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "کھلی کام"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "ایک جگہ میں سب کچھ اہم ہے"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "واجب الادا رکنیت فیس"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "ادائیگی کا انتظار"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "ایک ساتھ"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "آپ کے گروپ"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "میں شامل ہو جاؤ، ایک ساتھ آؤ۔"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "تمام واقعات"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "ابھی تک کوئی واقعہ نہیں"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "آپ کا اگلا مشترکہ لمحہ یہاں شروع ہوتا ہے."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "واقعہ بنائیں"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "ایک نظر میں کام"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "تمام کام"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "مارک %(value0)s کے طور پر"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "اعلی ترجیح"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "سب کچھ کیا"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "آپ کے اگلے کام یہاں ظاہر ہو جائیں گے."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "آپ کے کلب سے خبر"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "تمام خبریں"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "یہاں سے منسلک رہو"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "آپ کے کلب کے لئے اخبار اور معلومات."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "اخبارات کا اعلان"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "اگلے سال کی پیدائشیں"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "ان کی پیدائشیں یہاں ایک بار ریکارڈ کی گئی ہیں."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "کلب مالیات"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "وصول کی گئی ادائیگی کی नोंद کی گئی۔"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "عضویت کی رسوم کا انتظام کریں"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "میرے اور میرے خاندان"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "رابطے کی تفصیلات کا انتظام کریں"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "موجودہ ڈیٹا کو باقی رہنے کے طور پر نشان کیا جائے گا."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "اس اجلاس کا دستاویز آرکائیو میں منتقل کیا جائے گا۔"
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "یہ ریکارڈ مستقل طور پر حذف ہو جائے گا۔ منسلک ڈیٹا کو بھی حذف کیا جا سکتا ہے۔"
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "منسوخ کریں"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "آخری بار اپ ڈیٹ کیا گیا ہے %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "ترمیم کریں"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "جوابات"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)sء کی تاسیسات"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s ممکنہ طور پر"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s نے دعوت کو مسترد کر دیا۔"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "آپ کے اکاؤنٹ کو جواب دینے کے لئے ایک رکنیت سے منسلک ہونا چاہئے."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "حالت بدلیں"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "محفوظ کریں"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "خاندان کے ارکان"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "ملاقات کے منٹ سے متعلق کام"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "کام پیدا کریں"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "ابھی تک ان منٹ کے ساتھ کوئی کام نہیں ہے."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "تاریخ بدلتا ہے"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "ارکان کے لئے واپس"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "موجودہ رکن کی فہرستوں کو محفوظ طریقے سے درآمد کریں."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel ٹیمپلیٹ ڈاؤن لوڈ کریں"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s کے ممبر تصدیق شدہ."
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "ابھی تک کوئی ڈیٹا درآمد نہیں کیا گیا ہے۔ پیش نظار کو چیک کریں اور درآمد کو تصدیق کریں۔"
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "نام"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "نمبر"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "واردات %(value0)s ارکان"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel فائل منتخب کریں"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "نمونہ یا ایک XLSX فائل کو ستونوں کے ساتھ استعمال کریں"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "اور"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr ". استعمال کریں YYYY-MM-DD تاریخ. 1000 سے زیادہ رکن اور فائل کے لئے 2 MB سے زیادہ نہیں."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "فہرست ( .xlsx )"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "فائل کو تصدیق کریں۔"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "اگر کوئی خطائیں ہوتی ہیں، تو پوری درآمد عمل کو معطل کیا جاتا ہے۔ اس کے بعد، آپ \"کلاؤب اینڈ ایکسెస్\" کے تحت لوگوں کو مدعو کر سکتے ہیں۔"
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "آپ کا کلب، منظم کیا گیا ہے"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " \"%(value0)s\" کے لئے"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "درآمد کریں"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "%(value0)sء کی تاسیسات"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "مالیاتی انتظام"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA کی ہدایات"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "مصنوعات & برآمدات"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "تلاش کریں %(value0)s …"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "تبصرہ کریں %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "فیلٹر کی حالت"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "تمام حالات"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "تلاش کریں"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "ری سیٹ کریں"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s رکن"
+msgstr[1] "%(counter)s ارکان"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "انتخاب"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "تاریخ اور وقت"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "وقت کا بند"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "لکھا ہے"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "مقدار"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "سالانہ رسوم"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "کارروائی"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s اور %(value1)s کے لیے عضویت کی فیس کا انتخاب کریں۔"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA کا استعمال"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "کھولیں %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "کل %(pages)s صفحات میں سے صفحہ %(current)s · %(counter)s اندراج"
+msgstr[1] "کل %(pages)s صفحات میں سے صفحہ %(current)s · %(counter)s اندراجات"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "پچھلا"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "اگلا"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "کوئی ریکارڈ نہیں"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "شروع یہاں"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "ایک اور تلاش کرنے کی کوشش کریں یا فیلٹرز کو ریసెٹ کریں۔"
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "ایک بار جب ریکارڈ بنائے گئے ہیں تو آپ اسے یہاں تلاش کریں گے."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "یہ شخص فوری طور پر اس سے محروم ہو جاتا ہے۔ %(value0)s* ان کا ذاتی اکاؤنٹ، دیگر کلبوں تک رسائی اور موجودہ کلب کے ڈیٹا کو محفوظ رکھا جائے گا۔ دوبارہ رسائی حاصل کرنے کے لیے ایک نیا دعوتنامے کی ضرورت ہوگی۔"
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "آپ کا کلب"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "کلب کے انتظام"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "آپ کے کلب کے لئے ایک مشہور نمونہ - براؤزنگ، کلب کی انتخاب اور PDF برآمدات میں."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "نئے ممبر십 فیس کے خطوں میں موجود لوگو کو استعمال کیا گیا ہے۔ پہلے بنائے گئے خطوں میں ان کا اصل شکل موجود ہے۔"
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "لوگو کو محفوظ کریں۔"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "لوگو ہٹائیں"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "دعوت تیار"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "یہ لنک صرف اب دکھایا جاتا ہے ۔ یہ سات دن تک درست ہے اور ایک بار استعمال کیا جا سکتا ہے ۔ یہ صرف دعوت دینے والے شخص کے ساتھ اشتراک کریں ۔"
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "دعوت کا لنک"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "ذاتی دعوت کے لیے QR کوڈ"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "رسائی کی دعوت"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "نئے اکاؤنٹس صرف ذاتی دعوت کے ذریعے ہی بنائے جا سکتے ہیں۔"
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "دعوت کا لنک تخلیق کریں"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "انتظار میں"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · تک %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "منسوخ کریں"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "کوئی लंबित دعوتیں نہیں ہیں۔"
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "کلب کی رسائی"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "شخص"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "رسائی"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "%(value0)s کے لئے نقشہ"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "رسائی ختم کریں"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "فعالیت کے لوگ"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "گزشتہ 50 عمل۔ یہاں مواد، پاس ورڈ اور دعوت کے لنکس ذخیرہ نہیں کیے جاتے ہیں۔"
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "ابھی تک کوئی سرگرمی نہیں"
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "براہ مہربانی بعد میں دوبارہ کوشش کریں۔ آپ کی درخواست ابھی تک عملدرآمد نہیں کی جا سکتی۔"
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "سب سے اوپر کا جائزہ لیں یا پچھلے صفحے کو دوبارہ لوڈ کریں۔"
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "مرجع"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "واپس کلب کے مالیات"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "گزشتہ 100 خطوط اور ایکسپورٹ۔ محفوظ فائلوں کو دوبارہ ڈاؤن لوڈ کریں۔"
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "عضویت کی رسوم کے خط"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "پیدا کیا گیا"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "دستاویزات"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "ای میل کی ترسیل"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF ڈاؤن لوڈ کریں"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "دوبارہ منتقلی کا مطالبہ"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP تصدیق نہیں کرتا کہ وصول کیا گیا ہے۔ اگر صورتحال غیر یقینی ہے، تو پہلے مییل باکس یا مییل سرور چیک کریں۔ وصول کرنے والے، پیغام اور PDF میں کوئی تبدیلی نہیں ہے۔"
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "دوبارہ بھیجیں؛ اگر حالات نامعلوم ہیں تو دوگنا ای میل ممکن ہیں."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "ابھی تک کوئی خط نہیں پیدا کیا گیا ہے."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA کی مصنوعات"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s براہ راست قرضے · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "ایپ میں حذف کر دیا گیا"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML ڈاؤن لوڈ کریں"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "ایپ میں ایکسپورٹ کو حذف کریں۔"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "یہ بینک میں براہ راست ڈپازٹ کو منسوخ نہیں کرتا. کبھی بھی پہلے سے ہی پیش کردہ فائلوں کو دوبارہ جمع نہیں کریں."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "اس فائل کو مکمل طور پر نہیں پیش کیا گیا ہے یا بینک کی طرف سے انکار کیا گیا ہے."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "ابھی تک کوئی SEPA برآمدات پیدا نہیں کی گئی ہیں."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA براہِ راست کٹوتی · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "ذاتی عضویت کی فیس کے خط"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "تصدیق کریں، ڈاؤن لوڈ کریں اور پھر اپنے بینکنگ ایپلیکیشن کے ذریعے جمع کرائیں۔"
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "ہر رکنیت کی فیس کے ساتھ ایک ذاتی ای میل، جس میں PDF منسلک ہو۔"
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "ہر عضویت فیس کے لیے ایک ہی خط، جو ایک منفرد PDF فائل میں جمع ہو جائے۔"
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "بینک کی تفصیلات اور نمونے"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "فارمیٹ: pain.008.001.08 · یورو · کور · منظم آڈریس۔ اپنے بینک کے ساتھ جمع کرانے کے اوقات اور فارمیٹ کی قبولیت کی تصدیق کریں۔ پہلے ہی نوٹس بھیجے جانے چاہئیں۔ ایک ایکسپورٹ پیسہ جمع نہیں کرتا اور ادائیگی کا ریکارڈ نہیں کرتا۔"
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "ای میل ایڈریس، موضوع اور پیغام بھیجنے سے پہلے نظر ثانی کریں۔ ہر ای میل میں صرف اس رکن کی خط شامل ہے۔ موجودہ تحویل دوبارہ پیدا نہیں کی جاتی۔"
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "نمونہ رکن کی تفصیلات سے بھر دیا جاتا ہے موجودہ خطوط ان کی تعداد اور مواد کو برقرار رکھتے ہیں. PDF پیدا کرنے سے پہلے کوئی اطلاع نہیں بھیجتا."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "سب منتخب کریں"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "انتخاب صاف کریں"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "جائزہ لینے والے"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "میں نے وصول کنندگان کی فہرست دیکھ لی ہے اور یہ ای میلز منسلکہ PDF فائلوں کے ساتھ بھیجنے کی تصدیق کرتا/کرتی ہوں۔"
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "ایکسپورٹ کو تصدیق کریں۔"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "پیش نظر دکھائیں"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML فائل ڈاؤن لوڈ کریں"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "ای میل بھیجنے کے لئے چیک کریں"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "خطوط PDF کی شکل میں بنائیں"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "تیار ہے کہ برآمد کریں"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "براہِ راست کٹوتیاں"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "مجموعی رقم"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "کریڈٹ"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "اکاؤنٹ"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "جمع کی تاریخ"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "براہ راست ادائیگی کی ہدایت"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "یہ فائل DK شیما کے مطابق تصدیق شدہ ہے۔ لیکن یہ بینک کے مخصوص قواعد یا حقیقی اکاؤنٹ تک رسائی کی تصدیق نہیں کرتا۔"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "زمرہ:پہلے صفحہ %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · ادائیگی کی تاریخ %(value1)s ہے۔"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "پیش اطلاع: %(value0)s اکاؤنٹ %(value2)s (%(value3)s) سے %(value1)s پر جمع کیا جائے گا."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "کریڈٹ نمبر: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "اختیار کا حوالہ: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "%(value0)s میں منتقل کریں"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "ادائیگی کا حوالہ: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "دوبارہ شروع کریں"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "SEPA CORE ڈائریکٹ ڈیبٹ مینڈેટ سے حاصل کردہ تفصیلات۔"
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "اختیار کو محفوظ کریں۔"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "بینک کی تفصیلات اور محفوظ جگہ پر جمع کی اجازت."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "ہدایت بنائیں"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "غیر فعال"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "ابھی تک کوئی خاص ہدایت نہیں"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "براہ راست ڈیباٹ کے ذریعے رکنیت کی فیس جمع کرنے کے لیے ایک دستخط شدہ آرڈر ریکارڈ کریں۔"
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "ایک پیغام، ایک نمونہ، آپ کے کلب کے لئے ذاتی خطوط."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "رکنیت کی فیس کے خطوط اور SEPA ایکسپورٹ کے لیے بینک کی تفصیلات استعمال ہوتی ہیں۔"
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "کلب کا IBAN محفوظ ہے۔"
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Template کے مترادفات"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "صرف متن اور یہ جگہ رکھنے والوں کی اجازت دی جاتی ہے موجودہ خطوط ان کے اصل نمونے کو برقرار رکھتے ہیں."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "ٹیمپلیٹ کو محفوظ کریں۔"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "زبان منتخب کریں"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "روشنی کا نظام"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "اندھیرے کی حالت کو روکنے کے لئے"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "اندھیرے کا موڈ"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "آپ کے کلب کو قائم کریں"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "آپ کا اکاؤنٹ تیار ہے۔ اب دو مرحلے کی تصدیق کو فعال کریں۔"
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "اپنا پاس ورڈ منتخب کریں۔ پھر، اپنے اکاؤنٹ کو ایک آؤتھنٹیکیشن ایپ کے ذریعے محفوظ کریں۔"
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "اکاؤنٹ قائم کریں"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "یہ ترتیب لنک ایک گھنٹہ تک درست ہے اور ایک بار استعمال کیا جا سکتا ہے."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "پاس کی سے سائن ان کریں"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "پاس کیز"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "پاس کی سے آپ پاس ورڈ کے بغیر سائن ان کر سکتے ہیں۔ YubiKey استعمال کرنے کے لیے براؤزر میں ”سیکیورٹی کی“ منتخب کریں اور ہدایات پر عمل کریں۔"
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "یہ پاس کی ہٹانے سے پہلے کوئی دوسری پاس کی یا تصدیقی ایپ ترتیب دیں۔"
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "”%(name)s“ ہٹائیں"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "ہٹانے کی تصدیق کریں"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "اپنی پاس کیز کا انتظام کرنے کے لیے سائن آؤٹ کریں، پھر پاس کی سے دوبارہ سائن ان کریں اور پانچ منٹ کے اندر ”میرا اکاؤنٹ“ کھولیں۔"
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "پاس کی کا نام"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "مثال کے طور پر YubiKey میرے کلید انگوٹھے پر"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "پاس کی شامل کریں"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "یہ براؤزر اس صفحے پر پاس کی استعمال نہیں کر سکتا۔ HTTPS پتا ایسے براؤزر میں کھولیں جو پاس کی کی سہولت دیتا ہو۔"
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "پاس کی کی تصدیق کے لیے براؤزر کی ہدایات پر عمل کریں۔"
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "پاس کی کی تصدیق نہیں ہوئی۔ آپ دوبارہ کوشش کر سکتے ہیں۔"
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "یہ پاس کی پہلے ہی آپ کے اکاؤنٹ میں درج ہے۔"
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "یہ آلہ مطلوبہ پاس کی استعمال نہیں کر سکتا۔ PIN یا بایومیٹرک تصدیق والی FIDO2 سیکیورٹی کی آزمائیں۔"
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "کچھ غلط ہو گیا ۔ صفحہ دوبارہ لوڈ کریں اور دوبارہ کوشش کریں۔"
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "پاس کی استعمال کرنے کے لیے براؤزر میں JavaScript فعال کریں۔"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "کلب میں آپ کے کردار کے لیے دو مرحلوں والی تصدیق ضروری ہے۔ کلب کے ڈیٹا تک رسائی کے لیے پاس کی یا تصدیقی ایپ ترتیب دیں۔"
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "آؤتھنٹیکేٹر ایپ"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "آپ اپنے پاس ورڈ اور اپنے ایپ سے ایک کوڈ کے ساتھ لاگ ان ہو سکتے ہیں۔"
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "توثیقی ایپ غیر فعال کریں"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "اپنا پاس ورڈ منتخب کریں۔ اگلے مرحلے میں پاس کی یا تصدیقی ایپ سے اپنا اکاؤنٹ محفوظ کریں۔"
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "موجودہ پاس ورڈ غلط ہے۔"
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "پاس کی سے سائن ان"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "پاس کی شامل کر دی گئی"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "پاس کی محفوظ کر لی گئی۔"
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "پاس کی ہٹا دی گئی۔"
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "تصدیق کرنے والا کوڈ غیر معتبر ہے۔ براہ کرم ایک نیا کوڈ استعمال کریں۔"
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "اپنی سیکیورٹی کیز کا انتظام کرنے کے لیے پاس کی سے دوبارہ سائن ان کریں۔"
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "آپ پہلے ہی سائن ان ہیں۔"
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "ایک نام میں 80 کارڈ تک شامل کریں."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "پاس کی محفوظ کر لی گئی۔ اپنی نئی پاس کی سے سائن ان کریں۔"
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "پاس کی ہٹا دی گئی"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "پاس کی ہٹا دی گئی۔ دوبارہ سائن ان کریں۔"
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "اس پتے پر پاس کی سے سائن ان نہیں کیا جا سکتا۔"
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "پاس کی سے سائن ان نہیں ہو سکا۔ دوبارہ شروع کریں۔"
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "پاس کی ترتیب نہیں دی جا سکی۔ دوبارہ کوشش کریں۔"
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "پہلے کوئی دوسری پاس کی یا تصدیقی ایپ ترتیب دیں۔"
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "تصدیقی ایپ ترتیب دینے کے لیے پاس کی سے دوبارہ سائن ان کریں۔"
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "اپنے لاگ ان کی تصدیق کریں"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "اپنے آؤتھنٹیکేٹر ایپ سے موجودہ چھ ہندسوں کی کوڈ درج کریں۔"
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "ایک مختلف اکاؤنٹ کا استعمال کریں"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "اس اکاؤنٹ میں سائن ان کرنے کے لیے پاس کی استعمال کریں۔"
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "آپ کی لاگ ان کرنے کی کوشش ختم ہو گئی ہے۔ اپنے ای میل اور پاس ورڈ کو دوبارہ درج کریں۔"
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "فہرست اکاؤنٹ IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "ایک تین حروف کرنسی کوڈ درج کریں، جیسے یورو."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "بینک برآمدات (CSV یا CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "زیادہ سے زیادہ 5 MB اور 10،000 ٹرانزیکشن. سفارش شدہ فارمیٹ: CAMT V8 XML کے لئے رزرو کردہ ٹرانزیکٹ."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "فائل 5 MB یا اس سے کم ہونا چاہئے."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "دسواں تقسیم"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "زمرہ: 1،234،56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "مدت: 1،234،56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "فراہم نہیں کیا"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "رقم کا کالم منتخب کریں، یا ڈیبٹ اور کریڈٹ دونوں کالم منتخب کریں۔"
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "ہر CSV ستون کو صرف ایک میدان میں نقشہ کیا جا سکتا ہے."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "موجودہ اعداد و شمار کو تبدیل کریں، تقسیم کردہ رقم سمیت"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "ایک بار میں 500 ٹرانزیکشن تک منتخب کریں."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "علامات کے ساتھ تقسیم کی مقدار"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "مستقبل کے لین دین کے لیے ایک قاعدہ کے طور پر محفوظ کریں۔"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "اضافی متن کے لئے مطابقت (اختیاری)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "مثال کے طور پر، اگر ایک ہی постаپر بھی پانی کے بل کی وصولی کرتا ہے، تو \"الیکٹرکٹی\" لکھیں۔ اس قانون کے مطابق، آپ کو تصدیق کرنے کے لیے ایک مخصوص زمرہ ہوگا۔"
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "بینک اسٹیٹمنٹ یا کھاتے میں موجود رقم کا ثبوت"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "اسٹیٹمنٹ میں درج کھاتا"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "کھاتے میں اندراج کی تاریخ"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "تاریخِ قدر"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "کریڈٹ رقم کا الگ کالم"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "ڈیبٹ رقم کا الگ کالم"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "کرنسی"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "کنٹروپٹ"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "لین دین کے دوسرے فریق کا IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "ادائیگی کا حوالہ"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "ٹرانزیکشن کی وضاحت"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "بینک کا حوالہ"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "انتہائی انتہائی انتہائی انتہائی"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "بینک کی فہرست"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "اختیاری مقدار۔ دسواں تقسیم اور ستون کا نقشہ چیک کریں۔"
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "معذور رقم"
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "یہ رقم بہت بڑی ہے."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "انفارمیشن فارمیٹس DD.MM.YYY، DD.MM-YY، YYY-MM-DD اور DD/MM/YYYY ہیں."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "یہ CSV کارڈ کوڈنگ غیر فعال ہے."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "ایک CSV یا CAMT XML فائل کو اپ لوڈ کریں."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV کو ایک سر لائن ہونا چاہئے جس میں 80 ستونوں سے زیادہ نہیں ہے."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV لائنوں میں مختلف تعداد کے ستونوں ہیں."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "ایک CSV فیلڈ بہت طویل ہے."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "آپ ایک بار میں 10،000 ٹرانزیکشن تک درآمد کر سکتے ہیں."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV فائل خالی یا غیر فعال ہے."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV میں کوئی ٹرانزیکشن شامل نہیں ہے."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "بیان پر اکاؤنٹ منتخب کردہ کلب اکاؤنٹ سے مطابقت نہیں رکھتا."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "اس کے علاوہ، یہ اکاؤنٹ کلب کے اکاؤنٹ کے مطابق نہیں ہے."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "ڈیبٹ اور کریڈٹ کی رقم صفر سے زیادہ ہونی چاہیے۔ ہر لین دین میں صرف ایک طرف رقم درج کریں۔"
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV لائن %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "غیر مؤثر یا ناقابل یقین XML. DTDs اور بیرونی اشیاء ممنوع ہیں."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "ایک CAMT.053 V2 یا V8 XML برآمد کرنے کے لئے منتخب کریں."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT فائل میں رقم موجود نہیں ہے۔"
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT بیان میں ایک مختلف کرنسی شامل ہے."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT کی رقوم کے ساتھ مثبت یا منفی کا نشان نہیں ہونا چاہیے۔"
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMT ڈپٹی یا کریڈٹ اشارے کم یا دوہری ہے."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT فائل میں کوئی بینک اسٹیٹمنٹ موجود نہیں۔"
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "فائل CAMT ایک اور اکاؤنٹ شامل ہے. ہر کلب اکاؤنٹ کو انفرادی طور پر درآمد کریں."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT فائل میں غیر رزرو کردہ ٹرانزیکشن شامل ہیں.export booked transactions only."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "ایک CAMT بٹک انفرادی رقم کی کمی ہے.ایک موضوعی برآمد کا استعمال کریں."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "ایک CAMT لائن اشیاء ایک مختلف کرنسی کا استعمال کرتا ہے."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "ایک CAMT لائن اشیاء میں ایک منفی مقدار ہے."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMT ڈپازٹ یا کریڈٹ اشارے ناممکن ہیں."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT لائن اشیاء رزرو کردہ رقم تک نہیں شامل کرتے ہیں."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT فائل میں کوئی رزرو کردہ ٹرانزیکشن شامل نہیں ہے."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "بینک ٹرانزیکشن اور سالانہ تسلیم"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "اس کلب کا اکاؤنٹ موجود ہے."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "کلب اکاؤنٹ کی تعمیر"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "کلب اکاؤنٹ شامل کریں"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "ٹرانزیکشن کی تفصیلات کے صفحے پر تقسیم ٹرانزیکٹ کو ترمیم کریں."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "بینک ٹرانزیکشن کی فہرست تیزی سے ترتیب کا استعمال کرتے ہوئے"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "ٹرانزیکشن کی فہرست: %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "موجودہ ملازمتوں کو برقرار رکھا گیا: %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "فائل خالی یا بہت بڑا ہے."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "بینک کی آمد کا پیش نظر پیدا کیا گیا"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "یہ فائل پہلے سے ہی اپ لوڈ کیا گیا ہے ۔ آپ اس کی موجودہ درآمد کا جائزہ لیں گے ۔"
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "بینک کی برآمدات"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "اگر دستیاب ہے تو ایک CAMT V8 XML ٹرانزیکشن کی برآمدات کا انتخاب کریں۔ آپ CSV-CAMT V2/V8 اور CSV-MT940 کو ان کے ستونوں کو نقشہ کرکے بھی درآمد کرسکتے ہیں۔ براہ راست متن MT940 کی حمایت نہیں کی جاتی ہے۔"
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "یہ فائل پہلے سے ہی درآمد کیا گیا ہے."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "بینک سے درآمد کرنے کے لیے کالم کی مطابقت کی تصدیق"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "تصدیق کریں کہ آپ تحریف شدہ لین دین کو درآمد کرنا چاہتے ہیں۔"
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "پہلے CSV کالم کی Mapping کو تصدیق کریں۔"
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "پیش نظار تبدیل ہو چکا ہے۔ اسے دیکھیں۔ اور دوبارہ تصدیق کریں۔"
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "بینک ٹرانزیکشن میں داخل ہونے کا حکم"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "ٹرانزیکشنز درآمد: %(count)s. ممکنہ دوبارہ کھیلیں: %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "بینک کی تجزیہ کریں"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "اصل بینک کی نقل و حمل ڈاؤن لوڈ"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "یہ فہرست موجود ہے"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "بینک کی اقسام بدل گئی"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "بینک کی فہرست پیدا"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "بینک کی اقسام"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "ایک قاعدہ کو بالکل ایک رینج اور مخالف کے IBAN یا کریڈٹ ID کی ضرورت ہوتی ہے."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "اس معاہدے میں اس قاعدہ کے لئے اضافی متن ظاہر ہونا چاہئے."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "بینک ٹرانزیکشن کی درجہ بندی اور قواعد پیدا"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "بینک ٹرانزیکشن کی فہرست"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "عمل کو محفوظ کیا گیا۔"
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "بینک ٹرانزیکشن کی فہرست"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "بینک کی ترتیب کے احکام کی اجازت"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "بینک کی معیشت کا معذور قانون"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "سالانہ بینک کے تعادل کی شرح"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "سالانہ تسلیم %(year)s کے لئے"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "ایک قاعدہ IBAN یا کریڈٹ ID، ٹرانزیکشن کی راہنمائی، اور کسی بھی مخصوص وضاحت کے مطابق ہے."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "مختلف قواعد مختلف اقسام کا اظہار کریں۔ ایک اقسام کو دستی طور پر منتخب کریں۔"
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "منتخب کریں کہ آپ کو ہر ممکن دوبارہ درج کرنے یا نکالنے کے لئے."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "کم از کم ایک قسم کا انتخاب کریں."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "یہ فہرست ایک اور کلب کی طرف سے تعلق رکھتا ہے."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "تقسیم کردہ رقم کو بینک ٹرانزیکشن کی درست رقم تک شامل کرنا ہوگا."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "تقسیم رقم کے ساتھ ایک ہی علامت ہونا چاہئے بینک ٹرانزیکشن اور صفر نہیں ہو سکتا."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} کے لیے عضویت کی فیس"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"محترم {mitglied}،\n"
+"\n"
+"براہ کرم سال {jahr} کے لیے اپنی رکنیت کی فیس {betrag} ادا کریں۔\n"
+"\n"
+"فیس کی قسم: {beitragsart}\n"
+"رکنیت نمبر: {mitgliedsnummer}\n"
+"ادائیگی کی آخری تاریخ: {faelligkeit}\n"
+"\n"
+"ہمارے کلب کی حمایت کا شکریہ۔"
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"نیک تمناؤں کے ساتھ،\n"
+"انتظامی بورڈ"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "اکاؤنٹ کا نام"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "بلیو"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "سبز"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "تیال"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "پرپلو"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "گلابی"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "نارنجی"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "سرخ"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "گریس"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "رنگ"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "اپنے اکاؤنٹس کے درمیان ٹرانسفر"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "منہا شدہ رقم"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "جمع رقم"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "زمرہ: %(text)sء"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "ابتدائی بیلنس"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "بیان پر توازن بند"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "متعارف"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "ادائیگی کا حوالہ / متعلق پارٹی"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "تقسیم کے"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "کلب"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "کاروائی"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "فارمیٹ"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "ٹرانزیکشن"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "نمونے"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "جب تک قابل قبول"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "توازن"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "نوٹ"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "سالانہ تسلیم %(current_year)s کے لئے"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "غیر متعارف کرائے گئے معاملات"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "چھانٹیں"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "زمرہ:سورہ فاتحہ %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "منتخب کردہ ٹرانزیکشن"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "ایک قسم کا انتخاب کریں ..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "منتخب کردہ تمام افراد کے لئے"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s منتخب"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "ذخیرہ کرنے کے لئے ..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "عمل کو محفوظ نہیں کیا جا سکا۔"
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "محفوظ کرنے میں ناکامی ہوئی۔ صفحہ کو دوبارہ لوڈ کریں اور اسائنمنٹ کا جائزہ لیں."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "اس صفحے پر تمام ٹرانزیکشن کا انتخاب کریں"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "ٹرانزیکشن کا انتخاب کریں تاریخ %(booked_on)s کے لئے %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "نامعلوم مخالفین"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "ٹرانزیکشن کے لئے زمرہ: %(booked_on)s کے لئے %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "تقسیم ٹرانزیکشن"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "تفصیلات / تقسیم"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "کوئی ٹرانزیکشن اس انتخاب سے مطابقت نہیں رکھتا."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "صفحہ %(number)s میں سے %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "تقسیم کے قوانین"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "قواعد اقسام کا اظہار کریں۔ موجودہ عہدوں کو برقرار رکھا جاتا ہے۔"
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· پیدا کیا گیا %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "فعال کریں"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "جب کوئی لین دین کی تصنيف کر رہے ہیں، تو مستقبل کے لیے ایک قاعدہ محفوظ کر سکتے ہیں۔"
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "مالیاتی انتظام"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "فہرستوں کے لئے فائدہ، تحفے، اور دیگر کلب ٹرانزیکشن."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "آپ کی اقسام"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "رنگ آپ کو ایک نظر میں ترتیبات کو تسلیم کرنے میں مدد ملتی ہے."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "آمدنی اور اخراجات"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "اپنی پہلی فہرست بنائیں"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "مثال کے طور پر، \"انرژی\" یا \"عضویت رسوم\" شامل کریں۔"
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Edit کی فہرست"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "نئے رینج"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "نام، رنگ اور مقصد کو اپ ڈیٹ کریں."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "ایک وضاحت نام ٹرانزیکشن کو ترتیب دینے کے لئے آسان بناتا ہے."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "تبدیلیوں کو محفوظ کریں۔"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "فہرست بنائیں"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "پیش نظر تیار کریں"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "اکاؤنٹ بنائیں"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "بینک کی رپورٹیں، ٹرانزیکشن کی درجہ بندی، اور توازن کو تسلیم."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "کلب کے بینک اکاؤنٹ"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "کھلی ٹرانزیکشن"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "سب سے پہلے اس کے IBAN کا استعمال کرتے ہوئے کلب اکاؤنٹ بنائیں۔ پھر آپ بینک کی برآمدات کو اپ لوڈ کرسکتے ہیں۔"
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "حالیہ آمدنی"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "ابھی تک کوئی بینک کی برآمدات نہیں اٹھائی گئی ہیں."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "اصل فائل ڈاؤن لوڈ کریں"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "مکمل واردات"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "ٹرانزیکشنز درآمد: %(imported_count)s. ممکنہ دوبارہ کھیلیں: %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "ٹرانزیکشن دیکھیں"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1۔ CSV نقشے"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "پیش کردہ ستونوں اور دسواں تقسیم کرنے والے کا جائزہ لیں. گمشدہ کرنسیوں کو %(currency)s تک ڈفالٹ کیا جائے گا."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "زمرہ:پہلا اور اصل پیش نظارہ"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "کالم کی تبدیلی کا جائزہ لیں اور اسے محفوظ کریں۔"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "تجزیہ ٹرانزیکشن"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "پیدا ہونے والے لینکس: %(count)s۔ یہ پیش نظر (preview) پہلی 200 ترکنش (transactions) دکھاتا ہے۔ تمام تصدیق شدہ ترکنش درآمد (import) کی جائیں گی۔"
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMT بیان سے متوازن"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "اختتامی بیلنس"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s: %(amount)s %(currency)s پر"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "یہ توازن انفرادی رپورٹ پر لاگو ہوتا ہے۔ سالانہ توازن کو سالانہ تسلیم میں انفرادی طور پر ریکارڈ کریں۔"
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "ممکنہ دوبارہ"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "ٹرانزیکشن کئی بار فائل میں ظاہر ہوتا ہے"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "زمرہ: %(category)sء کی دہائی"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "ممکنہ دوبارہ دوبارہ حل کریں"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "یہ ریکارڈ موجودہ وارد کردہ ترکنشوں کے مماثل ہیں۔ یہ حقیقی طور پر بار بار کی ادائیگی بھی ہو سکتی ہے۔"
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "ریلوے %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "ایک عمل کا انتخاب کریں"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "موجودہ - کھیلیں"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "انفرادی ٹرانزیکشن - درآمد"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "میں نے اکاؤنٹ، رقم، اور پیش نظارہ کا جائزہ لیا ہے اور ان ٹرانزیکشنز کو درآمد کرنا چاہتا ہوں."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "تجارتی معاملات"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "بینک اکاؤنٹ کا انتظام"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "بینک ٹرانزیکشن"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "زمرے"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "لین دین کے دوسرے فریق کا IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "تاریخِ قدر"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "اصل بینک کی نقل و حمل"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "تقسیم اور تقسیم کی مقدار"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "آپ رقم کو مختلف حصوں میں تقسیم کر سکتے ہیں۔ مجموعی رقم %(amount)s %(currency)s کے برابر ہونی چاہیے۔ مزید تقسیم کرنے کے لیے، اضافی سطر پر معلومات درج کریں اور محفوظ کریں۔"
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "زمرہ:آیت نمبر %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "زمرہ:تقریباً %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "عمل کو محفوظ کریں"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "ایک نئی فہرست بنائیں"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · کھاتے میں اندراج کی تاریخ کے مطابق"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "تجارتی معاملات"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "نقل و حمل شامل کریں"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "نقل و حمل شامل کریں"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "غیر متفق معاملات"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "درآمد کردہ لین دین کی کھاتے میں اندراج کی تاریخیں: %(booked_on)s سے %(other_booked_on)s تک۔"
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "تفریح چیک کرتا ہے کہ اعداد و شمار متفق ہیں یا نہیں، مکمل چیک کریں، دستاویزات کی حمایت کریں، دیگر اکاؤنٹس، اور چھوٹے نقد کو الگ الگ."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "کھولنے کی توازن: %(opening_balance)s %(currency)s · شمار شدہ بند کرنے کی توازہ: %(expected)s %(currency)s · بیان پر بند کرنے کی موازنہ: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "فرق: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "اکاؤنٹ کو منسلک کرنے کے لئے کھولنے اور بند کرنے کے توازن میں داخل کریں."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "غیر منصفانہ معاملات کا جائزہ لیں"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "مجموعی طور پر فہرست"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "اپنے اکاؤنٹس کے درمیان منتقلی - انفرادی طور پر جائزہ لیں"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "ابھی تک کوئی ٹرانزیکشن کی درجہ بندی نہیں کی گئی ہے."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "بینک کی رپورٹ پر توازن"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "رقم بچائیں اور مطابقت قائم کریں"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "سسٹم کی ترتیبات"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "مختلف قسم کے"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "ڈفالٹ"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "ترتیب"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "اوپر"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "نیچے"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "ترتیب دیں"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "عضویت کی رسوم کی اطلاع %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "عضویت کی فیس"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "تاریخ مقرر %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA براہ راست ڈپٹ آگے نوٹس: ہم اکاؤنٹ %(iban)s سے %(date)s پر %(amount)s جمع کریں گے، %(debtor)s کی طرف سے رکھا جاتا ہے."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "براہ مہربانی نقل کریں %(amount)s کے ذریعے %(date)s:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "عضویت کی فیس کا نوٹس۔ کوئی VAT تفصیل کے ساتھ نہیں ہے۔"
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · عضویت کی فیس"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "صفحہ %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "زمرہ:تصویریں %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "دعوت"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "پاس کی"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "بینک کی آمد"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "سالانہ تعاون"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "سرور ایڈمنسٹریٹر کے ذریعے ملٹی فیکٹر تصدیق کو ری سیٹ کریں۔"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "انسٹال مکمل"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "نمونہ ڈیٹا پیدا کیا گیا"

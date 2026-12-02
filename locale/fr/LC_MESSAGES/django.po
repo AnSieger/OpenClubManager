@@ -1,0 +1,3813 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "Vue d’ensemble"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "Membres"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "Familles"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "Groupes"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "Événements"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "Actualités du club"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "Tâches"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "Planning des permanences"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "Procès-verbaux de réunion"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "Cotisations et finances"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "Anniversaires"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "Accès non disponible"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "Page non trouvée"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "Temporairement indisponible"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "Seules les variables indiquées entre accolades { } sont autorisées. La mise en forme, les attributs et le code sont interdits."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "IBAN du club"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Laissez ce champ vide pour conserver l’IBAN enregistré."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "Entrez un code pays ISO de deux lettres, par exemple DE."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "Utilisez de 1 à 10 lettres, chiffres ou traits d’union."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "IBAN du titulaire du compte"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "Nécessaire pour un nouveau mandat. Laisser vide pour conserver le IBAN enregistré."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "Une période de notification plus courte a été convenue avec le titulaire de compte"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "Activez cette option uniquement si un mandat valide existe. Conservez le mandat signé séparément."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "Indiquez la date réelle de remise à la banque, y compris pour les prélèvements rejetés ou retournés. Le téléchargement du fichier XML ne vaut pas remise à la banque."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "Introduisez un code pays ISO de deux lettres."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "La date du mandat ne peut pas être postérieure à aujourd’hui."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "Indiquez une date de remise à la banque comprise entre la date du mandat et aujourd’hui."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "Confirmer l'accord pour une période de notification plus courte."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "Cette procuration est déjà utilisée dans des lettres ou des exports. Les modifications de son identité nécessitent un processus de modification distinct et ne peuvent pas être effectuées ici."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "Sélectionner des cotisations"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "Sélectionnez un maximum de 500 cotisations."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "Méthode de paiement mentionnée dans la lettre"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "Virement bancaire"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "Prélèvement SEPA / notification préalable"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "Objet de l’e-mail"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "Court message de l’e-mail"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "L’objet ne doit contenir aucun saut de ligne."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "Sélectionnez un maximum de 100 cotisations par lot d'e-mails."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "Un identifiant de créancier déjà utilisé ne peut pas être remplacé. Un changement de créancier exige de nouveaux mandats."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "Modèle financier mis à jour"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "Les coordonnées bancaires et le modèle de lettre ont été enregistrés."
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "Coordonnées bancaires et modèle de lettre"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "Mandat SEPA mis à jour"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "Mandat SEPA enregistré"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "Mandat SEPA enregistré"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "Modifier le mandat SEPA"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "Créer un mandat SEPA"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "La cotisation sélectionnée comporte déjà une lettre avec un autre mode de paiement. Sélectionnez le mode de paiement initial."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "Aperçu"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "Lettres de cotisation générées"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "Générer une facture"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "Votre cotisation"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Vous trouverez ci-joint votre lettre concernant les frais d'adhésion. Nous vous remercions de votre soutien à notre club.\n"
+"\n"
+"Cordialement,\n"
+"Le conseil d'administration"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "Il est impossible d’envoyer un e-mail pour une cotisation déjà réglée."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "Un envoi d’e-mail existe déjà pour l’une des cotisations sélectionnées. Vérifiez son état dans les archives des courriers."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "Confirmez l’envoi aux destinataires indiqués."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "Les e-mails concernant les frais d'adhésion ont été mis en file d'attente. Vérifiez leur statut dans l'archive de lettres."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "Factures par e-mail"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "Cet envoi ne peut pas être remis en file d’attente."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Confirmez le nouvel envoi. Si l’état de la remise est incertain, le destinataire risque de recevoir l’e-mail en double."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "E-mail de cotisation remis en attente d’envoi"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "L’envoi a été remis en file d’attente."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "Courriers et exports SEPA"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "Lettre de cotisation téléchargée"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML exporté"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "Générer le fichier XML SEPA"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML téléchargé à nouveau"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "Confirmer que le fichier n'a pas été soumis ou rejeté intégralement par la banque."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "Export SEPA annulé dans l'application"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "L’export a été annulé dans l’application. Aucun ordre bancaire n’a été annulé. Les cotisations peuvent être exportées à nouveau."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "Famille"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "Gardiens"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "Responsable de groupe"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "Groupe"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "Rôle"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "Les membres du groupe"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "La date actuelle de la préavis SEPA a été envoyée. génération d'un PDF ne l'envoie pas."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "Bloqué en raison d'une lettre de cotisation existante ou d'une exportation SEPA."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "La fin doit être après le début."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "La date de naissance ne peut pas être à l’avenir."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "La somme ne peut pas être négative."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "Entrez une année de cotisation valide."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "La date d’envoi ne peut pas être à l’avenir."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "Membre invalide."
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "Prénom"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "Nom de famille"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "Mot de passe"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "Au moins 12 caractères. Utilisez un mot de passe unique pour cette application."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "Confirmer le mot de passe"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "Les mots de passe ne correspondent pas."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "Membre"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "Logo du club"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG ou WebP, jusqu’à 2 Mo et 4 millions de pixels. La transparence est conservée."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s : adresse e-mail valide manquante."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "E-mail de cotisation en attente d’envoi"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "E-mail de cotisation accepté par le serveur de messagerie"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "Envoi de l’e-mail de cotisation non confirmé"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "E-mail de cotisation non envoyé"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "Les lettres de cotisation nécessitent un montant positif."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "Les frais d'adhésion et l'adhérent doivent appartenir au même club."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s : adresse postale manquante."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "Dans les paramètres des courriers, indiquez d’abord le titulaire du compte, l’adresse de l’expéditeur et l’IBAN du club."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "Le courrier final est trop long. Abrégez le texte ou réduisez les répétitions de variables."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: Le mandat SEPA est manquant."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: Aucune autorisation en cours."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "L’identifiant du créancier est manquant."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "Le logo ne doit pas être plus grand que 2 MB."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "Le logo ne doit pas avoir plus de 4 millions de pixels et 8192 pixels par côté."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "Utilisez une image fixe comme logo du club."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "Importez un fichier PNG, JPEG ou WebP valide. Les fichiers SVG et les autres formats ne sont pas autorisés."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "Nom du club"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "Ville / Lieu"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "Administration"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "Conseil d’administration"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "Trésorier ou trésorière"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "Secrétaire"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "Nom de famille"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "E-mail"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "Téléphone"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "Adresse"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "Date de naissance"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "Date d’adhésion"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "Numéro d’adhérent"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "État"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "Actif"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "Membre non actif"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "A quitté le club"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "Nom du groupe"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "Description"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "Public visé"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "Tous les membres"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "Titre"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "Début"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "Fin"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "Catégorie"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "Réunion"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "Formation"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "Événement"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "Autres"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "Accepter"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "Peut-être"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "Refuser"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "Article de nouvelles"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "Tâche"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "Date d’échéance"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "attribué à"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "En attente"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "En progrès"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "Terminé"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "Priorité"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "Normal"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "haut"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "Issu du procès-verbal de réunion"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "Permanence bénévole"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "attribué à"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "Date"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "Procès-verbal de réunion"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "Projet"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "Approuvé"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "Archivé"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "Type de cotisation"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "Cotisation annuelle (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "Montant (€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "Année de cotisation"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "Payé le"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "Notification préalable envoyée le"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "Titulaire du compte / créancier"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "Rue"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "Numéro de maison"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "Code postal"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "Code du pays"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (optionnel dans l’EEE)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "Identifiant du créancier"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "Préfixe de numérotation"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "Objet du modèle"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "Modèle de courrier"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "Formule de politesse et expéditeur"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "Récurrent (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "Premier prélèvement (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "Prélèvement unique (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "Dernier prélèvement (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "Titulaire du compte"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "Référence du mandat"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "Signé le"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "Séquence de prélèvement"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "Rue du titulaire du compte"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "Ville du titulaire du compte"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "Délai de préavis convenu (jours calendaires)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "Dernière remise à la banque"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "Le mandat existe et est actif"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "En file d’attente"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "Envoi en cours"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "Accepté par le serveur de messagerie"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "Pas envoyé"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "Livraison incertaine"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "événement"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "Cotisation"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "Types de cotisations"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "Entrez un IBAN valide."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "La longueur de l’IBAN ou le code pays SEPA est incorrect."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "La partie nationale du numéro de compte de cet IBAN ne doit contenir que des chiffres."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "La clé de contrôle de l’IBAN est incorrecte."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "Un BIC a 8 ou 11 caractères dans le format ISO 9362."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "Introduire un identifiant de créancier valide."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "Un identifiant de créancier allemand a 18 caractères."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "La clé de contrôle de l’identifiant du créancier est incorrecte."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "Les références doivent comporter de 1 à 35 caractères SEPA autorisés, sans tréma."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "Les références ne peuvent ni commencer ni finir par une espace ou une barre oblique, ni contenir //."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "Un texte SEPA contient des caractères invalides ou dépasse %(maximum)s caractères. Vérifiez les noms, adresses et références de paiement."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "L’adresse du créancier doit comprendre une localité et un code pays ISO."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Ce profil d’exportation nécessite un BIC pour le compte du créancier."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr ": Frais d'adhésion sélectionné(e) deux fois."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "Une cotisation ou l'un de ses enregistrements associés appartient à un autre club."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr ": Les frais d'adhésion ont déjà été payés."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": La cotisation a déjà été exportée. Téléchargez à nouveau le fichier existant."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": Le montant de débit direct doit être entre €0.01 et €999,999,999.99."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": La date d'échéance doit être un jour de travail TARGET futur."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": Aucun mandat SEPA n’existe."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "Le mandat appartient à un autre club."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "Le mandat est inactif ou révoqué."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "Ce mandat de prélèvement unique ou final a déjà été exporté."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "L’adresse du titulaire du compte doit comprendre une localité et un code pays ISO."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "Ce profil d'exportation nécessite un BIC pour ce compte."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "La date du mandat est postérieure à aujourd’hui."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "La dernière date de dépôt bancaire est invalide."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "Le mandat n’a pas été utilisé depuis au moins 36 mois."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "La séquence de prélèvement est incorrecte."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "La période de notification doit être de 1 à 14 jours calendrier."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "La date d’envoi de la notification préalable est manquante ou le délai de préavis n’a pas été respecté."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "Un mandat de prélèvement unique ou final ne peut inclure qu’une cotisation par export."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "Sélectionnez au moins une cotisation non réglée."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "Maximum 500 frais d'adhésion par exportation."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "Le schéma de validation SEPA est manquant ou invalide. Veuillez contacter l'administrateur du serveur."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "Le fichier ne respecte pas le schéma de validation DK. Veuillez vérifier les détails du créancier et des mandats."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "Non assigné"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s enregistrement"
+msgstr[1] "%(counter)s d’enregistrements"
+msgstr[2] "%(counter)s enregistrements"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "Trop de tentatives de connexion. Veuillez réessayer dans 15 minutes."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "Connexion"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "Échec de la connexion"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "Connexion impossible. Vérifiez votre adresse e-mail et votre mot de passe."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "Déconnexion"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "Trop d'essai, essayez encore plus tard."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "Cette invitation est invalide, expirée ou a déjà été utilisée."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "Un compte existe déjà pour cette adresse e-mail. Connectez-vous d'abord, puis rouvrez l'invitation."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "Un compte existe déjà pour cette adresse e-mail. Connectez-vous d'abord."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "Invitation acceptée"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "Bienvenue ! Votre accès a été configuré."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "Payé"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "Mise à jour"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "Créé"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "Enregistrement effectué pour %(resource)s."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "Modifier – %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "Créer – %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "Les frais d'adhésion exportés ne peuvent pas être supprimés. Si nécessaire, supprimez l'exportation dans l'application."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "Membre départ"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "Supprimé"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "Modification enregistrée."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "Ce enregistrement est toujours utilisé pour les frais d'adhésion et ne peut pas être supprimé."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "Enregistrer le départ"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "Archiver"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "Supprimer la fiche"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "Réponse événement"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "Votre réponse a été enregistrée."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "Le statut de la tâche mis à jour"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "Les détails de contact mis à jour"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "Coordonnées enregistrées."
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " • Les détails de contact"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "Club créé"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "Saisissez un nom de club. Vous pouvez créer jusqu’à trois clubs par jour."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "Vos clubs"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "Club et accès"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "Logo du club retiré"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "Logo du club retiré."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "Le logo du club a changé"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "Logo du club enregistré."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "Invitation créée"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "Invitation annulée"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "L'administrateur doit conserver l'accès."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "Rôle d'accès mis à jour"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "Rôle enregistré."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "Accès au club révoqué"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "L'accès au club est terminé. Le compte personnel et les données du club ont été conservés."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "Retirer l’accès au club"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "Trop d'essai, essayez de nouveau en 15 minutes."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "Mot de passe modifié"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "Mot de passe modifié. Les sessions précédentes ont été annulées."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "Mot de passe incorrect ou l'authentification à deux facteurs est déjà activée."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "Authentification à deux facteurs activée"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "L'authentification à deux facteurs est maintenant activée."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "Le code est inexact, essayez-le encore."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "Votre rôle au sein du club nécessite une authentification à deux facteurs."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "L'authentification à deux facteurs est désactivée"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "Mot de passe ou code incorrect."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "Mon compte"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "anniversaire"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "âge"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "Anniversaire de Milestone"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "Oui"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "Les anniversaires %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "Exportation "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "Pas de records disponibles."
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "Validez d'abord un fichier pour le club actuel."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "Les données ont été modifiées. Veuillez valider le fichier à nouveau."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "importé"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "%(count)s membre importé."
+msgstr[1] "%(count)s de membres importés."
+msgstr[2] "%(count)s membres importés."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "Import annulé. aucun données n'a été importée. Vérifiez les numéros de membres et d'autres détails à nouveau."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "Choisissez un fichier XLSX de 2 Mo maximum."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "Le fichier non emballé est trop grand."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "Vous pouvez importer jusqu'à 1000 membres à la fois."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "Le premier nom, le dernier nom et les colonnes de numéro d'adhésion sont requis."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "Pas plus de 1000 membres par importation."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "Ronde %(line)s : Numéro de membre dupliqué."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "Résumé : %(line)s "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "Le fichier ne contient pas de membres."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "Le fichier ne peut pas être lu. Utilisez un fichier XLSX valide."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "Importer des membres"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "Veuillez essayer à nouveau."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "La demande n'a pas pu être validée en toute sécurité. Veuillez recharger la page et réessayer."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "Retour à la vue"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "Fiche indisponible."
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "Cette page n'existe pas ou vous n'y avez pas accès."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "L’application est momentanément indisponible."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "Essayez encore plus tard."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "Bienvenue dans votre club"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "Ravi de vous revoir."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "Connectez-vous à OpenClubManager."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "Adresse e-mail"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "Code de l’application d’authentification"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "Se connecter"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "Mot de passe oublié ?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "Besoin d'accès ? Demandez à votre administrateur du club une invitation personnelle."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "Nous vous enverrons un lien de réinitialisation si un compte existe pour votre adresse e-mail."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "Demander un lien"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "Retour à la connexion"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "Mot de passe enregistré."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "Vous pouvez maintenant vous connecter avec votre nouveau mot de passe."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "Nouveau mot de passe"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "Enregistrer le mot de passe"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "Ce lien est invalide ou expiré."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "Demander un nouveau lien"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "Consultez votre boîte de réception."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "Si un compte existe pour cette adresse e-mail, vous recevrez un lien de réinitialisation. Vérifiez également votre dossier \"spam\"."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"Une demande de réinitialisation du mot de passe de votre compte OpenClubManager a été effectuée.\n"
+"\n"
+"Ouvrez ce lien dans l’heure qui suit :"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "Si vous n'avez pas demandé de nouveau mot de passe, vous n'avez rien à faire."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "Réinitialisez votre mot de passe OpenClubManager"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "ACCÈS PERSONNEL"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "Bienvenue au club."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "Utilisez votre invitation pour configurer votre accès."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "Accepter l'invitation"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "Vous avez déjà un compte ?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "Connectez-vous d’abord"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "puis réouvrir le lien d'invitation."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "Aller au contenu"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "Navigation principale"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "Fermer le menu"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "Votre club"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "Votre club. Vos données."
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "Source ouverte · Autohosté"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "Se déconnecter"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "Ouvrir le menu"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "Obtenez plus ensemble."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "Sur votre matériel, dans vos mains."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Votre rôle au sein du club nécessite une authentification à deux facteurs. Configurez-la pour accéder aux données du club."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "Authentification à deux facteurs"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "Pas encore activé"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "Un code supplémentaire provenant de votre application d'authentification protège votre accès."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "Votre connexion est protégée par un deuxième facteur."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "Désactiver l'authentification à deux facteurs"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "Mot de passe actuel"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "Désactiver"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "Code QR pour la configuration de l'authentificateur"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "Scannez le code avec votre application d'authentification. Conservez la clé de configuration dans un endroit sûr."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "Clé de configuration"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "Copié"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "Veuillez copier"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "Copier"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "Code à six chiffres"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "Confirmer l'activation"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "Configurer l’application d’authentification"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "Modifier le mot de passe"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "Changer votre mot de passe invalide toutes vos sessions précédentes."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "Mes adhésions et ma famille"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "Modifier les coordonnées"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "Les petits moments qui nous relient"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "Le bilan annuel pour %(value0)s."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "année"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "Filtre des anniversaires"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "Tous les anniversaires"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "Anniversaire de Milestone"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "Afficher"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "Milestone"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "âge %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "Fête ses %(value0)s ans"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s Les anniversaires"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "Aucun anniversaire enregistré"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "Ajouter les dates de naissance dans la gestion des membres."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "Un compte, tous vos clubs."
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "Choisir un club"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "Ouvrir"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "Vous n'êtes pas encore membre d'un club. Acceptez une invitation ou créez votre propre club."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "Créer un nouveau club"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "Créer un club"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "Bienvenue"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "Bonjour %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "Bienvenue ! Voici un aperçu de la vie de votre club."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "Ajouter un membre"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "Mes adhésions"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s nouveaux"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "Au cours des 30 derniers jours"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "Une partie du club ensemble"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "Les événements à venir"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "Prochain événement le %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "Chambre pour des expériences partagées"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "Les tâches ouvertes"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "L’essentiel au même endroit"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "Cotisations impayées"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "En attente de paiement"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "Ensemble"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "Vos groupes"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "Participez à la vie du club."
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "Tous les événements"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "Pas d'événements encore"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "Votre prochain moment partagé commence ici."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "Créer événement"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "Les tâches à un coup d’œil"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "Toutes les tâches"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "Marquer %(value0)s comme terminé"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "Une priorité élevée"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "Tout est terminé"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "Vos prochaines tâches apparaîtront ici."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "Nouvelles de votre club"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "Toutes les actualités"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "Restez connecté ici"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "Nouvelles et informations pour votre club."
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "Publication de nouvelles"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "Les prochains anniversaires"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "Les anniversaires apparaissent ici une fois qu'ils ont été enregistrés."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "Les finances du club"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "Paiements enregistrés"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "Gérer les cotisations"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "Ma famille et moi"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "Gérer les détails de contact"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "Le membre sera marqué comme ayant laissé. les données existantes seront conservées."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "Le procès-verbal de la réunion sera archivé."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "Cette entrée sera définitivement supprimée. Les données associées peuvent également être supprimées."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "Annuler"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "Dernière mise à jour sur %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "Modifier"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "Réponse"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s Participation"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s peut être"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s a refusé l'invitation"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "Votre compte doit être lié à un membre pour répondre."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "Changer l’état"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "Enregistrer"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "Les membres de la famille"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "Tâches issues du procès-verbal de réunion"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "Créer une tâche"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "Aucune tâche n’est liée à ces minutes."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "Historique des modifications"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "Retour aux membres"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "Importer les listes de membres existantes en toute sécurité."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Télécharger le modèle Excel"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s membres validés"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "Aucune donnée n'a encore été importée. Vérifiez la prévisualisation et confirmez l'importation."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "Nom"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "numéro"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "Importer %(value0)s membres"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Choisir un fichier Excel"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "Utilisez le modèle ou un fichier XLSX avec les colonnes"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "et"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "Utilisez les dates YYY-MM-DD. Pas plus de 1000 membres et 2 MB par fichier."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "Liste des membres (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "Valider le fichier"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "En cas d'erreur, l'importation entière est annulée. Vous pouvez ensuite inviter des personnes via « Club & accès »."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "Votre club est organisé"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " Pour « %(value0)s »"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "Importer"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "Créer – %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "Gestion financière"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "Mandats SEPA"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "Lettres et exportations"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "Recherche de %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "Résultats %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "Filtrer par état"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "Tous les statuts"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "Rechercher"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "Réinitialiser"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "%(counter)s membre"
+msgstr[1] "%(counter)s de membres"
+msgstr[2] "%(counter)s membres"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "Sélection"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "Date et temps"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "Le temps de slot"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "Écrit par"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "Montant"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "Cotisation annuelle"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "Actions"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "Sélectionner le(s) frais d'adhésion pour %(value0)s %(value1)s"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA exporté"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "Ouverture de %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "Page %(current)s sur %(pages)s · %(counter)s enregistrement"
+msgstr[1] "Page %(current)s sur %(pages)s · %(counter)s d’enregistrements"
+msgstr[2] "Page %(current)s sur %(pages)s · %(counter)s enregistrements"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "Précédent"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "Suivant"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "Pas de record de match"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "Commencez ici"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "Essayez une recherche différente ou réinitialisez les filtres."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "Une fois les dossiers créés, vous les trouverez ici."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "Cette personne perd immédiatement l'accès à... %(value0)s. Leur compte personnel, l'accès aux autres clubs et les données des clubs existants sont conservés. Une nouvelle invitation est nécessaire pour rétablir l'accès."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "Votre club"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "Gérer les clubs"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "Un symbole familier pour votre club – dans la navigation, la sélection du club et les exportations PDF."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "Les nouvelles lettres de frais d'adhésion utilisent le logo actuel. Les lettres précédemment générées conservent leur apparence originale."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "Enregistrer le logo"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "Supprimer le logo"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "Invitation prête"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "Ce lien ne s’affiche qu’une seule fois. Il est valable sept jours et ne peut être utilisé qu’une fois. Communiquez-le uniquement à la personne invitée."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "Lien d'invitation"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "Code QR pour l'invitation personnelle"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "Inviter à l'accès"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "De nouveaux comptes ne peuvent être créés que par invitation personnelle."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "Créer un lien d'invitation"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "Invitations en attente"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · jusqu'à %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "Révoquer"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "Aucune invitation en attente."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "Accès au club"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "Personne"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "Accès"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "Rôle pour %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "Retirer l’accès"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "Journal d’activité"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "Les 50 dernières actions. Le contenu, les mots de passe et les liens d'invitation ne sont pas stockés ici."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "Pas d’activité encore."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "Veuillez essayer à nouveau plus tard. votre demande ne pouvait pas être traitée en ce moment."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "Ouvrez la page précédente ou rechargeez la page précédent."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "Référence"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "Retour aux finances du club"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "Les 100 dernières lettres et exportations. Téléchargez à nouveau les fichiers enregistrés."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "Courriers de cotisation"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "Créé"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "Documents"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "Envoi des e-mails"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "Télécharger le PDF"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "Reprise de la livraison"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "L'acceptation SMTP ne confirme pas la réception. Si le statut est incertain, vérifiez d'abord la boîte de réception ou le serveur de messagerie. Le destinataire, le message et le fichier PDF restent inchangés."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "Envoyer à nouveau; les e-mails dupliqués sont possibles si le statut est incertain."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "Aucune lettre n’a encore été générée."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "Les exportations SEPA"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s dépenses directes · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "Supprimé dans l'application"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "Télécharger le XML"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "Annuler l'exportation dans l'application"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "Cette action n’annule aucun prélèvement auprès de la banque. Ne soumettez jamais une deuxième fois un fichier déjà transmis."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "Le dossier n’a pas été soumis ou a été rejeté en totalité par la banque."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "Aucune exportation SEPA n’a été créée."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "PRÉLÈVEMENT SEPA · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "LETTRE DE FRAIS DE MEMBRES PERSONNELS"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "Valider, télécharger et ensuite soumettre via votre application bancaire."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "Un e-mail personnalisé par cotisation, avec son propre PDF en pièce jointe."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "Un seul reçu par cotisation, regroupés dans un seul fichier PDF."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "Coordonnées bancaires et modèle"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "Format pain.008.001.08 · Euro · CORE · adresses structurées. Confirmer les dates limites de soumission et l'acceptation du format avec votre banque. Les notifications préalables doivent déjà avoir été envoyées. Une exportation ne collecte ni n'enregistre de paiement."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "Réviser les adresses e-mail, sujet et message avant l'envoi. Chaque e-mail ne contient que la lettre de cet membre. Les livraisons existantes ne sont pas créées à nouveau."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "Le modèle est rempli avec les coordonnées du membre. Les courriers existants conservent leur numéro et leur contenu. La création du PDF ne déclenche pas l’envoi de la notification préalable."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "Tout sélectionner"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "Effacer la sélection"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "Référence des récepteurs"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "J'ai examiné les destinataires et je veux envoyer ces e-mails avec des annexes PDF."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "Valider l'exportation"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "Afficher prévisions"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "Télécharger le fichier XML SEPA"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "Mettre les e-mails en attente d’envoi"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "Générer les courriers au format PDF"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "Prêt à l’exportation"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "Prélèvements automatiques"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "Total de quantités"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "Créditaire"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "Compte"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "Date de collecte"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "Mandat de prélèvement"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "Le fichier est validé par rapport au schéma DK. Cela ne confirme pas les règles spécifiques à la banque ou l'accès réel au compte."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "Avis sur le sujet : %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · échéance le %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "Préavis : %(value0)s sera collecté sur %(value1)s de l'account %(value2)s (%(value3)s)."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "Identification du créancier : %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "Référence du mandat : %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "Virement à %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "Référence de paiement : %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "Retour aux mandats"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "Détails de la demande de prélèvement SEPA CORE effectivement approuvée."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "Enregistrer le mandat"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "Les données bancaires et les autorisations de collecte dans un endroit protégé."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "Créer un mandat de prélèvement"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "Inactif"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "Aucun mandat pour le moment"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "Enregistrer une procuration signée pour le paiement des cotisations par prélèvement automatique."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "Un messager, un modèle. lettres personnelles pour votre club."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "Les informations bancaires sont utilisées pour les lettres de paiement des adhésions et les exportations SEPA."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "Le IBAN du club est enregistré."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "Variables du modèle"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "Seuls le texte et les variables indiquées sont autorisés. Les courriers existants conservent leur modèle d’origine."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "Sauvegarder le modèle"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "Choisir la langue"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "- Modes de lumière"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "- La mode sombre"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "Mode sombre"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "Configurez votre club"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "Votre compte est prêt. Activez l'authentification à deux facteurs dès maintenant."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "Choisissez votre mot de passe. Ensuite, sécurisez votre compte avec une application d'authentification."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "Configurer le compte"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "Ce lien de configuration est valide pendant une heure et peut être utilisé une fois."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "Se connecter avec une clé d’accès"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "Clés d’accès"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "Une clé d’accès permet de se connecter sans mot de passe. Pour utiliser une YubiKey, choisissez « Clé de sécurité » dans votre navigateur et suivez les instructions."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Pour supprimer cette clé d’accès, configurez d’abord une autre clé d’accès ou une application d’authentification."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "Supprimer « %(name)s »"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "Confirmer la suppression"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "Pour gérer vos clés d’accès, déconnectez-vous puis reconnectez-vous avec une clé d’accès. Ouvrez ensuite « Mon compte » dans les cinq minutes."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "Nom de la clé d’accès"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "p. ex. la YubiKey de mon trousseau"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "Ajouter une clé d’accès"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "Ce navigateur ne peut pas utiliser de clé d’accès sur cette page. Ouvrez l’adresse HTTPS dans un navigateur compatible avec les clés d’accès."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "Suivez les instructions du navigateur pour confirmer la clé d’accès."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "La clé d’accès n’a pas été confirmée. Vous pouvez réessayer."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "Cette clé d’accès est déjà enregistrée sur votre compte."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "Cet appareil ne prend pas en charge la clé d’accès demandée. Essayez une clé de sécurité FIDO2 avec un code PIN ou une vérification biométrique."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "Une erreur est survenue. Rechargez la page et réessayez."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "Activez JavaScript dans votre navigateur pour utiliser les clés d’accès."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "Votre rôle dans le club exige une authentification à deux facteurs. Configurez une clé d’accès ou une application d’authentification pour accéder aux données du club."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "Application d’authentification"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "Vous pouvez vous connecter avec votre mot de passe et un code provenant de votre application."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "Désactiver l’application d’authentification"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "Choisissez un mot de passe. À l’étape suivante, protégez votre compte avec une clé d’accès ou une application d’authentification."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "Le mot de passe actuel est incorrect."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "Connexion avec une clé d’accès"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "Clé d’accès ajoutée"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "Clé d’accès enregistrée."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "Clé d’accès supprimée."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "Le code d'authentification est invalide. Veuillez utiliser un nouveau code."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "Reconnectez-vous avec une clé d’accès pour gérer vos clés de sécurité."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "Vous êtes déjà connecté."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "Saisissez un nom de 80 caractères maximum."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "Clé d’accès enregistrée. Connectez-vous avec votre nouvelle clé d’accès."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "Clé d’accès supprimée"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "Clé d’accès supprimée. Veuillez vous reconnecter."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "La connexion avec une clé d’accès n’est pas disponible à cette adresse."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "La connexion avec la clé d’accès a échoué. Recommencez."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "Impossible de configurer la clé d’accès. Veuillez réessayer."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "Configurez d’abord une autre clé d’accès ou une application d’authentification."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "Reconnectez-vous avec une clé d’accès pour configurer une application d’authentification."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "Confirmez votre connexion"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Entrez le code actuel de 6 chiffres provenant de votre application d'authentification."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "Utiliser un autre compte"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "Utilisez une clé d’accès pour vous connecter à ce compte."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "Votre tentative de connexion a expiré. Veuillez saisir à nouveau votre adresse e-mail et votre mot de passe."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "IBAN du compte du club"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "Entrez un code de monnaie de trois lettres, comme l’EUR."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "Export bancaire (CSV ou XML CAMT)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "5 MB maximum et 10 000 transactions. Format recommandé: CAMT V8 XML pour les transactions réservées."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "Le fichier doit être de 5 MB ou plus petit."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "Séparateur décimal"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "Comma : 1 234 566"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "Durée : 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "Pas fourni"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "Mape la colonne de montant ou les deux columnes de débit et de crédit."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "Chaque colonne CSV peut être cartographiée sur un seul champ."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "Remplacer les tâches existantes, y compris les montants divisés"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "Choisissez jusqu'à 500 transactions à la fois."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "Diviser le montant avec le signe"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "Enregistrez comme règle pour les transactions futures"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "Texte supplémentaire pour correspondre (optionnel)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "Par exemple, saisissez « électricité » si le même fournisseur facture également pour l'eau. La règle suggère une catégorie à confirmer."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "Relevé bancaire ou justificatif des soldes"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "Compte figurant sur le relevé"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "Date de comptabilisation"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "Date de valeur"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "Colonne de crédit séparée"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "Colonne de débit séparée"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "Monnaie"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "Contrepartie"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "IBAN de la contrepartie"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "Référence du paiement"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "Libellé de l’opération"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "Référence bancaire"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "La référence fin à fin"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "Catégorie Banque"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "Montant incorrect. Vérifiez le séparateur décimal et la correspondance des colonnes."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "Le montant invalide."
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "Le montant est trop grand."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "Les formats supportés sont DD.MM.YYY, DD.MM-YY, YYY-MM-DD et DD/MM/YYYY."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "Ce code de caractère CSV n’est pas supporté."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "Importez un fichier CSV ou XML CAMT."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "Le CSV doit avoir une ligne de titre avec pas plus de 80 colonnes."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "Les lignes CSV ont différents nombre de colonnes."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "Un champ CSV est trop long."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "Vous pouvez importer jusqu'à 10 000 transactions à la fois."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "Le fichier CSV est vide ou invalide."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "Le CSV ne contient pas de transactions."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "Le compte sur la déclaration ne correspond pas au compte du club sélectionné."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "La monnaie ne correspond pas au compte du club."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "Les montants de débit et de crédit doivent être positifs. seuls une partie peut avoir un montant."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "Régime CSV %(row)s : %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "XML invalide ou non sécurisé.DtDs et entités externes sont interdites."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "Choisissez un CAMT.053 V2 ou V8 XML exportation des transactions réservées."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "Le montant manque dans le fichier CAMT."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "La déclaration CAMT contient une autre monnaie."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "Les montants du fichier CAMT doivent être indiqués sans signe."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "Le débit ou l’indice de crédit CAMT est manqué ou ambigu."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "Le fichier CAMT ne contient pas de déclaration bancaire."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "Le fichier CAMT contient un autre compte. Importer chaque compte club séparément."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "Le fichier CAMT comprend des transactions non réservées. Exportation réservées transactions uniquement."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "Un ensemble de CAMT manque des montants individuels. Utilisez une exportation élémentée."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "Un élément de ligne CAMT utilise une autre monnaie."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "Un élément de ligne CAMT a une somme négative."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "Le débit ou l’indicateur de crédit de la CAMT est invalide."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "Les éléments de la ligne CAMT ne ajoutent pas à la somme réservée."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "Le fichier CAMT ne contient pas de transactions réservées."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "Opérations bancaires et rapprochement annuel"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "Ce compte de club existe déjà."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "Le compte du club créé"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "Ajouter un compte du club"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "Éditer les transactions divisées sur la page des détails de la transaction."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "Transactions bancaires classées en utilisant une mise rapide"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "Opérations classées : %(count)s."
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "Les tâches existantes sont conservées : %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "Le fichier est vide ou trop grand."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "Banque d'importation prévision créée"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "Ce fichier a déjà été téléchargé. vous pouvez réviser son import existant."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "Importer le fichier bancaire"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "Choisissez un CAMT V8 XML exportation des transactions réservées si disponible. Vous pouvez également importer CSV-CAMT V2/V8 et CSV-MT940 en cartographiant leurs colonnes."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "Ce fichier a déjà été importé."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "Correspondance des colonnes pour l'importation bancaire confirmée"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "Confirmer que vous souhaitez importer les transactions consultées."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "Confirmez d'abord la correspondance des colonnes CSV."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "La prévisualisation a été modifiée. Veuillez la consulter et la valider à nouveau."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "Opérations bancaires importées"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "Opérations importées : %(count)s. Doublons possibles ignorés : %(skipped)s."
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "Vérifier l’importation bancaire"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "Fichier bancaire d’origine téléchargé"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "Cette catégorie existe déjà."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "La catégorie bancaire a changé"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "Catégorie Créée"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "Les catégories bancaires"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "Une règle nécessite exactement une catégorie et l'IBAN ou le créditeur de l'opérateur."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "Le texte supplémentaire de la règle doit apparaître dans cette transaction."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "Transaction bancaire classée et règle créée"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "Opération bancaire classée"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "Clé d'accès enregistrée."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "Classer l’opération bancaire"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "Règle de classement bancaire activée"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "Règle de classement bancaire désactivée"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "Les balances annuelles de la reconciliation bancaire sont enregistrées"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "Réconciliation annuelle pour %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "Une règle correspond à l'IBAN ou ID du créancier, la direction de la transaction et toute description spécifiée."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "Plusieurs règles suggèrent différentes catégories. Choisissez une catégorie manuellement."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "Choisissez si vous devez importer ou échapper à chaque duplicate possible."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "Il faut attribuer au moins une catégorie."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "La catégorie appartient à un autre club."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "Les montants divisés doivent ajouter au montant exact de la transaction bancaire."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "Les montants répartis doivent avoir le même signe que la transaction bancaire et ne peuvent pas être zéro."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "Cotisation pour {jahr}"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"Bonjour {mitglied},\n"
+"\n"
+"Nous vous invitons à régler votre cotisation de {betrag} pour l’année {jahr}.\n"
+"\n"
+"Type de cotisation : {beitragsart}\n"
+"Numéro de membre : {mitgliedsnummer}\n"
+"Date d’échéance : {faelligkeit}\n"
+"\n"
+"Nous vous remercions de votre soutien au club."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"Bonne vue,\n"
+"Le conseil"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "Nom du compte"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "Bleu"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "Grèce"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "Télécharger"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "Purpour"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "Pink"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "Orange"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "Rouge"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "Gris"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "couleur"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "Transfert entre vos comptes"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "Débit"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "Crédit"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "Étiquette : %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "Solde d’ouverture"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "Balance de clôture sur déclaration"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "contenu"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "Contrepartie / référence du paiement"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "Assignation"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "Club"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "Action"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "Formats"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "Opérations"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "Modèles"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "Valide jusqu'à"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "Solde"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "Note"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "Réconciliation annuelle pour %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "Opérations non classées uniquement"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "Filtre"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "Réconciliation %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "Opérations sélectionnées"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "Choisissez une catégorie..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "Appartenir à tous les sélectionnés"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s Sélectionné"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "Économiser les dépenses..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "La clé d'accès n'a pas pu être enregistrée."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "L'enregistrement n'a pas pu être confirmé. Recharger la page et vérifier l'attribution."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "Sélectionnez toutes les transactions sur cette page"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "Sélectionnez la transaction date de %(booked_on)s pour %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "Un contrepartie inconnu"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "Catégorie pour la transaction datée de %(booked_on)s pour %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "Ventiler l’opération"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "Détail / Split"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "Aucune transaction ne correspond à cette sélection."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "Page %(number)s sur %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "Règles d’attribution"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "Les règles proposent des catégories. Les affectations existantes sont conservées."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "• Créé %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "Activer"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "Lors de la catégorisation d'une transaction, vous pouvez enregistrer une règle pour les transactions futures."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "Gestion financière"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "Catégories pour les utilités, les dons et autres transactions de club."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "Vos catégories"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "Les couleurs vous aident à reconnaître les tâches à un coup d’œil."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "Recettes et dépenses"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "Créez votre première catégorie"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "Par exemple, ajouter \"Électricité\" ou \"Frais d'adhésion\"."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "Édition de catégorie"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "Nouvelle catégorie"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "Mettre à jour le nom, la couleur et le but."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "Un nom décrit facilite la catégorie des transactions."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "Enregistrer les modifications"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "Créer la catégorie"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "Préparer la prévision"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "Créer un compte"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "Importez des relevés bancaires, classez les opérations et rapprochez les soldes."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "Comptes bancaires du club"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "Ouvrir les opérations"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "Créez d'abord le compte du club en utilisant son IBAN. Vous pouvez ensuite télécharger les exportations bancaires."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "Les importations récentes"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "Aucune exportation bancaire n’a été enregistrée."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "Télécharger le fichier d’origine"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "Importation complète"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "Opérations importées : %(imported_count)s. Doublons possibles ignorés : %(skipped_count)s."
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "Voir les transactions"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. Associer les colonnes du fichier CSV"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "Revue les colonnes proposées et séparateur décimal. les devises manquantes seront défaut à %(currency)s."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "Mapeur de la colonne et prévision originale"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "Vérifiez et enregistrez la correspondance des colonnes."
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "Vérifier les opérations"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "Transactions trouvées : %(count)s. La prévisualisation affiche les 200 premières transactions. Toutes les transactions confirmées seront importées."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "Soldes du relevé CAMT"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "Solde de clôture"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "sur %(date)s : %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "Ces soldes concernent ce relevé uniquement. Saisissez séparément les soldes annuels lors du rapprochement annuel."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "Possible duplication"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "La transaction apparaît plusieurs fois dans le fichier"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "Résumé : %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "Résoudre les duplications possibles"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "Ces entrées ressemblent à des transactions déjà importées. Elles peuvent également s'agir de paiements récurrents valides."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "Ronde %(source_row)s : %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "Choisir une action"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "Près de l’heure - Skip"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "Transaction séparée - importation"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "J'ai examiné le compte, les montants et la prévision et je veux importer ces transactions."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "Importer des opérations"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "Gestion des comptes bancaires"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "Opérations bancaires"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "Catégories"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "IBAN de la contrepartie"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "Date de valeur"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "Export banque original"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "Catégorie et montants divisés"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "Vous pouvez répartir une transaction sur différentes catégories. Le total doit être égal à %(amount)s %(currency)s. Pour ajouter une autre répartition, veuillez remplir la ligne supplémentaire et enregistrer."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "Résumé : %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "Réservation de la part %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "Enregistrer la clé d'accès"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "Créer une nouvelle catégorie"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · par date de comptabilisation"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "Opérations importées"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "Influence, y compris les transferts"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "Les transferts, y compris les transferts"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "Opérations non classées"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "Dates de comptabilisation importées : du %(booked_on)s au %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "Réconciliation vérifie si les chiffres sont d'accord. Vérifier la complétité, les documents de soutien, d'autres comptes et de petits argent séparément."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "Balance d'ouverture: %(opening_balance)s %(currency)s · Balance de fermeture calculée: %(expected)s %(currency)s · Balance d’ouverture sur déclaration: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "Différence : %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "Entrez les balances d’ouverture et de fermeture pour réconcilier le compte."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "Vérifier les opérations non classées"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "Total par catégorie"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "Transfert entre comptes propres – révision séparément"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "Aucune transaction n’a été classée."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "Soldes du relevé bancaire"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "Enregistrer et réconcilier les soldes"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "Paramètres du système"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "Trier par"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "Par défaut"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "Ordre"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "Croissant"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "Décroissant"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "Trier"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "Avis de cotisation %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "Cotisation"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "Date d'échéance: %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "Préavis de prélèvement SEPA : nous prélèverons %(amount)s le %(date)s sur le compte %(iban)s de %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "Veuillez effectuer un virement de %(amount)s au plus tard le %(date)s sur le compte suivant :"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "Avis de cotisation. La TVA n'est pas détaillée."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · Cotisations"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "Page %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "Exportation %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "Invitation"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "Clé d’accès"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "Importation bancaire"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "Rapprochement annuel"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "Réinitialisation de l'authentification à plusieurs facteurs par l'administrateur du serveur"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "Installation terminée"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "Les données de modèle créées"

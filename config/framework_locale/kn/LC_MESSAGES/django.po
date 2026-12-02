@@ -1,0 +1,150 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, python-format
+msgid "%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it may be ambiguous or it may not exist."
+msgstr "%(current_timezone)s ಸಮಯ ವಲಯದಲ್ಲಿ %(datetime)s ಯಾವ ಸಮಯ ಎಂಬುದು ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ. ಈ ಸಮಯ ಎರಡು ಬಾರಿ ಬರಬಹುದು ಅಥವಾ ಅಸ್ತಿತ್ವದಲ್ಲೇ ಇಲ್ಲದಿರಬಹುದು."
+
+#, python-format
+msgid "%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(date_field_label)s ಕ್ಷೇತ್ರದ %(lookup_type)sಗೆ %(field_label)s ಅನನ್ಯವಾಗಿರಬೇಕು."
+
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "ಈ %(field_labels)s ಇರುವ %(model_name)s ಈಗಾಗಲೇ ಇದೆ."
+
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "“%(name)s” ಷರತ್ತು ಉಲ್ಲಂಘನೆಯಾಗಿದೆ."
+
+msgid "Email"
+msgstr "ಇಮೇಲ್"
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "ದಶಮಾಂಶ ಬಿಂದುವಿನ ನಂತರ ಗರಿಷ್ಠ %(max)s ಅಂಕೆ ಇರಬಹುದು."
+msgstr[1] "ದಶಮಾಂಶ ಬಿಂದುವಿನ ನಂತರ ಗರಿಷ್ಠ %(max)s ಅಂಕೆಗಳಿರಬಹುದು."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "ದಶಮಾಂಶ ಬಿಂದುವಿಗೆ ಮೊದಲು ಗರಿಷ್ಠ %(max)s ಅಂಕೆ ಇರಬಹುದು."
+msgstr[1] "ದಶಮಾಂಶ ಬಿಂದುವಿಗೆ ಮೊದಲು ಗರಿಷ್ಠ %(max)s ಅಂಕೆಗಳಿರಬಹುದು."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "ಒಟ್ಟು ಗರಿಷ್ಠ %(max)s ಅಂಕೆ ಇರಬಹುದು."
+msgstr[1] "ಒಟ್ಟು ಗರಿಷ್ಠ %(max)s ಅಂಕೆಗಳಿರಬಹುದು."
+
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural "Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "ಫೈಲ್ ಹೆಸರಿನಲ್ಲಿ ಗರಿಷ್ಠ %(max)d ಅಕ್ಷರ ಇರಬಹುದು. ಈಗ %(length)d ಅಕ್ಷರಗಳಿವೆ."
+msgstr[1] "ಫೈಲ್ ಹೆಸರಿನಲ್ಲಿ ಗರಿಷ್ಠ %(max)d ಅಕ್ಷರಗಳಿರಬಹುದು. ಈಗ %(length)d ಅಕ್ಷರಗಳಿವೆ."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ಈ ಮೌಲ್ಯದಲ್ಲಿ ಕನಿಷ್ಠ %(limit_value)d ಅಕ್ಷರ ಇರಬೇಕು. ಈಗ %(show_value)d ಅಕ್ಷರಗಳಿವೆ."
+msgstr[1] "ಈ ಮೌಲ್ಯದಲ್ಲಿ ಕನಿಷ್ಠ %(limit_value)d ಅಕ್ಷರಗಳಿರಬೇಕು. ಈಗ %(show_value)d ಅಕ್ಷರಗಳಿವೆ."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "ಈ ಮೌಲ್ಯದಲ್ಲಿ ಗರಿಷ್ಠ %(limit_value)d ಅಕ್ಷರ ಇರಬಹುದು. ಈಗ %(show_value)d ಅಕ್ಷರಗಳಿವೆ."
+msgstr[1] "ಈ ಮೌಲ್ಯದಲ್ಲಿ ಗರಿಷ್ಠ %(limit_value)d ಅಕ್ಷರಗಳಿರಬಹುದು. ಈಗ %(show_value)d ಅಕ್ಷರಗಳಿವೆ."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s, starting from %(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "%(offset)s ರಿಂದ ಪ್ರಾರಂಭಿಸಿ ಪ್ರತಿ ಹಂತದಲ್ಲಿ %(limit_value)s ಸೇರಿಸುವ ಮೂಲಕ ಸಿಗುವ ಮೌಲ್ಯವನ್ನು ನಮೂದಿಸಿ. ಉದಾಹರಣೆಗೆ %(offset)s, %(valid_value1)s, %(valid_value2)s."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "ಈ ಮೌಲ್ಯವು %(limit_value)sರ ಗುಣಕವಾಗಿರಬೇಕು."
+
+msgid "Enter a valid email address."
+msgstr "ಮಾನ್ಯವಾದ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ."
+
+msgid "Enter a valid integer."
+msgstr "ಮಾನ್ಯವಾದ ಪೂರ್ಣಾಂಕವನ್ನು ನಮೂದಿಸಿ."
+
+msgid "Enter new password"
+msgstr "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ"
+
+msgid "Enter the same password as before, for verification."
+msgstr "ಪರಿಶೀಲನೆಗಾಗಿ ಅದೇ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಮತ್ತೊಮ್ಮೆ ನಮೂದಿಸಿ."
+
+msgid "Null characters are not allowed."
+msgstr "NUL ಅಕ್ಷರಗಳಿಗೆ ಅನುಮತಿ ಇಲ್ಲ."
+
+msgid "Password change"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾವಣೆ"
+
+msgid "Password change successful"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಯಶಸ್ವಿಯಾಗಿ ಬದಲಾಯಿಸಲಾಗಿದೆ"
+
+msgid "Password reset"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ"
+
+msgid "Password reset complete"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವಿಕೆ ಪೂರ್ಣಗೊಂಡಿದೆ"
+
+msgid "Password reset sent"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಸಂದೇಶ ಕಳುಹಿಸಲಾಗಿದೆ"
+
+msgid "Password reset unsuccessful"
+msgstr "ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಲು ಆಗಲಿಲ್ಲ"
+
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "ಪಾಸ್‌ವರ್ಡ್ %(verbose_name)s ಅನ್ನು ಅತಿಯಾಗಿ ಹೋಲುತ್ತದೆ."
+
+msgid "The two password fields didn’t match."
+msgstr "ಎರಡು ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+
+msgid "This password is entirely numeric."
+msgstr "ಈ ಪಾಸ್‌ವರ್ಡ್‌ನಲ್ಲಿ ಅಂಕೆಗಳು ಮಾತ್ರ ಇವೆ."
+
+msgid "This password is too common."
+msgstr "ಈ ಪಾಸ್‌ವರ್ಡ್ ತುಂಬಾ ಸಾಮಾನ್ಯವಾಗಿದೆ."
+
+#, python-format
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "ಈ ಪಾಸ್‌ವರ್ಡ್ ತುಂಬಾ ಚಿಕ್ಕದಾಗಿದೆ. ಕನಿಷ್ಠ %d ಅಕ್ಷರ ಇರಬೇಕು."
+msgstr[1] "ಈ ಪಾಸ್‌ವರ್ಡ್ ತುಂಬಾ ಚಿಕ್ಕದಾಗಿದೆ. ಕನಿಷ್ಠ %d ಅಕ್ಷರಗಳಿರಬೇಕು."
+
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "%(value)r ಮಾನ್ಯವಾದ ಆಯ್ಕೆಯಲ್ಲ."
+
+msgid "Your password can’t be a commonly used password."
+msgstr "ಹೆಚ್ಚು ಜನರು ಬಳಸುವ ಸಾಮಾನ್ಯ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಬೇಡಿ."
+
+msgid "Your password can’t be entirely numeric."
+msgstr "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ನಲ್ಲಿ ಅಂಕೆಗಳು ಮಾತ್ರ ಇರಬಾರದು."
+
+msgid "Your password can’t be too similar to your other personal information."
+msgstr "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಿಮ್ಮ ಇತರ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಅತಿಯಾಗಿ ಹೋಲಬಾರದು."
+
+#, python-format
+msgid "Your password must contain at least %(min_length)d character."
+msgid_plural "Your password must contain at least %(min_length)d characters."
+msgstr[0] "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ನಲ್ಲಿ ಕನಿಷ್ಠ %(min_length)d ಅಕ್ಷರ ಇರಬೇಕು."
+msgstr[1] "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ನಲ್ಲಿ ಕನಿಷ್ಠ %(min_length)d ಅಕ್ಷರಗಳಿರಬೇಕು."
+
+msgid "email address"
+msgstr "ಇಮೇಲ್ ವಿಳಾಸ"
+
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "“%(pk)s” ಮಾನ್ಯವಾದ ಮೌಲ್ಯವಲ್ಲ."

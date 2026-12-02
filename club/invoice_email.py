@@ -13,6 +13,7 @@ from .encryption import encrypt_finance, decrypt_finance
 from .invoices import render_invoices
 from .models import Access, Audit, InvoiceEmail
 from .permissions import FINANCE
+from .security import mfa_user_ids
 
 
 def recipient(payment):
@@ -52,12 +53,12 @@ def deliver_one():
         if (invoice.club_id != delivery.club_id or payment.club_id != delivery.club_id
                 or payment.member.club_id != delivery.club_id or payment.fee_type.club_id != delivery.club_id):
             raise ValueError('scope')
-        if not Access.objects.filter(club_id=delivery.club_id, user_id=delivery.created_by_id, user__is_active=True, role__in=FINANCE).exists():
-            raise ValueError('permission')
+        authorized = Access.objects.filter(club_id=delivery.club_id, user_id=delivery.created_by_id,
+                                           user__is_active=True, role__in=FINANCE)
         if settings.REQUIRE_PRIVILEGED_MFA:
-            from .models import TwoFactor
-            if not TwoFactor.objects.filter(user_id=delivery.created_by_id, enabled=True).exists():
-                raise ValueError('mfa')
+            authorized = authorized.filter(user_id__in=mfa_user_ids())
+        if not authorized.exists():
+            raise ValueError('permission')
         payload = json.loads(decrypt_finance(delivery.encrypted_payload))
         if recipient(payment) != payload['to']: raise ValueError('recipient changed')
         with override(payload['language']):

@@ -1,0 +1,11 @@
+{% load i18n %}
+<div class="field">
+  <label for="passkey-password{% if field_id %}-{{ field_id }}{% endif %}">{% translate 'Aktuelles Passwort' %}</label>
+  <input id="passkey-password{% if field_id %}-{{ field_id }}{% endif %}" name="password" type="password" autocomplete="current-password" required>
+</div>
+{% if mfa.enabled and not recent_passkey %}
+  <div class="field">
+    <label for="passkey-otp{% if field_id %}-{{ field_id }}{% endif %}">{% translate 'Authenticator-Code' %}</label>
+    <input id="passkey-otp{% if field_id %}-{{ field_id }}{% endif %}" name="otp" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required>
+  </div>
+{% endif %}

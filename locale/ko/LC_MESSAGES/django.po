@@ -1,0 +1,3805 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "개요"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "회원"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "가족"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "그룹"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "행사"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "클럽 소식"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "할 일"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "당번 일정"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "회의록 목록"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "회비 및 재정"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "생일"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "접근 권한 없음"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "페이지를 찾을 수 없습니다."
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "일시적으로 이용할 수 없는"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "{중괄호} 안에는 목록에 있는 자리표시자만 사용할 수 있습니다. 서식, 속성, 코드는 사용할 수 없습니다."
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "클럽 계좌 IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "저장된 IBAN을 유지하려면 비워두세요."
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "ISO 국가 코드 2 글자, 예를 들어 DE를 입력합니다."
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "1-10 문자, 숫자 또는 하이펜을 사용하십시오."
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "예금주의 IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "새로운 계좌 개설에 필요합니다. 기존 IBAN을 유지하려면 비워두세요."
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "짧은 통지 기간은 계좌 소유자와 합의되었습니다."
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "유효한 위임장이 있는 경우에만 활성화하십시오. 서명된 위임장은 별도로 보관하십시오."
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "거절 또는 반환된 컬렉션을 포함하여 실제 은행 제출 날짜를 입력합니다. XML 다운로드는 제출으로 계산되지 않습니다."
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "ISO 국가 코드를 2자리로 입력합니다."
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "유효 기간은 미래 날짜가 될 수 없습니다."
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "유효 기간 내의 은행 계좌 이체 날짜를 입력하세요."
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "더 짧은 알림 기간에 대한 합의를 확인하십시오."
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "이 권한은 이미 서류 또는 내보내기에 사용되고 있습니다. 이 권한의 변경은 별도의 권한 변경 절차를 거쳐야 하며, 여기에서는 변경할 수 없습니다."
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "회원비를 선택"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "최대 500개의 회원비를 선택하세요."
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "편지 내 결제 방법"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "은행 송금"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA 직접 입금 / 사전 통지"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "이메일 주제"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "짧은 메일 메시지"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "주제는 라인 붕괴를 포함해서는 안됩니다."
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "이메일 배치당 최대 100개의 회원비를 선택하세요."
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "이미 사용 중인 채권자 식별자는 덮어쓰기 할 수 없습니다. 채권자를 변경하려면 새로운 권한이 필요합니다."
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "금융시스템 업데이트"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "은행 정보 및 템플릿 저장"
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "은행 세부 사항 & 편지 템플릿"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA 지시서 업데이트"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA 지시서 기록됨"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA 지시서 저장됨"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA 지시서 편집"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA 지시서 생성"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "선택한 멤버십 수수료에 이미 다른 결제 방법을 사용하는 문서가 있습니다. 원래 결제 방법을 선택하세요."
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "미리 보기"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "회원비 관련 서류 생성됨"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "청구서 생성"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "회원비"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"안녕하세요,\n"
+"\n"
+"회비 안내서를 첨부 파일로 보내드립니다. 저희 클럽을 후원해주셔서 감사합니다.\n"
+"\n"
+"감사합니다,\n"
+"이사회"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "이미 납부한 회비에 대해서는 안내 이메일을 보낼 수 없습니다."
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "선택한 멤버십 수수료에 대한 이메일 배송이 이미 존재합니다. 해당 문서를 문서 아카이브에서 확인하세요."
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "지정된 수신자에게 전송되었는지 확인하십시오."
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "회원비 관련 이메일이 대기 중입니다. 편지 아카이브에서 상태를 확인해주세요."
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "이메일로 청구서"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "이 배달은 다시 반복되지 않습니다."
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "다시 전송하는 것을 확인하십시오. 배송 상태가 불확실한 경우, 중복 이메일이 발생할 수 있습니다."
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "회원비 이메일 다시 큐에 추가"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "배달은 다시 한 번  ⁇ 니다."
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "서류 및 SEPA 수출"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "회원비 관련 서류 다운로드"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML 수출"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML 파일 생성"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML 다시 다운로드"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "파일을 아직 제출하지 않았거나 은행이 파일 전체를 거부했는지 확인하세요."
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "앱에서 SEPA 내보내기 기록을 폐기했습니다"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "앱에서 내보내기 기록을 폐기했습니다. 은행에 전달된 지시는 취소되지 않습니다. 회비 데이터를 다시 내보낼 수 있습니다."
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "가족"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "경비원"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "그룹장"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "그룹"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "역할"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "그룹 회원"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA 자동이체 사전 통지를 실제로 발송한 날짜입니다. PDF를 생성해도 통지가 발송되지는 않습니다."
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "기존 멤버십 수수료 문서 또는 SEPA 내보내기로 잠금되었습니다."
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "끝은 시작 후에 있어야 합니다."
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "출생일은 미래에 있을 수 없다."
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "금액은 부정적이지 않을 수 없습니다."
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "유효한 회원비 연도를 입력하세요."
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "발송일은 미래에 있을 수 없습니다."
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "장애인 회원"
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "이름"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "성"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "비밀번호"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "최소 12자 이상 사용하십시오. 이 애플리케이션에는 고유한 비밀번호를 사용하십시오."
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "비밀번호 확인"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "비밀번호가 일치하지 않습니다."
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "회원"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "클럽 로고"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG, JPEG 또는 WebP, 최대 2MB 및 4백만 픽셀."
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s: 유효한 이메일 주소가 부족합니다."
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "회원비 이메일 큐에 추가"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "회원비 이메일이 메일 서버에서 수락됨"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "회원비 이메일 발송 불확실"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "회원비 이메일 발송되지 않음"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "회비 안내문의 금액은 0보다 커야 합니다."
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "회원비와 회원은 동일한 클럽에 속해야 합니다."
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s : 우편 주소가 부족합니다."
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "먼저 계정 소유자, 발송 주소 및 클럽 IBAN을 문자 설정에 추가합니다."
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "완성된 편지는 너무 길다.텍스트를 단축하거나 반복되는 장소를 보유합니다."
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s: SEPA 규정 준수가 필요합니다."
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s: 활성 권한 없음."
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "신용대출자 인증서가 부족합니다."
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "로고는 2MB를 초과하지 않아야 합니다."
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "로고는 측면에 4백만 픽셀과 8192 픽셀을 초과해서는 안 됩니다."
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "클럽 로고로 여전히 이미지를 사용하십시오."
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "유효한 PNG, JPEG 또는 WebP 파일을 업로드합니다. SVG 및 기타 파일 형식은 허용되지 않습니다."
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "클럽 이름"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "도시 / 위치"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "관리"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "이사회"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "재무 담당자"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "서기"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "가족 이름"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "이메일"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "전화번호"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "주소"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "생년월일"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "가입일"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "회원 번호"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "상태"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "활성"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "패시브"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "탈퇴함"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "그룹 이름"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "설명"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "관객"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "모든 회원들"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "제목"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "시작하기"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "끝내기"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "분류"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "회의"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "훈련"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "이벤트"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "다른 사람들"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "받아들여"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "아마도"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "거부"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "뉴스 기사"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "임무"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "납부 기한"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "할당된 것에 대하여"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "미완료"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "진행 중에"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "완료"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "우선순위"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "정상적인"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "높은"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "회의 분부터"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "봉사 당번"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "할당된 것에 대하여"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "날짜"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "회의록"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "프로젝트"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "승인됨"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "아카이브"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "수수료 유형"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "연간 회비 (€)"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "금액 ( € )"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "회원비 연도"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "결제일"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "미리 통지된 메시지"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "계좌 소유자 / 신용주"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "도로명"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "집 번호"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "우편 코드"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "국가 코드"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC (EEA 내에서 선택적)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "신용인증인증인"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "숫자 프레필"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "템플릿 주제"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "문자 템플릿"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "닫기 및 보내기"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "정기 출금 (RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "첫 번째 컬렉션 (FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "오프 (OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "최종 컬렉션 (FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "예금주"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "권한 참조"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "서명한 에"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "컬렉션 추적"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "회계관의 거리"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "회계사의 도시"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "합의된 통지 기간 (일기일)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "은행에 대한 마지막 제출"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "권한이 존재하며 활성 상태입니다."
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "대기열에 추가됨"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "보내기"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "메일 서버에 의해 받아 들여진"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "보내지 않음"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "불확실한 배달"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "이벤트"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "회원비"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "수수료 유형"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "유효한 IBAN을 입력합니다."
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "무효 IBAN 길이 또는 SEPA 국가 코드."
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "이 IBAN의 국가 계좌 부분에는 숫자만 포함되어야 합니다."
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBAN 체크스모트는 무효입니다."
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC에는 ISO 9362 형식의 8 또는 11자리가 있습니다."
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "유효한 신용인증서를 입력합니다."
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "독일 신용주 인증서는 18자리로 구성되어 있습니다."
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "신용주 인증 체크스마는 무효입니다."
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "참조는 1 ~ 35 개의 허용 된 SEPA 문자를 필요로합니다 (무조건이 없습니다)."
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "참조는 지시 또는 추적 공간이나 슬라이드를 포함하거나 //를 포함하지 않습니다."
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "SEPA 텍스트에는 유효하지 않은 문자 또는 허용된 길이 초과 %(maximum)s 정보를 확인합니다. 이름, 주소 및 결제 정보를 검토합니다."
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "신용주 주소는 도시 및 ISO 국가 코드가 필요합니다."
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "이 수출 프로필은 신용주 계좌에 대한 BIC가 필요합니다."
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr "멤버십 수수료가 두 번 선택됨."
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "멤버십 수수료 또는 관련 기록이 다른 클럽에 속합니다."
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr "멤버십 수수료는 이미 지불됨."
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr ": 회원비가 이미 내보내졌습니다. 기존 파일을 다시 다운로드하십시오."
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr ": 직접 입금 금액은 0.01 €에서 999.999.999 € 사이에 있어야합니다."
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr ": 마감일은 반드시 미래의 TARGET 비즈니스 요일에 맞춰야 합니다."
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr ": SEPA 규정이 적용되지 않습니다."
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "해당 권한은 다른 클럽 소유입니다."
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "권한이 비활성화되었거나 취소되었습니다."
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "이 단일/최종 명령은 이미 내보내졌습니다."
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "계정 소유자의 주소는 도시 및 ISO 국가 코드가 필요합니다."
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "이 수출 프로필은 이 계정에 대한 BIC가 필요합니다."
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "권한 만료일은 미래입니다."
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "은행의 마지막 제출 날짜는 무효입니다."
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "권한이 최소 36개월 동안 사용되지 않았습니다."
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "수집 순서가 불법입니다."
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "통지 기간은 1 ~ 14 일이어야합니다."
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "사전 통지 발송 날짜가 없거나 통지 기간이 충족되지 않았습니다."
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "단일/최종 권한 부여는 한 번의 내보내기 당 하나의 회원비만 포함할 수 있습니다."
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "최소 1개의 활성 회원비를 선택하세요."
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "한 번의 내보내기당 최대 500개의 회원비."
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPA 유효성 검사 스키마가 누락되었거나 유효하지 않습니다. 서버 관리자에게 문의하십시오."
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "파일은 DK 유효성 검사 스키마에 부합하지 않습니다. 채권자 및 권한 부여 세부 정보를 확인해주세요."
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "부여받지 못한"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "레코드 %(counter)s개"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "너무 많은 로그인 시도. 15분 후에 다시 시도하세요."
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "로그인"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "로그인 실패"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "로그인 실패. 이메일 및 비밀번호를 확인하십시오."
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "로그아웃"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "너무 많은 시도, 나중에 다시 시도해 보세요."
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "이 초대는 유효하지 않거나 만료되었거나 이미 사용되었습니다."
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "이 이메일 주소에 이미 계정이 존재합니다. 먼저 로그인한 후, 초대장을 다시 열어주세요."
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "이 이메일 주소에 이미 계정이 있습니다. 먼저 로그인하십시오."
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "초청 수락"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "환영합니다! 접근 권한이 설정되었습니다."
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "납부 완료"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "업데이트"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "창조된"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s 저장됨."
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "에디트 %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "창조자 %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "내보낸 회원비는 삭제할 수 없습니다. 적절한 경우, 앱 내에서 먼저 내보내기를 폐기하십시오."
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "멤버가 떠나"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "삭제"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "저장됨."
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "이 기록은 회원비 관련으로 사용 중이며 삭제할 수 없습니다."
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "출발 기록"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "보관 처리"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "기록 삭제"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "이벤트 응답"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "귀하의 응답이 저장되었습니다."
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "업데이트된 작업 상태"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "연락처 정보 업데이트"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "연락처 저장"
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " · 연락처 정보"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "클럽이 만들어진"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "클럽 이름을 입력하십시오.당신은 하루에 최대 3 개의 클럽을 만들 수 있습니다."
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "내 클럽"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "클럽 및 접근 권한"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "클럽 로고 제거"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "클럽 로고 제거."
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "클럽 로고 변경"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "클럽 로고 저장."
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "초청장 생성"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "초청장 취소"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "마지막 관리자는 접근 권한을 유지해야 합니다."
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "접근 권한 업데이트됨"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "역할 저장됨."
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "클럽 접근 권한 취소"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "클럽 접근 권한이 종료되었습니다. 개인 계정과 클럽 데이터는 유지됩니다."
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "클럽 접근 권한 해제"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "너무 많은 시도. 15 분 안에 다시 시도하십시오."
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "비밀번호 변경됨"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "비밀번호가 변경되었습니다. 다른 세션은 무효화되었습니다."
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "비밀번호가 올바르지 않거나 2단계 인증이 이미 활성화되어 있습니다."
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "이중 인증 활성화"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "이중 인증 기능이 현재 활성화됨."
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "코드는 불가능합니다 다시 시도해 보세요."
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "귀 클럽의 역할에는 이중 인증이 필요합니다."
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "이중 인증 기능 비활성화됨"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "비밀번호 또는 코드가 올바르지 않습니다."
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "내 계정"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "생일"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "나이"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "밀레니엄 생일"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "예"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "생일 %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "수출 "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "기록이 없어도"
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "현재 클럽에 대한 파일을 먼저 유효성 검사하세요."
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "데이터가 변경되었습니다. 파일을 다시 확인하십시오."
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "수입"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "회원 %(count)s명을 가져왔습니다."
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "수입 취소. 데이터가 수입되지 않았습니다. 회원 번호 및 기타 세부 사항을 다시 확인하십시오."
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "2MB 이상의 XLSX 파일을 선택하지 마십시오."
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "포장되지 않은 파일은 너무 크다."
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "한 번에 최대 1,000명의 회원을 수입할 수 있습니다."
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "첫 번째 이름, 마지막 이름 및 회원 번호 열이 필요합니다."
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "수입 당 1,000명 이상이 아닙니다."
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "라인 %(line)s : 복제 회원 번호."
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "롤 %(line)s : "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "파일에는 회원이 포함되지 않습니다."
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "파일을 읽을 수 없습니다.실제 XLSX 파일을 사용하십시오."
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "수입 회원"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "다시 한번 시도해 주시기 바랍니다."
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "요청을 안전하게 확인할 수 없습니다. 페이지를 다시 로드하고 다시 시도해주세요."
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "다시 리뷰로 돌아갑니다"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "기록이 없음"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "이 페이지는 존재하지 않거나, 해당 페이지에 접근할 권한이 없습니다."
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "현재 신청은 사용할 수 없습니다."
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "나중에 다시 시도해 보세요."
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "클럽에 오신 것을 환영합니다"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "반갑습니다."
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManager에 로그인합니다."
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "이메일 주소"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "인증 앱 코드"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "로그인"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "비밀번호를 잊으셨나요?"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "접근이 필요하신가요? 개인 초대를 담당자에게 문의하십시오."
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "이메일 주소에 계정이 있는 경우, 비밀번호 재설정 링크를 보내드립니다."
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "요청 링크"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "로그인으로 돌아가기"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "비밀번호 저장됨."
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "이제 새 비밀번호로 로그인할 수 있습니다."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "새 비밀번호"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "비밀번호 저장"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "이 링크는 무효 또는 종료됩니다."
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "새로운 링크를 요청합니다."
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "인코딩을 확인해 보세요."
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "이 이메일 주소에 계정이 있는 경우, 비밀번호 재설정 링크를 받게 됩니다. 스팸 폴더도 확인해 보세요."
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"OpenClubManager 계정의 비밀번호를 재설정하는 요청이 접수되었습니다.\n"
+"\n"
+"다음 링크를 1시간 이내에 확인해주세요:"
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "새로운 비밀번호를 요청하지 않은 경우, 별도로 조치할 필요가 없습니다."
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "OpenClubManager 비밀번호 재설정"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "개인 접근 권한"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "클럽에 오신 것을 환영합니다."
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "초대장을 사용하여 액세스를 설정합니다."
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "초청 수락"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "이미 계좌가 있나요?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "먼저 로그인"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "그리고 초대 링크를 다시 열기."
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "스키를 콘텐츠로"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "주요 항해"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "근처 메뉴"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "당신의 클럽"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "당신의 데이터, 당신의 데이터"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "오픈소스 · 자주 호스팅"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "로그아웃"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "오픈 메뉴"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "함께 더 많이 얻으십시오."
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "오픈소스, 당신의 하드웨어에, 당신의 손에"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "귀 클럽의 역할에는 이중 인증이 필요합니다. 클럽 데이터에 접근하기 위해 설정하십시오."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "이중 인증"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "아직 허용되지 않음"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "인증 앱에서 제공하는 추가 코드는 액세스를 보호합니다."
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "로그인에 두 번째 인증 요소가 적용되었습니다."
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "이중 인증 기능 비활성화"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "현재 비밀번호"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "비활성화"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "인증 설정용 QR 코드"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "인증 앱을 사용하여 코드를 스캔합니다. 설정 키는 안전한 곳에 보관하십시오."
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "설정 키"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "복사본"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "복사하시기 바랍니다"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "복사본"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "6자리 코드"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "활성화 확인"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "인증 앱 설정"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "비밀번호 변경"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "비밀번호를 변경하면 기존 세션은 유효하지 않습니다."
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "나의 가족과 회원"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "연락처 세부 사항 편집"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "우리와 연결된 작은 순간들"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "%(value0)s에 대한 연간 검토."
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "1년간"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "필터 생일"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "모든 생일"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "밀레니엄 생일"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "표시"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "밀레니엄"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "나이 %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "⁇ 이 %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s 생일"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "생일 기록이 없음"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "멤버 관리에 출생 날짜를 추가합니다."
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "1개의 계정, 모든 클럽"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "클럽 선택"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "열기"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "아직 클럽에 가입하지 않았습니다. 초대에 응하거나 클럽을 생성하세요."
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "새로운 클럽을 만들기"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "클럽 만들기"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "환영"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "안녕하세요 %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "이곳에 오셔서 정말 기쁘네요~ 이곳은 당신의 클럽이요."
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "추가 회원"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "내 회원"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s 새로"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "지난 30일 동안"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "클럽의 일부가 함께"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "앞으로의 이벤트"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "다음 이벤트는 %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "공유 경험을 위한 방"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "열린 작업"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "한 곳에서 중요한 모든 것"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "미납 회비"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "결제 대기 중"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "함께"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "당신의 그룹"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "참여해 주세요 함께 가세요"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "모든 이벤트"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "아직 이벤트가 없습니다"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "다음 공유 순간은 여기에서 시작됩니다."
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "이벤트 만들기"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "한눈에 봐야 할 작업"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "모든 작업"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "마크 %(value0)s 수행"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "높은 우선 순위"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "모든 일"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "다음 작업은 여기서 나타날 것입니다."
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "클럽에서 뉴스"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "모든 뉴스"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "여기서 연결되어 있어요"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "클럽에 대한 뉴스와 정보"
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "뉴스 출판"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "다음 생일"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "생일은 기록된 후에 여기에 나타납니다."
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "클럽 금융"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "수령된 결제 기록"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "회원비를 관리"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "나와 내 가족"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "연락처 세부 사항 관리"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "회원은 남아있는 것으로 표시됩니다.존재하는 데이터는 보관됩니다."
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "회의의 일정은 아카이브로 전송됩니다."
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "이 기록은 영구적으로 삭제됩니다. 연결된 데이터도 삭제될 수 있습니다."
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "취소"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "마지막으로 업데이트 되었습니다 %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "편집"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "답변"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s 방문자"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s 아마도"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s는 초대에 응답하지 않았습니다."
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "귀하의 계정은 응답하기 위해 회원과 연결되어 있어야 합니다."
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "상태 변경"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "저장"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "가족 구성원"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "회의 분의 작업"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "작업을 만들기"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "아직 이 분과 관련된 작업은 없습니다."
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "역사 변환"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "회원들에게 돌아오기"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "기존 회원 목록을 안전하게 수입합니다."
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel 서식 다운로드"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s 명의 회원 정보 확인 완료"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "아직 데이터가 가져오지 않았습니다. 미리보기에서 확인하고 가져오기를 확인합니다."
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "이름"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "숫자"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "수입 %(value0)s 회원"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel 파일 선택"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "템플릿 또는 콜럼과 함께 XLSX 파일을 사용하십시오."
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "또한"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "YYY-MM-DD 날짜를 사용하십시오. 1,000 명 이상의 회원 및 파일 당 2 MB 이상이 아닙니다."
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "회원 목록 (.xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "파일 유효성 검사"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "오류가 발생하면 전체 가져오기가 취소됩니다. 그런 다음 \"클럽 및 접근\"에서 사람을 초대할 수 있습니다."
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "당신의 클럽은 조직되어 있습니다."
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " “%(value0)s”에 대한 정보"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "가져오기"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "창조자 %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "금융 관리"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA 지시서"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "문서 & 수출"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "검색 %(value0)s ..."
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "검색 %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "필터 상태"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "모든 상태"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "검색"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "재설정"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "회원 %(counter)s명"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "선택"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "날짜 & 시간"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "시간 슬롯"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "작성된 에 의해"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "수량"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "연간 회비"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "행동"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s 및 %(value1)s에 대한 멤버십 수수료를 선택하세요."
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA 수출"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "오픈 %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "전체 %(pages)s페이지 중 %(current)s페이지 · 레코드 %(counter)s개"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "이전"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "다음"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "기록이 맞지 않음"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "여기서 시작"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "다른 검색을 시도하거나 필터를 재설정합니다."
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "기록이 만들어졌을 때, 당신은 여기에서 그들을 찾을 수 있습니다."
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "이 사람은 즉시 접근 권한을 잃게 됩니다. %(value0)s그들의 개인 계정, 다른 클럽 및 기존 클럽 데이터에 대한 접근 권한은 유지됩니다. 접근 권한을 복원하려면 새로운 초대가 필요합니다."
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "당신의 클럽"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "클럽 관리"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "클럽에 익숙한 상징 - 항해, 클럽 선택 및 PDF 수출."
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "새로운 회원 가입 안내서에는 현재 로고를 사용합니다. 기존에 생성된 안내서는 원래 형태로 유지됩니다."
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "로고 저장"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "로고 제거"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "초청장 준비 완료"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "이 링크는 지금만 표시됩니다.이 링크가 7일 동안 유효하며 한 번 사용될 수 있습니다.이 팅크를 초대받은 사람과 공유합니다."
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "초청장 링크"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "개인 초대용 QR 코드"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "접근 권한 초대"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "새로운 계정은 개인 초대만으로 생성할 수 있습니다."
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "초청장 링크 생성"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "대기 중인 초청"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · %(value1)s까지"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "철회"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "처리 중인 초대가 없습니다."
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "클럽 접근 권한"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "사람들"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "접근 권한"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "롤러 %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "접근 권한 해제"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "활동 로그"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "지난 50개의 활동 내역. 콘텐츠, 비밀번호 및 초대 링크는 여기에 저장되지 않습니다."
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "아직 활동이 없습니다."
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "나중에 다시 시도해 주시기 바랍니다.당신의 요청은 지금 처리되지 않았습니다."
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "전체 보기를 열거나 이전 페이지를 다시 업로드합니다."
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "참조"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "클럽 재정에 다시 가기"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "최근 100개의 안내서 및 내보내기 파일. 저장된 파일을 다시 다운로드하십시오."
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "회원비 관련 서류"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "창조된"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "문서"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "이메일 배달"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF 다운로드"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "다시 배달을 확인합니다."
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP 수락은 수신 확인을 의미하지 않습니다. 상태가 불확실한 경우, 먼저 이메일 상자 또는 메일 서버를 확인하십시오. 수신자, 메시지, PDF는 변경되지 않습니다."
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "다시 보내기; 상태가 불확실한 경우 복제 이메일이 가능합니다."
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "아직 생성된 편지가 없습니다."
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA 수출"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s 직접 부채 · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "앱에서 삭제"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML 다운로드"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "앱에서 내보내기 취소"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "이것은 은행에 직접 입금을 취소하지 않습니다.이제 제출 된 파일을 다시 제출하지 마십시오."
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "이 파일은 은행에 의해 전적으로 제출되지 않았거나 거부되었습니다."
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "아직 SEPA 수출이 만들어지지 않았습니다."
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "SEPA 직접 빚 · CORE"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "개인 회원비 안내서"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "은행 애플리케이션을 통해 유효성 검사, 다운로드, 제출."
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "각 멤버십 수수료에 대한 개인 이메일 (첨부된 PDF 포함)을 하나씩 저장합니다."
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "각 회원비는 단일 PDF 파일에 통합하여 제출합니다."
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "은행 세부 사항 & 템플릿"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "형식: pain.008.001.08 · 유로 · CORE · 구조화된 주소. 은행과 제출 기한 및 형식 수락 여부를 확인하십시오. 사전 알림은 이미 발송되어야 합니다. 내보내기는 돈을 수집하거나 결제를 기록하지 않습니다."
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "이메일 주소, 주제 및 메시지를 전송하기 전에 검토합니다.모든 이메일에는 회원의 편지만 포함되어 있습니다.현재 배달은 다시 만들지 않습니다."
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "서식에 회원 정보가 입력됩니다. 기존 서신의 번호와 내용은 그대로 유지됩니다. PDF를 생성해도 사전 통지가 발송되지는 않습니다."
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "모두 선택"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "선택 해제"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "수신자 리뷰"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "나는 수신자를 검토하고 PDF 첨부 파일을 가진 이러한 이메일을 보내고 싶습니다."
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "내보내기 확인"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "예비 보기"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML 파일 다운로드"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "이메일을 보내기 위한 쿼리"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "서신을 PDF로 생성"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "수출 준비"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "자동 출금"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "전체 금액"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "신용주"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "계좌"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "컬렉션 날짜"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "자동 이체 권한"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "파일은 DK 스키마에 대해 유효성 검사를 통과했습니다. 이는 은행별 규칙 또는 실제 계정 접근 가능성을 확인하는 것이 아닙니다."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "첨부된 글 · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · 납부 기한: %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "사전 통지: %(value0)s는 %(value2)s (%(value3)s) 계정에서 %(value1)s에 수집됩니다."
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "신용주 신용주: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "권한 참조: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "%(value0)s로 전송"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "결제 참조: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "관리 지침으로 돌아가기"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "실제로 승인된 SEPA 코어 직접 자동 이체 지침 세부 정보."
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "권한 저장"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "은행 세부 사항 및 보호된 장소에서 수집 허가."
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "권한 생성"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "비활성"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "아직 규정이 없습니다"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "직접 계좌 이체로 회원비 수금을 위한 서명된 지시서를 기록합니다."
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "한 명의 발송자, 한 명의 템플릿.당신의 클럽에 대한 개인 편지."
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "은행 정보는 회원비 안내서 및 SEPA 내보내기에 사용됩니다."
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "클럽 IBAN이 저장됩니다."
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "템플릿 주인공"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "단지 텍스트와 이러한 위치 주인만 허용됩니다.존재하는 문자는 원본 템플릿을 유지합니다."
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "템플릿 저장"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "언어 선택"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "빛 모드를 활성화"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "어두운 모드를 허용합니다."
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "어두운 모드"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "당신의 클럽을 설정하십시오"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "계정이 준비되었습니다. 지금 이중 인증을 활성화하십시오."
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "비밀번호를 선택하세요. 다음으로, 인증 앱으로 계정을 보호하세요."
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "계좌 설정"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "이 설정 링크는 1 시간 동안 유효하며 한 번 사용할 수 있습니다."
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "패스키로 로그인"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "패스키"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "패스키를 사용하면 비밀번호 없이 로그인할 수 있습니다. YubiKey를 사용하려면 브라우저에서 ‘보안 키’를 선택한 다음 안내를 따르세요."
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "이 패스키를 삭제하려면 먼저 다른 패스키나 인증 앱을 설정하세요."
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "‘%(name)s’ 삭제"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "삭제 확인"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "패스키를 관리하려면 로그아웃한 다음 패스키로 다시 로그인하고 5분 안에 ‘내 계정’을 여세요."
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "패스키 이름"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "예를 들어, YubiKey는 내 키 반지에"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "패스키 추가"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "이 브라우저에서는 현재 페이지에서 패스키를 사용할 수 없습니다. 패스키를 지원하는 브라우저에서 HTTPS 주소를 여세요."
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "브라우저 안내에 따라 패스키를 확인하세요."
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "패스키를 확인하지 못했습니다. 다시 시도하세요."
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "이 패스키는 이미 계정에 등록되어 있습니다."
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "이 기기는 요청한 패스키를 지원하지 않습니다. PIN이나 생체 인증을 지원하는 FIDO2 보안 키를 사용해 보세요."
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "뭔가 잘못되었습니다. 페이지를 다시 업로드하고 다시 시도하십시오."
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "패스키를 사용하려면 브라우저에서 JavaScript를 켜세요."
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "클럽에서 맡은 역할에는 2단계 인증이 필요합니다. 클럽 데이터에 접근하려면 패스키 또는 인증 앱을 설정하세요."
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "인증 앱"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "비밀번호와 앱에서 제공하는 코드를 사용하여 로그인할 수 있습니다."
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "인증 앱 비활성화"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "비밀번호를 정하세요. 다음 단계에서 패스키 또는 인증 앱을 설정해 계정을 보호하세요."
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "현재 비밀번호가 잘못되었습니다."
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "패스키 로그인"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "패스키를 추가했습니다"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "패스키를 저장했습니다."
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "패스키를 삭제했습니다."
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "인증 코드가 유효하지 않습니다. 새로운 코드를 사용해주세요."
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "보안 키를 관리하려면 패스키로 다시 로그인하세요."
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "이미 로그인되어 있습니다."
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "최대 80자리 이름을 입력합니다."
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "패스키를 저장했습니다. 새 패스키로 로그인하세요."
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "패스키를 삭제했습니다"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "패스키를 삭제했습니다. 다시 로그인하세요."
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "이 주소에서는 패스키로 로그인할 수 없습니다."
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "패스키로 로그인하지 못했습니다. 처음부터 다시 시도하세요."
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "패스키를 설정하지 못했습니다. 다시 시도하세요."
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "먼저 다른 패스키나 인증 앱을 설정하세요."
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "인증 앱을 설정하려면 패스키로 다시 로그인하세요."
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "로그인 확인"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "당신의 인증 앱에서 제공된 현재 6자리 코드를 입력하세요."
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "다른 계정을 사용하십시오"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "이 계정에는 패스키로 로그인하세요."
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "로그인 시도가 만료되었습니다. 이메일과 비밀번호를 다시 입력해주세요."
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "클럽 계좌 IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "EUR와 같은 3자리 통화 코드를 입력합니다."
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "은행 수출 (CSV 또는 CAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "최대 5 MB 및 10,000 거래. 추천 형식: 예약된 거래를 위한 CAMT V8 XML."
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "파일은 5MB 또는 작아야 합니다."
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "분리기 분리기"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "혜택 : 1 234 56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "기간 : 1,234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "제공되지 않은"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "금액 열을 지정하거나 출금액 열과 입금액 열을 모두 지정하세요."
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "각 CSV 열은 하나의 필드에만 맵을 할 수 있습니다."
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "기존의 수수료를 포함하여 기존의 수수를 교체합니다."
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "한 번에 최대 500 개의 거래를 선택합니다."
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "값을 표시로 분할"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "향후 거래를 위한 규칙으로 저장"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "추가 텍스트를 맞추기 위해 (선택)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "예를 들어, 동일한 공급업체가 수도 요금도 청구하는 경우 \"전기\"를 입력합니다. 이 규칙은 사용자가 확인하도록 제안합니다."
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "은행 거래 명세서 또는 잔액 증빙 서류"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "거래 명세서에 기재된 계좌"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "계좌 기장일"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "기산일"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "별도의 입금액 열"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "별도의 출금액 열"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "통화"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "대회당"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "대회 IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "결제 참조 정보"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "거래 설명"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "은행 참조"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "끝에 대한 참조"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "은행 분류"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "무효량 : 십자 분리기 및 열 지도를 확인합니다."
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "무효한 금액"
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "그 금액은 너무 크다."
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "지원되는 형식은 DD.MM.YYY, DD.MM-YY, YYY-MM-DD 및 DD/MM/YYYY입니다."
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "이 CSV 캐릭터 암호화는 지원되지 않습니다."
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "CSV 또는 CAMT XML 파일을 업로드합니다."
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV에는 80개 이상의 열이 없는 헤더 라인이 있어야 합니다."
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV 라인에는 다른 열 수가 있습니다."
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "CSV 필드는 너무 길다."
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "한 번에 최대 10,000 개의 거래를 수입할 수 있습니다."
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSV 파일은 빈 또는 불가능합니다."
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSV에는 거래가 포함되지 않습니다."
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "이 계정은 선택한 클럽 계정과 일치하지 않습니다."
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "통화는 클럽 계좌와 일치하지 않습니다."
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "출금액과 입금액은 0보다 커야 합니다. 한 거래에서는 두 열 중 한 곳에만 금액을 입력할 수 있습니다."
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV 라인 %(row)s : %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "무효 또는 불안정한 XML. DTD 및 외부 단체는 금지되어 있습니다."
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "예약된 거래의 CAMT.053 V2 또는 V8 XML 수출을 선택합니다."
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT 파일에 금액이 없습니다."
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMT 진술에는 다른 통화가 포함되어 있습니다."
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT 금액에는 양수 또는 음수 부호를 붙이지 마세요."
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMT의 지불 또는 신용 지표가 부족하거나 양심적입니다."
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMT 파일에는 은행 진술이 포함되지 않습니다."
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT 파일에는 다른 계정이 포함되어 있습니다. 각 클럽 계정을 별도로 가져오십시오."
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT 파일에는 예약되지 않은 거래가 포함되어 있습니다.수출 예약된 거래만 포함됩니다."
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "CAMT 배치가 개별 금액이 부족합니다.제목화된 수출을 사용하십시오."
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "CAMT 라인 항목은 다른 통화를 사용합니다."
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "CAMT 라인 항목은 부정적인 금액을 가지고 있습니다."
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMT의 지불 또는 신용 지표는 무효입니다."
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT 라인 항목은 예약 금액에 추가하지 않습니다."
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT 파일에는 예약된 거래가 포함되지 않습니다."
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "은행 거래 및 연간 합의"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "이 클럽 계정은 이미 존재합니다."
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "클럽 계정 만들기"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "클럽 계좌 추가"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "거래 세부 사항 페이지에서 분할 거래를 편집합니다."
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "빠른 배정을 사용하여 분류된 은행 거래"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "분류된 거래 : %(count)s"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "현재의 임무는 유지되었습니다 : %(count)s."
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "파일이 텅 비거나 너무 크다."
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "은행 수입 예비 창출"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "이 파일은 이미 업로드되었습니다.당신은 그것의 기존 수입을 검토 할 수 있습니다."
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "은행 수출 업로드"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "사용 가능한 경우 예약된 거래의 CAMT V8 XML 수출을 선택합니다. CSV-CAMT V2/V8 및 CSV-MT940을 가져올 수 있습니다. 그 열을 맵링함으로써."
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "이 파일은 이미 수입되었습니다."
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "은행 정보 가져오기 열 매핑 확인"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "미리 확인한 거래를 가져오고 싶다는 것을 확인하십시오."
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "CSV 열 매핑을 먼저 확인하세요."
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "미리보기 내용이 변경되었습니다. 확인하고 다시 확인하십시오."
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "은행 거래 수입"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "수입된 거래: %(count)s.수입된 거리: %(skipped)s 가능한 복제"
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "은행 수입 검토"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "원래 은행 수출 다운로드"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "이 카테고리는 이미 존재한다."
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "은행의 변화"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "은행의 창조된"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "은행 분류"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "규칙은 정확히 하나의 범주와 상대방의 IBAN 또는 신용인 ID가 필요합니다."
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "이 규칙에 대한 추가 텍스트는 이 거래에 나타나야합니다."
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "은행 거래 분류 및 규칙 창조"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "은행 거래 분류"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "할당 완료."
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "은행 거래 분류"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "은행의 규칙을 허용하는"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "은행 장애 규칙"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "연간 은행의 균형을 기록"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "연간 합의 %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "규칙은 IBAN 또는 신용인 ID, 거래 방향 및 지정된 설명과 일치합니다."
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "여러 규칙은 다른 범주를 제안합니다.수동으로 범주를 선택합니다."
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "수입하거나 각각의 가능한 복제물을 놓치거나 선택하십시오."
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "적어도 한 가지 범주를 지정하십시오."
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "이 클럽은 다른 클럽에 속한다."
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "분할 금액은 은행 거래의 정확한 금액에 추가해야합니다."
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "분할 금액은 은행 거래와 동일한 표시가 있어야하며 0이 될 수 없습니다."
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr}년 회원비"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"{mitglied} 회원님께,\n"
+"\n"
+"{jahr}년도 회비 {betrag}을 납부해 주시기 바랍니다.\n"
+"\n"
+"회비 종류: {beitragsart}\n"
+"회원 번호: {mitgliedsnummer}\n"
+"납부 기한: {faelligkeit}\n"
+"\n"
+"저희 클럽을 응원해 주셔서 감사합니다."
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"좋은 시선을 보며,\n"
+"이사회"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "계정 이름"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "블루"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "녹색"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "청록색"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "푸르트"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "핑크색"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "오렌지"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "빨간색"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "그레이"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "색상"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "자신의 계좌 간의 전송"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "출금"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "입금"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "문서 : %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "기초 잔액"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "균형을 닫는 말에 대하여"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "흥미로운"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "수취인 / 결제 참조"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "배정"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "클럽"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "액션"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "형식"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "거래"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "패턴"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "유효한 때까지"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "균형"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "노트"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "연간 합의 %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "단지 부여되지 않은 거래"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "필터"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "조정 %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "선택된 거래"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "한 범주를 선택하십시오 ..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "선택한 모든 분들께 주어져"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s 선택"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "보존을 위한 임무..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "할당을 저장할 수 없습니다."
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "저장에 실패했습니다. 페이지를 다시 로드하고 할당 상태를 확인하십시오."
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "이 페이지에서 모든 거래를 선택합니다."
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "거래 날짜를 선택하십시오 %(booked_on)s for %(amount)s"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "알려지지 않은 반대편"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "거래에 대한 카테고리 날짜 %(booked_on)s for %(amount)s"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "분할 거래"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "분할 / 분할"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "이 선택과 일치하는 거래는 없습니다."
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "페이지 %(number)s 의 %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "배정 규칙"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "규칙은 카테고리를 제안합니다.존재하는 임무는 유지됩니다."
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "· 창조 %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "활성화"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "거래를 분류할 때, 향후 거래에 사용할 규칙을 저장할 수 있습니다."
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "금융 관리"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "유용성, 기부 및 기타 클럽 거래에 대한 카테고리."
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "당신의 카테고리"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "색상은 한눈에 작업을 인식하는 데 도움이됩니다."
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "수입 및 지출"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "첫 번째 카테고리를 만들기"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "예를 들어, \"전기 요금\" 또는 \"회비\"를 추가합니다."
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "에디트 카테고리"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "새로운 카테고리"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "이름, 색상 및 목적을 업데이트합니다."
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "설명적인 이름은 거래를 분류하기 쉽습니다."
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "변경 사항 저장"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "분류 만들기"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "예비 보기 준비"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "계좌 만들기"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "수입 은행 보고서, 거래 분류 및 합의 균형."
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "클럽 은행 계좌"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "오픈 거래"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "먼저 IBAN을 사용하여 클럽 계정을 만들고 은행 수출을 업로드할 수 있습니다."
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "최근의 수입"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "아직 은행 수출은 업로드되지 않았습니다."
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "원본 파일 다운로드"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "완전한 수입"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "수입된 거래: %(imported_count)s.수입된 거리: %(skipped_count)s 가능한 복제"
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "거래 보기"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1) CSV 콜럼"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "제안된 열과 십자 분리기를 검토합니다.실종된 통화는 %(currency)s로 지정됩니다."
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "콜럼 맵링 및 원본 사전 보기"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "열(column) 매핑 검토 및 저장"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "거래를 검토"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "발견된 거래 수: %(count)s건. 미리보기에는 처음 200건의 거래가 표시됩니다. 모두 확인된 거래는 가져옵니다."
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMT 성명서의 균형"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "기말 잔액"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "%(date)s에: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "이 균형은 개별 보고서에 적용됩니다.년간 균형을 별도로 기록합니다."
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "가능성 복제"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "거래는 파일에 여러 번 나타납니다."
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "제안 : %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "가능한 복제물 해결"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "이러한 항목은 이미 가져온 거래와 유사합니다. 또한 실제 반복 결제일 수도 있습니다."
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "롤 %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "행동을 선택하라"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "현재 위치 - 스키"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "분리된 거래 - 수입"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "나는 계좌, 금액 및 예보를 검토하고 이러한 거래를 수입하고 싶습니다."
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "수입 거래"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "은행 계좌 관리"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "은행 거래"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "분류 목록"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "대회 IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "기산일"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "원래 은행 수출"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "분류 및 분할 금액"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "거래를 여러 범주로 분할할 수 있습니다. 총액은 %(amount)s %(currency)s와 같아야 합니다. 추가 분할을 추가하려면, 해당 행을 채우고 저장합니다."
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "제안 : %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "헌신자 %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "할당 저장"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "새로운 카테고리를 만들기"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · 기장일 기준"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "수입된 거래"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "전송을 포함한 영향"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "출력, 전송 포함"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "부여되지 않은 거래"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "가져온 거래의 기장일 범위: %(booked_on)s ~ %(other_booked_on)s."
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "합의는 숫자가 동의하는지 확인합니다.전체성을 확인하고, 서류를 지원하고, 다른 계좌와 작은 현금을 별도로 확인합니다."
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "개방 균형: %(opening_balance)s %(currency)s · 계산된 폐쇄 균형 : %(expected)s %(currency)s · 발표에 따라 폐쇄 율 : %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "차이점 : %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "계좌를 조화시키기 위해 열기 및 닫기 균형을 입력합니다."
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "- 비공개 거래에 대한 검토"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "전체 분류에 따라"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "자신의 계정 간의 전송 - 개별적으로 검토"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "아직까지 거래가 분류되지 않았습니다."
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "은행 보고서에 대한 균형"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "잔액 저장 및 일치"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "시스템 설정 따르기"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "⁇ 에 따라"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "가상"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "순서:"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "상승"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "내려오는"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "정렬"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "회비 안내 %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "회원비"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "납부 기한 %(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA 직접 입금 사전 통지: 우리는 %(iban)s 계정에서 %(date)s에 %(amount)s를 수집 할 것입니다, %(debtor)s에 의해 유지됩니다."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "제발 전송 %(amount)s 에 의해 %(date)s 에:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "회원비 안내. 부가가치세는 별도 표시되지 않음."
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · 회원비"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "페이지 %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "수출 %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "초청"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "패스키"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "은행 수입"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "연간의 조화"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "서버 관리자가 다중 인증을 재설정"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "설치 완료"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "샘플 데이터 만들기"

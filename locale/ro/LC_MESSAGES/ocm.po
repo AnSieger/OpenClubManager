@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 0 || n != 1 && n % 100 >= 1 && n % 100 <= 19 ? 1 : 2);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Introduceți o valoare."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Introduceți o singură linie fără caracteruri de control."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Intrarea configurării invaliată."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Instalarea, backup sau actualizarea este deja în curs de desfășurare."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Este necesar Python 3.9 sau mai recent."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Instalare Docker cu Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "Instalare age. Pe Debian sau Ubuntu, rulați %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s este lipsit. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Lipsește Docker Compose. Instalează Compose 2.24.4 sau o versiune mai nouă."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 sau mai recent este necesar."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Nu poți ajunge la Docker.Răspundeți Docker și verifica permisiunile utilizatorului."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Configurația lipsește sau nu este validă. Rulează %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Directory pentru backup zilnic (o unitate de backup montată este suportată și)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Aveți deja o cheie age publică pentru backup?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Cheia publică ( age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Cheia age publică este invalidă."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "După configurare, păstrează cheia de recuperare pe un dispozitiv separat."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Directory pentru kitul de recuperare (fișierele existente sunt păstrate)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Fișierul cheii de recuperare existente are permisiuni nesigure. Nu s-a modificat niciun fișier."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Reutilizarea cheii de recuperare existente."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Nu a putut genera cheia de recuperare."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Nu pot citi cheia publică."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager Recupere\n"
+"\n"
+"Copiați întregul director al acestui dispozitiv separat și stochează-l în siguranță.\n"
+"Apoi scoateţi cheia privată de la serverul de producţie.\n"
+"Aveți nevoie de %(key_file)s pentru a decrifica copia de rezervă.\n"
+"\n"
+"De asemenea, copiati directorii complete de backup pe un dispozitiv separat.\n"
+"Din directorul proiectului, rulați %(check_command)s\n"
+"Dacă serverul este pierdut, rulați acest lucru pe o nouă instalare: %(restore_command)s\n"
+"Vedeți %(install_doc)s și %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Kit de recuperare: %(folder)s\n"
+"Primarul public de backup: %(recipient)s\n"
+"Salvarea este acum separat. cheia privată nu este stocată în configurația de producție."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Domeniul clubului (omit %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP server pentru e-mailul de ieșire"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "Portul SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Utilizează furnizorul dvs. TLS implicit (de obicei pe portul 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "Numele de utilizator SMTP (lace gol pentru un relay autorizat)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "Parola SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Adresa de e-mail"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Verificați detaliile și încercați din nou."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Metadate de eliberare invalide."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Este necesară o imagine de lansare cu %(digest)s de imagini."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Domeniu nu rezolvă încă în DNS.Examinarea înregistrărilor DNS pe acest server și încercați din nou."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s este deja în utilizare. Verificați serverul web existent înainte de instalare."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Mai puțin de 1 GiB de spațiu liber. Creați spațiu pentru imagini și date."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Numele clubului"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Numele tău"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Administrare"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Adresa de email administratorului"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Introduceți o adresă de e-mail valabilă și nume mai scurte."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Setarea este deja completă. Nu va fi creat un nou link de setare."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Deschideți acest link de utilizare unică în termen de o oră:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Selectaţi parola şi activaţi autentificarea cu două factori. apoi rulaţi %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Nu pot citi starea de configurare."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Vastorul necesită un terminal interactiv. rulați direct %(command)s."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"Setarea OpenClubManager\n"
+"Aveți nevoie de un domeniu care să apere la acest server și porturile 80 și 443 accesibile de pe Internet."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Reutilizarea configurării existente de producție."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Lipsește configurația de producție a acestei instalări. Restaureaz-o dintr-o copie de rezervă. Nu s-au generat chei noi."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Nu puteam să inspecționez volumul Docker."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Datele de producție există deja, dar configurația ei lipsește. rulați %(restore_command)s pe un nou server."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Instalația existentă utilizează o imagine diferită. Pentru a schimba versiunile, utilizați %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Descărcarea imagini de lansare și serviciile de pornire ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Instalarea din sursa: construirea aplicației și de lansare a serviciilor ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Verificarea accesului public HTTPS ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Prima copie de rezervă criptată creată: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Planul de rezervare automată zilnică la 03:15 (requeră sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Încă nu sunt programate copii de rezervă automată. pe Linux, rulați %(schedule_command)s. Pe alte sisteme, programarea %(backup_command)s în programatorul de sarcini."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Această instalare a fost deja configurată: %(scheme)s%(domain)s\n"
+"RăspundețiȘtergereRăspundeţiȘtergereAdăugați-vă la articolul %(check_command)s"
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Calea invalidă a programatorului de sarcini."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Programarea automată necesită Linux cu systemd. Adăugați %(backup_command)s în programatorul de sarcini al acestui sistem."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Contul de serviciu nu poate fi utilizat cu systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Un alt serviciu de backup OpenClubManager este deja instalat. Verificați programul existent. Nu va fi supraescris."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Nu puteam să instalăm timerul de backup."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Nu s-a putut reîncărca systemd."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Nu puteam activa Timer de backup."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "De asemenea, sunt activate copiile de backup complet pentru stocarea separată."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Această imagine de lansare este deja configurată. rulați %(check_command)s pentru a verifica instalarea."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Verificarea backup-ului și testarea recuperării înainte de actualizare ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Drumul către cheia privată de recuperare pe stocare separată sau montată"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Nu puteam descărca imaginea de lansare. Instalația rulează a fost păstrată."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Actualizarea a eşuat după ce a început. Backup: %(snapshot)s. Configurația anterioară: %(config)s. Migrațiile bazelor de date pot fi deja rulează. Recuperarea la o nouă instalare folosind %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Actualizarea completă. HTTPS, autentificarea multifactoră și datele au fost verificate."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Cheia de recuperare trebuie să fie un fișier regulat cu permisiuni 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Nu puteam decriptarea configurării de backup."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Configurarea de backup este prea mare."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Configurarea de backup invalidă."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Imaginea de bază de date invaliată."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "Funcționarul de e-mail este deja activat."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "O copie de rezervă mai veche poate încă lista factura ca încasată chiar dacă au fost deja trimise. Comparați rândul cu înregistrările de livrare SMTP mai întâi. vezi %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Ați verificat rândul și doriți să activați lucrătorul de e-mail acum?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Email-ul este activat."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Recuperarea necesită un nou director al instalării fără configurare. Instalările existente sunt păstrate."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Volumul de producție există deja. Recuperarea pe un nou server."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Baza de date în care se face restaurarea nu este goală."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Nu puteam restabili întreaga bază de date."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Nu puteam determina destinatarul de backup."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Recuperarea completă. Punctarea DNS pe acest server. Lucrătorul de e-mail este întrerupt. Comparați rândul cu înregistrările de livrare SMTP, apoi rulați %(mailer_command)s, %(check_command)s, și %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Recuperarea a eşuat. ținta a fost oprită și copia de rezervă a fost păstrată. Utilizați un nou server pentru a încerca din nou."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Instalarea și operarea OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Începeți setarea ghidată sau reîntoarceți o instalare întreruptă"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Imaginea de publicare a fost fixată cu %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Verificați serviciile, HTTPS și backup-urile"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Executați toate controlurile de pregătire pentru producție"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Înlocuiți un link de configurare expirat înainte de a fi completat setarea inițială"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Creați o copie de rezervă criptată"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Activarea timerului zilnic de backup pe Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Reînnoiți lucrătorul de e-mail după recuperare și verificarea livrării"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Trimite un e-mail de test la propria caseta de contact"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Instalarea unei imagini de lansare după backup și testarea recuperării"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Recuperarea pe un nou server"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Testarea unei copii de rezervă folosind resurse izolate"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Serverul SMTP a acceptat e-mailul de testare. Verificați cutia de intrare."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "Lucrătorul de e-mail este suspendat după recuperare. După verificarea livrărilor, rulați %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Verifica livrările de e-mail și permite lucrătorului de e-post să completeze verificarea pregătirii de producție."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Servicii, HTTPS și backup-uri sunt sănătoase: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Timerul de backup zilnic este configurat."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Timerul zilnic de backup nu este configurat încă."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Verificările de pregătire pentru producție sunt incomplete. Revizuirea mesajelor de mai sus."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "Operațiunea anulată, instrumentul nu este disponibil sau fișierul inaccesibil. Verificați starea și configurația. Folosiți %(install_command)s pentru a reia o instalare întreruptă."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Nu sunt permise marcajele de extindere variabile și de citate valabile."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Secvența de scapă invaliată în configurația de producție."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Configurarea conține intrări necunoscute, duplicate sau valabile."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Caracterele de extindere și control variabile nu sunt permise în configurația de producție."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Introduceți un domeniu valabil fără protocol, port sau cale."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Introduceți domeniu real de producție în loc de un domeniu demo sau de exemplu."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Se necesită cheile de instalare aleatorie. Foloseste %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Hostul SMTP nu este configurat."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Portul SMTP invalid."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Activă exact un singur mod de criptare SMTP: STARTTLS sau SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Introduceți o adresă valabilă de trimitere pentru SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Numele de utilizator și parola SMTP trebuie să fie setate împreună."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Referință de imagine de container invaliabil."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Configurarea de producție trebuie să fie un fișier regulat deținut de utilizatorul actual cu permisiuni 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "Fișierul de configurare a producției este prea mare."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Configurația de producție este lipsită sau necitabilă. Creați și completați %(config)s separat."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Directoryul de backup sau raport trebuie să fie deținut de utilizatorul actual și să aibă permisiuni 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Folosește un nume dedicat proiect de producție în formularul %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Operația Docker %(command)s a eşuat. Verificați serverul pentru detalii. Valorile de configurare nu sunt imprimate."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Configurarea Docker Compose invalidă."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Servicii de producție neașteptate."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Modul de debug sau autentificarea obligatorie multifactor este configurată în mod nesigur."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker este configurat cu diferite chei de instalare."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "Setările HTTPS și domenii nu se potrivesc."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Izolarea aplicației, izolația de bază de date sau permisiunile containerelor sunt nesigure."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Lucrătorul de e-mail este nesigur sau configurarea sa nu corespunde."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Datele de bază de producție nu trebuie inițializate folosind rolul demo sau aplicare."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL trebuie să necesite SCRAM pentru autentificarea rețelei."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Volumul de producție nu trebuie să utilizeze volume demo externe."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Aplicația și baza de date trebuie să fie rulați pentru a crea o copie de rezervă."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Nu puteam identifica imaginea containerului."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Nu puteam identifica referințele imaginii de publicare."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Nu puteam verifica configurarea instalării."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Contejnerul de rulare și configurația de producție folosesc diferite chei. Nu poate fi creat o copie de rezervă utilizabilă."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Gazda trebuie să aibă age instalat."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Furnizați o cheie age publică de destinatar."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Copia de backup a bazei de date criptată a eşuat."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Nu puteți criptarea configurării instalării."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Copie de rezervă completă: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Copia de rezervă este incomplete sau sumele de verificare nu corespund."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "O imagine de backup construită local lipsește. Importați imagini salvate folosind %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Nu puteam descărca o imagine de backup."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Imaginea de backup nu se potrivește. Folosește aceeași arhitectura serverului și imagini salvate."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Furnizați o cheie age privată cu permisiunile 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Configurarea back-up este prea mare."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Nu puteam decriptarea configurării backup-up."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Testul de recuperare a eşuat: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Proiectul de testare temporară este deja în funcție."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Destinația restaurării nu este goală."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Recuperarea sau decriptarea bazei de date a eşuat."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Recuperarea, migrațiile, autentificarea multifactoră și decriptarea trecută în proiectul de testare izolat."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "HTTPS, certificatul sau verificarea de sănătate externă au eşuat."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Cel puțin un container de producție este lipsit sau nesănătoasă."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Nu a fost găsit o copie de backup completă criptată."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Invalide de backup timestamp."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Ultimul backup complet este prea vechi sau semnul de timp este invalid."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Adresa de e-mail a destinatarului avertizare invalidă."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: verificarea sănătății a eşuat"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Un container, o copie de rezervă sau HTTPS verifica a eşuat. Revizuirea jurnalelor locale de producție. Acest mesaj nu conține date de membru sau credențe."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Nu puteți trimite alertarea prin SMTP. Verificați jurnalele locale."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Operațiuni de producție pentru OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Configurarea de producție a fost verificată: volume dedicate, modul de debug off, autentificare multi-factoră la activare și SMTP cu TLS. Nu au fost lansate servicii."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Acțiuni Compose permise: %(commands)s. Volumele nu sunt șterse automat."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Un test de recuperare cu succes utilizând această cheie de instalare este necesar în ultimele șapte zile."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Verificarea producției a trecut pentru HTTPS, conturi, backup și verificarea recuperării. De asemenea, verificați livrarea SMTP și obțineți o revizuire externă de securitate."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Containerii, backup-urile și HTTPS sunt sănătoase."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Instrumentul de operațiuni nu este disponibil sau nu a putut accesa un fișier."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "Utilizare: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Argumente poziționale"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Argumente opționale"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Opțiuni"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Subcomandă"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "afișează acest mesaj de ajutor și ieșire"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "argumente %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Argumente necunoscute: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Sunt necesare următoarele argumente: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Se așteaptă un argument"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "opțiune ambiguă: %(option)s ar putea coincide cu %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "ignorat explicit argument %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "valabil %(type)s valoarea: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "opțiune invalidă: %(value)r (alese din %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "parser necunoscut %(parser_name)r (alegere: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: eroare: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Da"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Nu"

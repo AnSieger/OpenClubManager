@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Skriv inn en verdi."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Skriv inn en enkelt linje uten kontrolltegn."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Invalid konfigurasjonsinnføring."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "En installasjon, sikkerhetskopi eller oppdatering er allerede i gang."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 eller nyere er nødvendig."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Installer Docker med Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "Installer age. Kjør %(command)s på Debian eller Ubuntu."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s er savnet. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Docker Compose mangler. Installer Compose 2.24.4 eller nyere."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 eller nyere er nødvendig."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Kan ikke nå Docker.Start Docker og sjekk brukerens tillatelser."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Konfigurasjonen mangler eller er ugyldig. Kjør %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Katalog for daglig sikkerhetskopi (en montert sikkerhetskopieringstasjon støttes også)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Har du allerede en offentlig age-nøkkel for sikkerhetskopiering?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Offentlig nøkkel (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Den offentlige age-nøkkelen er ugyldig."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Oppbevar gjenopprettingsnøkkelen på en separat enhet etter oppsettet."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Katalog for gjenopprettingssettet (gjennom eksisterende filer er lagret)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Den eksisterende gjenopprettingsnøkkelen har usikre filrettigheter. Ingen filer er endret."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Gjenbruk av eksisterende gjenopprettingnøkkel."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Kan ikke generere gjenopprettingnøkkelen."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Jeg kunne ikke lese den offentlige nøkkel."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"OpenClubManager gjenoppretting\n"
+"\n"
+"Kopier hele katalogen til en separat enhet og lagre den sikkert.\n"
+"Fjern den private nøkkel fra produksjonsserveren.\n"
+"Du trenger %(key_file)s for å dekryptere sikkerhetskopieringene dine.\n"
+"\n"
+"Kopierer også fullstendig sikkerhetskopi kataloger til en separat enhet.\n"
+"Fra prosjektkatalogen, kjøre %(check_command)s\n"
+"Hvis serveren er tapt, kjør dette på en ny installasjon: %(restore_command)s\n"
+"Se %(install_doc)s og %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Recovery kit: %(folder)s\n"
+"Offentlig sikkerhetskopi mottaker: %(recipient)s\n"
+"Lagre det separat nå. Privatnøkkelen lagres ikke i produksjonskonfigurasjonen."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Klubbdomene (fra %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "SMTP server for utgående e-post"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "SMTP port"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Bruker leverandøren din implicit TLS (vanligvis på port 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "SMTP brukernavn (lat tom for en autorisert relay)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "SMTP passord"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Senderen e-postadresse"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Sjekk detaljene og prøv igjen."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Invalidert frigjøring av metadata."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Et bilde med %(digest)s er nødvendig."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Domenen løser ikke i DNS ennå. Skriv inn DNS-opptakene til denne serveren og prøv igjen."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s er allerede i bruk. Sjekk eksisterende webserver før installasjon."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Mindre enn 1 GiB fri plass. Lag plass til bilder og data."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Klubbens navn"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Ditt første navn"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Administrasjon"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Administratorens e-postadresse"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Skriv inn en gyldig e-postadresse og kortere navn."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Innstillingen er allerede ferdig. Ingen ny konfigurasjonslink vil bli opprettet."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Åpne denne lenken for enkeltbruk innen en time:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Velg passordet ditt og aktiver tofaktor autentifikasjon. %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Kan ikke lese status."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Veilederen krever en interaktiv terminal. Kjør %(command)s direkte."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"Opprett OpenClubManager\n"
+"Du trenger et domene som peker på denne serveren og portene 80 og 443 tilgjengelig fra Internett."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Gjennomføre eksisterende produksjonskonfigurasjon."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Produksjonskonfigurasjonen for denne installasjonen mangler. Gjenopprett den fra en sikkerhetskopi. Ingen nye nøkler er generert."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Kan ikke sjekke Docker-volumene"
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Produksjonsdata eksisterer allerede, men konfigurasjonen mangler. Kjør %(restore_command)s på en ny server."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Den eksisterende installasjonen bruker et annet bilde. For å endre versjoner, bruk %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Last ned utgivelsesbilder og start tjenester ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Installasjon fra kilden: bygge applikasjonen og start tjenester ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Sjekk offentlig HTTPS tilgang ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Første kryptert sikkerhetskopi opprettet: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Planlegge en automatisk daglig sikkerhetskopi kl. 03:15 (krever sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "På Linux kjører %(schedule_command)s. På andre systemer, planlegge %(backup_command)s i oppgavegraderen."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Denne installasjonen er allerede satt opp: %(scheme)s%(domain)s\n"
+"Kjør %(check_command)s for å sjekke det."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Invaliditet for oppgavebestemmelsen."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Automatisk planlegging krever Linux med systemd. Legg til %(backup_command)s i denne oppgavegraderen."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Servicekontoen kan ikke brukes med Systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "En annen OpenClubManager sikkerhetskopistjeneste er allerede installert. Sjekk den eksisterende tidsplanen. Det vil ikke bli overskrevet."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Kan ikke installere backup timer."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Kunne ikke laste inn systemd på nytt."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Kan ikke aktiveres backup timer."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "Daglige sikkerhetskopier er aktivert. Også kopierer fullstendig sikkerhetskopi kataloger for separat lagring."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Dette utgivelsesbilden er allerede konfigurert. Kjør %(check_command)s for å bekrefte installasjonen."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Sjekk sikkerhetskopi og testing gjenoppretting før oppdateringen ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Veien til den private gjenopprettingnøkkelen på separate eller montert lagring"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Kan ikke laste ned utgivelsesbilden. Den kjørende installasjonen ble bevart."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Oppdateringen mislyktes etter at den hadde startet. Backup: %(snapshot)s. Forrige konfigurasjon: %(config)s. Databasemigrasjoner kan allerede ha kjørt. Gjenopprette til en ny installasjon ved hjelp av %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Oppdatering fullstendig. HTTPS, multi-factor autentisering og data ble sjekket."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Gjenopprettingnøkkelen må være en vanlig fil med tillatelser 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Kan ikke dekryptere sikkerhetskopieringen."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Backup konfigurasjonen er for stor."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Invalid sikkerhetskopiering konfigurasjon."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Invalid database bilde."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "E-postarbeideren er allerede aktivert."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "En eldre sikkerhetskopi kan fortsatt liste fakturaer som strikkede selv om de allerede er sendt. Sammenlign strikkene med SMTP-leveransene først. Se %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Har du sjekket ringen og ønsker å aktivere e-postarbeideren nå?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "E-postarbeider er aktivert"
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Gjenoppretting krever en ny installasjonsdirekker uten konfigurasjon. eksisterende installasjoner bevares."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Produksjonsvolumet eksisterer allerede. gjenopprette på en ny server."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Databasen det skal gjenopprettes til, er ikke tom."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Kan ikke gjenopprette hele databasen."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Kan ikke bestemme mottakeren av sikkerhetskopi."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Gjenoppretting fullført. Poeng DNS til denne serveren. E-postarbeideren er pause. Sammenlign raden med SMTP leveringsopplysninger, kjør deretter %(mailer_command)s, %(check_command)s, og %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Gjenoppretting mislyktes. målet ble stoppet og sikkerhetskopien ble bevaret. Bruk en ny server for å prøve igjen."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Installere og kjøre OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Start guidet installasjon eller gjenopprette en avbrutt installasjon"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Publisert utgivelsesbilde festet med %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Sjekk tjenester, HTTPS og sikkerhetskopier"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Gjør alle produksjonsberedskap sjekker"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Erstat en utløpende konfigurasjonslink før den opprinnelige installasjonen er ferdig"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Lag en kryptert sikkerhetskopi"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Aktiver daglig sikkerhetskopi timer på Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Oppdater e-postarbeideren etter gjenoppretting og leveringskontroll"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Send en test e-post til din egen innbokse"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Installere et utgivelsesbilde etter sikkerhetskopi og testing av gjenoppretting"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Gjenopprette på en ny server"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Test en sikkerhetskopi ved hjelp av isolerte ressurser"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "SMTP-serveren aksepterte test e-post. Sjekk innboksen din."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "E-postarbeideren er pause etter gjenoppretting. Etter å ha verifisert leveranser, kjøre %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Kontrollere e-postleveranser og tillate e-postarbeideren å fullføre produksjonsberedskapskontrollen."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Tjenester, HTTPS og sikkerhetskopier er sunne: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Den daglige backup timer er konfigurert."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Daglig backup timer er ikke konfigurert ennå."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Produksjonsberedskap sjekker er ufullstendig. Se meldingene ovenfor."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "Operasjon kansellert, verktøyet ikke tilgjengelig, eller filen er utilgjengelig. Sjekk status og konfigurasjon. Bruk %(install_command)s for å gjenopprette en avbrutt installasjon."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Variabel utvidelse og ugyldige sitatmerker er ikke tillatt."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Invalid avløpssekvens i produksjonskonfigurasjonen."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Konfigurasjonen inneholder ukjente, duplikerte eller ugyldige poster."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Variable utvidelse og kontrolltegn er ikke tillatt i produksjonskonfigurasjonen."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Skriv inn et gyldig domene uten protokoll, port eller vei."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Skriv inn ditt faktiske produksjonsdomene i stedet for et demo- eller eksempeldomene."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Tilfeldig installasjonsnøkler kreves. Bruk %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "SMTP-verten er ikke konfigurert."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Invalid SMTP-port"
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Aktiver nøyaktig én SMTP-krypteringstilstand: STARTTLS eller SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Skriv inn en gyldig sendingsadresse for SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "SMTP-brukernavn og passord må settes sammen."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Invalid beholder bilde referanse."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Produksjonskonfigurasjonen må være en vanlig fil eid av den nåværende brukeren med tillatelser 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "Produksjonskonfigurasjonsfilen er for stor."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Produksjonskonfigurasjonen er savnet eller ikke leselig. Lag og fylle ut %(config)s separat."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Backup- eller rapporten katalogen må eie den nåværende brukeren og ha 700 tillatelser."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Bruk et dedikert produksjonsprosjekt navn i skjemaet %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Docker-operasjon %(command)s mislyktes. Sjekk serveren for detaljer. Konfigurasjonsverdier er ikke utskrevet."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Invalid Docker Compose konfigurasjon."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Uventede produksjonstjenester."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Debug-modus eller obligatorisk multi-factor autentisering er konfigurert usikker."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker er konfigurert med forskjellige installasjonsnøkler."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "HTTPS og domenenesystemer er ikke matchende."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Applikasjon isolasjon, database isolasjon eller container tillatelser er usikre."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "E-postarbeideren er usikker eller konfigurasjonen er ikke matchet."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Produksjonsdatabasen må ikke initialiseres ved hjelp av demo- eller applikasjonens rolle."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL må kreve SCRAM for nettverksautentisering."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Produksjonsvolumene må ikke bruke eksterne demovolummer."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Programmet og databasen må kjøre for å opprette en sikkerhetskopi."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Kan ikke identifisere beholderens bilde."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Kan ikke identifisere utgivelsesbilde referanser."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Kan ikke kontrollere konfigurasjonen av installasjonen."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Den kjøre beholderen og produksjonskonfigurasjonen bruker forskjellige nøkler. En brukbar sikkerhetskopi kan ikke opprettes."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Verten må ha age installert."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Oppgi en offentlig age-mottaker-nøkkel."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Kryptert database sikkerhetskopiering mislyktes."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Kan ikke kryptere installasjonskonfigurasjonen."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Kryptert sikkerhetskopi fullstendig: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Backup er ufullstendig eller sjekklummen stemmer ikke over."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Et lokalt bygget sikkerhetskopi bilde mangler.Importere lagrede bilder ved hjelp av %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Kan ikke laste ned et sikkerhetskopi bilde."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Backup-bildet matcher ikke. Bruk samme serverarkitektur og de lagrede bildene."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Oppgi en privat age-nøkkel med tillatelser 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Backup-konfigurasjonen er for stor."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Kan ikke dekryptere backup-up konfigurasjonen."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Recovery test mislyktes: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Produsenten for midlertidig testing er allerede i bruk."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Målet for gjenopprettingen er ikke tomt."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Databasebestilling eller dekryptering mislykkes."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Gjenoppretting, migrasjon, multi-faktor autentisering og dekryptering passerte i det isolerte testprosjektet."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "Den eksterne HTTPS, sertifikat eller helse sjekk mislyktes."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Minst en produksjonsbeholder er savnet eller usunn."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Ingen fullstendig kryptert sikkerhetskopi ble funnet."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Invalid backup timestamp."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Den siste fullstendig sikkerhetskopien er for gammel eller tidsstemplet er ugyldig."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Invalid melding fra mottakeren e-postadresse."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: produksjonshelse sjekk mislyktes"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "En container, sikkerhetskopi eller HTTPS-check mislyktes. Se de lokale produksjonsloggene. Denne meldingen inneholder ingen medlemskapsdata eller godkjenningsdata."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Kan ikke sende meldingen via SMTP. Sjekk lokale logger."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Produksjon av OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Produksjonskonfigurasjon kontrolleret: dedikerte volum, debugmodus off, multi-factor autentisering på, og SMTP med TLS. Ingen tjenester ble startet."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Tillatte Compose-handlinger: %(commands)s. Volumer blir ikke slettet automatisk."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "En vellykket gjenopprettingstest ved hjelp av denne installasjonsnøkkelen er nødvendig innen de siste syv dagene."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Produksjon sjekker passerte for HTTPS, kontoer, sikkerhetskopiering og gjenoppretting verifisering. Også sjekk SMTP levering og få en ekstern sikkerhetskonsultasjon."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Beholdere, sikkerhetskopier og HTTPS er sunne."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Operasjonsverktøyet er ikke tilgjengelig eller en fil kan ikke få tilgang."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "Bruk av: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Posisjonelle argumenter"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Valgfrie argumenter"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Alternativer"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Subkommandørene"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "vise denne hjelpesaken og utgang"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "argument %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Ikke gjenkjent argumenter: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Følgende argumenter kreves: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Forventet et argument"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "tvetydig alternativ: %(option)s kunne matche %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "ignorert eksplicit argument %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "ugyldig %(type)s verdi: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "Valg av ugyldig: %(value)r (vælgt fra %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "ukjent parser %(parser_name)r (valg: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: Feil: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Ja"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Nei"

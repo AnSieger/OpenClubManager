@@ -65,7 +65,7 @@ def finance_settings(request):
 
 @finance_required
 def mandates(request):
-    return render(request,'finance/mandates.html',{'title':'SEPA-Mandate','active':'finance','mandates':SepaMandate.objects.filter(club=request.club).select_related('member')})
+    return render(request,'finance/mandates.html',{'title':gettext_lazy('SEPA-Mandate'),'active':'finance','mandates':SepaMandate.objects.filter(club=request.club).select_related('member')})
 
 
 @finance_required

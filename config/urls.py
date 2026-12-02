@@ -4,6 +4,7 @@ from django.contrib.auth import views as auth_views
 from club import views
 from club import finance_views
 from club import bank_views
+from club import passkey_views
 from club.installation import installation
 
 urlpatterns = [
@@ -12,6 +13,9 @@ urlpatterns = [
     path('', views.dashboard, name='dashboard'),
     path('healthz/', views.health, name='health'),
     path('anmelden/', views.signin, name='login'),
+    path('anmelden/code/', views.signin_otp, name='login_otp'),
+    path('anmelden/passkey/start/', passkey_views.passkey_login_begin, name='passkey_login_begin'),
+    path('anmelden/passkey/bestaetigen/', passkey_views.passkey_login_finish, name='passkey_login_finish'),
     path('abmelden/', views.signout, name='logout'),
     path('beitreten/', views.signup, name='signup'),
     path('passwort/', views.password_reset, name='password_reset'),
@@ -20,6 +24,9 @@ urlpatterns = [
     path('passwort/erledigt/', auth_views.PasswordResetCompleteView.as_view(template_name='auth/reset_complete.html'), name='password_reset_complete'),
     path('konto/', views.account, name='account'),
     path('konto/qr/', views.mfa_qr, name='mfa_qr'),
+    path('konto/passkeys/start/', passkey_views.passkey_register_begin, name='passkey_register_begin'),
+    path('konto/passkeys/bestaetigen/', passkey_views.passkey_register_finish, name='passkey_register_finish'),
+    path('konto/passkeys/<int:pk>/entfernen/', passkey_views.passkey_remove, name='passkey_remove'),
     path('verein-wechseln/', views.clubs, name='clubs'),
     path('verein-wechseln/<uuid:pk>/logo/', views.club_logo, name='club_logo'),
     path('einstellungen/', views.settings_view, name='settings'),

@@ -1,0 +1,3805 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: club/context.py:7 templates/base.html:39
+msgid "Übersicht"
+msgstr "概要"
+
+#: club/context.py:7 club/forms.py:10 club/permissions.py:9 templates/club/dashboard.html:5 templates/club/list.html:7
+msgid "Mitglieder"
+msgstr "会員"
+
+#: club/context.py:7 club/permissions.py:10
+msgid "Familien"
+msgstr "家族"
+
+#: club/context.py:7 club/permissions.py:11 templates/club/list.html:7
+msgid "Gruppen"
+msgstr "グループ"
+
+#: club/context.py:7 club/permissions.py:12
+msgid "Termine"
+msgstr "イベント"
+
+#: club/context.py:7 club/permissions.py:13
+msgid "Vereinsnews"
+msgstr "クラブからのお知らせ"
+
+#: club/context.py:7 club/permissions.py:14
+msgid "Aufgaben"
+msgstr "タスク"
+
+#: club/context.py:7 club/permissions.py:15
+msgid "Dienstpläne"
+msgstr "当番表"
+
+#: club/context.py:7 club/permissions.py:16
+msgid "Protokolle"
+msgstr "議事録一覧"
+
+#: club/context.py:7 club/permissions.py:17
+msgid "Beiträge & Kasse"
+msgstr "会費・会計"
+
+#: club/context.py:9 club/views.py:519 templates/club/birthdays.html:1
+msgid "Geburtstage"
+msgstr "誕生日"
+
+#: club/errors.py:7
+msgid "Zugriff nicht möglich"
+msgstr "アクセス不可"
+
+#: club/errors.py:7
+msgid "Seite nicht gefunden"
+msgstr "ページが見つかりません"
+
+#: club/errors.py:7
+msgid "Vorübergehend nicht verfügbar"
+msgstr "暫定的に利用できない"
+
+#: club/finance_forms.py:21
+msgid "Nur die beschriebenen Platzhalter in {geschweiften Klammern} sind erlaubt. Keine Formatierungen, Attribute oder Code."
+msgstr "{波かっこ}で囲んだ所定のプレースホルダーのみ使用できます。書式指定、属性、コードは使用できません。"
+
+#: club/finance_forms.py:26
+msgid "Vereins-IBAN"
+msgstr "クラブの IBAN"
+
+#: club/finance_forms.py:26
+msgid "Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "保存されたIBANを保持するために空白にする"
+
+#: club/finance_forms.py:40
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben, z. B. DE."
+msgstr "2文字の ISO 国コードを入力してください（例：DE）。"
+
+#: club/finance_forms.py:44
+msgid "Bitte 1–10 Buchstaben, Ziffern oder Bindestriche verwenden."
+msgstr "文字、数字、ヒフェン1～10を用いる。"
+
+#: club/finance_forms.py:57
+msgid "IBAN des Kontoinhabers"
+msgstr "口座名義人の IBAN"
+
+#: club/finance_forms.py:57
+msgid "Beim Anlegen erforderlich. Leer lassen, um die gespeicherte IBAN beizubehalten."
+msgstr "新しい Mandate の作成に必要な項目。空白のままにして、保存された IBAN を保持します。"
+
+#: club/finance_forms.py:58
+msgid "Eine kürzere Vorabfrist wurde mit dem Kontoinhaber vereinbart"
+msgstr "会計所持人とより短い通知期間が合意された。"
+
+#: club/finance_forms.py:70
+msgid "Nur aktivieren, wenn ein gültiges Mandat vorliegt. Das unterschriebene Mandat muss separat aufbewahrt werden."
+msgstr "有効な委任状が存在する場合のみ有効にします。署名された委任状は別途保管してください。"
+
+#: club/finance_forms.py:71
+msgid "Nur ein tatsächliches Bank-Einreichungsdatum eintragen, auch bei Zurückweisung/Rückgabe. Ein XML-Download zählt nicht als Einreichung."
+msgstr "引き落としが拒否された場合や返却された場合も、実際に銀行に提出した日付を入力してください。XML をダウンロードしただけでは提出になりません。"
+
+#: club/finance_forms.py:83
+msgid "Bitte einen zweistelligen ISO-Ländercode eingeben."
+msgstr "2文字のISO国コードを入力します。"
+
+#: club/finance_forms.py:88
+msgid "Das Mandatsdatum darf nicht in der Zukunft liegen."
+msgstr "委任日は未来の日付であってはなりません。"
+
+#: club/finance_forms.py:90
+msgid "Bitte ein Bank-Einreichungsdatum zwischen Mandatsdatum und heute angeben."
+msgstr "委任日と今日の間にある銀行への送金日を入力してください。"
+
+#: club/finance_forms.py:92
+msgid "Bitte die Vereinbarung über eine kürzere Vorabfrist bestätigen."
+msgstr "短縮された通知期間に関する合意を確認してください。"
+
+#: club/finance_forms.py:97
+msgid "Dieses Mandat wird bereits in Schreiben oder Exporten verwendet. Änderungen der Mandatsidentität benötigen einen gesonderten Mandatswechsel und werden hier nicht überschrieben."
+msgstr "この権限は、すでにレターやエクスポートで使用されています。その権限の変更には、別の権限変更プロセスが必要であり、ここでは変更することはできません。"
+
+#: club/finance_forms.py:112
+msgid "Beiträge auswählen"
+msgstr "会費を選択"
+
+#: club/finance_forms.py:118
+msgid "Bitte höchstens 500 Beiträge auswählen."
+msgstr "最大500件の会員費を選択してください。"
+
+#: club/finance_forms.py:123
+msgid "Zahlungsart im Schreiben"
+msgstr "書状内の支払い方法"
+
+#: club/finance_forms.py:123
+msgid "Überweisung"
+msgstr "銀行振込"
+
+#: club/finance_forms.py:123
+msgid "SEPA-Lastschrift / Vorabinformation"
+msgstr "SEPA 直接預金/事前通知"
+
+#: club/finance_forms.py:127
+msgid "E-Mail-Betreff"
+msgstr "メール テーマ"
+
+#: club/finance_forms.py:128
+msgid "Kurzer E-Mail-Text"
+msgstr "短いメールメッセージ"
+
+#: club/finance_forms.py:132
+msgid "Der Betreff darf keine Zeilenumbrüche enthalten."
+msgstr "テーマには線の断片が含まれていない。"
+
+#: club/finance_forms.py:137
+msgid "Bitte höchstens 100 Beiträge pro E-Mail-Versand auswählen."
+msgstr "1回あたりのメール送信で、最大100件の会員費を選択してください。"
+
+#: club/finance_views.py:57
+msgid "Eine bereits verwendete Gläubiger-ID kann nicht überschrieben werden. Ein Gläubigerwechsel benötigt neue Mandate."
+msgstr "既に使用されている債権者識別子は上書きできません。債権者の変更には、新しい承認が必要です。"
+
+#: club/finance_views.py:59
+msgid "Finanzvorlage geändert"
+msgstr "金融モデル更新"
+
+#: club/finance_views.py:60
+msgid "Kontodaten und Briefvorlage gespeichert."
+msgstr "銀行口座情報とテンプレートを保存"
+
+#: club/finance_views.py:62 templates/club/list.html:4 templates/finance/settings.html:4
+msgid "Kontodaten & Briefvorlage"
+msgstr "銀行情報&手紙テンプレート"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat geändert"
+msgstr "SEPA指示書を更新"
+
+#: club/finance_views.py:77
+msgid "SEPA-Mandat erfasst"
+msgstr "SEPA指示書が記録されました"
+
+#: club/finance_views.py:78
+msgid "SEPA-Mandat gespeichert."
+msgstr "SEPA指示書を保存"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat bearbeiten"
+msgstr "SEPA指示書を編集"
+
+#: club/finance_views.py:80
+msgid "SEPA-Mandat anlegen"
+msgstr "SEPA指示書を作成"
+
+#: club/finance_views.py:100 club/finance_views.py:140
+msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
+msgstr "選択した会員費には、別の支払い方法を示す書類がすでにあります。元の支払い方法を選択してください。"
+
+#: club/finance_views.py:102 club/finance_views.py:142
+msgid "Vorschau"
+msgstr "プレビュー"
+
+#: club/finance_views.py:107
+msgid "Beitragsschreiben erzeugt"
+msgstr "会費に関する書類が生成されました"
+
+#: club/finance_views.py:112 templates/club/list.html:3
+msgid "Rechnung erzeugen"
+msgstr "請求書を作成"
+
+#: club/finance_views.py:121
+msgid "Dein Mitgliedsbeitrag"
+msgstr "メンバーシップ料金"
+
+#: club/finance_views.py:122
+msgid ""
+"Guten Tag,\n"
+"\n"
+"im Anhang findest du dein Beitragsschreiben. Vielen Dank für deine Unterstützung unseres Vereins.\n"
+"\n"
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"こんにちは、\n"
+"\n"
+"お支払いいただく会費の請求書を添付しました。クラブへのご支援ありがとうございます。\n"
+"\n"
+"敬具、\n"
+"理事会"
+
+#: club/finance_views.py:132
+msgid "Bezahlte Beiträge können nicht versandt werden."
+msgstr "支払い済みの会費については、会費通知メールを送信できません。"
+
+#: club/finance_views.py:137
+msgid "Für einen ausgewählten Beitrag wurde bereits ein E-Mail-Versand angelegt. Bitte den Status im Schreibenarchiv prüfen."
+msgstr "選択した会員費に対して、すでにメールでの通知が設定されています。その状況は、書類アーカイブで確認してください。"
+
+#: club/finance_views.py:146
+msgid "Bitte den Versand an die angezeigten Empfänger bestätigen."
+msgstr "記載された宛先に送信したことを確認してください。"
+
+#: club/finance_views.py:150
+msgid "Die Beitrags-E-Mails wurden zum Versand vorgemerkt. Den Status findest du im Schreibenarchiv."
+msgstr "会費に関するメールはキューに入れられています。詳細については、メールアーカイブをご確認ください。"
+
+#: club/finance_views.py:155 templates/club/list.html:3
+msgid "Rechnungen per E-Mail"
+msgstr "メールによる請求書"
+
+#: club/finance_views.py:165
+msgid "Dieser Versandauftrag kann nicht erneut vorgemerkt werden."
+msgstr "この配達は再度返却することはできません。"
+
+#: club/finance_views.py:167
+msgid "Bitte die erneute Zustellung bestätigen. Bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "もう一度送信することを確認してください。 配送状況が不明な場合は、重複したメールが送信される可能性があります。"
+
+#: club/finance_views.py:173
+msgid "Beitrags-E-Mail erneut vorgemerkt"
+msgstr "会費のメールがキューに追加されました。"
+
+#: club/finance_views.py:174
+msgid "Der Versandauftrag wurde erneut vorgemerkt."
+msgstr "配達は再び延期されました。"
+
+#: club/finance_views.py:180 templates/finance/archive.html:4
+msgid "Schreiben & SEPA-Exporte"
+msgstr "書籍&SEPA 輸出"
+
+#: club/finance_views.py:188
+msgid "Beitragsschreiben heruntergeladen"
+msgstr "会費に関する書類をダウンロード"
+
+#: club/finance_views.py:209
+msgid "SEPA-XML exportiert"
+msgstr "SEPA XML 輸出"
+
+#: club/finance_views.py:213
+msgid "SEPA-XML erzeugen"
+msgstr "SEPA XML ファイルを生成"
+
+#: club/finance_views.py:219
+msgid "SEPA-XML erneut heruntergeladen"
+msgstr "SEPA XML 再ダウンロード"
+
+#: club/finance_views.py:230
+msgid "Bitte bestätigen, dass die Datei nicht eingereicht oder vollständig von der Bank zurückgewiesen wurde."
+msgstr "ファイルが未提出であるか、銀行がすべての明細を拒否したことを確認してください。"
+
+#: club/finance_views.py:235
+msgid "SEPA-Export intern verworfen"
+msgstr "アプリ内で SEPA のエクスポートを破棄しました"
+
+#: club/finance_views.py:236
+msgid "Export intern verworfen. Das löst keine Stornierung bei der Bank aus. Beiträge können erneut exportiert werden."
+msgstr "アプリ内のエクスポートを破棄しました。銀行に提出済みの指示は取り消されません。会費データを再度エクスポートできます。"
+
+#: club/forms.py:9 club/permissions.py:10 templates/club/list.html:7
+msgid "Familie"
+msgstr "家族"
+
+#: club/forms.py:9 templates/club/list.html:7
+msgid "Erziehungsberechtigte"
+msgstr "ガーディアン"
+
+#: club/forms.py:10 club/forms.py:87 club/models.py:21
+msgid "Gruppenleitung"
+msgstr "グループ代表"
+
+#: club/forms.py:11 club/permissions.py:11
+msgid "Gruppe"
+msgstr "グループ"
+
+#: club/forms.py:11 club/models.py:24 templates/club/settings.html:6
+msgid "Rolle"
+msgstr "役割"
+
+#: club/forms.py:35
+msgid "Gruppenmitglieder"
+msgstr "グループメンバー"
+
+#: club/forms.py:37
+msgid "Tatsächliches Versanddatum der SEPA-Vorabinformation. Die PDF-Erzeugung versendet nichts."
+msgstr "SEPA 口座振替の事前通知を実際に送付した日付です。PDF を作成しただけでは通知は送付されません。"
+
+#: club/forms.py:41
+msgid "Durch ein vorhandenes Beitragsschreiben oder einen SEPA-Export festgeschrieben."
+msgstr "既存のクラブメンバーシップ料の書類またはSEPAエクスポートによってロックされています。"
+
+#: club/forms.py:45
+msgid "Das Ende muss nach dem Beginn liegen."
+msgstr "終わりはスタート後でなければならない。"
+
+#: club/forms.py:47
+msgid "Das Geburtsdatum darf nicht in der Zukunft liegen."
+msgstr "出生日は将来にはない。"
+
+#: club/forms.py:49
+msgid "Der Betrag darf nicht negativ sein."
+msgstr "金額はネガティブにはなれない。"
+
+#: club/forms.py:51
+msgid "Bitte ein gültiges Beitragsjahr angeben."
+msgstr "有効な会員費の年を入力してください。"
+
+#: club/forms.py:53
+msgid "Ein Versanddatum darf nicht in der Zukunft liegen."
+msgstr "送付日が将来にはない。"
+
+#: club/forms.py:55
+msgid "Ungültiges Mitglied."
+msgstr "障害者会員"
+
+#: club/forms.py:71 club/models.py:41 club/views.py:584 templates/club/import.html:1
+msgid "Vorname"
+msgstr "名"
+
+#: club/forms.py:72 club/models.py:42 club/views.py:584 templates/club/import.html:1
+msgid "Nachname"
+msgstr "姓"
+
+#: club/forms.py:73 templates/auth/login.html:1
+msgid "Passwort"
+msgstr "パスワード"
+
+#: club/forms.py:73
+msgid "Mindestens 12 Zeichen. Verwende ein eigenes Passwort für diese Anwendung."
+msgstr "少なくとも12文字を使用してください。このアプリケーションには、独自のパスワードを使用してください。"
+
+#: club/forms.py:74
+msgid "Passwort wiederholen"
+msgstr "パスワードを確認"
+
+#: club/forms.py:77
+msgid "Die Passwörter stimmen nicht überein."
+msgstr "パスワードが一致しません。"
+
+#: club/forms.py:87 club/models.py:21 club/models.py:130 club/models.py:168 club/permissions.py:9 club/views.py:456 templates/club/birthdays.html:1 templates/club/list.html:7 templates/finance/archive.html:5 templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mitglied"
+msgstr "会員"
+
+#: club/forms.py:97 templates/club/settings.html:3
+msgid "Vereinslogo"
+msgstr "クラブロゴ"
+
+#: club/forms.py:99
+msgid "PNG, JPEG oder WebP, höchstens 2 MB und 4 Millionen Pixel. Transparenz bleibt erhalten."
+msgstr "PNG、JPEG、またはWebP、2MBおよび400万ピクセルまで。"
+
+#: club/invoice_email.py:24
+#, python-format
+msgid "%(member)s: Eine gültige E-Mail-Adresse fehlt."
+msgstr "%(member)s:有効なメールアドレスが欠けています。"
+
+#: club/invoice_email.py:33
+msgid "Beitrags-E-Mail vorgemerkt"
+msgstr "会費のメールがキューに追加されました"
+
+#: club/invoice_email.py:77
+msgid "Beitrags-E-Mail vom Mailserver angenommen"
+msgstr "会費のメールがメールサーバーによって受信されました。"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail Status unklar"
+msgstr "会費のメール配信は確実ではありません。"
+
+#: club/invoice_email.py:83
+msgid "Beitrags-E-Mail nicht versandt"
+msgstr "会費のメールは送信されませんでした。"
+
+#: club/invoices.py:25
+msgid "Beitragsschreiben benötigen einen positiven Betrag."
+msgstr "会費通知書の金額には、ゼロより大きい値を指定してください。"
+
+#: club/invoices.py:27
+msgid "Beitrag und Mitglied müssen zum selben Verein gehören."
+msgstr "会費と会員は同じクラブに所属している必要があります。"
+
+#: club/invoices.py:28
+#, python-format
+msgid "%(member)s: Postanschrift fehlt."
+msgstr "%(member)s郵便アドレスが欠けている。"
+
+#: club/invoices.py:30
+msgid "Bitte zuerst Kontoinhaber, Absenderadresse und Vereins-IBAN in der Briefvorlage ergänzen."
+msgstr "まず、アカウントの所有者、送信者アドレス、クラブIBANを文字設定に追加します。"
+
+#: club/invoices.py:42
+msgid "Die ausgefüllte Briefvorlage ist zu lang. Bitte Text oder wiederholte Platzhalter kürzen."
+msgstr "完成した手紙は長すぎる 短縮テキストまたは繰り返しの場所を保持する。"
+
+#: club/invoices.py:46
+#, python-format
+msgid "%(member)s: SEPA-Mandat fehlt."
+msgstr "%(member)s：SEPA（欧州決済システム）に関する要件が不足しています。"
+
+#: club/invoices.py:47
+#, python-format
+msgid "%(member)s: Kein aktives Mandat."
+msgstr "%(member)s：有効な権限は設定されていません。"
+
+#: club/invoices.py:48
+msgid "Gläubiger-ID fehlt."
+msgstr "クレジットカードが欠けている。"
+
+#: club/logos.py:15 club/logos.py:18
+msgid "Das Logo darf höchstens 2 MB groß sein."
+msgstr "ロゴは2MBを超えるものではありません。"
+
+#: club/logos.py:23
+msgid "Das Logo darf höchstens 4 Millionen Pixel und 8192 Pixel je Seite haben."
+msgstr "ロゴには、4百万ピクセルと8192ピクセルの側面が含まれなければなりません。"
+
+#: club/logos.py:25
+msgid "Bitte ein unbewegtes Bild als Vereinslogo verwenden."
+msgstr "クラブロゴとしての画像を使用します。"
+
+#: club/logos.py:44
+msgid "Bitte eine gültige PNG-, JPEG- oder WebP-Datei hochladen. SVG und andere Dateiformate sind nicht erlaubt."
+msgstr "有効な PNG、JPEG、または WebP ファイルをアップロードします. SVG およびその他のファイル形式は許可されません。"
+
+#: club/models.py:10 templates/club/clubs.html:1
+msgid "Vereinsname"
+msgstr "クラブ名"
+
+#: club/models.py:11 club/models.py:76 club/models.py:147 templates/club/clubs.html:1 templates/club/list.html:7
+msgid "Ort"
+msgstr "都市 / 場所"
+
+#: club/models.py:21
+msgid "Administration"
+msgstr "管理"
+
+#: club/models.py:21
+msgid "Vorstand"
+msgstr "理事会"
+
+#: club/models.py:21
+msgid "Kassenwart/in"
+msgstr "会計担当"
+
+#: club/models.py:21
+msgid "Schriftführer/in"
+msgstr "書記"
+
+#: club/models.py:36
+msgid "Familienname"
+msgstr "ファミリー名"
+
+#: club/models.py:43 club/models.py:231 templates/club/import.html:1 templates/club/list.html:7 templates/club/settings.html:6
+msgid "E-Mail"
+msgstr "メール"
+
+#: club/models.py:44 club/views.py:584
+msgid "Telefon"
+msgstr "電話番号"
+
+#: club/models.py:45 club/views.py:584
+msgid "Adresse"
+msgstr "住所"
+
+#: club/models.py:46 club/views.py:584
+msgid "Geburtsdatum"
+msgstr "生年月日"
+
+#: club/models.py:47 club/views.py:584
+msgid "Eintrittsdatum"
+msgstr "入会日"
+
+#: club/models.py:48 club/views.py:456 club/views.py:584 templates/club/birthdays.html:1 templates/club/import.html:1 templates/club/list.html:7
+msgid "Mitgliedsnummer"
+msgstr "会員番号"
+
+#: club/models.py:49 club/models.py:100 club/models.py:119 templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Status"
+msgstr "ステータス"
+
+#: club/models.py:49 templates/club/account.html:2 templates/finance/mandates.html:6
+msgid "Aktiv"
+msgstr "有効"
+
+#: club/models.py:49
+msgid "Passiv"
+msgstr "パシブ"
+
+#: club/models.py:49
+msgid "Ausgetreten"
+msgstr "退会済み"
+
+#: club/models.py:60
+msgid "Gruppenname"
+msgstr "グループ名"
+
+#: club/models.py:61 club/models.py:73 club/models.py:97
+msgid "Beschreibung"
+msgstr "説明"
+
+#: club/models.py:67
+msgid "Zielgruppe"
+msgstr "観客"
+
+#: club/models.py:67
+msgid "Alle Mitglieder"
+msgstr "すべてのメンバー"
+
+#: club/models.py:72 club/models.py:89 club/models.py:116
+msgid "Titel"
+msgstr "タイトル"
+
+#: club/models.py:74 club/models.py:109
+msgid "Beginn"
+msgstr "スタート"
+
+#: club/models.py:75 club/models.py:110
+msgid "Ende"
+msgstr "結末"
+
+#: club/models.py:77 templates/club/list.html:7
+msgid "Kategorie"
+msgstr "カテゴリー"
+
+#: club/models.py:77
+msgid "Versammlung"
+msgstr "会議"
+
+#: club/models.py:77
+msgid "Training"
+msgstr "トレーニング"
+
+#: club/models.py:77 club/models.py:108 templates/club/list.html:7
+msgid "Veranstaltung"
+msgstr "イベント"
+
+#: club/models.py:77
+msgid "Sonstiges"
+msgstr "他の"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Zusagen"
+msgstr "受け入れ"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Vielleicht"
+msgstr "もしかしたら"
+
+#: club/models.py:84 templates/club/detail.html:4
+msgid "Absagen"
+msgstr "拒否"
+
+#: club/models.py:90 club/permissions.py:13
+msgid "Nachricht"
+msgstr "ニュース記事"
+
+#: club/models.py:96 club/permissions.py:14 templates/club/list.html:7
+msgid "Aufgabe"
+msgstr "タスク"
+
+#: club/models.py:98 club/models.py:134 templates/club/list.html:7
+msgid "Fällig am"
+msgstr "支払期限"
+
+#: club/models.py:99 templates/club/list.html:7
+msgid "Verantwortlich"
+msgstr "割り当てられた"
+
+#: club/models.py:100 club/views.py:184 templates/club/dashboard.html:16 templates/club/detail.html:5 templates/club/list.html:14
+msgid "Offen"
+msgstr "未完了"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "In Arbeit"
+msgstr "進歩"
+
+#: club/models.py:100 templates/club/detail.html:5
+msgid "Erledigt"
+msgstr "完了"
+
+#: club/models.py:101
+msgid "Priorität"
+msgstr "優先度"
+
+#: club/models.py:101
+msgid "Normal"
+msgstr "普通"
+
+#: club/models.py:101
+msgid "Hoch"
+msgstr "高い"
+
+#: club/models.py:102
+msgid "Aus Protokoll"
+msgstr "会議の瞬間から"
+
+#: club/models.py:107 club/permissions.py:15 templates/club/list.html:7
+msgid "Dienst"
+msgstr "当番"
+
+#: club/models.py:111 templates/club/list.html:7
+msgid "Zuständig"
+msgstr "割り当てられた"
+
+#: club/models.py:117 templates/club/list.html:7
+msgid "Datum"
+msgstr "デート"
+
+#: club/models.py:118 club/permissions.py:16 templates/club/list.html:7
+msgid "Protokoll"
+msgstr "議事録"
+
+#: club/models.py:119
+msgid "Entwurf"
+msgstr "プロジェクト"
+
+#: club/models.py:119
+msgid "Freigegeben"
+msgstr "承認済み"
+
+#: club/models.py:119 club/views.py:243
+msgid "Archiviert"
+msgstr "アルカイブ"
+
+#: club/models.py:125 club/models.py:131 club/permissions.py:18 templates/club/list.html:7
+msgid "Beitragsart"
+msgstr "費用の種類"
+
+#: club/models.py:126
+msgid "Jahresbeitrag (€)"
+msgstr "年間会費（ユーロ）"
+
+#: club/models.py:132
+msgid "Betrag (€)"
+msgstr "金額(€)"
+
+#: club/models.py:133
+msgid "Beitragsjahr"
+msgstr "会費の年"
+
+#: club/models.py:135
+msgid "Bezahlt am"
+msgstr "支払い日"
+
+#: club/models.py:136
+msgid "Vorabinformation versandt am"
+msgstr "事前通知 送信"
+
+#: club/models.py:143
+msgid "Kontoinhaber / Gläubiger"
+msgstr "会計・債権者"
+
+#: club/models.py:144
+msgid "Straße"
+msgstr "通り名"
+
+#: club/models.py:145 club/models.py:176
+msgid "Hausnummer"
+msgstr "ホーム番号"
+
+#: club/models.py:146 club/models.py:177
+msgid "Postleitzahl"
+msgstr "郵便コード"
+
+#: club/models.py:148 club/models.py:179
+msgid "Ländercode"
+msgstr "国コード"
+
+#: club/models.py:150 club/models.py:171
+msgid "BIC (optional im EWR)"
+msgstr "BIC(EEA内で選択可能)"
+
+#: club/models.py:151
+msgid "Gläubiger-ID"
+msgstr "クレジット認証"
+
+#: club/models.py:152
+msgid "Nummernpräfix"
+msgstr "番号プレフィックス"
+
+#: club/models.py:154
+msgid "Betreff der Vorlage"
+msgstr "テンプレートのテーマ"
+
+#: club/models.py:155
+msgid "Briefvorlage"
+msgstr "書籍テンプレート"
+
+#: club/models.py:156
+msgid "Gruß und Absender"
+msgstr "閉鎖と送信"
+
+#: club/models.py:167
+msgid "Wiederkehrend (RCUR)"
+msgstr "再発(RCUR)"
+
+#: club/models.py:167
+msgid "Erstlastschrift (FRST)"
+msgstr "ファーストコレクション(FRST)"
+
+#: club/models.py:167
+msgid "Einmalig (OOFF)"
+msgstr "オフ(OOFF)"
+
+#: club/models.py:167
+msgid "Letzte Lastschrift (FNAL)"
+msgstr "最終コレクション(FNAL)"
+
+#: club/models.py:169
+msgid "Kontoinhaber"
+msgstr "口座名義人"
+
+#: club/models.py:172
+msgid "Mandatsreferenz"
+msgstr "権限の参照"
+
+#: club/models.py:173
+msgid "Unterschrieben am"
+msgstr "署名 →"
+
+#: club/models.py:174 templates/finance/mandates.html:5
+msgid "Lastschriftart"
+msgstr "コレクション連続"
+
+#: club/models.py:175
+msgid "Straße des Kontoinhabers"
+msgstr "会計の通りの通"
+
+#: club/models.py:178
+msgid "Ort des Kontoinhabers"
+msgstr "会計所の町"
+
+#: club/models.py:180
+msgid "Vereinbarte Vorabfrist (Kalendertage)"
+msgstr "合意された通知期間(日程)"
+
+#: club/models.py:181
+msgid "Letzte Einreichung bei der Bank"
+msgstr "最後の銀行への送付"
+
+#: club/models.py:182
+msgid "Mandat liegt vor und ist aktiv"
+msgstr "権限が存在し、有効です。"
+
+#: club/models.py:208
+msgid "Vorgemerkt"
+msgstr "クイズ"
+
+#: club/models.py:208
+msgid "Versand läuft"
+msgstr "送信"
+
+#: club/models.py:209
+msgid "Vom Mailserver angenommen"
+msgstr "メールサーバーによる受け入れ"
+
+#: club/models.py:209
+msgid "Nicht versandt"
+msgstr "送らない"
+
+#: club/models.py:210
+msgid "Versandstatus unklar"
+msgstr "配達不確実"
+
+#: club/permissions.py:12 templates/club/list.html:7
+msgid "Termin"
+msgstr "イベント"
+
+#: club/permissions.py:17
+msgid "Beitrag"
+msgstr "会費"
+
+#: club/permissions.py:18 templates/club/list.html:4
+msgid "Beitragsarten"
+msgstr "費用の種類"
+
+#: club/sepa.py:37
+msgid "Bitte eine gültige IBAN eingeben."
+msgstr "適用可能なIBANを入力します。"
+
+#: club/sepa.py:39
+msgid "IBAN-Länge oder SEPA-Ländercode ungültig."
+msgstr "無効IBAN長さまたはSEPA国コード"
+
+#: club/sepa.py:41
+msgid "Der nationale Kontoteil dieser IBAN muss aus Ziffern bestehen."
+msgstr "このIBANの国有口座の一部には、数字のみが含まれる必要があります。"
+
+#: club/sepa.py:43
+msgid "Die IBAN-Prüfziffer ist ungültig."
+msgstr "IBANチェックは無効です。"
+
+#: club/sepa.py:50
+msgid "Eine BIC hat 8 oder 11 Zeichen im ISO-9362-Format."
+msgstr "BIC は ISO 9362 形式で 8 か 11 文字を含みます。"
+
+#: club/sepa.py:57
+msgid "Bitte eine gültige Gläubiger-ID eingeben."
+msgstr "有効な債権者識別子を入力します。"
+
+#: club/sepa.py:59
+msgid "Eine deutsche Gläubiger-ID hat 18 Stellen."
+msgstr "ドイツの債権者識別には18文字があります。"
+
+#: club/sepa.py:62
+msgid "Die Prüfziffer der Gläubiger-ID ist ungültig."
+msgstr "債権者認定チェックは無効です。"
+
+#: club/sepa.py:68
+msgid "Referenzen benötigen 1–35 zulässige SEPA-Zeichen (ohne Umlaute)."
+msgstr "参照には、1〜35の許可されたSEPA文字が必要です(無し)。"
+
+#: club/sepa.py:70
+msgid "Referenzen dürfen keine Rand-Leerzeichen, Rand-Schrägstriche oder // enthalten."
+msgstr "参照は、導かれるか、追跡するスペースやスライドを有するものではなく、または含まれるものではありません。"
+
+#: club/sepa.py:79
+#, python-format
+msgid "Ein SEPA-Text enthält unzulässige Zeichen oder überschreitet %(maximum)s Zeichen. Bitte Namen, Adresse und Verwendungszweck prüfen."
+msgstr "SEPA形式のテキストには、無効な文字が含まれているか、または長すぎる。 %(maximum)s 氏名、住所、支払いに関する情報を確認してください。"
+
+#: club/sepa.py:113
+msgid "Gläubigeradresse benötigt Ort und ISO-Ländercode."
+msgstr "クレジットの住所には、都市とISOの国コードが必要です。"
+
+#: club/sepa.py:115
+msgid "Für dieses Gläubigerkonto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "この輸出プロファイルには、債権者口座のBICが必要です。"
+
+#: club/sepa.py:123
+msgid ": Beitrag doppelt ausgewählt."
+msgstr "会費が2回選択されています。"
+
+#: club/sepa.py:126
+msgid "Ein Beitrag oder seine Verknüpfungen gehört zu einem anderen Verein."
+msgstr "クラブメンバーシップ料または関連する記録が別のクラブに属しています。"
+
+#: club/sepa.py:127
+msgid ": Beitrag ist bereits bezahlt."
+msgstr "会費はすでに支払われています。"
+
+#: club/sepa.py:128
+msgid ": Beitrag wurde bereits exportiert. Die vorhandene Datei erneut herunterladen."
+msgstr "会費のデータはすでにエクスポートされています。既存のファイルを再度ダウンロードしてください。"
+
+#: club/sepa.py:130
+msgid ": Lastschriftbetrag muss zwischen 0,01 und 999.999.999,99 € liegen."
+msgstr "直接預金金額は0.01ユーロから999,999,999ユーロの間でなければなりません。"
+
+#: club/sepa.py:132
+msgid ": Fälligkeit muss ein zukünftiger TARGET-Geschäftstag sein."
+msgstr "締め日には、TARGETのビジネス日を指定する必要があります。"
+
+#: club/sepa.py:136
+msgid ": Kein SEPA-Mandat vorhanden."
+msgstr "SEPAに関する規定はありません。"
+
+#: club/sepa.py:138
+msgid "Mandat gehört zu einem anderen Verein."
+msgstr "依頼は別のクラブのもの"
+
+#: club/sepa.py:139
+msgid "Mandat ist inaktiv oder widerrufen."
+msgstr "権限は無効または取り消されています。"
+
+#: club/sepa.py:140
+msgid "Dieses einmalige/letzte Mandat wurde bereits exportiert."
+msgstr "この一度限りの/最終的な設定はすでにエクスポートされています。"
+
+#: club/sepa.py:145
+msgid "Kontoinhaberadresse benötigt Ort und ISO-Ländercode."
+msgstr "アカウント所有者の住所には、都市とISOの国コードが必要です。"
+
+#: club/sepa.py:147
+msgid "Für dieses Konto ist in diesem Exportprofil eine BIC erforderlich."
+msgstr "この輸出プロファイルには、このアカウントのためのBICが必要です。"
+
+#: club/sepa.py:148
+msgid "Mandatsdatum liegt in der Zukunft."
+msgstr "権限の有効期限は将来です。"
+
+#: club/sepa.py:151
+msgid "Datum der letzten Bankeinreichung ist ungültig."
+msgstr "銀行の最終申込日が無効です。"
+
+#: club/sepa.py:152
+msgid "Mandat wurde mindestens 36 Monate nicht genutzt."
+msgstr "権限は少なくとも36ヶ月間使用されていません。"
+
+#: club/sepa.py:153
+msgid "Lastschriftart ist ungültig."
+msgstr "収集順序は無効です。"
+
+#: club/sepa.py:154
+msgid "Vorabfrist muss 1–14 Kalendertage betragen."
+msgstr "通知期間は1～14日間でなければならない。"
+
+#: club/sepa.py:156
+msgid "Versanddatum der Vorabinformation fehlt oder Vorabfrist wurde nicht eingehalten."
+msgstr "事前通知の発送日が欠けているか、通知期間が満たされていないか。"
+
+#: club/sepa.py:158
+msgid "Ein einmaliges/letztes Mandat darf nur einen Beitrag je Export enthalten."
+msgstr "一度限りの/最終的な指示は、1回のエクスポートにつき1つの会員費のみを含めることができます。"
+
+#: club/sepa.py:162
+msgid "Bitte mindestens einen offenen Beitrag auswählen."
+msgstr "少なくとも1件の未払い会員費を選択してください。"
+
+#: club/sepa.py:163
+msgid "Maximal 500 Beiträge je Export."
+msgstr "1回のエクスポートあたり、最大500件の会員費。"
+
+#: club/sepa.py:173
+msgid "Das SEPA-Prüfschema fehlt oder ist ungültig. Bitte die Serveradministration informieren."
+msgstr "SEPAの検証スキーマが欠落しているか、無効です。サーバー管理者にお問い合わせください。"
+
+#: club/sepa.py:234
+msgid "Die Datei erfüllt das DK-Prüfschema nicht. Gläubiger- und Mandatsdaten prüfen."
+msgstr "ファイルは DK 検証スキーマに準拠していません。債権者および指示の詳細を確認してください。"
+
+#: club/templatetags/club_tags.py:9
+msgid "Nicht zugewiesen"
+msgstr "未分割"
+
+#: club/test_i18n.py:147 club/test_i18n.py:148 templates/club/list.html:3
+#, python-format
+msgid "%(counter)s Eintrag"
+msgid_plural "%(counter)s Einträge"
+msgstr[0] "%(counter)s 件のレコード"
+
+#: club/views.py:76
+msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
+msgstr "ログイン試行回数が多すぎます。 15分後に再度お試しください。"
+
+#: club/views.py:84
+msgid "Anmeldung"
+msgstr "ログイン"
+
+#: club/views.py:86
+msgid "Anmeldung fehlgeschlagen"
+msgstr "ログインに失敗しました"
+
+#: club/views.py:87
+msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
+msgstr "ログインに失敗しました。メールとパスワードをご確認ください。"
+
+#: club/views.py:93
+msgid "Abmeldung"
+msgstr "ログアウト"
+
+#: club/views.py:101
+msgid "Zu viele Versuche. Bitte später erneut versuchen."
+msgstr "試してみる、もう一度試してみる。"
+
+#: club/views.py:105
+msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
+msgstr "この招待状は無効、期限切れ、または既に利用されています。"
+
+#: club/views.py:111
+msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
+msgstr "このメールアドレスで既にアカウントが存在します。まずログインし、その後招待状を再度開いてください。"
+
+#: club/views.py:121
+msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
+msgstr "このメールアドレスのアカウントは既に存在します。 まずログインしてください。"
+
+#: club/views.py:135
+msgid "Einladung angenommen"
+msgstr "招待を受信"
+
+#: club/views.py:136
+msgid "Willkommen! Dein Zugang wurde eingerichtet."
+msgstr "ようこそ！ ログインが設定されました。"
+
+#: club/views.py:184 templates/club/list.html:14
+msgid "Bezahlt"
+msgstr "支払済み"
+
+#: club/views.py:224
+msgid "Geändert"
+msgstr "更新"
+
+#: club/views.py:224
+msgid "Angelegt"
+msgstr "創造"
+
+#: club/views.py:225
+#, python-format
+msgid "%(resource)s gespeichert."
+msgstr "%(resource)s 保存されました。"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s bearbeiten"
+msgstr "編集 %(resource)s"
+
+#: club/views.py:227
+#, python-format
+msgid "%(resource)s anlegen"
+msgstr "作成 %(resource)s"
+
+#: club/views.py:238
+msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
+msgstr "エクスポートされた会員費は削除できません。必要に応じて、アプリ内でエクスポートを破棄してください。"
+
+#: club/views.py:241
+msgid "Mitglied ausgetreten"
+msgstr "メンバー離脱"
+
+#: club/views.py:244
+msgid "Gelöscht"
+msgstr "削除"
+
+#: club/views.py:245
+msgid "Änderung gespeichert."
+msgstr "保存しました。"
+
+#: club/views.py:248
+msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
+msgstr "この記録は、会員費の管理に使用されており、削除することはできません。"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Austritt erfassen"
+msgstr "出発記録"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Archivieren"
+msgstr "アーカイブする"
+
+#: club/views.py:250 templates/club/detail.html:9
+msgid "Eintrag löschen"
+msgstr "記録を削除"
+
+#: club/views.py:260
+msgid "Terminrückmeldung"
+msgstr "イベント回答"
+
+#: club/views.py:261
+msgid "Deine Rückmeldung wurde gespeichert."
+msgstr "ご入力いただいた内容は保存されました。"
+
+#: club/views.py:272
+msgid "Aufgabenstatus geändert"
+msgstr "タスクの更新"
+
+#: club/views.py:280
+msgid "Kontaktdaten geändert"
+msgstr "連絡先情報更新"
+
+#: club/views.py:280
+msgid "Kontaktdaten gespeichert."
+msgstr "連絡先を保存"
+
+#: club/views.py:282
+msgid " · Kontaktdaten"
+msgstr " ■連絡先情報"
+
+#: club/views.py:297
+msgid "Verein angelegt"
+msgstr "クラブ創造"
+
+#: club/views.py:299
+msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
+msgstr "クラブ名を入力すると、毎日3つのクラブまで作成できます。"
+
+#: club/views.py:301 templates/club/clubs.html:1
+msgid "Deine Vereine"
+msgstr "所属クラブ"
+
+#: club/views.py:316 templates/base.html:32 templates/club/settings.html:2
+msgid "Verein & Zugänge"
+msgstr "クラブおよびアクセス権"
+
+#: club/views.py:330
+msgid "Vereinslogo entfernt"
+msgstr "クラブのロゴを削除"
+
+#: club/views.py:331
+msgid "Vereinslogo entfernt."
+msgstr "クラブのロゴを削除。"
+
+#: club/views.py:338
+msgid "Vereinslogo geändert"
+msgstr "クラブロゴ変更"
+
+#: club/views.py:339
+msgid "Vereinslogo gespeichert."
+msgstr "クラブのロゴを保存。"
+
+#: club/views.py:360
+msgid "Einladung erstellt"
+msgstr "招待状の作成"
+
+#: club/views.py:370
+msgid "Einladung widerrufen"
+msgstr "招待状の無効化"
+
+#: club/views.py:383 club/views.py:397
+msgid "Der letzte Administrationszugang muss erhalten bleiben."
+msgstr "最後の管理者にはアクセス権を保持する必要があります。"
+
+#: club/views.py:385
+msgid "Zugangsrolle geändert"
+msgstr "アクセス権限が更新されました"
+
+#: club/views.py:385
+msgid "Rolle gespeichert."
+msgstr "役割を保存しました。"
+
+#: club/views.py:399
+msgid "Vereinszugang entzogen"
+msgstr "クラブへのアクセスを無効化"
+
+#: club/views.py:401
+msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
+msgstr "クラブへのアクセスは終了しました。個人アカウントとクラブのデータは保持されています。"
+
+#: club/views.py:404 templates/club/revoke_access.html:1
+msgid "Vereinszugang beenden"
+msgstr "クラブへのアクセス権を取り消す"
+
+#: club/views.py:412
+msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
+msgstr "試してみる!15分で再度試してみる。"
+
+#: club/views.py:414
+msgid "Passwort geändert"
+msgstr "パスワードを変更"
+
+#: club/views.py:414
+msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
+msgstr "パスワードを変更しました。他のセッションは無効になりました。"
+
+#: club/views.py:419
+msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
+msgstr "パスワードが違うか、すでに二要素認証が有効です。"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung aktiviert"
+msgstr "2段階認証を有効化"
+
+#: club/views.py:431
+msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
+msgstr "二段階認証が現在有効になっています。"
+
+#: club/views.py:432
+msgid "Der Code ist ungültig. Bitte erneut versuchen."
+msgstr "コードが無効です!また試してみてください。"
+
+#: club/views.py:435
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
+msgstr "貴方のクラブの役割には、二段階認証が必要です。"
+
+#: club/views.py:437
+msgid "Zwei-Faktor-Anmeldung deaktiviert"
+msgstr "二段階認証が無効化されました"
+
+#: club/views.py:438
+msgid "Passwort oder Code ungültig."
+msgstr "パスワードまたはコードが正しくありません。"
+
+#: club/views.py:441 templates/base.html:33 templates/base.html:35 templates/base.html:39 templates/club/account.html:2
+msgid "Mein Konto"
+msgstr "マイアカウント"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Geburtstag"
+msgstr "誕生日"
+
+#: club/views.py:456 templates/club/birthdays.html:1
+msgid "Alter"
+msgstr "年齢"
+
+#: club/views.py:456
+msgid "Runder Geburtstag"
+msgstr "ミルトン誕生日"
+
+#: club/views.py:457
+msgid "Ja"
+msgstr "はい"
+
+#: club/views.py:458
+#, python-format
+msgid "Geburtstage %(year)s"
+msgstr "誕生日 %(year)s"
+
+#: club/views.py:474
+msgid "Export "
+msgstr "輸出 "
+
+#: club/views.py:509
+msgid "Keine Einträge vorhanden."
+msgstr "記録は利用できません。"
+
+#: club/views.py:529
+msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
+msgstr "まず、現在のクラブ用のファイルを検証してください。"
+
+#: club/views.py:535
+msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
+msgstr "データが変更されています。ファイルの内容を再度確認してください。"
+
+#: club/views.py:536
+msgid "Importiert"
+msgstr "輸入"
+
+#: club/views.py:537
+#, python-format
+msgid "%(count)s Mitglied importiert."
+msgid_plural "%(count)s Mitglieder importiert."
+msgstr[0] "会員 %(count)s 人をインポートしました。"
+
+#: club/views.py:540
+msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
+msgstr "輸入がキャンセルされ、データが輸入されていません。会員番号やその他の詳細を再確認してください。"
+
+#: club/views.py:545
+msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
+msgstr "XLSX ファイルを選択して 2 MB を超えるファイルを選択します。"
+
+#: club/views.py:547
+msgid "Die entpackte Datei ist zu groß."
+msgstr "未包装ファイルは大きすぎる。"
+
+#: club/views.py:552
+msgid "Pro Import sind maximal 1000 Mitglieder möglich."
+msgstr "同時に1000名まで入力できます。"
+
+#: club/views.py:557
+msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
+msgstr "最初の名前、最後の名前、メンバー番号の列が必要です。"
+
+#: club/views.py:560
+msgid "Maximal 1000 Mitglieder pro Import."
+msgstr "輸入当たり1000名以上ではない。"
+
+#: club/views.py:565
+#, python-format
+msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
+msgstr "ライン %(line)s: 複数メンバー番号"
+
+#: club/views.py:568
+#, python-format
+msgid "Zeile %(line)s: "
+msgstr "レベル %(line)s: "
+
+#: club/views.py:571
+msgid "Die Datei enthält keine Mitglieder."
+msgstr "ファイルにはメンバーが含まれていません。"
+
+#: club/views.py:575
+msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
+msgstr "ファイルは読み取れないので、有効な XLSX ファイルを使用します。"
+
+#: club/views.py:577 templates/club/import.html:1
+msgid "Mitglieder importieren"
+msgstr "輸入会員"
+
+#: templates/403.html:1
+msgid "Bitte erneut versuchen."
+msgstr "もう一度試してみてください。"
+
+#: templates/403.html:1
+msgid "Die Anfrage konnte nicht sicher geprüft werden. Lade die Seite neu und versuche es nochmals."
+msgstr "リクエストの検証に失敗しました。ページを再読み込みし、再度お試しください。"
+
+#: templates/403.html:1 templates/404.html:1 templates/500.html:2 templates/club/detail.html:2 templates/errors/error.html:22
+msgid "Zur Übersicht"
+msgstr "再見へ戻る"
+
+#: templates/404.html:1
+msgid "Eintrag nicht verfügbar."
+msgstr "記録が不利用"
+
+#: templates/404.html:1
+msgid "Diese Seite existiert nicht oder du hast keinen Zugriff darauf."
+msgstr "このページは存在しない、またはアクセスできません。"
+
+#: templates/500.html:2
+msgid "Die Anwendung ist gerade nicht verfügbar."
+msgstr "申請は現在利用できません。"
+
+#: templates/500.html:2
+msgid "Bitte versuche es später erneut."
+msgstr "後で再度試してみる。"
+
+#: templates/auth/login.html:1
+msgid "WILLKOMMEN IN DEINEM VEREIN"
+msgstr "クラブへようこそ"
+
+#: templates/auth/login.html:1
+msgid "Schön, dich zu sehen."
+msgstr "お会いできてうれしいです。"
+
+#: templates/auth/login.html:1
+msgid "Melde dich bei OpenClubManager an."
+msgstr "OpenClubManagerにログインする。"
+
+#: templates/auth/login.html:1
+msgid "E-Mail-Adresse"
+msgstr "メールアドレス"
+
+#: templates/auth/login_otp.html:11 templates/club/account.html:2
+msgid "Authenticator-Code"
+msgstr "認証アプリのコード"
+
+#: templates/auth/login.html:1 templates/auth/reset_complete.html:1
+msgid "Anmelden"
+msgstr "ログイン"
+
+#: templates/auth/login.html:1 templates/auth/reset.html:1
+msgid "Passwort vergessen?"
+msgstr "パスワードをお忘れですか？"
+
+#: templates/auth/login.html:1
+msgid "Noch kein Zugang? Bitte deine Vereinsadministration um eine persönliche Einladung."
+msgstr "アクセスが必要な場合：クラブの管理者にお願いして、個人の招待を受け取ってください。"
+
+#: templates/auth/reset.html:1
+msgid "Wir senden dir einen Link zum Zurücksetzen, wenn für deine E-Mail ein Konto besteht."
+msgstr "メールアドレスに関連するアカウントが存在する場合、リセットリンクをお送りします。"
+
+#: templates/auth/reset.html:1
+msgid "Link anfordern"
+msgstr "リクエストリンク"
+
+#: templates/auth/reset.html:1 templates/auth/reset_done.html:1
+msgid "Zur Anmeldung"
+msgstr "ログイン画面に戻る"
+
+#: templates/auth/reset_complete.html:1
+msgid "Passwort gespeichert."
+msgstr "パスワードを保存しました。"
+
+#: templates/auth/reset_complete.html:1
+msgid "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+msgstr "新しいパスワードでログインできます。"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neues Passwort"
+msgstr "新しいパスワード"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Passwort speichern"
+msgstr "パスワードを保存"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Dieser Link ist ungültig oder abgelaufen."
+msgstr "このリンクは無効または終了します。"
+
+#: templates/auth/reset_confirm.html:1
+msgid "Neuen Link anfordern"
+msgstr "新しいリンクを求める"
+
+#: templates/auth/reset_done.html:1
+msgid "Schau in dein Postfach."
+msgstr "インボックスをチェック。"
+
+#: templates/auth/reset_done.html:1
+msgid "Wenn ein Konto mit dieser E-Mail besteht, erhältst du einen Link zum Zurücksetzen. Prüfe auch deinen Spam-Ordner."
+msgstr "このメールアドレスに関連するアカウントが存在する場合、リセットリンクが送信されます。 スパムフォルダも確認してください。"
+
+#: templates/auth/reset_email.txt:1
+msgid ""
+"Für dein OpenClubManager-Konto wurde ein neues Passwort angefordert.\n"
+"\n"
+"Öffne diesen Link innerhalb einer Stunde:"
+msgstr ""
+"お使いの OpenClubManager アカウントのパスワード再設定がリクエストされました。\n"
+"\n"
+"1時間以内に次のリンクを開いてください："
+
+#: templates/auth/reset_email.txt:6
+msgid "Wenn du kein neues Passwort angefordert hast, brauchst du nichts zu tun."
+msgstr "新しいパスワードをリクエストしていない場合は、何もする必要はありません。"
+
+#: templates/auth/reset_subject.txt:2
+msgid "Dein OpenClubManager-Passwort zurücksetzen"
+msgstr "OpenClubManagerのパスワードをリセットする"
+
+#: templates/auth/signup.html:1
+msgid "DEIN PERSÖNLICHER ZUGANG"
+msgstr "あなたの個人アクセス"
+
+#: templates/auth/signup.html:1
+msgid "Willkommen im Verein."
+msgstr "クラブへようこそ。"
+
+#: templates/auth/signup.html:1
+msgid "Mit deiner Einladung richtest du deinen Zugang ein."
+msgstr "招待を利用して、アクセス権を設定します。"
+
+#: templates/auth/signup.html:1
+msgid "Einladung annehmen"
+msgstr "招待を受け入れる"
+
+#: templates/auth/signup.html:1
+msgid "Du hast schon ein Konto?"
+msgstr "すでにアカウントはありますか?"
+
+#: templates/auth/signup.html:1
+msgid "Zuerst anmelden"
+msgstr "まずログイン"
+
+#: templates/auth/signup.html:1
+msgid "und danach den Einladungslink erneut öffnen."
+msgstr "そして、招待リンクを再度開きます。"
+
+#: templates/base.html:20
+msgid "Zum Inhalt"
+msgstr "コンテンツへのスカイ"
+
+#: templates/base.html:23
+msgid "Hauptnavigation"
+msgstr "主な航海"
+
+#: templates/base.html:24
+msgid "Menü schließen"
+msgstr "メニュー近い"
+
+#: templates/base.html:27
+msgid "DEIN VEREIN"
+msgstr "クラブ"
+
+#: templates/base.html:34
+msgid "Dein Verein. Deine Daten."
+msgstr "あなたのデータ、あなたのデータ"
+
+#: templates/base.html:34
+msgid "Open Source · Selbst gehostet"
+msgstr "オープンソース · 自家ホスト"
+
+#: templates/base.html:35
+msgid "Abmelden"
+msgstr "ログアウト"
+
+#: templates/base.html:39
+msgid "Menü öffnen"
+msgstr "オープンメニュー"
+
+#: templates/base.html:47
+msgid "Gemeinsam mehr bewegen."
+msgstr "一緒にもっと達成する。"
+
+#: templates/base.html:47
+msgid "Open Source. Auf deiner Hardware. In deiner Hand."
+msgstr "オープンソース あなたのハードウェアで、あなたの手で"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte sie ein, um auf Vereinsdaten zuzugreifen."
+msgstr "貴方のクラブの役割には、二段階認証が必要です。 クラブのデータへのアクセスを設定してください。"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung"
+msgstr "2段階認証"
+
+#: templates/club/account.html:2
+msgid "Noch nicht aktiv"
+msgstr "まだ許可されていない"
+
+#: templates/club/account.html:2
+msgid "Ein zusätzlicher Code aus deiner Authenticator-App schützt deinen Zugang."
+msgstr "認証アプリから提供される追加コードが、あなたのアクセスを保護します。"
+
+#: templates/club/account.html:2
+msgid "Deine Anmeldung ist mit einem zweiten Faktor geschützt."
+msgstr "ログインには二つの要素が必要です。"
+
+#: templates/club/account.html:2
+msgid "Zwei-Faktor-Anmeldung deaktivieren"
+msgstr "二段階認証を無効化する"
+
+#: templates/club/account.html:2
+msgid "Aktuelles Passwort"
+msgstr "現在のパスワード"
+
+#: templates/club/account.html:2
+msgid "Deaktivieren"
+msgstr "無効にする"
+
+#: templates/club/account.html:2
+msgid "QR-Code für die Einrichtung der Authenticator-App"
+msgstr "認証設定用のQRコード"
+
+#: templates/club/account.html:2
+msgid "Scanne den Code mit deiner Authenticator-App. Bewahre den Einrichtungsschlüssel an einem sicheren Ort auf."
+msgstr "認証アプリを使用してコードをスキャンしてください。設定キーは安全な場所に保管してください。"
+
+#: templates/club/account.html:2
+msgid "Einrichtungsschlüssel"
+msgstr "設定キー"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopiert"
+msgstr "コピー"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Bitte kopieren"
+msgstr "コピーお願いします"
+
+#: templates/club/account.html:2 templates/club/settings.html:4
+msgid "Kopieren"
+msgstr "コピー"
+
+#: templates/club/account.html:2
+msgid "Sechsstelliger Code"
+msgstr "6 桁のコード"
+
+#: templates/club/account.html:2
+msgid "Aktivierung bestätigen"
+msgstr "認証を確認"
+
+#: templates/club/account.html:2
+msgid "Authenticator einrichten"
+msgstr "認証アプリを設定"
+
+#: templates/club/account.html:2
+msgid "Passwort ändern"
+msgstr "パスワードを変更"
+
+#: templates/club/account.html:2
+msgid "Nach dem Ändern werden deine anderen Sitzungen ungültig."
+msgstr "パスワードを変更すると、他のセッションは無効になります。"
+
+#: templates/club/account.html:2
+msgid "Meine Mitgliedschaften & Familie"
+msgstr "メンバー&家族"
+
+#: templates/club/account.html:2
+msgid "Kontaktdaten bearbeiten"
+msgstr "連絡先の詳細編集"
+
+#: templates/club/birthdays.html:1
+msgid "KLEINE MOMENTE, DIE VERBINDEN"
+msgstr "つながる小さな瞬間"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "Die Jahresübersicht für %(value0)s."
+msgstr "総合報告書は%(value0)s件。"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "Excel"
+msgstr "Excel"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:4
+msgid "PDF"
+msgstr "PDF"
+
+#: templates/club/birthdays.html:1 templates/club/list.html:7
+msgid "Jahr"
+msgstr "年間"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtstage filtern"
+msgstr "フィルター 誕生日"
+
+#: templates/club/birthdays.html:1
+msgid "Alle Geburtstage"
+msgstr "すべての誕生日"
+
+#: templates/club/birthdays.html:1
+msgid "Runde Geburtstage"
+msgstr "ミレストン誕生日"
+
+#: templates/club/birthdays.html:1
+msgid "Anzeigen"
+msgstr "表示"
+
+#: templates/club/birthdays.html:1
+msgid "Jubiläum"
+msgstr "ミレストン"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Jahre"
+msgstr "年齢 %(value0)s"
+
+#: templates/club/birthdays.html:1 templates/club/dashboard.html:15
+#, python-format
+msgid "%(value0)s. Geburtstag"
+msgstr "トンネス %(value0)s"
+
+#: templates/club/birthdays.html:1
+#, python-format
+msgid "%(value0)s Geburtstage"
+msgstr "%(value0)s 誕生日"
+
+#: templates/club/birthdays.html:1
+msgid "Keine Geburtstage hinterlegt"
+msgstr "誕生日記録なし"
+
+#: templates/club/birthdays.html:1
+msgid "Geburtsdaten lassen sich in der Mitgliederverwaltung ergänzen."
+msgstr "会員管理に誕生日を追加します。"
+
+#: templates/club/clubs.html:1
+msgid "Ein Konto. Alle deine Vereine."
+msgstr "すべてのクラブ、すべてのクラビ。"
+
+#: templates/club/clubs.html:1
+msgid "Verein auswählen"
+msgstr "クラブを選ぶ"
+
+#: templates/club/clubs.html:1
+msgid "Öffnen"
+msgstr "開く"
+
+#: templates/club/clubs.html:1
+msgid "Du bist noch keinem Verein zugeordnet. Nimm eine Einladung an oder lege deinen Verein an."
+msgstr "まだクラブに所属していません。招待を受け入れるか、クラブを作成してください。"
+
+#: templates/club/clubs.html:1
+msgid "Neuen Verein anlegen"
+msgstr "新しいクラブを作る"
+
+#: templates/club/clubs.html:1
+msgid "Verein anlegen"
+msgstr "クラブを作る"
+
+#: templates/club/dashboard.html:3
+msgid "willkommen"
+msgstr "歓迎"
+
+#: templates/club/dashboard.html:3
+#, python-format
+msgid "Hallo, %(value0)s"
+msgstr "こんにちは %(value0)s"
+
+#: templates/club/dashboard.html:3
+msgid "Schön, dass du da bist. Hier ist dein Verein im Überblick."
+msgstr "こっちにいるのは、いいですね! こっかは、クラブの見方です。"
+
+#: templates/club/dashboard.html:3
+msgid "Mitglied hinzufügen"
+msgstr "メンバーを追加"
+
+#: templates/club/dashboard.html:5
+msgid "Meine Mitgliedschaften"
+msgstr "メンバーシップ"
+
+#: templates/club/dashboard.html:5
+#, python-format
+msgid "+%(value0)s neu"
+msgstr "+%(value0)s 新しい"
+
+#: templates/club/dashboard.html:5
+msgid "in den letzten 30 Tagen"
+msgstr "過去30日間"
+
+#: templates/club/dashboard.html:5
+msgid "Gemeinsam Teil des Vereins"
+msgstr "クラブの一部を集める"
+
+#: templates/club/dashboard.html:6 templates/club/dashboard.html:11
+msgid "Anstehende Termine"
+msgstr "次のイベント"
+
+#: templates/club/dashboard.html:6
+#, python-format
+msgid "Nächster Termin am %(value0)s"
+msgstr "次 イベント → %(value0)s"
+
+#: templates/club/dashboard.html:6
+msgid "Platz für gemeinsame Erlebnisse"
+msgstr "共有体験のための部屋"
+
+#: templates/club/dashboard.html:7
+msgid "Offene Aufgaben"
+msgstr "オープンタスク"
+
+#: templates/club/dashboard.html:7
+msgid "Alles Wichtige an einem Ort"
+msgstr "すべての重要なものは、一つの場所で"
+
+#: templates/club/dashboard.html:8
+msgid "Offene Beiträge"
+msgstr "未払いの会費"
+
+#: templates/club/dashboard.html:8
+msgid "Zur Zahlung ausstehend"
+msgstr "支払いをお待ちしています"
+
+#: templates/club/dashboard.html:8
+msgid "Miteinander"
+msgstr "共に"
+
+#: templates/club/dashboard.html:8
+msgid "Deine Gruppen"
+msgstr "あなたのグループ"
+
+#: templates/club/dashboard.html:8
+msgid "Aktiv sein. Zusammenkommen."
+msgstr "参加して、一緒に来て。"
+
+#: templates/club/dashboard.html:11
+msgid "Alle Termine"
+msgstr "すべてのイベント"
+
+#: templates/club/dashboard.html:11
+#, python-format
+msgid "%(value0)s Uhr"
+msgstr "%(value0)s"
+
+#: templates/club/dashboard.html:11
+msgid "Noch keine Termine"
+msgstr "まだイベントなし"
+
+#: templates/club/dashboard.html:11
+msgid "Der nächste gemeinsame Moment beginnt hier."
+msgstr "次の共有の瞬間はここから始まります。"
+
+#: templates/club/dashboard.html:11
+msgid "Termin anlegen"
+msgstr "イベント作成"
+
+#: templates/club/dashboard.html:12
+msgid "Aufgaben im Blick"
+msgstr "目で見る課題"
+
+#: templates/club/dashboard.html:12
+msgid "Alle Aufgaben"
+msgstr "すべての課題"
+
+#: templates/club/dashboard.html:12
+#, python-format
+msgid "%(value0)s als erledigt markieren"
+msgstr "マーク %(value0)s 仕上げたように"
+
+#: templates/club/dashboard.html:12 templates/club/list.html:11
+msgid "Hohe Priorität"
+msgstr "優先順位"
+
+#: templates/club/dashboard.html:12
+msgid "Alles erledigt"
+msgstr "すべて完成"
+
+#: templates/club/dashboard.html:12
+msgid "Hier erscheinen die nächsten Aufgaben."
+msgstr "次の課題はこちらに登場します。"
+
+#: templates/club/dashboard.html:13
+msgid "Neues aus dem Verein"
+msgstr "クラブからのニュース"
+
+#: templates/club/dashboard.html:13
+msgid "Alle News"
+msgstr "すべてのニュース"
+
+#: templates/club/dashboard.html:13
+msgid "Hier bleibt ihr verbunden"
+msgstr "つながりはこちら"
+
+#: templates/club/dashboard.html:13
+msgid "Nachrichten und Informationen für deinen Verein."
+msgstr "クラブのニュースと情報"
+
+#: templates/club/dashboard.html:13
+msgid "Nachricht veröffentlichen"
+msgstr "ニュース 出版"
+
+#: templates/club/dashboard.html:15
+msgid "Nächste Geburtstage"
+msgstr "来る誕生日"
+
+#: templates/club/dashboard.html:15
+msgid "Geburtstage erscheinen hier, sobald sie hinterlegt sind."
+msgstr "誕生日は、記録された後にここに表示されます。"
+
+#: templates/club/dashboard.html:16
+msgid "Vereinskasse"
+msgstr "クラブ財務"
+
+#: templates/club/dashboard.html:16
+msgid "Erfasste Zahlungseingänge"
+msgstr "受領した支払い記録"
+
+#: templates/club/dashboard.html:16
+msgid "Beiträge verwalten"
+msgstr "会費を管理"
+
+#: templates/club/dashboard.html:17
+msgid "Meine Familie & ich"
+msgstr "家族&私"
+
+#: templates/club/dashboard.html:17
+msgid "Kontaktdaten verwalten"
+msgstr "連絡先の詳細管理"
+
+#: templates/club/delete.html:1
+msgid "Das Mitglied wird als ausgetreten markiert. Die vorhandenen Daten bleiben erhalten."
+msgstr "会員は残されたものとしてマークされます. 既存のデータは保存されます。"
+
+#: templates/club/delete.html:1
+msgid "Das Protokoll wird ins Archiv verschoben."
+msgstr "会議の議論は、アーカイブに移行されます。"
+
+#: templates/club/delete.html:1
+msgid "Dieser Eintrag wird dauerhaft gelöscht. Zugeordnete Daten können dabei ebenfalls entfernt werden."
+msgstr "この記録は永久に削除されます。関連するデータも削除される可能性があります。"
+
+#: templates/club/delete.html:1 templates/club/form.html:2 templates/club/import.html:1 templates/club/revoke_access.html:1 templates/finance/mandate_form.html:7
+msgid "Abbrechen"
+msgstr "キャンセル"
+
+#: templates/club/detail.html:2
+#, python-format
+msgid "Zuletzt geändert am %(value0)s Uhr"
+msgstr "最後に更新されました %(value0)s"
+
+#: templates/club/detail.html:2 templates/finance/mandates.html:6
+msgid "Bearbeiten"
+msgstr "編集"
+
+#: templates/club/detail.html:4
+msgid "Rückmeldungen"
+msgstr "回答"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Zusagen"
+msgstr "%(value0)s 参加者"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Vielleicht"
+msgstr "%(value0)s たぶん"
+
+#: templates/club/detail.html:4
+#, python-format
+msgid "%(value0)s Absagen"
+msgstr "%(value0)s は招待を辞退しました"
+
+#: templates/club/detail.html:4
+msgid "Für Rückmeldungen muss dein Konto einer Mitgliedschaft zugeordnet sein."
+msgstr "あなたのアカウントは、返信するためにメンバーシップにリンクされなければなりません。"
+
+#: templates/club/detail.html:5
+msgid "Status ändern"
+msgstr "ステータスを変更"
+
+#: templates/club/detail.html:5 templates/club/form.html:2 templates/club/settings.html:6 templates/includes/language_switch.html:10
+msgid "Speichern"
+msgstr "保存"
+
+#: templates/club/detail.html:6
+msgid "Familienmitglieder"
+msgstr "家族メンバー"
+
+#: templates/club/detail.html:7
+msgid "Aufgaben aus dem Protokoll"
+msgstr "会議の日程から"
+
+#: templates/club/detail.html:7
+msgid "Aufgabe anlegen"
+msgstr "タスクを作成"
+
+#: templates/club/detail.html:7
+msgid "Noch keine Aufgaben mit diesem Protokoll verknüpft."
+msgstr "これらの時間にまだ関連する課題はありません。"
+
+#: templates/club/detail.html:8
+msgid "Änderungsverlauf"
+msgstr "歴史の変化"
+
+#: templates/club/import.html:1
+msgid "Zur Mitgliederübersicht"
+msgstr "メンバーに戻る"
+
+#: templates/club/import.html:1
+msgid "Bestehende Mitgliederlisten sicher übernehmen."
+msgstr "既存のメンバーリストを安全に輸入する。"
+
+#: templates/club/import.html:1
+msgid "Excel-Vorlage herunterladen"
+msgstr "Excel テンプレートをダウンロード"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder geprüft"
+msgstr "%(value0)s 人の会員情報が確認済み"
+
+#: templates/club/import.html:1
+msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
+msgstr "まだデータはインポートされていません。プレビューを確認し、インポートを確定してください。"
+
+#: templates/club/import.html:1
+msgid "Name"
+msgstr "名前"
+
+#: templates/club/import.html:1 templates/finance/archive.html:5
+msgid "Nummer"
+msgstr "番号"
+
+#: templates/club/import.html:1
+#, python-format
+msgid "%(value0)s Mitglieder importieren"
+msgstr "輸入 %(value0)s メンバー"
+
+#: templates/club/import.html:1
+msgid "Excel-Datei auswählen"
+msgstr "Excel ファイルを選択"
+
+#: templates/club/import.html:1
+msgid "Nutze die Vorlage oder eine XLSX-Datei mit den Spalten"
+msgstr "テンプレートまたは列と一緒に XLSX ファイルを使用する"
+
+#: templates/club/import.html:1
+msgid "und"
+msgstr "と"
+
+#: templates/club/import.html:1
+msgid ". Datumswerte als JJJJ-MM-TT angeben. Maximal 1000 Mitglieder und 2 MB pro Datei."
+msgstr "使用する YYYY-MM-DD 日付. ファイルごとに 1,000 メンバーと 2 MB 以上はありません。"
+
+#: templates/club/import.html:1
+msgid "Mitgliederliste (.xlsx)"
+msgstr "会員リスト(xlsx)"
+
+#: templates/club/import.html:1
+msgid "Datei prüfen"
+msgstr "ファイルの検証"
+
+#: templates/club/import.html:1
+msgid "Bei Fehlern wird der gesamte Import abgebrochen. Vereinszugänge kannst du anschließend unter „Verein & Zugänge“ einladen."
+msgstr "エラーが発生した場合、インポート全体はキャンセルされます。その後、「クラブ＆アクセス」から招待を送信できます。"
+
+#: templates/club/list.html:3
+msgid "DEIN VEREIN, GUT ORGANISIERT"
+msgstr "クラブが組織化"
+
+#: templates/club/list.html:3
+#, python-format
+msgid " für „%(value0)s“"
+msgstr " 「%(value0)s」の記事一覧"
+
+#: templates/club/list.html:3
+msgid "Importieren"
+msgstr "インポート"
+
+#: templates/club/list.html:3
+msgid "SEPA-XML"
+msgstr "SEPA XML"
+
+#: templates/club/list.html:3 templates/club/list.html:18
+#, python-format
+msgid "%(value0)s anlegen"
+msgstr "作成 %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Finanzverwaltung"
+msgstr "財務管理"
+
+#: templates/club/list.html:4 templates/finance/mandates.html:4
+msgid "SEPA-Mandate"
+msgstr "SEPA指示書"
+
+#: templates/club/list.html:4
+msgid "Schreiben & Exporte"
+msgstr "書籍&輸出"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen …"
+msgstr "検索結果 %(value0)s"
+
+#: templates/club/list.html:4
+#, python-format
+msgid "%(value0)s durchsuchen"
+msgstr "検索結果 %(value0)s"
+
+#: templates/club/list.html:4
+msgid "Status filtern"
+msgstr "フィルターの状態"
+
+#: templates/club/list.html:4
+msgid "Alle Status"
+msgstr "すべての地位"
+
+#: templates/club/list.html:4
+msgid "Suchen"
+msgstr "検索"
+
+#: templates/club/list.html:4
+msgid "Zurücksetzen"
+msgstr "リセット"
+
+#: templates/club/list.html:6
+#, python-format
+msgid "%(counter)s Mitglied"
+msgid_plural "%(counter)s Mitglieder"
+msgstr[0] "会員 %(counter)s 人"
+
+#: templates/club/list.html:7
+msgid "Auswahl"
+msgstr "選択"
+
+#: templates/club/list.html:7
+msgid "Datum & Uhrzeit"
+msgstr "日付&時間"
+
+#: templates/club/list.html:7
+msgid "Zeitraum"
+msgstr "タイムスロット"
+
+#: templates/club/list.html:7
+msgid "Verfasst von"
+msgstr "書かれた"
+
+#: templates/club/list.html:7 templates/finance/generate.html:14
+msgid "Betrag"
+msgstr "金額"
+
+#: templates/club/list.html:7
+msgid "Jahresbeitrag"
+msgstr "年間会費"
+
+#: templates/club/list.html:7 templates/finance/mandates.html:5
+msgid "Aktionen"
+msgstr "行動"
+
+#: templates/club/list.html:7
+#, python-format
+msgid "Beitrag %(value0)s %(value1)s auswählen"
+msgstr "%(value0)s および %(value1)s のメンバーシップ料金を選択してください。"
+
+#: templates/club/list.html:10 templates/club/list.html:12
+#, python-format
+msgid "%(value0)s – %(value1)s Uhr"
+msgstr "%(value0)s – %(value1)s"
+
+#: templates/club/list.html:14
+msgid "SEPA exportiert"
+msgstr "SEPA 輸出"
+
+#: templates/club/list.html:16
+#, python-format
+msgid "%(value0)s öffnen"
+msgstr "オープン %(value0)s"
+
+#: templates/club/list.html:17
+#, python-format
+msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
+msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
+msgstr[0] "全 %(pages)s ページ中 %(current)s ページ · %(counter)s 件のレコード"
+
+#: templates/club/list.html:17 templates/finance/settings.html:10
+msgid "Zurück"
+msgstr "前へ"
+
+#: templates/club/list.html:17
+msgid "Weiter"
+msgstr "次へ"
+
+#: templates/club/list.html:18
+msgid "Keine passenden Einträge"
+msgstr "記録に合わない"
+
+#: templates/club/list.html:18
+msgid "Hier geht es los"
+msgstr "始めるここ"
+
+#: templates/club/list.html:18
+msgid "Versuche eine andere Suche oder setze die Filter zurück."
+msgstr "別の検索を試すか、フィルターをリセットしてください。"
+
+#: templates/club/list.html:18
+msgid "Sobald Einträge angelegt sind, findest du sie hier."
+msgstr "記録が作成されたら、ここで見つけることができます。"
+
+#: templates/club/revoke_access.html:1
+#, python-format
+msgid "Diese Person verliert ihren Zugang zu %(value0)s sofort. Ihr persönliches Konto, andere Vereinszugänge und die vorhandenen Vereinsdaten bleiben erhalten. Ein neuer Zugang erfordert eine Einladung."
+msgstr "この人物は、直ちにアクセス権を失います。 %(value0)s・個人のアカウント、他のクラブへのアクセス、および既存のクラブデータは保持されます。 アクセスを復元するには、新しい招待が必要です。"
+
+#: templates/club/settings.html:2
+msgid "Dein Verein"
+msgstr "あなたのクラブ"
+
+#: templates/club/settings.html:2
+msgid "Vereine verwalten"
+msgstr "クラブ管理"
+
+#: templates/club/settings.html:3
+msgid "Ein vertrautes Zeichen für euren Verein – in der Navigation, Vereinsauswahl und auf PDF-Ausgaben."
+msgstr "クラブのための知り合いのシンボル - ナビゲーション、クラブの選択、PDFの輸出。"
+
+#: templates/club/settings.html:3
+msgid "Neue Beitragsschreiben übernehmen das aktuelle Logo. Bereits erzeugte Schreiben behalten ihr ursprüngliches Aussehen."
+msgstr "新しい会員費の通知には、現在のロゴを使用します。以前に作成された通知は、元の形式で表示されます。"
+
+#: templates/club/settings.html:3
+msgid "Logo speichern"
+msgstr "ロゴを保存"
+
+#: templates/club/settings.html:3
+msgid "Logo entfernen"
+msgstr "ロゴを削除"
+
+#: templates/club/settings.html:4
+msgid "Einladung bereit"
+msgstr "招待状の作成完了"
+
+#: templates/club/settings.html:4
+msgid "Dieser Link wird nur jetzt angezeigt. Er gilt sieben Tage und kann einmal verwendet werden. Teile ihn ausschließlich mit der eingeladenen Person."
+msgstr "このリンクは現在のみ表示されます. 7 日間有効であり、一度使用できます. 招待者とのみ共有します。"
+
+#: templates/club/settings.html:4
+msgid "Einladungslink"
+msgstr "招待状リンク"
+
+#: templates/club/settings.html:4
+msgid "QR-Code für die persönliche Einladung"
+msgstr "個別招待用のQRコード"
+
+#: templates/club/settings.html:5
+msgid "Zugang einladen"
+msgstr "アクセスを招待"
+
+#: templates/club/settings.html:5
+msgid "Neue Konten werden nur über eine persönliche Einladung angelegt."
+msgstr "新しいアカウントは、個人の招待を通じてのみ作成できます。"
+
+#: templates/club/settings.html:5
+msgid "Einladungslink erstellen"
+msgstr "招待状リンクの作成"
+
+#: templates/club/settings.html:5
+msgid "Offene Einladungen"
+msgstr "待っている招待"
+
+#: templates/club/settings.html:5
+#, python-format
+msgid "%(value0)s · bis %(value1)s"
+msgstr "%(value0)s · まで %(value1)s"
+
+#: templates/club/settings.html:5
+msgid "Widerrufen"
+msgstr "取り消す"
+
+#: templates/club/settings.html:5
+msgid "Keine offenen Einladungen."
+msgstr "待っている招待状はありません。"
+
+#: templates/club/settings.html:6
+msgid "Vereinszugänge"
+msgstr "クラブへのアクセス"
+
+#: templates/club/settings.html:6
+msgid "Person"
+msgstr "個人"
+
+#: templates/club/settings.html:6
+msgid "Zugang"
+msgstr "アクセス"
+
+#: templates/club/settings.html:6
+#, python-format
+msgid "Rolle für %(value0)s"
+msgstr "役割 %(value0)s"
+
+#: templates/club/settings.html:6
+msgid "Beenden"
+msgstr "アクセス権を取り消す"
+
+#: templates/club/settings.html:7
+msgid "Aktivitätsprotokoll"
+msgstr "活動ログ"
+
+#: templates/club/settings.html:7
+msgid "Die letzten 50 Aktionen. Inhalte, Passwörter und Einladungslinks werden hier nicht gespeichert."
+msgstr "過去50件の操作履歴。コンテンツ、パスワード、招待リンクはここに保存されません。"
+
+#: templates/club/settings.html:7
+msgid "Noch keine Aktivitäten."
+msgstr "まだ活動なし。"
+
+#: templates/errors/error.html:21
+msgid "Bitte versuche es später erneut. Deine Anfrage konnte gerade nicht verarbeitet werden."
+msgstr "後で再度試してみてください. あなたのリクエストは今すぐ処理できませんでした。"
+
+#: templates/errors/error.html:21
+msgid "Öffne die Übersicht oder lade die vorherige Seite erneut."
+msgstr "概要を開くか、以前のページを再ロードする。"
+
+#: templates/errors/error.html:23
+msgid "Referenz"
+msgstr "参考"
+
+#: templates/finance/archive.html:3 templates/finance/generate.html:3 templates/finance/mandates.html:3 templates/finance/settings.html:3
+msgid "Zur Vereinskasse"
+msgstr "クラブ財務へ戻る"
+
+#: templates/finance/archive.html:4
+msgid "Die letzten 100 Schreiben und Exporte. Gespeicherte Dateien erneut herunterladen."
+msgstr "過去 100 件の請求書と輸出。保存されたファイルを再度ダウンロードしてください。"
+
+#: templates/finance/archive.html:5
+msgid "Beitragsschreiben"
+msgstr "会費に関する書類"
+
+#: templates/finance/archive.html:5
+msgid "Erstellt"
+msgstr "創造"
+
+#: templates/finance/archive.html:5
+msgid "Dokument"
+msgstr "文書"
+
+#: templates/finance/archive.html:5
+msgid "E-Mail-Versand"
+msgstr "メール配達"
+
+#: templates/finance/archive.html:5
+msgid "PDF herunterladen"
+msgstr "PDF をダウンロード"
+
+#: templates/finance/archive.html:5
+msgid "Versand erneut vormerken"
+msgstr "再度配達"
+
+#: templates/finance/archive.html:5
+msgid "SMTP-Zustellung ist keine Empfangsbestätigung. Bei unklarem Status zuerst das Postfach oder den Mailserver prüfen. Empfänger, Text und PDF bleiben unverändert."
+msgstr "SMTP サーバーがメールを受理しても、受信者に届いたことは確認できません。配信状況が不明な場合は、まずメールボックスまたはメールサーバーを確認してください。宛先、本文、添付の PDF は変わりません。"
+
+#: templates/finance/archive.html:5
+msgid "Erneut senden; bei unklarem Status sind doppelte E-Mails möglich."
+msgstr "また送信する; 状態が不確実である場合、複製メールが可能です。"
+
+#: templates/finance/archive.html:5
+msgid "Noch keine Schreiben erzeugt."
+msgstr "まだ生成された手紙はありません。"
+
+#: templates/finance/archive.html:6
+msgid "SEPA-Exporte"
+msgstr "SEPA 輸出"
+
+#: templates/finance/archive.html:6
+#, python-format
+msgid "%(value0)s Lastschriften · %(value1)s €"
+msgstr "%(value0)s 直接債務 · %(value1)s €"
+
+#: templates/finance/archive.html:6
+msgid "Intern verworfen"
+msgstr "アプリ内で削除"
+
+#: templates/finance/archive.html:6
+msgid "XML herunterladen"
+msgstr "XML ダウンロード"
+
+#: templates/finance/archive.html:6
+msgid "Export intern verwerfen"
+msgstr "アプリでのエクスポートの破棄"
+
+#: templates/finance/archive.html:6
+msgid "Dadurch wird keine Lastschrift bei der Bank storniert. Bereits eingereichte Dateien niemals erneut einreichen."
+msgstr "これは、銀行に直接の預金をキャンセルするものではありません. すでに提出されたファイルを再提出することはありません。"
+
+#: templates/finance/archive.html:6
+msgid "Die Datei wurde nicht eingereicht oder von der Bank vollständig zurückgewiesen."
+msgstr "ファイルは、銀行が完全に提出されず、拒否された。"
+
+#: templates/finance/archive.html:6
+msgid "Noch keine SEPA-Exporte erstellt."
+msgstr "SEPAの輸出はまだ作成されていません。"
+
+#: templates/finance/generate.html:4
+msgid "SEPA-BASISLASTSCHRIFT · CORE"
+msgstr "直接債務(SEPA)"
+
+#: templates/finance/generate.html:4
+msgid "PERSÖNLICHE BEITRAGSSCHREIBEN"
+msgstr "個人の会員費に関する書面"
+
+#: templates/finance/generate.html:4
+msgid "Prüfen, herunterladen und anschließend in deinem Banking einreichen."
+msgstr "銀行のアプリケーションを通じて、検証、ダウンロード、および送信してください。"
+
+#: templates/finance/generate.html:4
+msgid "Eine persönliche E-Mail je Beitrag mit dem eigenen PDF als Anhang."
+msgstr "1つの会員費に対して、個別のPDFファイルが添付されます。"
+
+#: templates/finance/generate.html:4
+msgid "Ein Schreiben je Beitrag, gesammelt in einer PDF-Datei."
+msgstr "1つの会員費につき、1つのPDFファイルにまとめて送信。"
+
+#: templates/finance/generate.html:4
+msgid "Kontodaten & Vorlage"
+msgstr "銀行情報&テンプレート"
+
+#: templates/finance/generate.html:5
+msgid "Format pain.008.001.08 · Euro · CORE · strukturierte Adressen. Bankfristen und die Annahme dieses Formats mit deiner Bank klären. Vorabinformationen müssen bereits versandt sein. Ein Export führt keinen Einzug aus und bucht keine Zahlung."
+msgstr "形式: pain.008.001.08 · ユーロ · CORE · 構造化された住所。銀行との間で、提出期限と形式の受け入れを確認してください。事前通知はすでに送信されている必要があります。エクスポートは、お金を集めたり、支払い記録を作成したりしません。"
+
+#: templates/finance/generate.html:5
+msgid "Prüfe E-Mail-Adressen, Betreff und Text vor dem Versand. Jede Nachricht enthält nur das Schreiben dieses Mitglieds. Bereits angelegte Versandaufträge werden nicht doppelt erstellt."
+msgstr "メールアドレス、テーマ、メッセージを送信する前に検討します. 各メールにはこのメンバーの手紙のみが含まれています. 既存の配達は再び作成されません。"
+
+#: templates/finance/generate.html:5
+msgid "Die Vorlage wird mit den Mitgliedsdaten ausgefüllt. Vorhandene Schreiben behalten Nummer und Inhalt. Die PDF-Erzeugung versendet keine Vorabinformation."
+msgstr "会員情報がテンプレートに入力されます。作成済みの手紙の番号と内容は変わりません。PDF を作成しただけでは事前通知は送付されません。"
+
+#: templates/finance/generate.html:9
+msgid "Alle auswählen"
+msgstr "すべて選択"
+
+#: templates/finance/generate.html:9
+msgid "Auswahl aufheben"
+msgstr "選択を解除"
+
+#: templates/finance/generate.html:11
+msgid "Empfänger prüfen"
+msgstr "受信者レビュー"
+
+#: templates/finance/generate.html:11
+msgid "Ich habe die Empfänger geprüft und möchte diese E-Mails mit PDF-Anhang versenden."
+msgstr "受信者をレビューして、PDF付属書を含むこれらのメールを送りたい。"
+
+#: templates/finance/generate.html:12
+msgid "Export prüfen"
+msgstr "エクスポートの検証"
+
+#: templates/finance/generate.html:12
+msgid "Vorschau anzeigen"
+msgstr "プレビュー表示"
+
+#: templates/finance/generate.html:12
+msgid "SEPA-XML herunterladen"
+msgstr "SEPA XML ファイルをダウンロード"
+
+#: templates/finance/generate.html:12
+msgid "E-Mails zum Versand vormerken"
+msgstr "送信のためのメール"
+
+#: templates/finance/generate.html:12
+msgid "Schreiben als PDF erzeugen"
+msgstr "手紙を PDF で作成"
+
+#: templates/finance/generate.html:14
+msgid "Bereit für den Export"
+msgstr "輸出準備"
+
+#: templates/finance/generate.html:14
+msgid "Lastschriften"
+msgstr "口座振替"
+
+#: templates/finance/generate.html:14
+msgid "Gesamtbetrag"
+msgstr "総額"
+
+#: templates/finance/generate.html:14
+msgid "Gläubiger"
+msgstr "クレジット"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Konto"
+msgstr "会計"
+
+#: templates/finance/generate.html:14
+msgid "Einzug am"
+msgstr "収集日"
+
+#: templates/finance/generate.html:14 templates/finance/mandates.html:5
+msgid "Mandat"
+msgstr "銀行振込依頼"
+
+#: templates/finance/generate.html:14
+msgid "Die Datei wird mit dem DK-Prüfschema validiert. Bankabhängige Regeln und die tatsächliche Erreichbarkeit der Konten sind damit nicht bestätigt."
+msgstr "ファイルは DK スキーマに対して検証されています。これは、銀行固有のルールや実際の口座へのアクセス可能性を保証するものではありません。"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "SCHREIBENVORSCHAU · %(value0)s"
+msgstr "レポート 予告 · %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "%(value0)s · fällig am %(value1)s"
+msgstr "%(value0)s · 支払期日: %(value1)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Vorabinformation: %(value0)s werden am %(value1)s vom Konto %(value2)s (%(value3)s) eingezogen."
+msgstr "事前通知: %(value0)s は %(value2)s (%(value3)s ) の口座から %(value1)s に収集されます。"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Gläubiger-ID: %(value0)s"
+msgstr "クレジット番号: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Mandatsreferenz: %(value0)s"
+msgstr "権限の参照: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Überweisung an %(value0)s"
+msgstr "転送 %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "IBAN: %(value0)s"
+msgstr "IBAN: %(value0)s"
+
+#: templates/finance/generate.html:15
+#, python-format
+msgid "Verwendungszweck: %(value0)s / %(value1)s"
+msgstr "支払い参照: %(value0)s / %(value1)s"
+
+#: templates/finance/mandate_form.html:3
+msgid "Zu den Mandaten"
+msgstr "マネーオーダーに戻る"
+
+#: templates/finance/mandate_form.html:4
+msgid "Die Daten aus dem tatsächlich erteilten SEPA-Basislastschriftmandat."
+msgstr "SEPA CORE の直接引き落としに関する、実際に承認された詳細。"
+
+#: templates/finance/mandate_form.html:7
+msgid "Mandat speichern"
+msgstr "権限を保存する"
+
+#: templates/finance/mandates.html:4
+msgid "Bankverbindungen und Einzugserlaubnisse an einem geschützten Ort."
+msgstr "銀行の詳細と保護された場所での収集許可"
+
+#: templates/finance/mandates.html:4
+msgid "Mandat anlegen"
+msgstr "依頼を作成"
+
+#: templates/finance/mandates.html:6
+msgid "Inaktiv"
+msgstr "無効"
+
+#: templates/finance/mandates.html:6
+msgid "Noch keine Mandate"
+msgstr "まだ規定はありません"
+
+#: templates/finance/mandates.html:6
+msgid "Erfasse ein unterschriebenes Mandat, um Beiträge per Lastschrift einzuziehen."
+msgstr "銀行振込による会費回収のための署名付きの指示書を記録する。"
+
+#: templates/finance/settings.html:4
+msgid "Ein Absender, eine Vorlage. Persönliche Schreiben für deinen Verein."
+msgstr "ひとつの送信、ひとつのテンプレート、クラブのための個人的な手紙。"
+
+#: templates/finance/settings.html:6
+msgid "Die Kontodaten werden für Beitragsschreiben und SEPA-Exporte verwendet."
+msgstr "会費の請求書や SEPA 輸出には、銀行口座の情報が使用されます。"
+
+#: templates/finance/settings.html:6
+msgid "Eine Vereins-IBAN ist gespeichert."
+msgstr "クラブのIBANが保存されます。"
+
+#: templates/finance/settings.html:7
+msgid "Platzhalter für die Vorlage"
+msgstr "テンプレート ホスト"
+
+#: templates/finance/settings.html:7
+msgid "Nur Text und diese Platzhalter sind möglich. Vorhandene Schreiben behalten ihre ursprüngliche Vorlage."
+msgstr "テキストのみ、これらの場所所有者は許可されます. 既存の文字は、そのオリジナルのテンプレートを保持します。"
+
+#: templates/finance/settings.html:10
+msgid "Vorlage speichern"
+msgstr "テンプレートを保存"
+
+#: templates/includes/language_switch.html:2 templates/includes/language_switch.html:5
+msgid "Sprache wählen"
+msgstr "言語を選択"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Hellmodus aktivieren"
+msgstr "光のモードを有効にする"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus aktivieren"
+msgstr "暗いモードを可能にする"
+
+#: templates/includes/theme_toggle.html:3
+msgid "Dunkelmodus"
+msgstr "暗いモード"
+
+#: club/installation.py templates/auth/installation.html
+msgid "Verein einrichten"
+msgstr "クラブを設立"
+
+#: club/installation.py
+msgid "Dein Zugang wurde eingerichtet. Aktiviere jetzt die Zwei-Faktor-Anmeldung."
+msgstr "アカウントは準備完了です。「二段階認証」を有効にしてください。"
+
+#: templates/auth/installation.html
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einer Authenticator-App."
+msgstr "パスワードを選択してください。 次に、認証アプリを使用してアカウントを保護します。"
+
+#: templates/auth/installation.html
+msgid "Zugang einrichten"
+msgstr "会計設定"
+
+#: templates/auth/installation.html
+msgid "Dieser Einrichtungszugang ist eine Stunde gültig und kann einmal verwendet werden."
+msgstr "この設定リンクは1時間有効で、一度使用できます。"
+
+#: templates/auth/login.html:4
+msgid "Mit Passkey anmelden"
+msgstr "パスキーでログイン"
+
+#: templates/includes/account_passkeys.html:3 templates/includes/account_passkeys.html:27 templates/includes/account_passkeys.html:32 templates/includes/passkey_status.html:3 templates/includes/passkey_status.html:9
+msgid "Passkeys"
+msgstr "パスキー"
+
+#: templates/includes/account_passkeys.html:4
+msgid "Mit einem Passkey kannst du dich ohne Passwort anmelden. Für einen YubiKey wähle im Browser „Sicherheitsschlüssel“ und folge den Anweisungen."
+msgstr "パスキーを使うと、パスワードなしでログインできます。YubiKey を使うには、ブラウザーで「セキュリティ キー」を選び、画面の案内に従ってください。"
+
+#: templates/includes/account_passkeys.html:11
+msgid "Zum Entfernen richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "このパスキーを削除するには、先に別のパスキーまたは認証アプリを設定してください。"
+
+#: templates/includes/account_passkeys.html:14
+#, python-format
+msgid "„%(name)s“ entfernen"
+msgstr "「%(name)s」を削除"
+
+#: templates/includes/account_passkeys.html:18
+msgid "Entfernen bestätigen"
+msgstr "削除を確定"
+
+#: templates/includes/account_passkeys.html:27
+msgid "Um deine Passkeys zu verwalten, melde dich ab und dann erneut mit einem Passkey an. Öffne anschließend innerhalb von fünf Minuten „Mein Konto“."
+msgstr "パスキーを管理するには、いったんログアウトしてからパスキーで再度ログインし、5分以内に「マイアカウント」を開いてください。"
+
+#: templates/includes/account_passkeys.html:32
+msgid "Name des Passkeys"
+msgstr "パスキーの名前"
+
+#: templates/includes/account_passkeys.html:33
+msgid "z. B. YubiKey am Schlüsselbund"
+msgstr "キーリングのYubiKey"
+
+#: templates/includes/account_passkeys.html:36
+msgid "Passkey hinzufügen"
+msgstr "パスキーを追加"
+
+#: templates/includes/passkey_status.html:3
+msgid "Dieser Browser kann auf dieser Seite keine Passkeys verwenden. Öffne die HTTPS-Adresse in einem Browser mit Passkey-Unterstützung."
+msgstr "このページでは、このブラウザーでパスキーを使用できません。パスキー対応のブラウザーで HTTPS アドレスを開いてください。"
+
+#: templates/includes/passkey_status.html:4
+msgid "Folge den Anweisungen deines Browsers, um den Passkey zu bestätigen."
+msgstr "ブラウザーの案内に従ってパスキーを確認してください。"
+
+#: templates/includes/passkey_status.html:5
+msgid "Der Passkey wurde nicht bestätigt. Du kannst es erneut versuchen."
+msgstr "パスキーを確認できませんでした。もう一度お試しください。"
+
+#: templates/includes/passkey_status.html:6
+msgid "Dieser Passkey ist bereits für dein Konto registriert."
+msgstr "このパスキーはすでにアカウントに登録されています。"
+
+#: templates/includes/passkey_status.html:7
+msgid "Dieses Gerät unterstützt den angeforderten Passkey nicht. Versuche es mit einem FIDO2-Sicherheitsschlüssel mit PIN oder Biometrie."
+msgstr "このデバイスは指定されたパスキーに対応していません。PIN または生体認証で本人確認できる FIDO2 セキュリティキーをお試しください。"
+
+#: templates/includes/passkey_status.html:8
+msgid "Der Vorgang ist fehlgeschlagen. Lade die Seite neu und versuche es erneut."
+msgstr "何かが間違って、ページを再ロードして、また試してみてください。"
+
+#: templates/includes/passkey_status.html:9
+msgid "Aktiviere JavaScript in deinem Browser, um Passkeys zu verwenden."
+msgstr "パスキーを使用するには、ブラウザーで JavaScript を有効にしてください。"
+
+#: templates/club/account.html:2
+msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich. Richte einen Passkey oder eine Authenticator-App ein, um auf Vereinsdaten zuzugreifen."
+msgstr "クラブでの役割上、二要素認証が必要です。クラブのデータにアクセスするには、パスキーまたは認証アプリを設定してください。"
+
+#: templates/club/account.html:2 templates/auth/installation.html:7 templates/includes/account_passkeys.html:11
+msgid "Authenticator-App"
+msgstr "認証アプリ"
+
+#: templates/club/account.html:2
+msgid "Dein Passwort und ein Code aus deiner App ermöglichen die Anmeldung."
+msgstr "パスワードとアプリから生成されたコードを使用してログインできます。"
+
+#: templates/club/account.html:2
+msgid "Authenticator-App deaktivieren"
+msgstr "認証アプリを無効にする"
+
+#: templates/auth/installation.html:7
+msgid "Wähle dein Passwort. Im nächsten Schritt sicherst du deinen Zugang mit einem Passkey oder einer Authenticator-App."
+msgstr "パスワードを決めてください。次の手順で、パスキーまたは認証アプリを設定し、アカウントを保護します。"
+
+#: club/passkey_views.py:42
+msgid "Das aktuelle Passwort ist ungültig."
+msgstr "現在のパスワードが正しくありません。"
+
+#: club/passkey_views.py:79
+msgid "Anmeldung mit Passkey"
+msgstr "パスキーでのログイン"
+
+#: club/passkey_views.py:108
+msgid "Passkey hinzugefügt"
+msgstr "パスキーを追加しました"
+
+#: club/passkey_views.py:114
+msgid "Passkey gespeichert."
+msgstr "パスキーを保存しました。"
+
+#: club/passkey_views.py:141
+msgid "Passkey entfernt."
+msgstr "パスキーを削除しました。"
+
+#: club/passkey_views.py:47
+msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
+msgstr "認証コードが無効です。別のコードをご利用ください。"
+
+#: club/passkey_views.py:49
+msgid "Melde dich erneut mit einem Passkey an, um deine Sicherheitsschlüssel zu verwalten."
+msgstr "セキュリティキーを管理するには、パスキーで再度ログインしてください。"
+
+#: club/passkey_views.py:56 club/passkey_views.py:68
+msgid "Du bist bereits angemeldet."
+msgstr "すでにログインしています。"
+
+#: club/passkey_views.py:89
+msgid "Bitte gib einen Namen mit höchstens 80 Zeichen ein."
+msgstr "最大80文字の名前を入力します。"
+
+#: club/passkey_views.py:112
+msgid "Passkey gespeichert. Melde dich jetzt mit deinem Passkey an."
+msgstr "パスキーを保存しました。新しいパスキーでログインしてください。"
+
+#: club/passkey_views.py:135
+msgid "Passkey entfernt"
+msgstr "パスキーを削除しました"
+
+#: club/passkey_views.py:139
+msgid "Passkey entfernt. Bitte melde dich erneut an."
+msgstr "パスキーを削除しました。もう一度ログインしてください。"
+
+#: club/passkey_views.py:62
+msgid "Die Passkey-Anmeldung ist unter dieser Adresse nicht verfügbar."
+msgstr "この URL ではパスキーでログインできません。"
+
+#: club/passkey_views.py:72
+msgid "Passkey-Anmeldung fehlgeschlagen. Bitte starte die Anmeldung erneut."
+msgstr "パスキーでログインできませんでした。最初からやり直してください。"
+
+#: club/passkey_views.py:107 club/passkey_views.py:98
+msgid "Der Passkey konnte nicht eingerichtet werden. Bitte versuche es erneut."
+msgstr "パスキーを設定できませんでした。もう一度お試しください。"
+
+#: club/passkey_views.py:132
+msgid "Richte zuerst einen weiteren Passkey oder eine Authenticator-App ein."
+msgstr "先に別のパスキーまたは認証アプリを設定してください。"
+
+#: club/views.py:444
+msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
+msgstr "認証アプリを設定するには、パスキーで再度ログインしてください。"
+
+#: templates/auth/login_otp.html:6
+msgid "Anmeldung bestätigen"
+msgstr "ログインを確認"
+
+#: templates/auth/login_otp.html:7
+msgid "Gib den aktuellen sechsstelligen Code aus deiner Authenticator-App ein."
+msgstr "Authenticatorアプリから現在使用している6桁のコードを入力してください。"
+
+#: templates/auth/login_otp.html:18
+msgid "Anderes Konto verwenden"
+msgstr "別のアカウントを使う"
+
+#: club/views.py
+msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
+msgstr "このアカウントにはパスキーでログインしてください。"
+
+#: club/views.py
+msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
+msgstr "ログイン試行は期限切れです。再度、メールアドレスとパスワードを入力してください。"
+
+#: club/bank_forms.py:10
+msgid "IBAN des Vereinskontos"
+msgstr "クラブアカウント IBAN"
+
+#: club/bank_forms.py:20
+msgid "Bitte einen dreistelligen Währungscode eingeben, z. B. EUR."
+msgstr "例えば、ユーロのような3文字通貨コードを入力します。"
+
+#: club/bank_forms.py:25
+msgid "Bankexport (CSV oder CAMT-XML)"
+msgstr "銀行輸出(CSVまたはCAMT XML)"
+
+#: club/bank_forms.py:25
+msgid "Maximal 5 MB und 10.000 Buchungen. Empfohlen: XML CAMT V8 – gebuchte Umsätze."
+msgstr "最大 5 MB および 10,000 トランザクション. 推奨形式: CAMT V8 XML 予約されたトランザクトのための。"
+
+#: club/bank_forms.py:28
+msgid "Die Datei darf höchstens 5 MB groß sein."
+msgstr "ファイルは5MBまたはそれより小さい。"
+
+#: club/bank_forms.py:33
+msgid "Dezimaltrennzeichen"
+msgstr "デカミル分離器"
+
+#: club/bank_forms.py:33
+msgid "Komma: 1.234,56"
+msgstr "コマ: 1 234 56"
+
+#: club/bank_forms.py:33
+msgid "Punkt: 1,234.56"
+msgstr "期間: 1 234 56"
+
+#: club/bank_forms.py:37 templates/bank/transaction.html:5
+msgid "Nicht vorhanden"
+msgstr "提供されていない"
+
+#: club/bank_forms.py:42
+msgid "Bitte Betrag oder die beiden separaten Soll-/Haben-Spalten zuordnen."
+msgstr "金額の列、または出金額と入金額の両方の列を指定してください。"
+
+#: club/bank_forms.py:44
+msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
+msgstr "CSV コラムは、単一のフィールドにのみマッピングすることができます。"
+
+#: club/bank_forms.py:61 templates/bank/account.html:10
+msgid "Vorhandene Zuordnungen ersetzen (auch Teilbeträge)"
+msgstr "既存の課題を置き換える、分割金額を含む"
+
+#: club/bank_forms.py:68
+msgid "Bitte höchstens 500 Buchungen gleichzeitig auswählen."
+msgstr "同時に500件の取引を選択します。"
+
+#: club/bank_forms.py:74
+msgid "Teilbetrag mit Vorzeichen"
+msgstr "シグナルで分割する金額"
+
+#: club/bank_forms.py:81
+msgid "Für zukünftige Buchungen als Regel merken"
+msgstr "今後の取引のために、ルールとして保存する"
+
+#: club/bank_forms.py:82
+msgid "Zusätzlicher Text muss enthalten sein (optional)"
+msgstr "追加テキスト(選択肢)"
+
+#: club/bank_forms.py:83
+msgid "Zum Beispiel „Strom“, wenn derselbe Anbieter auch Wasser abrechnet. Die Regel schlägt eine Kategorie vor; du bestätigst die Zuordnung."
+msgstr "例えば、「電気」と入力します。もし同じサプライヤーが水道料金も請求している場合は、このルールに従ってカテゴリを選択してください。"
+
+#: club/bank_forms.py:87
+msgid "Kontoauszug / Nachweis der Bestände"
+msgstr "銀行の取引明細書または残高を確認できる書類"
+
+#: club/bank_import.py:16
+msgid "Auftragskonto"
+msgstr "取引明細書に記載された口座"
+
+#: club/bank_import.py:16 club/sorting.py:67 club/sorting.py:108
+msgid "Buchungstag"
+msgstr "口座への記帳日"
+
+#: club/bank_import.py:16
+msgid "Valutadatum"
+msgstr "起算日"
+
+#: club/bank_import.py:17
+msgid "Separate Haben-Spalte"
+msgstr "入金額の独立した列"
+
+#: club/bank_import.py:17
+msgid "Separate Soll-Spalte"
+msgstr "出金額の独立した列"
+
+#: club/bank_import.py:18 club/models.py:184 club/sorting.py:93
+msgid "Währung"
+msgstr "通貨"
+
+#: club/bank_import.py:18 club/sorting.py:108
+msgid "Zahlungspartner"
+msgstr "対党"
+
+#: club/bank_import.py:18
+msgid "IBAN des Zahlungspartners"
+msgstr "反対派IBAN"
+
+#: club/bank_import.py:19 club/sorting.py:108
+msgid "Verwendungszweck"
+msgstr "支払い参照情報"
+
+#: club/bank_import.py:19
+msgid "Buchungstext"
+msgstr "取引説明"
+
+#: club/bank_import.py:20
+msgid "Bankreferenz"
+msgstr "銀行参考"
+
+#: club/bank_import.py:20
+msgid "End-to-End-Referenz"
+msgstr "最終参考"
+
+#: club/bank_import.py:21 templates/bank/transaction.html:5
+msgid "Bankkategorie"
+msgstr "銀行カテゴリ"
+
+#: club/bank_import.py:51 club/bank_import.py:55
+msgid "Ungültiger Betrag. Bitte Dezimaltrennzeichen und Spaltenzuordnung prüfen."
+msgstr "無効数: 十数分離器とコラムマッピングをチェックします。"
+
+#: club/bank_import.py:57
+msgid "Ungültiger Betrag."
+msgstr "無効の金額"
+
+#: club/bank_import.py:58
+msgid "Der Betrag ist zu groß."
+msgstr "金額は大きすぎる。"
+
+#: club/bank_import.py:68
+msgid "Ungültiges Datum. Unterstützt werden TT.MM.JJJJ, TT.MM.JJ, JJJJ-MM-TT und TT/MM/JJJJ."
+msgstr "サポートされているフォーマットはDD.MM.YYY、DD.MM。YY、YYY-MM-DD、DD/MM/YYYYです。"
+
+#: club/bank_import.py:75
+msgid "Die CSV-Zeichenkodierung wird nicht unterstützt."
+msgstr "この CSV キャラクターコードはサポートされていません。"
+
+#: club/bank_import.py:76
+msgid "Bitte eine CSV- oder CAMT-XML-Datei hochladen."
+msgstr "CSVまたはCAMT XMLファイルをアップロードします。"
+
+#: club/bank_import.py:88
+msgid "Die CSV benötigt eine Kopfzeile mit höchstens 80 Spalten."
+msgstr "CSV には、80 コラムを超えるヘッダー ラインがなければなりません。"
+
+#: club/bank_import.py:92
+msgid "CSV-Zeilen haben unterschiedlich viele Spalten."
+msgstr "CSV ラインには、異なる列数があります。"
+
+#: club/bank_import.py:93
+msgid "Ein CSV-Feld ist zu lang."
+msgstr "CSVフィールドは長すぎる。"
+
+#: club/bank_import.py:96 club/bank_import.py:210
+msgid "Pro Import sind höchstens 10.000 Buchungen möglich."
+msgstr "同時に最大10万件の取引を輸入できます。"
+
+#: club/bank_import.py:97
+msgid "Die CSV-Datei ist leer oder fehlerhaft."
+msgstr "CSVファイルは空白または無効です。"
+
+#: club/bank_import.py:98
+msgid "Die CSV enthält keine Buchungen."
+msgstr "CSVには取引が含まれていません。"
+
+#: club/bank_import.py:120
+msgid "Das Auftragskonto stimmt nicht mit dem ausgewählten Vereinskonto überein."
+msgstr "申告のアカウントは、選択されたクラブのアカウンターと一致しない。"
+
+#: club/bank_import.py:122
+msgid "Die Währung stimmt nicht mit dem Vereinskonto überein."
+msgstr "通貨はクラブの口座に合わない。"
+
+#: club/bank_import.py:127
+msgid "Soll und Haben müssen positive Beträge enthalten; nur eine Seite darf belegt sein."
+msgstr "出金額と入金額には、ゼロより大きい値を指定してください。1件の取引で入力できるのはいずれか一方だけです。"
+
+#: club/bank_import.py:137
+#, python-format
+msgid "CSV-Zeile %(row)s: %(error)s"
+msgstr "CSV ライン %(row)s: %(error)s"
+
+#: club/bank_import.py:143
+msgid "Ungültiges oder unsicheres XML. DTDs und externe Entitäten sind nicht erlaubt."
+msgstr "無効または不安全なXML. DTD と外部のエンティティは禁止されています。"
+
+#: club/bank_import.py:147
+msgid "Unterstützt werden CAMT.053 V2 und V8 für gebuchte Umsätze. Bitte dieses XML-Exportformat wählen."
+msgstr "CAMT.053 V2 または V8 XML を予約した取引の輸出を選択します。"
+
+#: club/bank_import.py:156
+msgid "CAMT-Betrag fehlt."
+msgstr "CAMT ファイルに金額がありません。"
+
+#: club/bank_import.py:157
+msgid "CAMT enthält eine abweichende Währung."
+msgstr "CAMTの発言には、異なる通貨が含まれています。"
+
+#: club/bank_import.py:159
+msgid "CAMT-Beträge müssen ohne Vorzeichen angegeben sein."
+msgstr "CAMT の金額には正負の符号を付けないでください。"
+
+#: club/bank_import.py:161
+msgid "CAMT enthält keine eindeutige Soll-/Haben-Kennzeichnung."
+msgstr "CAMTのデビットまたはクレジット指標は欠けているか、または曖昧である。"
+
+#: club/bank_import.py:164
+msgid "CAMT enthält keinen Kontoauszug."
+msgstr "CAMTファイルには銀行の申告はありません。"
+
+#: club/bank_import.py:168
+msgid "CAMT enthält ein anderes Konto. Bitte jedes Vereinskonto getrennt importieren."
+msgstr "CAMT ファイルには別のアカウントが含まれています. 各クラブのアカウトを別々に輸入します。"
+
+#: club/bank_import.py:175
+msgid "CAMT enthält nicht gebuchte Umsätze. Bitte den Export „gebuchte Umsätze“ verwenden."
+msgstr "CAMT ファイルには、予約されていない取引が含まれています. 予約された取引のみを輸出します。"
+
+#: club/bank_import.py:185
+msgid "Ein CAMT-Sammler enthält keine eindeutigen Einzelbeträge. Bitte einen aufgelösten Export verwenden."
+msgstr "個々の金額が欠けているCAMTバッチは、アイテム化された輸出を使用します。"
+
+#: club/bank_import.py:188
+msgid "CAMT-Einzelbetrag enthält eine abweichende Währung."
+msgstr "CAMT ライン 項目は、異なる通貨を使用します。"
+
+#: club/bank_import.py:190
+msgid "CAMT-Einzelbetrag ist negativ."
+msgstr "CAMT線の項目にはネガティブな金額があります。"
+
+#: club/bank_import.py:192
+msgid "CAMT-Soll-/Haben-Kennzeichnung ist ungültig."
+msgstr "CAMTのデビットまたはクレジット指標は無効です。"
+
+#: club/bank_import.py:208
+msgid "Die Summe der CAMT-Einzelbeträge stimmt nicht mit der Bankbuchung überein."
+msgstr "CAMT ラインの項目は、予約された金額に追加されません。"
+
+#: club/bank_import.py:211
+msgid "CAMT enthält keine gebuchten Umsätze."
+msgstr "CAMT ファイルには予約された取引はありません。"
+
+#: club/bank_views.py:33 templates/club/list.html:4
+msgid "Bankumsätze & Jahresabgleich"
+msgstr "銀行取引と年次調和"
+
+#: club/bank_views.py:46
+msgid "Dieses Vereinskonto ist bereits angelegt."
+msgstr "このクラブのアカウントはすでに存在しています。"
+
+#: club/bank_views.py:51
+msgid "Vereinskonto angelegt"
+msgstr "クラブアカウント作成"
+
+#: club/bank_views.py:53 templates/bank/home.html:3
+msgid "Vereinskonto anlegen"
+msgstr "クラブアカウントを追加"
+
+#: club/bank_views.py:94
+msgid "Aufgeteilte Buchungen bitte in der Detailansicht bearbeiten."
+msgstr "取引詳細ページに分割取引を編集します。"
+
+#: club/bank_views.py:101
+msgid "Bankbuchung schnell zugeordnet"
+msgstr "銀行取引は、迅速な任命を使用して分類"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s Buchungen zugeordnet."
+msgstr "取引分類: %(count)s"
+
+#: club/bank_views.py:103
+#, python-format
+msgid "%(count)s bereits zugeordnete Buchungen unverändert."
+msgstr "既存の任務は、%(count)s を保持しています。"
+
+#: club/bank_views.py:124
+msgid "Die Datei ist leer oder zu groß."
+msgstr "ファイルは空っぽか、大きすぎる。"
+
+#: club/bank_views.py:133
+msgid "Bankimport als Vorschau angelegt"
+msgstr "銀行輸入予測作成"
+
+#: club/bank_views.py:134
+msgid "Diese Datei ist bereits hinterlegt. Es wird kein zweiter Import angelegt."
+msgstr "このファイルはすでにアップロードされており、既存の輸入を検討できます。"
+
+#: club/bank_views.py:137 templates/bank/account.html:3
+msgid "Bankexport hochladen"
+msgstr "銀行輸出のアップロード"
+
+#: club/bank_views.py:138
+msgid "Wähle möglichst XML (CAMT V8 – gebuchte Umsätze). CSV-CAMT V2/V8 und CSV-MT940 lassen sich über die Spaltenzuordnung importieren. Text-MT940 wird noch nicht unterstützt."
+msgstr "利用可能な場合、CAMT V8 XML の予約取引の輸出を選択します. CSV-CAMT v2/V8 および CSV-MT940 を輸入することもできます. コラムをマッピングすることによって. 平面テキスト MT940 はサポートされていません。"
+
+#: club/bank_views.py:156 club/banking.py:70
+msgid "Diese Datei wurde bereits importiert."
+msgstr "このファイルはすでに輸入されています。"
+
+#: club/bank_views.py:163
+msgid "Bankimport-Spaltenzuordnung bestätigt"
+msgstr "銀行情報のインポート、列のマッピングが完了"
+
+#: club/bank_views.py:172
+msgid "Bitte die Übernahme der Vorschau bestätigen."
+msgstr "プレビューした取引をインポートしたいことを確認してください。"
+
+#: club/bank_views.py:176
+msgid "Bitte zuerst die CSV-Spaltenzuordnung bestätigen."
+msgstr "CSVの列マッピングを最初に確認してください。"
+
+#: club/bank_views.py:178
+msgid "Die Vorschau wurde inzwischen geändert. Bitte erneut prüfen und bestätigen."
+msgstr "プレビューが変更されています。確認し、再度確認してください。"
+
+#: club/bank_views.py:180
+msgid "Bankumsätze importiert"
+msgstr "銀行輸入"
+
+#: club/bank_views.py:181
+#, python-format
+msgid "%(count)s Buchungen importiert; %(skipped)s mögliche Dubletten übersprungen."
+msgstr "輸入取引数: %(count)s. 可能な複製は、スカイド: %(skipped)s です。"
+
+#: club/bank_views.py:184
+msgid "Bankimport prüfen"
+msgstr "銀行輸入の見直し"
+
+#: club/bank_views.py:194
+msgid "Original-Bankexport heruntergeladen"
+msgstr "オリジナル銀行輸出ダウンロード"
+
+#: club/bank_views.py:207
+msgid "Diese Kategorie existiert bereits."
+msgstr "このカテゴリは既に存在している。"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie geändert"
+msgstr "銀行の変更"
+
+#: club/bank_views.py:212
+msgid "Bankkategorie angelegt"
+msgstr "銀行の創設"
+
+#: club/bank_views.py:214
+msgid "Bankkategorien"
+msgstr "銀行カテゴリ"
+
+#: club/bank_views.py:233
+msgid "Eine Regel benötigt genau eine Kategorie und eine IBAN oder Gläubiger-ID des Zahlungspartners."
+msgstr "ルールには、正確に1つのカテゴリと相手のIBANまたはクレジットIDが必要です。"
+
+#: club/bank_views.py:236
+msgid "Der zusätzliche Regeltext muss in dieser Buchung vorkommen."
+msgstr "この規則の追加テキストは、この取引に表示される必要があります。"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet und Regel angelegt"
+msgstr "銀行取引分類とルール作成"
+
+#: club/bank_views.py:245
+msgid "Bankbuchung zugeordnet"
+msgstr "銀行取引分類"
+
+#: club/bank_views.py:246
+msgid "Zuordnung gespeichert."
+msgstr "設定を保存しました。"
+
+#: club/bank_views.py:249
+msgid "Bankbuchung zuordnen"
+msgstr "銀行取引の分類"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel aktiviert"
+msgstr "銀行の割り当て法令が許可"
+
+#: club/bank_views.py:261
+msgid "Bank-Zuordnungsregel deaktiviert"
+msgstr "銀行の割り当てルール障害"
+
+#: club/bank_views.py:277
+msgid "Bestände für Bank-Jahresabgleich erfasst"
+msgstr "銀行の年次調和予算が記録"
+
+#: club/bank_views.py:279
+#, python-format
+msgid "Jahresabgleich %(year)s"
+msgstr "年間協議会 %(year)s"
+
+#: club/banking.py:64
+msgid "Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext."
+msgstr "ルールはIBANまたはクレジットID、取引方向、および指定された説明に合致します。"
+
+#: club/banking.py:65
+msgid "Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen."
+msgstr "いくつかのルールが異なるカテゴリを提案します. カテゴリを選択する手動で。"
+
+#: club/banking.py:74
+msgid "Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen."
+msgstr "輸入するか、またはそれぞれの可能な複製を無効にするかを選択します。"
+
+#: club/banking.py:92
+msgid "Bitte mindestens eine Kategorie zuordnen."
+msgstr "少なくとも1つのカテゴリを指定します。"
+
+#: club/banking.py:93
+msgid "Die Kategorie gehört zu einem anderen Verein."
+msgstr "別のクラブに属する。"
+
+#: club/banking.py:95
+msgid "Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen."
+msgstr "割り当て金額は、銀行取引の正確な金額に加えなければなりません。"
+
+#: club/banking.py:98
+msgid "Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein."
+msgstr "分割金額は、銀行取引と同じ信号を持ち、ゼロではない。"
+
+#: club/models.py:164
+#, python-brace-format
+msgid "Mitgliedsbeitrag {jahr}"
+msgstr "{jahr} 年の会費"
+
+#: club/models.py:165
+#, python-brace-format
+msgid ""
+"Guten Tag {mitglied},\n"
+"\n"
+"hiermit bitten wir um Zahlung des Mitgliedsbeitrags für {jahr} in Höhe von {betrag}.\n"
+"\n"
+"Beitragsart: {beitragsart}\n"
+"Mitgliedsnummer: {mitgliedsnummer}\n"
+"Fälligkeit: {faelligkeit}\n"
+"\n"
+"Vielen Dank für deine Unterstützung unseres Vereins."
+msgstr ""
+"{mitglied} 様\n"
+"\n"
+"{jahr}年分の会費 {betrag} をお支払いくださいますようお願いいたします。\n"
+"\n"
+"会費の種類：{beitragsart}\n"
+"会員番号：{mitgliedsnummer}\n"
+"お支払い期限：{faelligkeit}\n"
+"\n"
+"当クラブへのご支援に感謝申し上げます。"
+
+#: club/models.py:166
+msgid ""
+"Mit freundlichen Grüßen\n"
+"Der Vorstand"
+msgstr ""
+"見た目がいい、\n"
+"会議所"
+
+#: club/models.py:182
+msgid "Kontobezeichnung"
+msgstr "会計名"
+
+#: club/models.py:214
+msgid "Blau"
+msgstr "ブルー"
+
+#: club/models.py:214
+msgid "Grün"
+msgstr "緑"
+
+#: club/models.py:214
+msgid "Türkis"
+msgstr "テール"
+
+#: club/models.py:214
+msgid "Violett"
+msgstr "ピアノ"
+
+#: club/models.py:215
+msgid "Pink"
+msgstr "ピンク"
+
+#: club/models.py:215
+msgid "Orange"
+msgstr "オレンジ"
+
+#: club/models.py:215
+msgid "Rot"
+msgstr "赤い"
+
+#: club/models.py:215
+msgid "Grau"
+msgstr "グレイ"
+
+#: club/models.py:217 club/sorting.py:95
+msgid "Farbe"
+msgstr "色"
+
+#: club/models.py:218 club/sorting.py:95 templates/bank/categories.html:12
+msgid "Eigener Kontoübertrag"
+msgstr "自分の口座の間の転送"
+
+#: club/models.py:239
+msgid "Abbuchung"
+msgstr "出金"
+
+#: club/models.py:239
+msgid "Gutschrift"
+msgstr "入金"
+
+#: club/models.py:242
+#, python-format
+msgid "Text: %(text)s"
+msgstr "投稿者: %(text)s"
+
+#: club/models.py:272 templates/bank/import.html:9
+msgid "Anfangsbestand"
+msgstr "期首残高"
+
+#: club/models.py:273
+msgid "Endbestand laut Kontoauszug"
+msgstr "結論のバランス"
+
+#: club/sorting.py:58
+msgid "Inhalt"
+msgstr "コンテンツ"
+
+#: club/sorting.py:67
+msgid "Zahlungspartner / Zweck"
+msgstr "支払いの参照元"
+
+#: club/sorting.py:67
+msgid "Zuordnung"
+msgstr "任命"
+
+#: club/sorting.py:75
+msgid "Verein"
+msgstr "クラブ"
+
+#: club/sorting.py:81 club/sorting.py:99 templates/bank/account.html:12 templates/bank/home.html:8
+msgid "Aktion"
+msgstr "操作"
+
+#: club/sorting.py:93
+msgid "IBAN"
+msgstr "IBAN"
+
+#: club/sorting.py:94
+msgid "Format"
+msgstr "フォーマット"
+
+#: club/sorting.py:94 templates/bank/year.html:5
+msgid "Buchungen"
+msgstr "取引"
+
+#: club/sorting.py:96
+msgid "Muster"
+msgstr "パターン"
+
+#: club/sorting.py:98
+msgid "Gültig bis"
+msgstr "適用まで"
+
+#: club/sorting.py:106
+msgid "Saldo"
+msgstr "バランス"
+
+#: club/sorting.py:108
+msgid "Hinweis"
+msgstr "注記"
+
+#: templates/bank/account.html:3
+#, python-format
+msgid "Jahresabgleich %(current_year)s"
+msgstr "年間協議会 %(current_year)s"
+
+#: templates/bank/account.html:5
+msgid "Nur offene Zuordnungen"
+msgstr "未分割の取引のみ"
+
+#: templates/bank/account.html:5
+msgid "Filtern"
+msgstr "フィルター"
+
+#: templates/bank/account.html:5
+#, python-format
+msgid "Jahr %(year)s abgleichen"
+msgstr "平和 %(year)s"
+
+#: templates/bank/account.html:8
+msgid "Ausgewählte Buchungen"
+msgstr "選択した取引"
+
+#: templates/bank/account.html:8 templates/bank/account.html:15
+msgid "Kategorie wählen …"
+msgstr "カテゴリーを選択する..."
+
+#: templates/bank/account.html:9
+msgid "Gemeinsam zuordnen"
+msgstr "選ばれたすべてのものに割り当て"
+
+#: templates/bank/account.html:9
+#, python-format
+msgid "%(count)s ausgewählt"
+msgstr "%(count)s 選ばれた"
+
+#: templates/bank/account.html:11
+msgid "Zuordnung wird gespeichert …"
+msgstr "節約の任務..."
+
+#: templates/bank/account.html:11
+msgid "Zuordnung konnte nicht gespeichert werden."
+msgstr "設定を保存できませんでした。"
+
+#: templates/bank/account.html:11
+msgid "Speichern nicht bestätigt. Bitte die Seite neu laden und die Zuordnung prüfen."
+msgstr "保存が確認できませんでした。ページを再読み込みし、割り当て状況を確認してください。"
+
+#: templates/bank/account.html:12
+msgid "Alle Buchungen dieser Seite auswählen"
+msgstr "このページのすべてのトランザクションを選択"
+
+#: templates/bank/account.html:13
+#, python-format
+msgid "Buchung vom %(booked_on)s über %(amount)s auswählen"
+msgstr "取引日数 %(booked_on)s を選択して %(amount)s を選択します。"
+
+#: templates/bank/account.html:13 templates/bank/transaction.html:5
+msgid "Unbekannter Zahlungspartner"
+msgstr "未知の対立"
+
+#: templates/bank/account.html:15
+#, python-format
+msgid "Kategorie für Buchung vom %(booked_on)s über %(amount)s"
+msgstr "取引のカテゴリは、%(amount)sのための%(booked_on)sに記載されています。"
+
+#: templates/bank/account.html:15
+msgid "Aufgeteilte Buchung"
+msgstr "分割取引"
+
+#: templates/bank/account.html:16
+msgid "Details / Aufteilen"
+msgstr "詳細 / 分割"
+
+#: templates/bank/account.html:16
+msgid "Keine Buchungen für diese Auswahl."
+msgstr "この選択に合致する取引はありません。"
+
+#: templates/bank/account.html:17
+#, python-format
+msgid "Seite %(number)s von %(num_pages)s"
+msgstr "ページ %(number)s から %(num_pages)s"
+
+#: templates/bank/account.html:18
+msgid "Zuordnungsregeln"
+msgstr "割り当てのルール"
+
+#: templates/bank/account.html:18
+msgid "Regeln schlagen Kategorien vor. Bestehende Zuordnungen werden nicht verändert."
+msgstr "ルールはカテゴリを示す。既存の任務は維持されます。"
+
+#: templates/bank/account.html:19
+#, python-format
+msgid "· erstellt %(created_at)s"
+msgstr "作成者: %(created_at)s"
+
+#: templates/bank/account.html:19
+msgid "Aktivieren"
+msgstr "有効にする"
+
+#: templates/bank/account.html:19
+msgid "Beim Zuordnen einer Buchung kannst du eine Regel für kommende Buchungen speichern."
+msgstr "取引を分類する際に、将来の取引のためにルールを保存できます。"
+
+#: templates/bank/categories.html:3
+msgid "FINANZVERWALTUNG"
+msgstr "財務管理"
+
+#: templates/bank/categories.html:3
+msgid "Kategorien für Wasser, Strom, Spenden und andere Vereinsbuchungen."
+msgstr "ユーティリティ、寄付、および他のクラブ取引のためのカテゴリ。"
+
+#: templates/bank/categories.html:7
+msgid "Deine Kategorien"
+msgstr "あなたのカテゴリ"
+
+#: templates/bank/categories.html:7
+msgid "Farben machen Zuordnungen auf einen Blick erkennbar."
+msgstr "色は一目で任務を認識するのに役立ちます。"
+
+#: templates/bank/categories.html:12
+msgid "Einnahmen & Ausgaben"
+msgstr "収入と支出"
+
+#: templates/bank/categories.html:15
+msgid "Platz für deine erste Kategorie"
+msgstr "あなたの最初のカテゴリを作成する"
+
+#: templates/bank/categories.html:15
+msgid "Lege zum Beispiel „Strom“ oder „Mitgliedsbeiträge“ an."
+msgstr "例：「電気料金」または「会費」を追加"
+
+#: templates/bank/categories.html:19
+msgid "Kategorie bearbeiten"
+msgstr "エディタカテゴリー"
+
+#: templates/bank/categories.html:19
+msgid "Neue Kategorie"
+msgstr "新しいカテゴリ"
+
+#: templates/bank/categories.html:19
+msgid "Name, Farbe und Verwendung anpassen."
+msgstr "名称、色、目的を更新します。"
+
+#: templates/bank/categories.html:19
+msgid "Ein klarer Name hilft beim schnellen Zuordnen."
+msgstr "説明的な名前は、トランザクションをカテゴリ化するのに便利です。"
+
+#: templates/bank/categories.html:22
+msgid "Änderungen speichern"
+msgstr "変更を保存する"
+
+#: templates/bank/categories.html:22
+msgid "Kategorie anlegen"
+msgstr "作成カテゴリ"
+
+#: templates/bank/form.html:5
+msgid "Vorschau vorbereiten"
+msgstr "プレビュー準備"
+
+#: templates/bank/form.html:5
+msgid "Konto anlegen"
+msgstr "会計を作成"
+
+#: templates/bank/home.html:3
+msgid "Bankexporte importieren, Buchungen zuordnen und Bestände abgleichen."
+msgstr "輸入銀行の申告、取引を分類し、バランスを調和する。"
+
+#: templates/bank/home.html:5
+msgid "Vereinskonten"
+msgstr "クラブの銀行口座"
+
+#: templates/bank/home.html:6
+msgid "Buchungen öffnen"
+msgstr "オープン取引"
+
+#: templates/bank/home.html:7
+msgid "Lege zuerst das Vereinskonto mit seiner IBAN an. Danach kannst du Bankexporte hochladen."
+msgstr "まず、IBANを使用してクラブアカウントを作成し、銀行の輸出をアップロードできます。"
+
+#: templates/bank/home.html:8
+msgid "Letzte Importe"
+msgstr "輸入の最近"
+
+#: templates/bank/home.html:9
+msgid "Noch keine Bankexporte hinterlegt."
+msgstr "銀行の輸出はまだアップロードされていない。"
+
+#: templates/bank/import.html:3
+msgid "Originaldatei herunterladen"
+msgstr "オリジナルファイルをダウンロード"
+
+#: templates/bank/import.html:5
+msgid "Import abgeschlossen"
+msgstr "輸入完了"
+
+#: templates/bank/import.html:5
+#, python-format
+msgid "%(imported_count)s Buchungen übernommen, %(skipped_count)s mögliche Dubletten übersprungen."
+msgstr "輸入取引数: %(imported_count)s. 可能な複製は、スカイド: %(skipped_count)s です。"
+
+#: templates/bank/import.html:5
+msgid "Zu den Buchungen"
+msgstr "トランザクションを見る"
+
+#: templates/bank/import.html:6
+msgid "1. CSV-Spalten zuordnen"
+msgstr "1. 地図 CSV コラム"
+
+#: templates/bank/import.html:6
+#, python-format
+msgid "Prüfe die vorgeschlagenen Spalten und das Dezimaltrennzeichen. Fehlende Währung wird mit %(currency)s ergänzt."
+msgstr "提案された列と十数分割器を検討します. 欠席する通貨は、%(currency)sにデフォルトします。"
+
+#: templates/bank/import.html:7
+msgid "Zuordnung und Originalvorschau"
+msgstr "コラムマッピングとオリジナルプレビュー"
+
+#: templates/bank/import.html:7
+msgid "Spaltenzuordnung prüfen und speichern"
+msgstr "列のマッピングを確認し、保存する。"
+
+#: templates/bank/import.html:8
+msgid "Buchungen prüfen"
+msgstr "取引レビュー"
+
+#: templates/bank/import.html:8
+#, python-format
+msgid "%(count)s Buchungen erkannt. Bei mehr als 200 Buchungen zeigt diese Vorschau die ersten 200; übernommen werden alle bestätigten Buchungen."
+msgstr "見つかった取引: %(count)s件。プレビューには最初の200件の取引が表示されます。すべて確認済みの取引はインポートされます。"
+
+#: templates/bank/import.html:9
+msgid "Bestände aus dem CAMT-Kontoauszug"
+msgstr "CAMTの発言からのバランス"
+
+#: templates/bank/import.html:9
+msgid "Endbestand"
+msgstr "期末残高"
+
+#: templates/bank/import.html:9
+#, python-format
+msgid "am %(date)s: %(amount)s %(currency)s"
+msgstr "時点: %(date)s: %(amount)s %(currency)s"
+
+#: templates/bank/import.html:9
+msgid "Diese Bestände beziehen sich auf den jeweiligen Kontoauszug. Jahresbestände werden im Jahresabgleich gesondert erfasst."
+msgstr "これらのバランスは個々の報告書に適用されます. 毎年のバランスを別々に記録する。"
+
+#: templates/bank/import.html:10
+msgid "Mögliche Dublette"
+msgstr "可能な複製"
+
+#: templates/bank/import.html:10
+msgid "Gleiche Buchung mehrfach in Datei"
+msgstr "取引はファイルに何度も表示されます。"
+
+#: templates/bank/import.html:10
+#, python-format
+msgid "Vorschlag: %(category)s"
+msgstr "投稿者数: %(category)s"
+
+#: templates/bank/import.html:12
+msgid "Mögliche Dubletten entscheiden"
+msgstr "可能な複製を解決する"
+
+#: templates/bank/import.html:12
+msgid "Diese Positionen ähneln bereits importierten Buchungen. Auch echte wiederholte Zahlungen sind möglich."
+msgstr "これらの記録は、すでにインポートされた取引と類似しています。また、実際に繰り返し発生した支払いである可能性もあります。"
+
+#: templates/bank/import.html:12
+#, python-format
+msgid "Zeile %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+msgstr "ライン %(source_row)s: %(booked_on)s · %(name)s · %(amount)s %(currency)s · %(memo)s"
+
+#: templates/bank/import.html:12
+msgid "Bitte entscheiden"
+msgstr "行動を選ぶ"
+
+#: templates/bank/import.html:12
+msgid "Bereits vorhanden – überspringen"
+msgstr "すでに存在している - スカイ"
+
+#: templates/bank/import.html:12
+msgid "Weitere echte Buchung – übernehmen"
+msgstr "別々の取引 - 輸入"
+
+#: templates/bank/import.html:13
+msgid "Ich habe Konto, Beträge und Vorschau geprüft und möchte die Buchungen übernehmen."
+msgstr "私はアカウント、金額、予測を検討し、これらの取引を輸入したい。"
+
+#: templates/bank/import.html:13
+msgid "Buchungen importieren"
+msgstr "輸入取引"
+
+#: templates/bank/nav.html:1
+msgid "Bankverwaltung"
+msgstr "銀行口座の管理"
+
+#: templates/bank/nav.html:3
+msgid "Bankumsätze"
+msgstr "銀行取引"
+
+#: templates/bank/nav.html:4
+msgid "Kategorien"
+msgstr "カテゴリー"
+
+#: templates/bank/transaction.html:5
+msgid "IBAN Zahlungspartner"
+msgstr "反対派IBAN"
+
+#: templates/bank/transaction.html:5
+msgid "Wertstellung"
+msgstr "起算日"
+
+#: templates/bank/transaction.html:5
+msgid "Original-Bankexport"
+msgstr "オリジナル銀行輸出"
+
+#: templates/bank/transaction.html:6
+msgid "Kategorie und Teilbeträge"
+msgstr "分類と分割金額"
+
+#: templates/bank/transaction.html:6
+#, python-format
+msgid "Eine Buchung kann auf mehrere Kategorien verteilt werden. Die Summe muss %(amount)s %(currency)s ergeben. Für weitere Teilbeträge zuerst die zusätzliche Zeile ausfüllen und speichern."
+msgstr "トランザクションを複数のカテゴリに分割できます。合計金額は %(amount)s %(currency)s でなければなりません。別の分割を追加するには、追加の行を記入し、「保存」をクリックしてください。"
+
+#: templates/bank/transaction.html:7
+#, python-format
+msgid "Vorschlag: %(name)s."
+msgstr "投稿者数: %(name)s"
+
+#: templates/bank/transaction.html:8
+#, python-format
+msgid "Zuordnung %(counter)s"
+msgstr "出張数 %(counter)s"
+
+#: templates/bank/transaction.html:8
+msgid "Zuordnung speichern"
+msgstr "設定を保存"
+
+#: templates/bank/transaction.html:8
+msgid "Neue Kategorie anlegen"
+msgstr "新しいカテゴリを作成する"
+
+#: templates/bank/year.html:3
+#, python-format
+msgid "%(name)s · %(currency)s · nach Buchungsdatum"
+msgstr "%(name)s · %(currency)s · 記帳日順"
+
+#: templates/bank/year.html:5
+msgid "Importierte Umsätze"
+msgstr "輸入取引"
+
+#: templates/bank/year.html:5
+msgid "Zugänge einschließlich Kontoüberträge"
+msgstr "転送を含む影響"
+
+#: templates/bank/year.html:5
+msgid "Abgänge einschließlich Kontoüberträge"
+msgstr "輸送を含む出力"
+
+#: templates/bank/year.html:5
+msgid "Offene Zuordnungen"
+msgstr "未分割取引"
+
+#: templates/bank/year.html:6
+#, python-format
+msgid "Importierte Buchungstage: %(booked_on)s bis %(other_booked_on)s."
+msgstr "取り込んだ取引の記帳日：%(booked_on)s ～ %(other_booked_on)s。"
+
+#: templates/bank/year.html:6
+msgid "Der Bestandsabgleich bestätigt rechnerische Übereinstimmung. Vollständigkeit, Belege und weitere Konten oder die Barkasse müssen gesondert geprüft werden."
+msgstr "調和は、数字が合意しているかどうかをチェックします 完全性、サポート文書、他のアカウント、および小さい現金を別々にチェックします。"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Anfangsbestand: %(opening_balance)s %(currency)s · Errechneter Endbestand: %(expected)s %(currency)s · Endbestand laut Kontoauszug: %(closing_balance)s %(currency)s"
+msgstr "開設バランス: %(opening_balance)s %(currency)s · 計算閉鎖バランス: %(expected)s %(currency)s · 申告で閉鎖バランス: %(closing_balance)s %(currency)s"
+
+#: templates/bank/year.html:7
+#, python-format
+msgid "Differenz: %(difference)s %(currency)s"
+msgstr "違い: %(difference)s %(currency)s"
+
+#: templates/bank/year.html:7
+msgid "Für einen Bestandsabgleich fehlen noch Anfangs- und Endbestand."
+msgstr "口座を調和するために開設と閉鎖バランスを入力します。"
+
+#: templates/bank/year.html:8
+msgid "Offene Zuordnungen prüfen"
+msgstr "未分割取引の見直し"
+
+#: templates/bank/year.html:9
+msgid "Summen nach Kategorie"
+msgstr "総数 カテゴリ"
+
+#: templates/bank/year.html:9
+msgid "Eigener Kontoübertrag – gesondert auswerten"
+msgstr "自分の口座間の転送 - 別々にレビュー"
+
+#: templates/bank/year.html:9
+msgid "Noch keine Zuordnungen vorhanden."
+msgstr "まだ、取引は分類されていません。"
+
+#: templates/bank/year.html:10
+msgid "Bestände laut Kontoauszug"
+msgstr "銀行の報告書のバランス"
+
+#: templates/bank/year.html:10
+msgid "Bestände speichern und abgleichen"
+msgstr "記録し、残高を調整"
+
+#: templates/includes/language_switch.html:6
+msgid "Systemeinstellung"
+msgstr "システム設定に合わせる"
+
+#: templates/includes/sort_controls.html:4
+msgid "Sortieren nach"
+msgstr "順番"
+
+#: templates/includes/sort_controls.html:4
+msgid "Standard"
+msgstr "デフォルト"
+
+#: templates/includes/sort_controls.html:5
+msgid "Reihenfolge"
+msgstr "並び変え"
+
+#: templates/includes/sort_controls.html:5
+msgid "Aufsteigend"
+msgstr "昇る"
+
+#: templates/includes/sort_controls.html:5
+msgid "Absteigend"
+msgstr "降りる"
+
+#: templates/includes/sort_controls.html:6
+msgid "Sortieren"
+msgstr "並べ替え"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Beitragsanforderung %(number)s · %(date)s"
+msgstr "会費に関する通知 %(number)s · %(date)s"
+
+#: templates/pdf/invoice.html
+msgid "Mitgliedsbeitrag"
+msgstr "会員費"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Fällig am %(date)s"
+msgstr "原因は%(date)s"
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Vorabinformation zur SEPA-Basislastschrift: Wir ziehen %(amount)s am %(date)s vom Konto %(iban)s des Kontoinhabers %(debtor)s ein."
+msgstr "SEPA Direct Debit 予告: 収集する %(amount)s で %(date)s 口座から %(iban)s持つことによって、 %(debtor)s."
+
+#: templates/pdf/invoice.html
+#, python-format
+msgid "Bitte überweise %(amount)s bis %(date)s an:"
+msgstr "送信してください %(amount)s によって %(date)s へ:"
+
+#: templates/pdf/invoice.html
+msgid "Beitragsanforderung für den Vereinsmitgliedsbeitrag. Kein Umsatzsteuerausweis."
+msgstr "会費に関する通知。VATに関する明細は記載されていません。"
+
+#: club/pdf.py
+msgid "OpenClubManager · Beitragsverwaltung"
+msgstr "OpenClubManager · 会員費"
+
+#: club/pdf.py
+#, python-format
+msgid "Seite %(page)s"
+msgstr "ページ %(page)s"
+
+#: club/models.py
+#, python-format
+msgid "Export %(format)s"
+msgstr "輸出 %(format)s"
+
+#: club/models.py
+msgid "Einladung"
+msgstr "招待"
+
+#: club/models.py
+msgid "Passkey"
+msgstr "パスキー"
+
+#: club/models.py
+msgid "Bankimport"
+msgstr "銀行輸入"
+
+#: club/models.py
+msgid "Jahresabgleich"
+msgstr "年間の和解"
+
+#: club/management/commands/reset_mfa.py
+msgid "MFA durch Serveradministration zurückgesetzt"
+msgstr "サーバー管理者がマルチファクター認証をリセット"
+
+#: club/installation.py
+msgid "Installation eingerichtet"
+msgstr "設置完了"
+
+#: club/management/commands/seed_demo.py
+msgid "Fiktive Demodaten angelegt"
+msgstr "サンプルデータ作成"

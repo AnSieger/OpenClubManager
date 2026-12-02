@@ -2,7 +2,7 @@
 set -eu
 OCM_ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 if ! command -v python3 >/dev/null 2>&1; then
-  echo 'Python 3 fehlt. Bitte Python 3 installieren und erneut starten.' >&2
+  echo 'Python ≥ 3.9 · https://www.python.org/downloads/' >&2
   exit 1
 fi
 exec python3 "$OCM_ROOT/scripts/ocm.py" "$@"

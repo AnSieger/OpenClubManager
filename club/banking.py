@@ -7,6 +7,7 @@ from collections import Counter
 from decimal import Decimal
 from django.conf import settings
 from django.core.exceptions import ValidationError
+from django.utils.translation import gettext
 from django.db.models import Count, Sum
 from django.utils import timezone
 from .encryption import encrypt_finance, decrypt_finance
@@ -60,17 +61,17 @@ def rule_suggestion(account, row, rules=None):
         if conditions.get('contains') and conditions['contains'].casefold() not in (row.get('memo', '') + ' ' + row.get('text', '')).casefold(): continue
         matches.append(rule)
     if len({rule.category_id for rule in matches}) == 1:
-        return {'category': matches[0].category, 'reason': 'Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext.'}
-    if matches: return {'category': None, 'reason': 'Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen.'}
+        return {'category': matches[0].category, 'reason': gettext('Passende Regel für IBAN/Gläubiger-ID, Zahlungsrichtung und optionalen Buchungstext.')}
+    if matches: return {'category': None, 'reason': gettext('Mehrere Regeln schlagen unterschiedliche Kategorien vor. Bitte manuell zuordnen.')}
     return None
 
 
 def confirm_import(source, decisions):
-    if source.state != 'draft': raise ValidationError('Diese Datei wurde bereits importiert.')
+    if source.state != 'draft': raise ValidationError(gettext('Diese Datei wurde bereits importiert.'))
     rows = preview_rows(source)
     for row in rows:
         if row['duplicate'] and decisions.get(str(row['index'])) not in ('keep', 'skip'):
-            raise ValidationError('Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen.')
+            raise ValidationError(gettext('Bitte für jede mögliche Dublette ausdrücklich übernehmen oder überspringen auswählen.'))
     created, skipped = 0, 0
     for row in rows:
         if row['duplicate'] and decisions[str(row['index'])] == 'skip':
@@ -88,13 +89,13 @@ def confirm_import(source, decisions):
 
 
 def allocate(entry, allocations):
-    if not allocations: raise ValidationError('Bitte mindestens eine Kategorie zuordnen.')
-    if any(category.club_id != entry.club_id for category, amount in allocations): raise ValidationError('Die Kategorie gehört zu einem anderen Verein.')
+    if not allocations: raise ValidationError(gettext('Bitte mindestens eine Kategorie zuordnen.'))
+    if any(category.club_id != entry.club_id for category, amount in allocations): raise ValidationError(gettext('Die Kategorie gehört zu einem anderen Verein.'))
     if sum((amount for category, amount in allocations), Decimal('0')) != entry.amount:
-        raise ValidationError('Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen.')
+        raise ValidationError(gettext('Die Teilbeträge müssen zusammen genau dem Bankbetrag entsprechen.'))
     zero_entry = entry.amount == 0 and len(allocations) == 1 and allocations[0][1] == 0
     if not zero_entry and any(not amount or (amount > 0) != (entry.amount > 0) for category, amount in allocations):
-        raise ValidationError('Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein.')
+        raise ValidationError(gettext('Teilbeträge müssen die gleiche Zahlungsrichtung wie die Bankbuchung haben und dürfen nicht null sein.'))
     entry.allocations.all().delete()
     BankAllocation.objects.bulk_create([BankAllocation(club=entry.club, transaction=entry, category=category, amount=amount) for category, amount in allocations])
 

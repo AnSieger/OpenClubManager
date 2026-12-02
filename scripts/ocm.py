@@ -18,6 +18,7 @@ import tempfile
 from pathlib import Path
 
 import production as ops
+from config.cli_i18n import _, configure_argparse
 
 ROOT = Path(__file__).resolve().parents[1]
 ENV_FILE = ROOT / '.env.production'
@@ -40,26 +41,29 @@ def prompt(label, default=None, *, secret=False, optional=False):
         if not value and default is not None:
             value = default
         if not value and not optional:
-            print('Bitte einen Wert eingeben.')
+            print(_('Bitte einen Wert eingeben.'))
             continue
         if any(ord(char) < 32 or ord(char) == 127 for char in value):
-            print('Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben.')
+            print(_('Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben.'))
             continue
         return value if secret else value.strip()
 
 
 def yes(label, default=True):
+    yes_label, no_label = _('Ja'), _('Nein')
     while True:
-        answer = prompt(label + ' (j/n)', 'j' if default else 'n').lower()
-        if answer in ('j', 'ja', 'y', 'yes'): return True
-        if answer in ('n', 'nein', 'no'): return False
+        answer = prompt(f'{label} ({yes_label}/{no_label})', yes_label if default else no_label).casefold()
+        if answer in (yes_label.casefold(), 'j', 'ja', 'y', 'yes'):
+            return True
+        if answer in (no_label.casefold(), 'n', 'nein', 'no'):
+            return False
 
 
 def serialize_env(values):
     lines = []
     for key, value in values.items():
         if key not in ops.KEYS or any(char in str(value) for char in ('\n', '\r', '\0')):
-            raise ops.OperationError('Ungültiger Konfigurationseintrag.')
+            raise ops.OperationError(_('Ungültiger Konfigurationseintrag.'))
         value = json.dumps(str(value), ensure_ascii=False).replace('$', '\\$')
         lines.append(f'{key}={value}')
     text = '\n'.join(lines) + '\n'
@@ -101,23 +105,23 @@ def operation_lock():
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
-            raise ops.OperationError('Eine Installation, Sicherung oder Aktualisierung läuft bereits.') from None
+            raise ops.OperationError(_('Eine Installation, Sicherung oder Aktualisierung läuft bereits.')) from None
         yield
 
 
 def prerequisites(*, backup_tools=True):
     if sys.version_info < (3, 9):
-        raise ops.OperationError('Python 3.9 oder neuer ist erforderlich.')
+        raise ops.OperationError(_('Python 3.9 oder neuer ist erforderlich.'))
     names = ('docker', 'age', 'age-keygen') if backup_tools else ('docker',)
     for name in names:
         if not shutil.which(name):
-            hint = 'Docker mit Compose installieren: https://docs.docker.com/engine/install/' if name == 'docker' else 'age installieren, z. B. auf Debian/Ubuntu: sudo apt install age'
-            raise ops.OperationError(f'{name} fehlt. {hint}')
-    version = run(['docker', 'compose', 'version', '--short'], 'Docker Compose fehlt. Compose 2.24.4 oder neuer installieren.').decode().strip()
+            hint = _('Docker mit Compose installieren: %(url)s') % {'url': 'https://docs.docker.com/engine/install/'} if name == 'docker' else _('age installieren, z. B. auf Debian/Ubuntu: %(command)s') % {'command': 'sudo apt install age'}
+            raise ops.OperationError(_('%(name)s fehlt. %(hint)s') % {'name': name, 'hint': hint})
+    version = run(['docker', 'compose', 'version', '--short'], _('Docker Compose fehlt. Compose 2.24.4 oder neuer installieren.')).decode().strip()
     match = re.fullmatch(r'v?(\d+)\.(\d+)\.(\d+)(?:[-+].*)?', version)
     if not match or tuple(map(int, match.groups())) < (2, 24, 4):
-        raise ops.OperationError('Docker Compose 2.24.4 oder neuer ist erforderlich.')
-    run(['docker', 'info', '--format', '{{.ServerVersion}}'], 'Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen.')
+        raise ops.OperationError(_('Docker Compose 2.24.4 oder neuer ist erforderlich.'))
+    run(['docker', 'info', '--format', '{{.ServerVersion}}'], _('Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen.'))
 
 
 def read_state():
@@ -129,7 +133,7 @@ def read_state():
         if not re.fullmatch(r'age1[a-z0-9]+', state['recipient']): raise ValueError
         return state
     except (OSError, ValueError, KeyError, TypeError):
-        raise ops.OperationError('Einrichtung fehlt oder ist ungültig. ./ocm install ausführen.') from None
+        raise ops.OperationError(_('Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen.') % {'install_command': './ocm install'}) from None
 
 
 def stack():
@@ -151,50 +155,50 @@ def private_path(label, default):
 
 
 def backup_configuration():
-    directory = private_path('Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)', ROOT / 'backups/production')
-    if yes('Hast du bereits einen öffentlichen age-Backup-Schlüssel?', default=False):
+    directory = private_path(_('Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)'), ROOT / 'backups/production')
+    if yes(_('Hast du bereits einen öffentlichen age-Backup-Schlüssel?'), default=False):
         while True:
-            recipient = prompt('Öffentlicher Schlüssel (age1…)')
+            recipient = prompt(_('Öffentlicher Schlüssel (age1…)'))
             if re.fullmatch(r'age1[a-z0-9]+', recipient):
                 result = subprocess.run(['age', '-r', recipient], input=b'OCM key check', capture_output=True)
                 if result.returncode == 0: break
-            print('Der öffentliche age-Schlüssel ist ungültig.')
+            print(_('Der öffentliche age-Schlüssel ist ungültig.'))
     else:
-        print('Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät.')
-        folder = private_path('Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)', ROOT / 'secrets/recovery')
+        print(_('Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät.'))
+        folder = private_path(_('Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)'), ROOT / 'secrets/recovery')
         identity = folder / 'recovery.key'
         if identity.exists() or identity.is_symlink():
             info = identity.lstat()
             if not stat.S_ISREG(info.st_mode) or info.st_uid != os.getuid() or info.st_mode & 0o077:
-                raise ops.OperationError('Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert.')
-            print('Vorhandener Wiederherstellungsschlüssel wird weiterverwendet.')
+                raise ops.OperationError(_('Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert.'))
+            print(_('Vorhandener Wiederherstellungsschlüssel wird weiterverwendet.'))
         else:
-            run(['age-keygen', '-o', str(identity)], 'Wiederherstellungsschlüssel konnte nicht erzeugt werden.')
+            run(['age-keygen', '-o', str(identity)], _('Wiederherstellungsschlüssel konnte nicht erzeugt werden.'))
             identity.chmod(0o600)
-        recipient = run(['age-keygen', '-y', str(identity)], 'Öffentlicher Schlüssel konnte nicht gelesen werden.').decode().strip()
+        recipient = run(['age-keygen', '-y', str(identity)], _('Öffentlicher Schlüssel konnte nicht gelesen werden.')).decode().strip()
         if not (folder / 'ANLEITUNG.txt').exists():
-            write_private(folder / 'ANLEITUNG.txt', 'OpenClubManager Wiederherstellung\n\nDieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\nDen privaten Schlüssel anschließend vom Produktionsserver entfernen.\nOhne recovery.key lassen sich Backups nicht entschlüsseln.\n\nVollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\nIm Projektverzeichnis: ./ocm restore-check --backup BACKUPORDNER --identity recovery.key\nBei Verlust des Servers auf einer neuen Installation: ./ocm restore --backup BACKUPORDNER --identity recovery.key\nSiehe docs/INSTALLATION.md und docs/PRODUCTION.md.\n')
-        print(f'Wiederherstellungspaket: {folder}\nÖffentlicher Backup-Empfänger: {recipient}\nJetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert.')
+            write_private(folder / 'ANLEITUNG.txt', _('OpenClubManager Wiederherstellung\n\nDieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\nDen privaten Schlüssel anschließend vom Produktionsserver entfernen.\nOhne %(key_file)s lassen sich Backups nicht entschlüsseln.\n\nVollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\nIm Projektverzeichnis: %(check_command)s\nBei Verlust des Servers auf einer neuen Installation: %(restore_command)s\nSiehe %(install_doc)s und %(production_doc)s.\n') % {'check_command': './ocm restore-check --backup BACKUPORDNER --identity recovery.key', 'restore_command': './ocm restore --backup BACKUPORDNER --identity recovery.key', 'install_doc': 'docs/INSTALLATION.md', 'production_doc': 'docs/PRODUCTION.md', 'key_file': 'recovery.key'})
+        print(_('Wiederherstellungspaket: %(folder)s\nÖffentlicher Backup-Empfänger: %(recipient)s\nJetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert.') % {'folder': folder, 'recipient': recipient})
     return {'backup_directory': str(directory), 'recipient': recipient}
 
 
 def collect_env(image=None):
     values = {'DJANGO_SECRET_KEY': secrets.token_urlsafe(64), 'POSTGRES_PASSWORD': secrets.token_urlsafe(32)}
     while True:
-        values['CLUB_DOMAIN'] = prompt('Domain des Vereins (ohne https://)').lower()
-        values['EMAIL_HOST'] = prompt('SMTP-Server für E-Mail-Versand')
-        values['EMAIL_PORT'] = prompt('SMTP-Port', '587')
-        values['EMAIL_USE_SSL'] = '1' if yes('Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?', values['EMAIL_PORT'] == '465') else '0'
+        values['CLUB_DOMAIN'] = prompt(_('Domain des Vereins (ohne %(scheme)s)') % {'scheme': 'https://'}).lower()
+        values['EMAIL_HOST'] = prompt(_('SMTP-Server für E-Mail-Versand'))
+        values['EMAIL_PORT'] = prompt(_('SMTP-Port'), '587')
+        values['EMAIL_USE_SSL'] = '1' if yes(_('Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?'), values['EMAIL_PORT'] == '465') else '0'
         values['EMAIL_USE_TLS'] = '0' if values['EMAIL_USE_SSL'] == '1' else '1'
-        values['EMAIL_HOST_USER'] = prompt('SMTP-Benutzer (leer bei autorisiertem Relay)', optional=True)
-        values['EMAIL_HOST_PASSWORD'] = prompt('SMTP-Passwort', secret=True) if values['EMAIL_HOST_USER'] else ''
-        values['DEFAULT_FROM_EMAIL'] = prompt('Absenderadresse', f'noreply@{values["CLUB_DOMAIN"]}')
+        values['EMAIL_HOST_USER'] = prompt(_('SMTP-Benutzer (leer bei autorisiertem Relay)'), optional=True)
+        values['EMAIL_HOST_PASSWORD'] = prompt(_('SMTP-Passwort'), secret=True) if values['EMAIL_HOST_USER'] else ''
+        values['DEFAULT_FROM_EMAIL'] = prompt(_('Absenderadresse'), f'noreply@{values["CLUB_DOMAIN"]}')
         if image: values['OCM_APP_IMAGE'] = image
         try:
             serialize_env(values)
             return values
         except ops.OperationError as error:
-            print(str(error) + ' Bitte Angaben erneut prüfen.')
+            print(_('%(error)s Bitte Angaben erneut prüfen.') % {'error': error})
 
 
 def release_image(override):
@@ -202,67 +206,67 @@ def release_image(override):
         image = override
     elif (ROOT / 'release.json').exists():
         try: image = json.loads((ROOT / 'release.json').read_text())['image']
-        except (ValueError, KeyError): raise ops.OperationError('Release-Metadaten sind ungültig.') from None
+        except (ValueError, KeyError): raise ops.OperationError(_('Release-Metadaten sind ungültig.')) from None
     else:
         return None
     if not isinstance(image, str) or not DIGEST_IMAGE.fullmatch(image):
-        raise ops.OperationError('Ein festes Release-Image mit @sha256:… ist erforderlich.')
+        raise ops.OperationError(_('Ein festes Release-Image mit %(digest)s ist erforderlich.') % {'digest': '@sha256:…'})
     return image
 
 
 def check_new_host(domain):
     try: socket.getaddrinfo(domain, 443, type=socket.SOCK_STREAM)
     except socket.gaierror:
-        raise ops.OperationError('Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten.') from None
+        raise ops.OperationError(_('Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten.')) from None
     for port in (80, 443):
         with socket.socket() as listener:
             try: listener.bind(('0.0.0.0', port))
             except PermissionError: pass  # Docker publishes privileged ports as root.
             except OSError:
-                raise ops.OperationError(f'Port {port} ist belegt. Den bestehenden Webserver prüfen, bevor du installierst.') from None
+                raise ops.OperationError(_('Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst.') % {'port': port}) from None
     if shutil.disk_usage(ROOT).free < 1024 ** 3:
-        raise ops.OperationError('Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen.')
+        raise ops.OperationError(_('Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen.'))
 
 
 def account_details():
     while True:
-        club = prompt('Vereinsname')
-        name = prompt('Dein Vorname', 'Administration')
-        email = prompt('E-Mail des Administrationszugangs').lower()
+        club = prompt(_('Vereinsname'))
+        name = prompt(_('Dein Vorname'), _('Administration'))
+        email = prompt(_('E-Mail des Administrationszugangs')).lower()
         if 1 <= len(club) <= 160 and 1 <= len(name) <= 80 and len(email) <= 150 and re.fullmatch(r'[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+', email):
             return {'club': club, 'name': name, 'email': email}
-        print('Bitte eine gültige E-Mail und kürzere Namen eingeben.')
+        print(_('Bitte eine gültige E-Mail und kürzere Namen eingeben.'))
 
 
 def setup_link(current, state):
     if installation_complete(current) or not all(key in state for key in ('email', 'club', 'name')):
-        raise ops.OperationError('Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt.')
+        raise ops.OperationError(_('Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt.'))
     link = current.run('exec', '-T', 'app', 'python', 'manage.py', 'prepare_installation', '--email', state['email'], '--club', state['club'], '--name', state['name']).decode().strip()
-    print(f'Öffne diesen einmaligen Link innerhalb einer Stunde:\n\n{link}\n\nWähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: ./ocm check')
+    print(_('Öffne diesen einmaligen Link innerhalb einer Stunde:\n\n%(link)s\n\nWähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s') % {'link': link, 'check_command': './ocm check'})
 
 
 def installation_complete(current):
     output = current.run('exec', '-T', 'app', 'python', 'manage.py', 'installation_status')
     try: return json.loads(output)['completed']
-    except (ValueError, KeyError): raise ops.OperationError('Einrichtungsstatus konnte nicht gelesen werden.') from None
+    except (ValueError, KeyError): raise ops.OperationError(_('Einrichtungsstatus konnte nicht gelesen werden.')) from None
 
 
 def install(args):
     if not sys.stdin.isatty():
-        raise ops.OperationError('Der Assistent benötigt ein interaktives Terminal. sh install.sh direkt ausführen.')
+        raise ops.OperationError(_('Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen.') % {'command': 'sh install.sh'})
     prerequisites()
-    print('OpenClubManager einrichten\nBenötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443.')
+    print(_('OpenClubManager einrichten\nBenötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443.'))
     state = read_state() if STATE_FILE.exists() else None
     image = release_image(args.image)
     if ENV_FILE.exists() or ENV_FILE.is_symlink():
         ops.read_env(ENV_FILE)
-        print('Vorhandene Produktionskonfiguration wird weiterverwendet.')
+        print(_('Vorhandene Produktionskonfiguration wird weiterverwendet.'))
     else:
         if state:
-            raise ops.OperationError('Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt.')
-        existing = run(['docker', 'volume', 'ls', '-q', '--filter', f'name=^{PROJECT}_postgres_data$'], 'Docker-Volumes konnten nicht geprüft werden.')
+            raise ops.OperationError(_('Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt.'))
+        existing = run(['docker', 'volume', 'ls', '-q', '--filter', f'name=^{PROJECT}_postgres_data$'], _('Docker-Volumes konnten nicht geprüft werden.'))
         if existing.strip():
-            raise ops.OperationError('Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. ./ocm restore auf einem neuen Server verwenden.')
+            raise ops.OperationError(_('Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden.') % {'restore_command': './ocm restore'})
         values = collect_env(image)
         check_new_host(values['CLUB_DOMAIN'])
         write_private(ENV_FILE, serialize_env(values))
@@ -271,36 +275,36 @@ def install(args):
         ops.write_json(STATE_FILE, state)
     current = stack()
     if image and current.values['OCM_APP_IMAGE'] != image:
-        raise ops.OperationError('Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel ./ocm update verwenden.')
+        raise ops.OperationError(_('Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden.') % {'update_command': './ocm update'})
     if current.values['OCM_APP_IMAGE'].startswith('sha256:'):
         current.run('up', '-d', '--wait', '--no-build', '--pull', 'never', '--wait-timeout', '240')
     elif DIGEST_IMAGE.fullmatch(current.values['OCM_APP_IMAGE']):
-        print('Release-Images herunterladen und Dienste starten …')
+        print(_('Release-Images herunterladen und Dienste starten …'))
         current.run('pull')
         current.run('up', '-d', '--wait', '--no-build', '--wait-timeout', '240')
     else:
-        print('Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …')
+        print(_('Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …'))
         current.run('up', '--build', '-d', '--wait', '--wait-timeout', '600')
     current.run('exec', '-T', 'app', 'python', 'manage.py', 'check_production', '--configuration-only')
-    print('Öffentliches HTTPS prüfen …')
+    print(_('Öffentliches HTTPS prüfen …'))
     ops.check_https(current.values['CLUB_DOMAIN'])
     snapshot = ops.backup(current, Path(state['backup_directory']), state['recipient'])
-    print(f'Erste verschlüsselte Sicherung erstellt: {snapshot}')
+    print(_('Erste verschlüsselte Sicherung erstellt: %(snapshot)s') % {'snapshot': snapshot})
     if not state['timer_enabled']:
         if sys.platform == 'linux' and shutil.which('systemctl'):
-            if yes('Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?'):
+            if yes(_('Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?')):
                 schedule(state)
         else:
-            print('Automatische Sicherung noch nicht aktiviert. Unter Linux: ./ocm schedule; sonst ./ocm backup in der Aufgabenplanung eintragen.')
+            print(_('Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen.') % {'schedule_command': './ocm schedule', 'backup_command': './ocm backup'})
     if installation_complete(current):
-        print(f'Die Installation ist bereits eingerichtet: https://{current.values["CLUB_DOMAIN"]}\nMit ./ocm check prüfen.')
+        print(_('Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\nMit %(check_command)s prüfen.') % {'domain': current.values['CLUB_DOMAIN'], 'check_command': './ocm check', 'scheme': 'https://'})
     else:
         setup_link(current, state)
 
 
 def unit_quote(value, *, executable=False):
     value = str(value)
-    if any(ord(char) < 32 for char in value): raise ops.OperationError('Ungültiger Pfad für Aufgabenplanung.')
+    if any(ord(char) < 32 for char in value): raise ops.OperationError(_('Ungültiger Pfad für Aufgabenplanung.'))
     value = value.replace('\\', '\\\\').replace('"', '\\"').replace('%', '%%')
     if executable: value = value.replace('$', '$$')
     return '"' + value + '"'
@@ -308,9 +312,9 @@ def unit_quote(value, *, executable=False):
 
 def schedule(state):
     if sys.platform != 'linux' or not shutil.which('systemctl'):
-        raise ops.OperationError('Automatische Planung benötigt Linux mit systemd. ./ocm backup in der Aufgabenplanung dieses Systems eintragen.')
+        raise ops.OperationError(_('Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen.') % {'backup_command': './ocm backup'})
     user = pwd.getpwuid(os.getuid()).pw_name
-    if not re.fullmatch(r'[a-zA-Z0-9_.-]+', user): raise ops.OperationError('Betriebsbenutzer kann nicht in systemd verwendet werden.')
+    if not re.fullmatch(r'[a-zA-Z0-9_.-]+', user): raise ops.OperationError(_('Betriebsbenutzer kann nicht in systemd verwendet werden.'))
     service = '\n'.join([
         '# Generated by OpenClubManager ocm', '[Unit]', 'Description=OpenClubManager daily encrypted backup', 'After=docker.service', 'Requires=docker.service', '',
         '[Service]', 'Type=oneshot', f'User={user}', f'WorkingDirectory={unit_quote(ROOT)}',
@@ -323,7 +327,7 @@ def schedule(state):
     if installed.exists():
         previous = installed.read_text()
         if not previous.startswith('# Generated by OpenClubManager ocm\n') or f'WorkingDirectory={unit_quote(ROOT)}\n' not in previous or f'User={user}\n' not in previous:
-            raise ops.OperationError('Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben.')
+            raise ops.OperationError(_('Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben.'))
     folder = ROOT / '.ocm/systemd'
     ops.private_directory(folder)
     for name, content in (('openclubmanager-backup.service', service), ('openclubmanager-backup.timer', timer)):
@@ -332,12 +336,12 @@ def schedule(state):
         path.write_text(content); path.chmod(0o600)
     prefix = [] if os.geteuid() == 0 else ['sudo']
     for name in ('openclubmanager-backup.service', 'openclubmanager-backup.timer'):
-        run(prefix + ['install', '-m', '644', str(folder / name), '/etc/systemd/system/' + name], 'Backup-Timer konnte nicht installiert werden.', capture=False)
-    run(prefix + ['systemctl', 'daemon-reload'], 'systemd konnte nicht neu geladen werden.', capture=False)
-    run(prefix + ['systemctl', 'enable', '--now', 'openclubmanager-backup.timer'], 'Backup-Timer konnte nicht aktiviert werden.', capture=False)
+        run(prefix + ['install', '-m', '644', str(folder / name), '/etc/systemd/system/' + name], _('Backup-Timer konnte nicht installiert werden.'), capture=False)
+    run(prefix + ['systemctl', 'daemon-reload'], _('systemd konnte nicht neu geladen werden.'), capture=False)
+    run(prefix + ['systemctl', 'enable', '--now', 'openclubmanager-backup.timer'], _('Backup-Timer konnte nicht aktiviert werden.'), capture=False)
     state['timer_enabled'] = True
     ops.write_json(STATE_FILE, state)
-    print('Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren.')
+    print(_('Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren.'))
 
 
 def update(args):
@@ -345,15 +349,15 @@ def update(args):
     state = read_state()
     current = stack()
     if current.values['OCM_APP_IMAGE'] == image:
-        print('Dieses Release-Image ist bereits eingestellt. ./ocm check prüft den Betrieb.')
+        print(_('Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb.') % {'check_command': './ocm check'})
         return
     current.run('exec', '-T', 'app', 'python', 'manage.py', 'check_production')
-    print('Backup und Wiederherstellung vor der Aktualisierung prüfen …')
+    print(_('Backup und Wiederherstellung vor der Aktualisierung prüfen …'))
     snapshot = ops.backup(current, Path(state['backup_directory']), state['recipient'])
-    identity = args.identity or Path(prompt('Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher')).expanduser()
+    identity = args.identity or Path(prompt(_('Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher'))).expanduser()
     ops.restore_check(snapshot, identity, ROOT / 'ops/reports/restore.json')
     # Pull first. Download failure must not change the active configuration.
-    run(['docker', 'pull', image], 'Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten.')
+    run(['docker', 'pull', image], _('Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten.'))
     database_image = current.container_images()['db']
     write_image_override(database_image, mailer_paused=state.get('mailer_paused', False))
     write_private(ROOT / '.ocm/previous.env', current.raw, replace=(ROOT / '.ocm/previous.env').exists())
@@ -366,22 +370,22 @@ def update(args):
         candidate.run('exec', '-T', 'app', 'python', 'manage.py', 'check_production')
         ops.check_https(candidate.values['CLUB_DOMAIN'])
     except (ops.OperationError, OSError, KeyboardInterrupt):
-        raise ops.OperationError(f'Update nach Beginn fehlgeschlagen. Backup: {snapshot}. Vorherige Konfiguration: .ocm/previous.env. Wegen möglicher Migrationen mit ./ocm restore auf einer neuen Installation wiederherstellen.') from None
-    print('Update abgeschlossen. HTTPS, MFA und Daten geprüft.')
+        raise ops.OperationError(_('Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen.') % {'snapshot': snapshot, 'restore_command': './ocm restore', 'config': '.ocm/previous.env'}) from None
+    print(_('Update abgeschlossen. HTTPS, MFA und Daten geprüft.'))
 
 
 def decrypt_config(backup, identity):
     info = identity.lstat()
-    if not stat.S_ISREG(info.st_mode) or info.st_mode & 0o077: raise ops.OperationError('Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein.')
-    raw = run(['age', '-d', '-i', str(identity), str(backup / 'config.env.age')], 'Backup-Konfiguration konnte nicht entschlüsselt werden.')
-    if len(raw) > 65536: raise ops.OperationError('Backup-Konfiguration ist zu groß.')
+    if not stat.S_ISREG(info.st_mode) or info.st_mode & 0o077: raise ops.OperationError(_('Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein.'))
+    raw = run(['age', '-d', '-i', str(identity), str(backup / 'config.env.age')], _('Backup-Konfiguration konnte nicht entschlüsselt werden.'))
+    if len(raw) > 65536: raise ops.OperationError(_('Backup-Konfiguration ist zu groß.'))
     try: text = raw.decode()
-    except UnicodeError: raise ops.OperationError('Backup-Konfiguration ist ungültig.') from None
+    except UnicodeError: raise ops.OperationError(_('Backup-Konfiguration ist ungültig.')) from None
     return ops.parse_env(text)
 
 
 def write_image_override(database_image, *, mailer_paused=False):
-    if not re.fullmatch(r'sha256:[a-f0-9]{64}', database_image): raise ops.OperationError('Ungültiges Datenbank-Image.')
+    if not re.fullmatch(r'sha256:[a-f0-9]{64}', database_image): raise ops.OperationError(_('Ungültiges Datenbank-Image.'))
     override = ROOT / '.ocm/restore-images.yaml'
     fd, temporary = tempfile.mkstemp(dir=override.parent, prefix='.ocm-db-')
     try:
@@ -395,25 +399,25 @@ def write_image_override(database_image, *, mailer_paused=False):
 
 def resume_mailer(current, state):
     if not state.get('mailer_paused'):
-        print('E-Mail-Worker ist bereits freigegeben.')
+        print(_('E-Mail-Worker ist bereits freigegeben.'))
         return
-    print('Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe docs/INVOICE_EMAIL.md.')
-    if not yes('Warteschlange geprüft und E-Mail-Worker jetzt freigeben?', default=False):
+    print(_('Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s.') % {'doc': 'docs/INVOICE_EMAIL.md'})
+    if not yes(_('Warteschlange geprüft und E-Mail-Worker jetzt freigeben?'), default=False):
         return
     write_image_override(current.container_images()['db'])
     candidate = stack()
     candidate.run('up', '-d', '--wait', '--no-build', '--pull', 'never', 'mailer')
     state['mailer_paused'] = False
     ops.write_json(STATE_FILE, state)
-    print('E-Mail-Worker freigegeben.')
+    print(_('E-Mail-Worker freigegeben.'))
 
 
 def restore(args):
     if ENV_FILE.exists() or ENV_FILE.is_symlink() or STATE_FILE.exists():
-        raise ops.OperationError('Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben.')
+        raise ops.OperationError(_('Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben.'))
     manifest = ops.load_manifest(args.backup)
-    existing = run(['docker', 'volume', 'ls', '-q', '--filter', f'name=^{PROJECT}_postgres_data$'], 'Docker-Volumes konnten nicht geprüft werden.')
-    if existing.strip(): raise ops.OperationError('Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen.')
+    existing = run(['docker', 'volume', 'ls', '-q', '--filter', f'name=^{PROJECT}_postgres_data$'], _('Docker-Volumes konnten nicht geprüft werden.'))
+    if existing.strip(): raise ops.OperationError(_('Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen.'))
     # Prove decryption and a disposable restore before creating the real target.
     ops.restore_check(args.backup, args.identity, ROOT / 'ops/reports/restore.json')
     values = decrypt_config(args.backup, args.identity)
@@ -424,7 +428,7 @@ def restore(args):
     try:
         current.run('up', '-d', '--wait', '--no-build', '--pull', 'never', 'db')
         tables = current.run('exec', '-T', 'db', 'psql', '-U', 'openclubmanager', '-d', 'openclubmanager', '-Atc', "SELECT count(*) FROM information_schema.tables WHERE table_schema='public';")
-        if tables.strip() != b'0': raise ops.OperationError('Restore-Zieldatenbank ist nicht leer.')
+        if tables.strip() != b'0': raise ops.OperationError(_('Restore-Zieldatenbank ist nicht leer.'))
         with tempfile.TemporaryFile() as errors:
             decrypt = subprocess.Popen(['age', '-d', '-i', str(args.identity), str(args.backup / 'database.dump.age')], stdout=subprocess.PIPE, stderr=errors)
             restore_process = None
@@ -432,39 +436,40 @@ def restore(args):
                 restore_process = subprocess.Popen(current.prefix + ['exec', '-T', 'db', 'pg_restore', '--exit-on-error', '--single-transaction', '--no-owner', '--no-acl', '-U', 'openclubmanager', '-d', 'openclubmanager'], env=current.environment, cwd=ROOT, stdin=decrypt.stdout, stdout=errors, stderr=errors)
                 decrypt.stdout.close()
                 restored, decrypted = restore_process.wait(), decrypt.wait()
-                if restored or decrypted: raise ops.OperationError('Datenbank konnte nicht vollständig wiederhergestellt werden.')
+                if restored or decrypted: raise ops.OperationError(_('Datenbank konnte nicht vollständig wiederhergestellt werden.'))
             finally:
                 for process in (restore_process, decrypt):
                     if process is not None and process.poll() is None: process.terminate(); process.wait()
         current.run('up', '-d', '--wait', '--no-build', '--pull', 'never')
         current.run('exec', '-T', 'app', 'python', 'manage.py', 'check_production')
-        state = {'format': 1, 'backup_directory': str(ROOT / 'backups/production'), 'recipient': run(['age-keygen', '-y', str(args.identity)], 'Backup-Empfänger konnte nicht bestimmt werden.').decode().strip(), 'timer_enabled': False, 'restored': True, 'mailer_paused': True}
+        state = {'format': 1, 'backup_directory': str(ROOT / 'backups/production'), 'recipient': run(['age-keygen', '-y', str(args.identity)], _('Backup-Empfänger konnte nicht bestimmt werden.')).decode().strip(), 'timer_enabled': False, 'restored': True, 'mailer_paused': True}
         ops.write_json(STATE_FILE, state)
         ops.backup(current, Path(state['backup_directory']), state['recipient'])
-        print('Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann ./ocm resume-mailer, ./ocm check und ./ocm schedule ausführen.')
+        print(_('Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen.') % {'mailer_command': './ocm resume-mailer', 'check_command': './ocm check', 'schedule_command': './ocm schedule'})
     except (ops.OperationError, OSError, KeyboardInterrupt):
         current.run('stop')
-        raise ops.OperationError('Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden.') from None
+        raise ops.OperationError(_('Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden.')) from None
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='OpenClubManager einfach installieren und betreiben.')
+    configure_argparse()
+    parser = argparse.ArgumentParser(description=_('OpenClubManager einfach installieren und betreiben.'))
     commands = parser.add_subparsers(dest='command', required=True)
-    installer = commands.add_parser('install', help='Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen')
-    installer.add_argument('--image', help='Veröffentlichtes Release-Image mit @sha256:…')
-    commands.add_parser('status', help='Dienste, HTTPS und Backup prüfen')
-    commands.add_parser('check', help='Vollständige Produktionsabnahme prüfen')
-    commands.add_parser('setup-link', help='Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)')
-    commands.add_parser('backup', help='Verschlüsseltes Backup erstellen')
-    commands.add_parser('schedule', help='Täglichen Backup-Timer auf Linux aktivieren')
-    commands.add_parser('resume-mailer', help='Nach Restore und Versandabgleich den E-Mail-Worker freigeben')
-    smtp = commands.add_parser('smtp-test', help='Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden')
+    installer = commands.add_parser('install', help=_('Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen'))
+    installer.add_argument('--image', help=_('Veröffentlichtes Release-Image mit %(digest)s') % {'digest': '@sha256:…'})
+    commands.add_parser('status', help=_('Dienste, HTTPS und Backup prüfen'))
+    commands.add_parser('check', help=_('Vollständige Produktionsabnahme prüfen'))
+    commands.add_parser('setup-link', help=_('Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)'))
+    commands.add_parser('backup', help=_('Verschlüsseltes Backup erstellen'))
+    commands.add_parser('schedule', help=_('Täglichen Backup-Timer auf Linux aktivieren'))
+    commands.add_parser('resume-mailer', help=_('Nach Restore und Versandabgleich den E-Mail-Worker freigeben'))
+    smtp = commands.add_parser('smtp-test', help=_('Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden'))
     smtp.add_argument('--to', required=True)
-    updater = commands.add_parser('update', help='Nach Backup und Restore-Test ein Release-Image einspielen')
+    updater = commands.add_parser('update', help=_('Nach Backup und Restore-Test ein Release-Image einspielen'))
     updater.add_argument('--image', required=True)
     updater.add_argument('--identity', type=Path)
     for name in ('restore', 'restore-check'):
-        restorer = commands.add_parser(name, help='Auf neuem Server wiederherstellen' if name == 'restore' else 'Backup in getrennten Testressourcen prüfen')
+        restorer = commands.add_parser(name, help=_('Auf neuem Server wiederherstellen') if name == 'restore' else _('Backup in getrennten Testressourcen prüfen'))
         restorer.add_argument('--backup', type=Path, required=True)
         restorer.add_argument('--identity', type=Path, required=True)
     args = parser.parse_args(argv)
@@ -485,22 +490,22 @@ def main(argv=None):
                     elif args.command == 'resume-mailer': resume_mailer(current, state)
                     elif args.command == 'smtp-test':
                         current.run('exec', '-T', 'app', 'python', 'manage.py', 'test_smtp', '--to', args.to)
-                        print('SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen.')
+                        print(_('SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen.'))
                     else:
                         current.verify_runtime_secrets()
                         ops.health(current, Path(state['backup_directory']), 36, mailer_paused=state.get('mailer_paused', False))
                         if state.get('mailer_paused'):
-                            print('E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: ./ocm resume-mailer')
-                            if args.command == 'check': raise ops.OperationError('Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben.')
-                        print(f'Dienste, HTTPS und Backup sind gesund: https://{current.values["CLUB_DOMAIN"]}')
-                        print('Täglicher Backup-Timer: ' + ('eingerichtet' if state.get('timer_enabled') else 'noch nicht eingerichtet'))
+                            print(_('E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s') % {'mailer_command': './ocm resume-mailer'})
+                            if args.command == 'check': raise ops.OperationError(_('Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben.'))
+                        print(_('Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s') % {'domain': current.values['CLUB_DOMAIN'], 'scheme': 'https://'})
+                        print(_('Täglicher Backup-Timer eingerichtet.') if state.get('timer_enabled') else _('Täglicher Backup-Timer noch nicht eingerichtet.'))
                         if args.command == 'check':
                             current.run('exec', '-T', 'app', 'python', 'manage.py', 'check_production')
                             # Reuse production.py's full restore-report validation.
                             result = ops.main(['--env-file', str(ENV_FILE), 'check', '--backup-dir', state['backup_directory']])
-                            if result: raise ops.OperationError('Produktionsabnahme noch unvollständig. Hinweise oben prüfen.')
+                            if result: raise ops.OperationError(_('Produktionsabnahme noch unvollständig. Hinweise oben prüfen.'))
     except (ops.OperationError, OSError, EOFError, KeyboardInterrupt) as error:
-        print(str(error) if isinstance(error, ops.OperationError) else 'Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit ./ocm install fortsetzen.', file=sys.stderr)
+        print(str(error) if isinstance(error, ops.OperationError) else _('Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen.') % {'install_command': './ocm install'}, file=sys.stderr)
         return 1
     return 0
 

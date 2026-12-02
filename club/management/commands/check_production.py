@@ -9,7 +9,7 @@ from django.core.validators import validate_email
 from django.core.exceptions import ValidationError
 from club.models import Access, Audit, TwoFactor, FinanceSettings, SepaMandate, ContributionInvoice, SepaBatch, InvoiceEmail, BankAccount, BankImport, BankTransaction, BankRule, BankYear
 from club.encryption import decrypt_finance
-from club.security import cipher
+from club.security import cipher, mfa_user_ids
 
 
 def database_has_elevated_role():
@@ -45,7 +45,7 @@ class Command(BaseCommand):
             problems.append('Datenbankmigrationen stehen aus.')
         if not options['configuration_only']:
             User = get_user_model()
-            enabled = TwoFactor.objects.filter(enabled=True).values('user_id')
+            enabled = mfa_user_ids()
             active_accesses = Access.objects.filter(user__is_active=True)
             if not active_accesses.filter(role='admin', user_id__in=enabled).exists():
                 problems.append('Ein aktiver Administrationszugang mit MFA fehlt.')

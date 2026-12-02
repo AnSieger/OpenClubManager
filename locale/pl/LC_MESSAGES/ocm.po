@@ -1,0 +1,881 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenClubManager\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+
+#: scripts/ocm.py:44
+msgid "Bitte einen Wert eingeben."
+msgstr "Wprowadź wartość."
+
+#: scripts/ocm.py:47
+msgid "Bitte einen einzeiligen Wert ohne Steuerzeichen eingeben."
+msgstr "Wprowadź jedną linie bez znaków sterowania."
+
+#: scripts/ocm.py:64
+msgid "Ungültiger Konfigurationseintrag."
+msgstr "Nieprawidłowe wejście konfiguracji."
+
+#: scripts/ocm.py:106
+msgid "Eine Installation, Sicherung oder Aktualisierung läuft bereits."
+msgstr "Instalacja, kopia zapasowe lub aktualizacja już działa."
+
+#: scripts/ocm.py:112
+msgid "Python 3.9 oder neuer ist erforderlich."
+msgstr "Python 3.9 lub nowszy jest wymagany."
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "Docker mit Compose installieren: %(url)s"
+msgstr "Instalowanie Docker za pomocą Compose: %(url)s"
+
+#: scripts/ocm.py:116
+#, python-format
+msgid "age installieren, z. B. auf Debian/Ubuntu: %(command)s"
+msgstr "Instalowanie age. Na systemie Debian lub Ubuntu uruchom %(command)s."
+
+#: scripts/ocm.py:117
+#, python-format
+msgid "%(name)s fehlt. %(hint)s"
+msgstr "%(name)s Brakuje się. %(hint)s"
+
+#: scripts/ocm.py:118
+msgid "Docker Compose fehlt. Compose 2.24.4 oder neuer installieren."
+msgstr "Brak Docker Compose. Zainstaluj Compose w wersji 2.24.4 lub nowszej."
+
+#: scripts/ocm.py:121
+msgid "Docker Compose 2.24.4 oder neuer ist erforderlich."
+msgstr "Docker Compose 2.24.4 lub nowszy jest wymagany."
+
+#: scripts/ocm.py:122
+msgid "Docker ist nicht erreichbar. Docker starten und Zugriffsrechte des Benutzers prüfen."
+msgstr "Nie można dotrzeć do Docker. uruchomić Docker i sprawdzić uprawnienia użytkownika."
+
+#: scripts/ocm.py:134
+#, python-format
+msgid "Einrichtung fehlt oder ist ungültig. %(install_command)s ausführen."
+msgstr "Brak konfiguracji lub konfiguracja jest nieprawidłowa. Uruchom %(install_command)s."
+
+#: scripts/ocm.py:156
+msgid "Verzeichnis für tägliche Backups (auch ein eingebundenes Sicherungslaufwerk möglich)"
+msgstr "Katalog codziennych kopii zapasowych (wspór jest również obsługiwany)"
+
+#: scripts/ocm.py:157
+msgid "Hast du bereits einen öffentlichen age-Backup-Schlüssel?"
+msgstr "Czy posiadasz już publiczny klucz age do kopii zapasowych?"
+
+#: scripts/ocm.py:159
+msgid "Öffentlicher Schlüssel (age1…)"
+msgstr "Klucz publiczny (age1...)"
+
+#: scripts/ocm.py:163
+msgid "Der öffentliche age-Schlüssel ist ungültig."
+msgstr "Publiczny klucz age jest nieprawidłowy."
+
+#: scripts/ocm.py:165
+msgid "Der Wiederherstellungsschlüssel gehört anschließend auf ein getrenntes Gerät."
+msgstr "Po konfiguracji przechowuj klucz odzyskiwania na osobnym urządzeniu."
+
+#: scripts/ocm.py:166
+msgid "Verzeichnis für das Wiederherstellungspaket (Dateien werden nicht überschrieben)"
+msgstr "Katalog z zestawu odzyskiwania (zachowane są istniejące pliki)"
+
+#: scripts/ocm.py:171
+msgid "Vorhandener Wiederherstellungsschlüssel ist nicht ausreichend geschützt. Keine Datei verändert."
+msgstr "Plik istniejącego klucza odzyskiwania ma niezabezpieczone uprawnienia. Nie zmieniono żadnych plików."
+
+#: scripts/ocm.py:172
+msgid "Vorhandener Wiederherstellungsschlüssel wird weiterverwendet."
+msgstr "Wykorzystuj już istniejący klucz do odzyskiwania."
+
+#: scripts/ocm.py:174
+msgid "Wiederherstellungsschlüssel konnte nicht erzeugt werden."
+msgstr "Nie mogłoby wytworzyć klucza do odzyskiwania."
+
+#: scripts/ocm.py:176
+msgid "Öffentlicher Schlüssel konnte nicht gelesen werden."
+msgstr "Nie potrafił przeczytać klucza publicznego."
+
+#: scripts/ocm.py:178
+#, python-format
+msgid ""
+"OpenClubManager Wiederherstellung\n"
+"\n"
+"Dieses gesamte Verzeichnis auf ein getrenntes Gerät kopieren und dort geschützt aufbewahren.\n"
+"Den privaten Schlüssel anschließend vom Produktionsserver entfernen.\n"
+"Ohne %(key_file)s lassen sich Backups nicht entschlüsseln.\n"
+"\n"
+"Vollständige Backupordner ebenfalls auf ein getrenntes Gerät kopieren.\n"
+"Im Projektverzeichnis: %(check_command)s\n"
+"Bei Verlust des Servers auf einer neuen Installation: %(restore_command)s\n"
+"Siehe %(install_doc)s und %(production_doc)s.\n"
+msgstr ""
+"Odzyskiwanie OpenClubManager\n"
+"\n"
+"Skopiować cały katalog na oddzielne urządzenie i bezpiecznie przechowywać go.\n"
+"Następnie usunąć klucz prywatny z serwera produkcji.\n"
+"Potrzebujesz %(key_file)s do dekrypcji kopii zapasowych.\n"
+"\n"
+"Kopiuj również pełne katalogi kopii zapasowych do oddzielnego urządzenia.\n"
+"Z katalogu projektów, uruchomić %(check_command)s\n"
+"Jeśli serwer zostanie utracony, uruchomić to na nowej instalacji: %(restore_command)s\n"
+"Zobacz %(install_doc)s i %(production_doc)s.\n"
+
+#: scripts/ocm.py:179
+#, python-format
+msgid ""
+"Wiederherstellungspaket: %(folder)s\n"
+"Öffentlicher Backup-Empfänger: %(recipient)s\n"
+"Jetzt getrennt sichern. Der private Schlüssel wird nicht in der Betriebskonfiguration gespeichert."
+msgstr ""
+"Kiesz odzyskiwania: %(folder)s\n"
+"Publiczna kopia zapasów: %(recipient)s\n"
+"Zapisz go teraz oddzielnie.Klucz prywatny nie jest przechowywany w konfiguracji produkcji."
+
+#: scripts/ocm.py:186
+#, python-format
+msgid "Domain des Vereins (ohne %(scheme)s)"
+msgstr "Domena klubu (omit %(scheme)s)"
+
+#: scripts/ocm.py:187
+msgid "SMTP-Server für E-Mail-Versand"
+msgstr "Serwer SMTP do wyszukiwania e-mail"
+
+#: scripts/ocm.py:188
+msgid "SMTP-Port"
+msgstr "Portu SMTP"
+
+#: scripts/ocm.py:189
+msgid "Verwendet dein Anbieter direktes TLS (üblicherweise Port 465)?"
+msgstr "Czy Twój dostawca używa błędnego TLS (zwykle na portie 465)?"
+
+#: scripts/ocm.py:191
+msgid "SMTP-Benutzer (leer bei autorisiertem Relay)"
+msgstr "Nazwa użytkownika SMTP ( pozostawić pusty dla upoważnionego relelu)"
+
+#: scripts/ocm.py:192
+msgid "SMTP-Passwort"
+msgstr "Hasło SMTP"
+
+#: scripts/ocm.py:193
+msgid "Absenderadresse"
+msgstr "Adres e-mail wysłania"
+
+#: scripts/ocm.py:199
+#, python-format
+msgid "%(error)s Bitte Angaben erneut prüfen."
+msgstr "%(error)s Sprawdź szczegóły i spróbuj ponownie."
+
+#: scripts/ocm.py:207
+msgid "Release-Metadaten sind ungültig."
+msgstr "Nieprawidłowe uwalnianie metadanych."
+
+#: scripts/ocm.py:211
+#, python-format
+msgid "Ein festes Release-Image mit %(digest)s ist erforderlich."
+msgstr "Wymagana jest wyświetlanie zdjęć z %(digest)s obrazów."
+
+#: scripts/ocm.py:218
+msgid "Die Domain ist noch nicht im DNS erreichbar. DNS auf diesen Server einstellen und erneut starten."
+msgstr "Domena nie rozdziela się w DNS jeszcze. Wpisz swoje rejestry DNS na ten serwer i spróbuj ponownie."
+
+#: scripts/ocm.py:224
+#, python-format
+msgid "Port %(port)s ist belegt. Den bestehenden Webserver prüfen, bevor du installierst."
+msgstr "Port %(port)s jest już w użyciu. Przed instalacją sprawdź istniejący serwer internetowy."
+
+#: scripts/ocm.py:226
+msgid "Weniger als 1 GiB freier Speicher. Platz für Images und Daten schaffen."
+msgstr "Mniej niż 1 GiB wolnej przestrzeni. Zapewnij miejsce dla obrazów i danych."
+
+#: scripts/ocm.py:231
+msgid "Vereinsname"
+msgstr "Nazwa klubu"
+
+#: scripts/ocm.py:232
+msgid "Dein Vorname"
+msgstr "Twoje pierwsze imię"
+
+#: scripts/ocm.py:232
+msgid "Administration"
+msgstr "Administracja"
+
+#: scripts/ocm.py:233
+msgid "E-Mail des Administrationszugangs"
+msgstr "Adres e-mail administratora"
+
+#: scripts/ocm.py:236
+msgid "Bitte eine gültige E-Mail und kürzere Namen eingeben."
+msgstr "Wprowadź ważny adres e-mail i krótsze nazwy."
+
+#: scripts/ocm.py:241
+msgid "Installation ist bereits eingerichtet. Es wird kein neuer Einrichtungszugang erstellt."
+msgstr "Instalacja już została zakończona.Nie zostanie utworzony nowy link do instalacji."
+
+#: scripts/ocm.py:243
+#, python-format
+msgid ""
+"Öffne diesen einmaligen Link innerhalb einer Stunde:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wähle dein Passwort und aktiviere die Zwei-Faktor-Anmeldung. Danach: %(check_command)s"
+msgstr ""
+"Otwórz ten link jednorazowego użytku w ciągu godziny:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Wybierz hasło i włączyć autentyzację dwukładną. Następnie uruchomić %(check_command)s."
+
+#: scripts/ocm.py:249
+msgid "Einrichtungsstatus konnte nicht gelesen werden."
+msgstr "Nie potrafiłam przeczytać statusu instalacji."
+
+#: scripts/ocm.py:254
+#, python-format
+msgid "Der Assistent benötigt ein interaktives Terminal. %(command)s direkt ausführen."
+msgstr "Wizard wymaga interaktywnego terminalu. uruchomić bezpośrednio %(command)s."
+
+#: scripts/ocm.py:256
+msgid ""
+"OpenClubManager einrichten\n"
+"Benötigt: Domain mit DNS auf diesen Server und extern erreichbare Ports 80/443."
+msgstr ""
+"Uruchom OpenClubManager\n"
+"Potrzebujesz domeny wskazujące na ten serwer i porty 80 i 443 dostępne z internetu."
+
+#: scripts/ocm.py:261
+msgid "Vorhandene Produktionskonfiguration wird weiterverwendet."
+msgstr "Wykorzystanie istniejącej konfiguracji produkcji."
+
+#: scripts/ocm.py:264
+msgid "Produktionskonfiguration fehlt bei vorhandener Einrichtung. Aus Backup wiederherstellen; keine neuen Schlüssel erzeugt."
+msgstr "Brak konfiguracji produkcyjnej tej instalacji. Przywróć ją z kopii zapasowej. Nie wygenerowano nowych kluczy."
+
+#: scripts/ocm.py:417 scripts/ocm.py:265
+msgid "Docker-Volumes konnten nicht geprüft werden."
+msgstr "Nie mogłabym sprawdzić objętości Docker."
+
+#: scripts/ocm.py:267
+#, python-format
+msgid "Produktionsdaten sind bereits vorhanden, aber die Konfiguration fehlt. %(restore_command)s auf einem neuen Server verwenden."
+msgstr "Dane produkcyjne już istnieją, ale jej konfiguracja brakuje. uruchomić %(restore_command)s na nowym serwerze."
+
+#: scripts/ocm.py:276
+#, python-format
+msgid "Die vorhandene Installation verwendet ein anderes Image. Für einen Versionswechsel %(update_command)s verwenden."
+msgstr "Istniejąca instalacja używa innego obrazu. Aby zmienić wersje, użyj %(update_command)s."
+
+#: scripts/ocm.py:280
+msgid "Release-Images herunterladen und Dienste starten …"
+msgstr "Pobieranie zdjęć wydania i usługi start-up ..."
+
+#: scripts/ocm.py:284
+msgid "Quellcode-Installation: Anwendung einmalig bauen und Dienste starten …"
+msgstr "Instalacja z źródła: budowanie aplikacji i uruchomienie usług ..."
+
+#: scripts/ocm.py:287
+msgid "Öffentliches HTTPS prüfen …"
+msgstr "Sprawdź publiczny dostęp HTTPS ..."
+
+#: scripts/ocm.py:290
+#, python-format
+msgid "Erste verschlüsselte Sicherung erstellt: %(snapshot)s"
+msgstr "Pierwsza szyfrowana kopia zapasowa utworzona: %(snapshot)s"
+
+#: scripts/ocm.py:293
+msgid "Tägliche Sicherung um 03:15 Uhr automatisch einrichten (benötigt sudo)?"
+msgstr "Zaplanuj codzienną kopię zapasową o 03:15 (potrzebuje sudo)?"
+
+#: scripts/ocm.py:296
+#, python-format
+msgid "Automatische Sicherung noch nicht aktiviert. Unter Linux: %(schedule_command)s; sonst %(backup_command)s in der Aufgabenplanung eintragen."
+msgstr "Na Linuxie uruchomić %(schedule_command)s. Na innych systemach, zaplanuj %(backup_command)s w harmonogramie zadań."
+
+#: scripts/ocm.py:298
+#, python-format
+msgid ""
+"Die Installation ist bereits eingerichtet: %(scheme)s%(domain)s\n"
+"Mit %(check_command)s prüfen."
+msgstr ""
+"Ta instalacja została już zainstalowana: %(scheme)s%(domain)s\n"
+"Pobierz %(check_command)s aby sprawdzić."
+
+#: scripts/ocm.py:305
+msgid "Ungültiger Pfad für Aufgabenplanung."
+msgstr "Nieprawidłowe ścieżki do planowania zadania."
+
+#: scripts/ocm.py:313
+#, python-format
+msgid "Automatische Planung benötigt Linux mit systemd. %(backup_command)s in der Aufgabenplanung dieses Systems eintragen."
+msgstr "Automatyczne programowanie wymaga Linuxu z systemd. Dodaj %(backup_command)s do programu zadań tego systemu."
+
+#: scripts/ocm.py:315
+msgid "Betriebsbenutzer kann nicht in systemd verwendet werden."
+msgstr "Konto usługowe nie może być używane z systemd."
+
+#: scripts/ocm.py:328
+msgid "Ein anderer OpenClubManager-Backupdienst ist bereits installiert. Bestehende Aufgabenplanung prüfen; sie wird nicht überschrieben."
+msgstr "Inna usługa kopii zapasowej OpenClubManager jest już zainstalowana. Sprawdź istniejący harmonogram. Nie zostanie przesłany."
+
+#: scripts/ocm.py:337
+msgid "Backup-Timer konnte nicht installiert werden."
+msgstr "Nie można zainstalować timer zapasowy."
+
+#: scripts/ocm.py:338
+msgid "systemd konnte nicht neu geladen werden."
+msgstr "Nie można przeładować systemd."
+
+#: scripts/ocm.py:339
+msgid "Backup-Timer konnte nicht aktiviert werden."
+msgstr "Nie mogłoby włączyć czasu zapasowego."
+
+#: scripts/ocm.py:342
+msgid "Tägliche Sicherung aktiviert. Vollständige Backupordner zusätzlich auf getrennten Speicher kopieren."
+msgstr "Codzienne kopie zapasowe są włączone. Skopiuj również pełne katalogi zapasowych do oddzielnego przechowywania."
+
+#: scripts/ocm.py:350
+#, python-format
+msgid "Dieses Release-Image ist bereits eingestellt. %(check_command)s prüft den Betrieb."
+msgstr "Ten obraz wydania jest już skonfigurowany. uruchomić %(check_command)s aby sprawdzić instalację."
+
+#: scripts/ocm.py:353
+msgid "Backup und Wiederherstellung vor der Aktualisierung prüfen …"
+msgstr "Sprawdź kopie zapasowe i testowanie odzyskiwania przed aktualizacją ..."
+
+#: scripts/ocm.py:355
+msgid "Pfad zum privaten Wiederherstellungsschlüssel auf getrenntem/eingebundenem Speicher"
+msgstr "Droga do prywatnego klucza odzyskiwania na oddzielnym lub zamontowanym magazynie"
+
+#: scripts/ocm.py:358
+msgid "Release-Image konnte nicht geladen werden. Die laufende Installation bleibt erhalten."
+msgstr "Nie mogłabym pobrać obrazu wydania. instalacja uruchomiona została zachowana."
+
+#: scripts/ocm.py:371
+#, python-format
+msgid "Update nach Beginn fehlgeschlagen. Backup: %(snapshot)s. Vorherige Konfiguration: %(config)s. Wegen möglicher Migrationen mit %(restore_command)s auf einer neuen Installation wiederherstellen."
+msgstr "Aktualizacja nie została w stanie działać po rozpoczęciu. Backup: %(snapshot)s. Poprzedni zestaw konfiguracji: %(config)s. Migracje bazy danych mogą już być uruchomione. Odzyskać do nowej instalacji za pomocą %(restore_command)s."
+
+#: scripts/ocm.py:372
+msgid "Update abgeschlossen. HTTPS, MFA und Daten geprüft."
+msgstr "Zweryfikowano HTTPS, wielokrotne uwierzytelnianie i dane."
+
+#: scripts/ocm.py:377
+msgid "Wiederherstellungsschlüssel muss eine reguläre geschützte Datei mit Rechten 600 sein."
+msgstr "Klucz do odzyskiwania musi być regularny plik z uprawnieniami 600."
+
+#: scripts/ocm.py:378
+msgid "Backup-Konfiguration konnte nicht entschlüsselt werden."
+msgstr "Nie mogłabym dekrytować konfiguracji kopii zapasowych."
+
+#: scripts/ocm.py:379
+msgid "Backup-Konfiguration ist zu groß."
+msgstr "Konfiguracja kopii zapasowej jest zbyt duża."
+
+#: scripts/ocm.py:381
+msgid "Backup-Konfiguration ist ungültig."
+msgstr "Nieprawidłowe konfiguracje kopii zapasowej."
+
+#: scripts/ocm.py:386
+msgid "Ungültiges Datenbank-Image."
+msgstr "Nieprawidłowe obrazowanie bazy danych."
+
+#: scripts/ocm.py:400
+msgid "E-Mail-Worker ist bereits freigegeben."
+msgstr "Pracownik e-mail jest już włączony."
+
+#: scripts/ocm.py:402
+#, python-format
+msgid "Ein älteres Backup kann bereits versandte Rechnungen erneut als vorgemerkt enthalten. Zuerst die Warteschlange mit SMTP-Versandnachweisen abgleichen; siehe %(doc)s."
+msgstr "Stare kopie zapasowe nadal może wymienić faktury w sposób zbiórny, nawet jeśli zostały już wysłane. Porównaj najpierw rzęs z rekordami dostawy SMTP. Zobacz %(doc)s."
+
+#: scripts/ocm.py:403
+msgid "Warteschlange geprüft und E-Mail-Worker jetzt freigeben?"
+msgstr "Czy sprawdziłeś rzęs i chcesz już włączyć pracownika e-mail?"
+
+#: scripts/ocm.py:410
+msgid "E-Mail-Worker freigegeben."
+msgstr "Włączona jest praca e-mail."
+
+#: scripts/ocm.py:415
+msgid "Restore benötigt ein neues Installationsverzeichnis ohne Konfiguration. Bestehende Installation wird nicht überschrieben."
+msgstr "Odzyskiwanie wymaga nowego katalogu instalacji bez konfiguracji. Istniejące instalacje są zachowane."
+
+#: scripts/ocm.py:418
+msgid "Produktionsvolume existiert bereits. Wiederherstellung auf einem neuen Server durchführen."
+msgstr "Objętość produkcji już istnieje. Odzyskać na nowym serwerze."
+
+#: scripts/ocm.py:429
+msgid "Restore-Zieldatenbank ist nicht leer."
+msgstr "Docelowa baza danych do przywrócenia nie jest pusta."
+
+#: scripts/ocm.py:437
+msgid "Datenbank konnte nicht vollständig wiederhergestellt werden."
+msgstr "Nie mogłabym odzyskać całej bazy danych."
+
+#: scripts/ocm.py:443
+msgid "Backup-Empfänger konnte nicht bestimmt werden."
+msgstr "Nie mogłabym określić odbiorcy kopii zapasowej."
+
+#: scripts/ocm.py:446
+#, python-format
+msgid "Wiederherstellung abgeschlossen. DNS auf diesen Server umstellen. E-Mail-Worker bleibt pausiert: Warteschlange mit SMTP-Nachweisen abgleichen, dann %(mailer_command)s, %(check_command)s und %(schedule_command)s ausführen."
+msgstr "Odzyskiwanie kompletne. Wpisz DNS na ten serwer. Pracownik e-mail jest przerwany. Porównaj rzędu z zapisami dostawy SMTP, następnie uruchomić %(mailer_command)s, %(check_command)s, i %(schedule_command)s."
+
+#: scripts/ocm.py:449
+msgid "Wiederherstellung fehlgeschlagen. Ziel wurde gestoppt; Backup bleibt erhalten. Für einen neuen Versuch einen neuen Server verwenden."
+msgstr "Odzyskiwanie nie udało się. Cel został zatrzymany i kopia zapasowa została zachowana. Użyj nowego serwera, aby spróbować ponownie."
+
+#: scripts/ocm.py:454
+msgid "OpenClubManager einfach installieren und betreiben."
+msgstr "Zainstaluj i uruchomić OpenClubManager."
+
+#: scripts/ocm.py:456
+msgid "Geführte Einrichtung oder unterbrochene Einrichtung fortsetzen"
+msgstr "Rozpocznij instalację prowadzoną lub wznowuj przerwany instalację"
+
+#: scripts/ocm.py:457
+#, python-format
+msgid "Veröffentlichtes Release-Image mit %(digest)s"
+msgstr "Opublikowany obraz wydania wyświetlony z %(digest)s"
+
+#: scripts/ocm.py:458
+msgid "Dienste, HTTPS und Backup prüfen"
+msgstr "Sprawdź usługi, HTTPS i kopie zapasowe"
+
+#: scripts/ocm.py:459
+msgid "Vollständige Produktionsabnahme prüfen"
+msgstr "Wykonaj wszystkie kontrole gotowości do produkcji"
+
+#: scripts/ocm.py:460
+msgid "Abgelaufenen Einrichtungslink ersetzen (nur vor Ersteinrichtung)"
+msgstr "Zmiana wygaśniętego linku konfiguracyjnego przed ukończeniem początkowej instalacji"
+
+#: scripts/ocm.py:461
+msgid "Verschlüsseltes Backup erstellen"
+msgstr "Tworzyć szyfrowaną kopii zapasowej"
+
+#: scripts/ocm.py:462
+msgid "Täglichen Backup-Timer auf Linux aktivieren"
+msgstr "Umożliwia codzienny czas zapasowy na Linux"
+
+#: scripts/ocm.py:463
+msgid "Nach Restore und Versandabgleich den E-Mail-Worker freigeben"
+msgstr "Odtłumaczyć pracownika e-mail po odzyskaniu i weryfikacji dostawy"
+
+#: scripts/ocm.py:464
+msgid "Ausdrücklich eine Test-E-Mail an dein eigenes Postfach senden"
+msgstr "Wyślij e-mail testowy do własnej skrzynki pocztowej"
+
+#: scripts/ocm.py:466
+msgid "Nach Backup und Restore-Test ein Release-Image einspielen"
+msgstr "Zainstaluj obraz wydania po kopii zapasowej i testowaniu odzyskiwania"
+
+#: scripts/ocm.py:470
+msgid "Auf neuem Server wiederherstellen"
+msgstr "Odzyskać na nowym serwerze"
+
+#: scripts/ocm.py:470
+msgid "Backup in getrennten Testressourcen prüfen"
+msgstr "Test kopii zapasowej przy użyciu izolowanych zasobów"
+
+#: scripts/ocm.py:491
+msgid "SMTP-Server hat die Testnachricht angenommen. Empfang im Postfach prüfen."
+msgstr "Serwer SMTP przyjął e-mail testowy. Sprawdź skrzynkę pocztową."
+
+#: scripts/ocm.py:496
+#, python-format
+msgid "E-Mail-Worker nach Restore bewusst pausiert. Nach Versandabgleich: %(mailer_command)s"
+msgstr "Pracownik e-mail jest przerwany po odzysku. Po weryfikacji dostaw, uruchomić %(mailer_command)s."
+
+#: scripts/ocm.py:497
+msgid "Für die vollständige Abnahme den E-Mail-Worker nach Versandabgleich freigeben."
+msgstr "Sprawdź dostawy e-mail i umożliw pracownikowi e-mailowi wypełnić kontrolę gotowości produkcji."
+
+#: scripts/ocm.py:498
+#, python-format
+msgid "Dienste, HTTPS und Backup sind gesund: %(scheme)s%(domain)s"
+msgstr "Usługi, HTTPS i kopie zapasowe są zdrowe: %(scheme)s%(domain)s"
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer eingerichtet."
+msgstr "Codzienny czasopisma kopii zapasowej jest skonfigurowany."
+
+#: scripts/ocm.py:499
+msgid "Täglicher Backup-Timer noch nicht eingerichtet."
+msgstr "Codzienny czasovač kopii zapasowych nie jest jeszcze skonfigurowany."
+
+#: scripts/ocm.py:504
+msgid "Produktionsabnahme noch unvollständig. Hinweise oben prüfen."
+msgstr "Kontrola gotowości do produkcji są niekompletne. Przeglądaj powyższe wiadomości."
+
+#: scripts/ocm.py:506
+#, python-format
+msgid "Vorgang abgebrochen oder Werkzeug/Datei nicht verfügbar. Status und Konfiguration prüfen; eine unterbrochene Einrichtung lässt sich mit %(install_command)s fortsetzen."
+msgstr "Operacja została anulowana, narzędzie nie jest dostępne lub plik niedostępny. Sprawdź status i konfigurację. Użyj %(install_command)s do ponownego przerwania instalacji."
+
+#: scripts/production.py:39
+msgid "Variablenexpansion oder ungültige Anführungszeichen sind nicht erlaubt."
+msgstr "Nie dopuszczalne są znaky rozszerzenia zmiennej i nieważne notowania."
+
+#: scripts/production.py:43
+msgid "Ungültige Escape-Sequenz in der Produktionsdatei."
+msgstr "Nieprawidłowe sekwencje ucieczki w konfiguracji produkcji."
+
+#: scripts/production.py:58
+msgid "Konfiguration enthält unbekannte, doppelte oder ungültige Einträge."
+msgstr "Konfiguracja zawiera nieznane, duplikowane lub nieważne wpisy."
+
+#: scripts/production.py:63
+msgid "Variablenexpansion und Steuerzeichen sind in der Produktionsdatei nicht erlaubt."
+msgstr "Nie jest dozwolone w konfiguracji produkcji znaków rozszerzenia i sterowania."
+
+#: scripts/production.py:67
+msgid "Eine gültige Domain ohne Protokoll, Port oder Pfad ist erforderlich."
+msgstr "Wprowadź ważną domenę bez protokołu, portu lub ścieżki."
+
+#: scripts/production.py:69
+msgid "Eine echte Betreiber-Domain statt einer Demo-/Beispieldomain ist erforderlich."
+msgstr "Wprowadź swoją rzeczywistą domenię produkcyjną zamiast domeny demo lub przykładowej."
+
+#: scripts/production.py:73
+#, python-format
+msgid "Zufällige Installationsschlüssel erforderlich; %(script)s verwenden."
+msgstr "Wymagane są klawisze do instalacji przypadkowej.Użyj %(script)s."
+
+#: scripts/production.py:75
+msgid "SMTP-Host ist noch nicht eingerichtet."
+msgstr "Host SMTP nie jest skonfigurowany."
+
+#: scripts/production.py:79
+msgid "SMTP-Port ist ungültig."
+msgstr "Nieprawidłowy port SMTP."
+
+#: scripts/production.py:82
+msgid "Genau eine SMTP-TLS-Variante aktivieren: STARTTLS oder SSL."
+msgstr "Włącz dokładnie jeden tryb szyfrowania SMTP: STARTTLS lub SSL."
+
+#: scripts/production.py:86
+msgid "Eine gültige SMTP-Absenderadresse ist erforderlich."
+msgstr "Wpisz ważny adres nadawcy SMTP."
+
+#: scripts/production.py:88
+msgid "SMTP-Benutzer und Passwort müssen gemeinsam gesetzt sein."
+msgstr "Nazwa użytkownika SMTP i hasło muszą być zjednoczone."
+
+#: scripts/production.py:92
+msgid "Ungültiger Container-Image-Verweis."
+msgstr "Nieprawidłowe odniesienie do obrazu kontenera."
+
+#: scripts/production.py:100
+msgid "Produktionsdatei muss dem Benutzer gehören, regulär sein und Rechte 600 besitzen."
+msgstr "Konfiguracja produkcji musi być regularnym plikiem należącym do obecnego użytkownika z uprawnieniami 600."
+
+#: scripts/production.py:101
+msgid "Produktionsdatei ist zu groß."
+msgstr "Plik konfiguracji produkcji jest zbyt duży."
+
+#: scripts/production.py:104
+#, python-format
+msgid "Produktionsdatei fehlt oder ist nicht lesbar. %(config)s separat erzeugen und ausfüllen."
+msgstr "Konfiguracja produkcji brakuje lub nie jest czytelna. Tworzyć i wypełnić %(config)s oddzielnie."
+
+#: scripts/production.py:120
+msgid "Backup-/Berichtsverzeichnis muss dem Benutzer gehören und Rechte 700 besitzen."
+msgstr "Katalog kopii zapasowych lub raportów musi być własnością obecnego użytkownika i posiadać uprawnienia 700."
+
+#: scripts/production.py:144
+#, python-format
+msgid "Für Produktion einen eigenen Projektnamen %(project)s verwenden."
+msgstr "Użyj nazwy dedykowanej produkcji w formularzu %(project)s."
+
+#: scripts/production.py:153
+#, python-format
+msgid "Docker-Operation %(command)s fehlgeschlagen. Details auf dem Server prüfen; keine Konfigurationswerte werden ausgegeben."
+msgstr "Operacja Docker %(command)s nie udzieliła sukcesu. Sprawdź serwer, aby uzyskać szczegółów. Wartości konfiguracji nie są drukowane."
+
+#: scripts/production.py:158
+msgid "Docker-Compose-Konfiguration ist ungültig."
+msgstr "Nieprawidłowe konfiguracje Docker Compose."
+
+#: scripts/production.py:160
+msgid "Unerwartete Produktionsdienste."
+msgstr "Nieoczekiwane usługi produkcyjne."
+
+#: scripts/production.py:164
+msgid "Debugmodus oder MFA-Pflicht unsicher konfiguriert."
+msgstr "Tryb debug lub obowiązkowe wielofaktorowe uwierzytelnianie jest skonfigurowane bezpiecznie."
+
+#: scripts/production.py:166
+msgid "Docker-Konfiguration verwendet andere Installationsschlüssel."
+msgstr "Docker jest skonfigurowany z różnymi kluczami instalacyjnymi."
+
+#: scripts/production.py:168
+msgid "HTTPS-/Domain-Konfiguration stimmt nicht überein."
+msgstr "Ustawienia HTTPS i domeny nie pasują."
+
+#: scripts/production.py:170
+msgid "App-/Datenbankisolation oder Containerrechte sind unsicher."
+msgstr "Izolacja aplikacji, izolacja bazy danych lub zezwolenia na kontener są niebezpieczne."
+
+#: scripts/production.py:175
+msgid "E-Mail-Worker ist unsicher oder abweichend konfiguriert."
+msgstr "Pracownik e-mail jest niebezpieczny lub jego konfiguracja nie pasuje."
+
+#: scripts/production.py:178
+msgid "Produktionsdatenbank darf nicht mit der Demo-/Anwendungsrolle initialisiert werden."
+msgstr "Nie należy inicjalizować bazy danych produkcyjnych przy użyciu roli demo lub aplikacji."
+
+#: scripts/production.py:180
+msgid "PostgreSQL-Netzwerkanmeldung muss SCRAM verlangen."
+msgstr "PostgreSQL wymaga SCRAM do uwierzytelniania sieci."
+
+#: scripts/production.py:182
+msgid "Produktionsvolumes dürfen keine externen Demo-Volumes verwenden."
+msgstr "Objętości produkcyjne nie muszą wykorzystywać zewnętrznych objętości demo."
+
+#: scripts/production.py:189
+msgid "App und Datenbank müssen für ein Backup laufen."
+msgstr "Aplikacja i baza danych muszą być uruchomione, aby utworzyć kopie zapasowe."
+
+#: scripts/production.py:192
+msgid "Container-Image konnte nicht bestimmt werden."
+msgstr "Nie można zidentyfikować obrazu kontenera."
+
+#: scripts/production.py:206
+msgid "Release-Image-Verweise konnten nicht bestimmt werden."
+msgstr "Nie mogłabym zidentyfikować odniesienia do zdjęć."
+
+#: scripts/production.py:213
+msgid "Laufende Installationskonfiguration konnte nicht geprüft werden."
+msgstr "Nie można sprawdzić konfiguracji instalacji."
+
+#: scripts/production.py:216
+msgid "Laufender Container und Produktionsdatei verwenden unterschiedliche Schlüssel. Kein verwendbares Backup möglich."
+msgstr "Kontainer i konfiguracja produkcji używają różnych kluczy. Nie można utworzyć użytecznej kopii zapasowej."
+
+#: scripts/production.py:220 scripts/production.py:286
+msgid "age ist auf dem Host erforderlich."
+msgstr "Host musi mieć zainstalowany age."
+
+#: scripts/production.py:222
+msgid "Einen öffentlichen age-Empfängerschlüssel angeben."
+msgstr "Podaj publiczny klucz odbiorcy age."
+
+#: scripts/production.py:238
+msgid "Verschlüsseltes Datenbankbackup fehlgeschlagen."
+msgstr "Zacifrowane kopie zapasowe bazy danych nie udowodniono."
+
+#: scripts/production.py:240
+msgid "Verschlüsselung der Installationskonfiguration fehlgeschlagen."
+msgstr "Nie można szyfrować konfiguracji instalacji."
+
+#: scripts/production.py:246
+#, python-format
+msgid "Verschlüsseltes Backup vollständig: %(destination)s"
+msgstr "Kopi zapasowe: %(destination)s"
+
+#: scripts/production.py:268
+msgid "Backup ist unvollständig oder seine Prüfsummen stimmen nicht."
+msgstr "Kopia zapasowa jest niepełna lub jej kwoty czeki nie odpowiadają."
+
+#: scripts/production.py:277
+#, python-format
+msgid "Ein lokal gebautes Backup-Image fehlt. Gesicherte Images mit %(command)s importieren."
+msgstr "Brakuje lokalnie utworzonego obrazu kopii zapasowej.Importuj zapisane obrazy przy użyciu %(command)s."
+
+#: scripts/production.py:279
+msgid "Ein Backup-Image konnte nicht heruntergeladen werden."
+msgstr "Nie można pobrać kopii zapasowej."
+
+#: scripts/production.py:282
+msgid "Backup-Image stimmt nicht überein. Gleiche Serverarchitektur und gesicherte Images verwenden."
+msgstr "Zdjęcie kopii zapasowej nie pasuje.Użyj tej samej architektury serwera i zapisane obrazy."
+
+#: scripts/production.py:291
+msgid "Privaten age-Schlüssel mit Rechten 600 bereitstellen."
+msgstr "Podaj prywatny klucz age z uprawnieniami 600."
+
+#: scripts/production.py:299
+msgid "Backupkonfiguration ist zu groß."
+msgstr "Konfiguracja backup jest zbyt duża."
+
+#: scripts/production.py:300
+msgid "Backupkonfiguration lässt sich nicht entschlüsseln."
+msgstr "Nie mogłabym rozsyfrować konfiguracji backup."
+
+#: scripts/production.py:311
+#, python-format
+msgid "Wiederherstellungsprüfung fehlgeschlagen: %(command)s."
+msgstr "Test odzyskiwania nie udany: %(command)s."
+
+#: scripts/production.py:315
+msgid "Prüfprojekt ist wider Erwarten bereits belegt."
+msgstr "Projekt tymczasowy test jest już w trakcie realizacji."
+
+#: scripts/production.py:319
+msgid "Wiederherstellungsziel ist nicht leer."
+msgstr "Miejsce docelowe przywracania nie jest puste."
+
+#: scripts/production.py:327
+msgid "Datenbankwiederherstellung oder Entschlüsselung fehlgeschlagen."
+msgstr "Odzyskiwanie baz danych lub dekrypcja nie udowodniono."
+
+#: scripts/production.py:337
+msgid "Wiederherstellung, Migrationen, MFA und Entschlüsselung im getrennten Prüfprojekt bestanden."
+msgstr "Odzyskiwanie, migracje, wielokrotne uwierzytelnianie i dekrypcja przeszedł w izolowanym projekcie testowym."
+
+#: scripts/production.py:349
+msgid "Externer HTTPS-/Zertifikats-/Gesundheitscheck fehlgeschlagen."
+msgstr "Zewnętrzna HTTPS, certyfikat lub kontrolę zdrowia nie udowodniono."
+
+#: scripts/production.py:359
+msgid "Mindestens ein Produktionscontainer fehlt oder ist nicht gesund."
+msgstr "Co najmniej jeden pojemnik produkcyjny brakuje lub jest niezdrowy."
+
+#: scripts/production.py:361
+msgid "Ein vollständiges verschlüsseltes Backup fehlt."
+msgstr "Nie znaleziono pełnej szyfrowanej kopii zapasowej."
+
+#: scripts/production.py:364
+msgid "Backup-Zeitangabe ist ungültig."
+msgstr "Nieprawidłowy czas zapasowy."
+
+#: scripts/production.py:366
+msgid "Das letzte vollständige Backup ist zu alt oder seine Uhrzeit ungültig."
+msgstr "Najnowsza kopia zapasów jest zbyt stara lub jej czasowy znak nieważny."
+
+#: scripts/production.py:374
+msgid "Ungültige Alarm-Empfängeradresse."
+msgstr "Nieprawidłowy adres e-mail odbiorcy alarm."
+
+#: scripts/production.py:377
+msgid "OpenClubManager: Betriebsprüfung fehlgeschlagen"
+msgstr "OpenClubManager: niepowodzenie kontroli zdrowotnej produkcji"
+
+#: scripts/production.py:379
+msgid "Ein Container-, Backup- oder HTTPS-Check ist fehlgeschlagen. Bitte die lokalen Betriebsprotokolle prüfen. Diese Nachricht enthält keine Mitgliederdaten oder Zugangsdaten."
+msgstr "Zdarza się przeglądarka kontenera, kopia zapasów lub HTTPS. Przeglądaj lokalne dzienniki produkcji. Ta wiadomość nie zawiera danych członkostwa ani potwierdzeń."
+
+#: scripts/production.py:387
+msgid "Alarm konnte nicht per SMTP versendet werden; lokale Protokolle prüfen."
+msgstr "Nie można wysłać alarmu za pośrednictwem SMTP. Sprawdź lokalne logy."
+
+#: scripts/production.py:392
+msgid "Produktionsbetrieb für OpenClubManager."
+msgstr "Operacje produkcyjne dla OpenClubManager."
+
+#: scripts/production.py:407
+msgid "Produktionskonfiguration geprüft. Eigene Volumes, Debug aus, MFA an, SMTP mit TLS. Es wurde kein Dienst gestartet."
+msgstr "Sprawdzona konfiguracja produkcji: dedykowane objętości, wyłączanie trybu debugowego, wielokrotne uwierzytelnianie i SMTP z TLS. Nie rozpoczęto żadnych usług."
+
+#: scripts/production.py:410
+#, python-format
+msgid "Erlaubte Compose-Aktionen: %(commands)s. Keine automatische Volume-Löschung."
+msgstr "Dozwolone działania Compose: %(commands)s. Woluminy nie są usuwane automatycznie."
+
+#: scripts/production.py:421
+msgid "Eine erfolgreiche Wiederherstellungsprüfung der letzten 7 Tage mit diesem Installationsschlüssel fehlt."
+msgstr "Udanego testu odzyskiwania przy użyciu tego klucza instalacyjnego jest wymagane w ciągu ostatnich siedmiu dni."
+
+#: scripts/production.py:422
+msgid "Produktionsprüfung einschließlich HTTPS, Konten, Backup und Wiederherstellungsnachweis bestanden. SMTP-Empfang und externe Sicherheitsabnahme zusätzlich prüfen."
+msgstr "Kontrole produkcyjne dla HTTPS, kont, kopii zapasowych oraz weryfikacji odzyskiwania zakończyły się pomyślnie. Sprawdź również dostarczanie SMTP i przeprowadź zewnętrzny audyt bezpieczeństwa."
+
+#: scripts/production.py:442
+msgid "Container, Backup und HTTPS sind gesund."
+msgstr "Kontejnery, kopie zapasowe i HTTPS są zdrowe."
+
+#: scripts/production.py:445
+msgid "Betriebswerkzeug nicht verfügbar oder Dateizugriff fehlgeschlagen."
+msgstr "Narzędzie operacyjne nie jest dostępne lub nie można uzyskać dostępu do pliku."
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(heading)s:"
+msgstr "%(heading)s:"
+
+#: config/cli_i18n.py
+msgid "usage: "
+msgstr "użycie: "
+
+#: config/cli_i18n.py
+msgid "positional arguments"
+msgstr "Argumenty pozycjonalne"
+
+#: config/cli_i18n.py
+msgid "optional arguments"
+msgstr "Opcjonalne argumenty"
+
+#: config/cli_i18n.py
+msgid "options"
+msgstr "Opcje"
+
+#: config/cli_i18n.py
+msgid "subcommands"
+msgstr "Podkomendowanie"
+
+#: config/cli_i18n.py
+msgid "show this help message and exit"
+msgstr "pokaż ten wiadomość pomocy i wyjście"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr "argument %(argument_name)s: %(message)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr "Nieznane argumenty: %s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr "Wymagane są następujące argumenty: %s"
+
+#: config/cli_i18n.py
+msgid "expected one argument"
+msgstr "Oczekujemy jednego argumentu"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr "dwuzdane opcje: %(option)s może odpowiadać %(matches)s"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr "ignorowany wyraźny argument %r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid %(type)s value: %(value)r"
+msgstr "nieprawidłowe %(type)s wartość: %(value)r"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr "nieważny wybór: %(value)r (wybrana z %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
+msgstr "nieznany parser %(parser_name)r (wybór: %(choices)s)"
+
+#: config/cli_i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr "%(prog)s: Błąd: %(message)s\n"
+
+#: scripts/ocm.py:53
+msgid "Ja"
+msgstr "Tak"
+
+#: scripts/ocm.py:53
+msgid "Nein"
+msgstr "Nie"
