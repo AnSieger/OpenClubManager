@@ -22,3 +22,4 @@ PyMuPDF==1.28.2
 sqlparse==0.6.0
 typing_extensions==4.16.0
 whitenoise==6.12.0
+django-countries==9.1.0

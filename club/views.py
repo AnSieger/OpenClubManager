@@ -225,7 +225,20 @@ def dashboard(request):
         birthdays.sort(key=lambda b: b['date'])
     return render(request, 'club/dashboard.html', {'active': 'dashboard', 'today': today, 'member_count': members.exclude(status='left').count() if request.role in MANAGERS else own_members(request).count(), 'new_members': members.filter(joined__gte=today - timedelta(days=30)).count() if request.role in MANAGERS else None, 'event_count': events.count(), 'task_count': tasks.count(), 'open_amount': payments.filter(paid_on=None).aggregate(total=Sum('amount'))['total'] or Decimal(0), 'paid_amount': payments.exclude(paid_on=None).aggregate(total=Sum('amount'))['total'] or Decimal(0), 'next_event': events.first(), 'events': events, 'tasks': tasks, 'news': audience(request, News.objects.filter(club=request.club)), 'birthdays': birthdays, 'own_members': own_members(request)})
 
-ACTIVE = {'mitglieder': 'members', 'familien': 'family', 'gruppen': 'groups', 'termine': 'events', 'news': 'news', 'aufgaben': 'tasks', 'dienste': 'shifts', 'protokolle': 'minutes', 'beitraege': 'finance', 'beitragsarten': 'finance'}
+ACTIVE = {'mitglieder': 'members',
+          'familien': 'family',
+          'gruppen': 'groups',
+          'termine': 'events',
+          'news': 'news',
+          'aufgaben': 'tasks',
+          'dienste': 'shifts',
+          'protokolle': 'minutes',
+          'beitraege': 'finance',
+          'beitragsarten': 'finance',
+          'vermietung': 'rental',
+          'kurse': 'courses',
+          'mietbareObjekte': 'rentable objects',
+          'mietpreise': 'rental prices'}
 
 @club_required
 def listing(request, key):

@@ -56,7 +56,7 @@ class ScopedForm(forms.ModelForm):
         return data
 
 FORM_FIELDS = {
-    'mitglieder': ['first_name', 'last_name', 'number', 'email', 'phone', 'address', 'birthday', 'joined', 'status', 'family'],
+    'mitglieder': ['first_name', 'last_name', 'number', 'email', 'phone', 'housenumber', 'street', 'postcode', 'city', 'country', 'nationality', 'gender', 'birthday', 'joined', 'status', 'family'],
     'familien': ['name', 'guardians'], 'gruppen': ['name', 'description', 'leader', 'members'],
     'termine': ['title', 'description', 'starts', 'ends', 'location', 'category', 'group', 'audience_role'],
     'news': ['title', 'body', 'group', 'audience_role'],
@@ -64,6 +64,10 @@ FORM_FIELDS = {
     'dienste': ['title', 'event', 'starts', 'ends', 'assignee'],
     'protokolle': ['title', 'date', 'body', 'status'],
     'beitraege': ['member', 'fee_type', 'amount', 'year', 'due', 'paid_on', 'prenotified_on'], 'beitragsarten': ['name', 'amount'],
+    'vermietung': ['title', 'nameRenter', 'nameParticipant', 'birthday', 'housenumber', 'street', 'postcode', 'city', 'phone', 'email', 'rentalBegin', 'rentalBeginObjectCodeId', 'memberId', 'courseNumber', 'depositValue', 'paymentMethod'],
+    'kurse':['courseName', 'courseBeginn', 'courseEnde'],
+    'mietbareObjekte':['rentalObjectCategory', 'rentalObjectSize', 'rentalObjectMaker', 'rentalObjectPreviousId'],
+    'mietpreise': ['klSchuhe1Monat', 'klSchuhe1Woche', 'klSchleifGebuehr', 'slSchuhe1Monat', 'slSchuhe1Woche', 'slSchleifGebuehr', 'SpindGebuehrJahr', 'SpindGebuehrJahr', 'SpindGebuehrWoche']
 }
 
 class SignupForm(forms.Form):
@@ -89,7 +93,7 @@ class InviteForm(ScopedForm):
 class ProfileForm(ScopedForm):
     class Meta:
         model = Member
-        fields = ['email', 'phone', 'address']
+        fields = ['email', 'phone', 'street', 'housenumber', 'postcode', 'city', 'country']
 
 
 class ClubLogoForm(forms.Form):

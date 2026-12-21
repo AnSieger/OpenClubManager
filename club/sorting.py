@@ -62,6 +62,10 @@ RESOURCE_COLUMNS = {
     'protokolle': {'title': (_('Protokoll'), 'title'), 'date': (_('Datum'), 'date'), 'author': (_('Verfasst von'), lambda o: person(o.author)), 'status': (_('Status'), lambda o: str(o.get_status_display()))},
     'beitraege': {'member': (_('Mitglied'), ('member__last_name', 'member__first_name')), 'fee': (_('Beitragsart'), 'fee_type__name'), 'year': (_('Jahr'), 'year'), 'amount': (_('Betrag'), 'amount'), 'status': (_('Status'), lambda o: str(_('Bezahlt') if o.paid_on else _('Offen')))},
     'beitragsarten': {'name': (_('Beitragsart'), 'name'), 'amount': (_('Jahresbeitrag'), 'amount')},
+    'vermietung': {'renter': (_('Mietername'), 'nameRenter'), 'begin': (_('Leihbeginn'), 'rentalBegin'), 'end': (_('Leihende'), 'rentalEnd'), 'member': (_('Mitglied'), ('memberId__last_name', 'memberId__first_name')), 'deposit':  (_('Kaution'), 'depositValue'), 'ended':    (_('Vertragsbeendet'), 'contractEnded')},
+    'kurse': {'course': (_('Kursname'), 'courseName'), 'begin': (_('Kursbeginn'), 'courseBeginn')},
+    'mietbareObjekte': {'category':(_('Mietobjektkategorie'), 'rentalObjectCategory'), 'previous-id': (_('Alte-ID'),'rentalObjectPreviousId')},
+    'mietpreise': {'Figure skates per month':(_('KunstlaufschuheMonatspreis'), 'klSchuhe1Monat'), 'Speed skates per month': (_('SchnelllaufschuheMonatspreis'), 'slSchuhe1Monat')}
 }
 
 BANK_COLUMNS = {'date': (_('Buchungstag'), 'booked_on'), 'partner': (_('Zahlungspartner / Zweck'), lambda o: (o.details.get('name', ''), o.details.get('memo', ''))), 'amount': (_('Betrag'), 'amount'), 'category': (_('Zuordnung'), lambda o: tuple(sorted(p.category.name.casefold() for p in o.allocations.all())) or ('offen',))}
