@@ -7,7 +7,7 @@ MANAGERS = {'admin', 'board', 'secretary'}
 FINANCE = {'admin', 'board', 'treasurer'}
 RESOURCES = {
     'mietpreise': (RentalCosts, gettext_lazy('Mietpreise'), gettext_lazy('Mietpreis'), MANAGERS, MANAGERS),
-    'mietbareObjekte': (RentalObjectCodes, gettext_lazy('Mietbare Objekte'), gettext_lazy('Mietbares Objekt'), MANAGERS, MANAGERS),
+    'mietbares': (RentalObjectCodes, gettext_lazy('Mietbare Objekte'), gettext_lazy('Mietbares Objekt'), MANAGERS, MANAGERS),
     'kurse': (Courses, gettext_lazy('Kurse'), gettext_lazy('Kurs'), MANAGERS, MANAGERS),
     'vermietung': (RentalContract, gettext_lazy('Vermietung'), gettext_lazy('Mietvertrag'), MANAGERS, MANAGERS),
     'mitglieder': (Member, gettext_lazy('Mitglieder'), gettext_lazy('Mitglied'), MANAGERS, MANAGERS),

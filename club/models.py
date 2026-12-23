@@ -45,34 +45,32 @@ class Scoped(models.Model):
 
 class RentalCosts(Scoped):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
-    klSchuhe1Monat = models.DecimalField(gettext_lazy('KunstlaufschuheMonatspreis'), max_digits=10, decimal_places=2, default=0)
-    klSchuhe1Woche = models.DecimalField(gettext_lazy('KunstlaufschuheWochenpreis'), max_digits=10, decimal_places=2, default=0)
-    klSchleifGebuehr = models.DecimalField(gettext_lazy('Kunstlaufschleifgebühr'), max_digits=10, decimal_places=2, default=0)
-    slSchuhe1Monat = models.DecimalField(gettext_lazy('SchnelllaufschuheMonatspreis'), max_digits=10, decimal_places=2, default=0)
-    slSchuhe1Woche = models.DecimalField(gettext_lazy('SchnelllaufschuheWochenpreis'), max_digits=10, decimal_places=2, default=0)
-    slSchleifGebuehr = models.DecimalField(gettext_lazy('Schnelllaufschleifgebühr'), max_digits=10, decimal_places=2, default=0)
-    SpindGebuehrJahr = models.DecimalField(gettext_lazy('Schnelllaufschleifgebühr'), max_digits=10, decimal_places=2, default=0)
-    SpindGebuehrMonat = models.DecimalField(gettext_lazy('Schnelllaufschleifgebühr'), max_digits=10, decimal_places=2, default=0)
-    SpindGebuehrWoche = models.DecimalField(gettext_lazy('Schnelllaufschleifgebühr'), max_digits=10, decimal_places=2, default=0)
+    description = models.CharField(gettext_lazy('Beschreibung'), max_length=160, default='Null')
+    monthlyCost = models.DecimalField(gettext_lazy('Monatspreis'), max_digits=10, decimal_places=2, default=0)
+    weeklyCost = models.DecimalField(gettext_lazy('Wochenpreis'), max_digits=10, decimal_places=2, default=0)
+    yearlyCost = models.DecimalField(gettext_lazy('Jahrespreis'), max_digits=10, decimal_places=2, default=0)
     class Meta:
         ordering = ['id']
-    def __str__(self): return self.klSchuhe1Monat
+        verbose_name = gettext_lazy('Mietpreise')
+    def __str__(self): return self.description
 
 class RentalObjectCodes(Scoped):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     rentalObjectCategory = models.CharField(gettext_lazy('Mietobjektkategorie'), max_length=160, default='Null')
     rentalObjectSize = models.CharField(gettext_lazy('Mietobjektgröße'), max_length=160, default='Null')
     rentalObjectMaker = models.CharField(gettext_lazy('Mietobjektfabrikat'), max_length=160, default='Null')
-    rentalObjectPreviousId = models.PositiveIntegerField(gettext_lazy('Alte-ID'), default=0)
+    rentalObjectPreviousId = models.PositiveIntegerField(gettext_lazy('Veraltete ID'), default=0)
+    rentalObjectCostId = models.ForeignKey(RentalCosts, on_delete=models.PROTECT, blank=True, null=True, verbose_name=gettext_lazy('Mietpreise ID'))
     class Meta:
         ordering = ['rentalObjectPreviousId']
-    def __str__(self): return self.rentalObjectPreviousId
+        verbose_name = gettext_lazy('Veraltete ID')
+    def __str__(self): return str(self.rentalObjectPreviousId)
 
 class Courses(Scoped):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     courseName = models.CharField(gettext_lazy('Kursname'), max_length=160, null=False)
     courseBeginn = models.DateTimeField(gettext_lazy('Kursbeginn'), null=False)
-    courseEnde = models.DateTimeField(gettext_lazy('Kursende'))
+    courseEnde = models.DateTimeField(gettext_lazy('Kursende'), null=True, blank=True)
     class Meta:
         ordering = ['courseBeginn']
     def __str__(self): return self.courseName
@@ -88,8 +86,8 @@ class Member(Scoped):
     email = models.EmailField(gettext_lazy('E-Mail'), blank=True)
     phone = models.CharField(gettext_lazy('Telefon'), max_length=40, blank=True)
     housenumber = models.CharField(gettext_lazy('Hausnummer'), max_length=16, blank=True)
-    street = models.CharField(gettext_lazy('Strasse'), max_length=240, blank=True)
-    postcode = models.CharField(gettext_lazy('PLZ'), max_length=240, blank=True)
+    street = models.CharField(gettext_lazy('Straße'), max_length=240, blank=True)
+    postcode = models.CharField(gettext_lazy('Postleitzahl'), max_length=240, blank=True)
     city = models.CharField(gettext_lazy('Ort'), max_length=240, blank=True)
     country = CountryField(gettext_lazy('Land'), null=True)
     birthday = models.DateField(gettext_lazy('Geburtsdatum'), null=True, blank=True)
@@ -99,7 +97,7 @@ class Member(Scoped):
     family = models.ForeignKey(Family, on_delete=models.SET_NULL, null=True, blank=True, related_name='members')
     user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True, related_name='member_profiles')
     nationality = CountryField(gettext_lazy('Staatsbürgerschaft'), null=True)
-    gender = models.CharField(gettext_lazy('Geschlecht'), choices=[('M', 'Male'),('W', 'Female'),('NB','Divers'), ('KA', 'Witheld')], default='KA')
+    gender = models.CharField(gettext_lazy('Geschlecht'), choices=[('M', gettext_lazy('Männlich')),('W', gettext_lazy('Weiblich')),('NB',gettext_lazy('Divers')), ('KA', gettext_lazy('Keine Angabe'))], default='KA')
     @property
     def address(self):
         line1 = f'{self.street} {self.housenumber}'.strip()
@@ -115,28 +113,28 @@ class Member(Scoped):
 
 class RentalContract(Scoped):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
-    editorRentalBegin = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True)
-    editorRentalEnd = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True, related_name='editorRentalBegin')
-    title = models.CharField(gettext_lazy('Anrede'), max_length=16, choices=[('Mr.','Herr'), ('Mrs/Ms.','Frau'), ('KA','Witheld')], default='KA')
-    nameRenter = models.CharField(gettext_lazy('Mietername'), max_length=160, null=False)
-    nameParticipant = models.CharField(gettext_lazy('Teilnehmername'), max_length=160)
+    editorRentalBegin = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True, related_name='editor_as_begin')
+    editorRentalEnd = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True, related_name='editor_as_end')
+    title = models.CharField(gettext_lazy('Anrede'), max_length=16, choices=[('Mr.',gettext_lazy('Herr')), ('Mrs/Ms.',gettext_lazy('Frau')), ('KA',gettext_lazy('Keine Angabe'))], default='KA')
+    nameRenter = models.CharField(gettext_lazy('Name Mieter'), max_length=160, null=False)
+    nameParticipant = models.CharField(gettext_lazy('Name Teilnehmer'), max_length=160, blank=True)
     birthday = models.DateField(gettext_lazy('Geburtsdatum'), null=True, blank=True)
     housenumber = models.CharField(gettext_lazy('Hausnummer'), max_length=16, blank=True)
-    street = models.CharField(gettext_lazy('Strasse'), max_length=240, blank=True)
-    postcode = models.CharField(gettext_lazy('PLZ'), max_length=240, blank=True)
+    street = models.CharField(gettext_lazy('Straße'), max_length=240, blank=True)
+    postcode = models.CharField(gettext_lazy('Postleitzahl'), max_length=240, blank=True)
     city = models.CharField(gettext_lazy('Ort'), max_length=240, blank=True)
     phone = models.CharField(gettext_lazy('Telefon'), max_length=40, blank=True)
     email = models.EmailField(gettext_lazy('E-Mail'), blank=True)
     rentalBegin = models.DateTimeField(gettext_lazy('Leihbeginn'), null=False)
-    rentalEnd = models.DateTimeField(gettext_lazy('Leihende'))
-    rentalBeginObjectCodeId = models.ForeignKey(RentalObjectCodes, on_delete=models.PROTECT, null=True)
-    rentalEndObjectCodeId = models.ForeignKey(RentalObjectCodes, on_delete=models.PROTECT, null=True, related_name='rentalBeginObjectCodeId')
-    memberId = models.ForeignKey(Member, on_delete=models.SET_NULL, null=True)
-    courseNumber = models.ForeignKey(Courses, on_delete=models.SET_NULL, null=True)
+    rentalEnd = models.DateTimeField(gettext_lazy('Leihende'), null=True, blank=True)
+    rentalBeginObjectCodeId = models.ForeignKey(RentalObjectCodes, on_delete=models.PROTECT, blank=True, null=True, related_name='contracts_as_begin', verbose_name=gettext_lazy('Mietobjektcode bei Leihbeginn'))
+    rentalEndObjectCodeId = models.ForeignKey(RentalObjectCodes, on_delete=models.PROTECT, null=True, related_name='contracts_as_end', verbose_name=gettext_lazy('Mietobjektcode bei Leihende'))
+    memberId = models.ForeignKey(Member, on_delete=models.SET_NULL, blank=True, null=True, verbose_name=gettext_lazy('Mitgliedsnummer'))
+    courseNumber = models.ForeignKey(Courses, on_delete=models.SET_NULL, blank=True, null=True, verbose_name=gettext_lazy('Kursnummer'))
     depositValue = models.DecimalField(gettext_lazy('Kaution'), max_digits=10, decimal_places=2, default=0)
-    rentalObjectStateAtReturn = models.BooleanField(gettext_lazy('Mietobjektzustand'), default=False)
-    paymentMethod = models.CharField(gettext_lazy('Bezahlmethode'), max_length=16, choices=[('Bar','Cash'), ('CC','Kredit'), ('DC','Debit'), ('KA', 'Witheld')], default='KA')
-    contractEnded = models.BooleanField(gettext_lazy('Vertragbeendet'), default=False)
+    rentalObjectStateAtReturn = models.BooleanField(gettext_lazy('Zustand bei Rückgabe'), default=False)
+    paymentMethod = models.CharField(gettext_lazy('Bezahlmethode'), max_length=16, choices=[('Cash',gettext_lazy('Bar')), ('CC',gettext_lazy('Kreditkarte')), ('DC',gettext_lazy('Debitkarte')), ('KA', gettext_lazy('Keine Angabe'))], default='KA')
+    contractEnded = models.BooleanField(gettext_lazy('Vertrag beendet?'), default=False)
     class Meta:
         ordering = ['rentalBegin']
     def __str__(self): return self.nameRenter

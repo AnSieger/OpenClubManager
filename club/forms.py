@@ -66,8 +66,8 @@ FORM_FIELDS = {
     'beitraege': ['member', 'fee_type', 'amount', 'year', 'due', 'paid_on', 'prenotified_on'], 'beitragsarten': ['name', 'amount'],
     'vermietung': ['title', 'nameRenter', 'nameParticipant', 'birthday', 'housenumber', 'street', 'postcode', 'city', 'phone', 'email', 'rentalBegin', 'rentalBeginObjectCodeId', 'memberId', 'courseNumber', 'depositValue', 'paymentMethod'],
     'kurse':['courseName', 'courseBeginn', 'courseEnde'],
-    'mietbareObjekte':['rentalObjectCategory', 'rentalObjectSize', 'rentalObjectMaker', 'rentalObjectPreviousId'],
-    'mietpreise': ['klSchuhe1Monat', 'klSchuhe1Woche', 'klSchleifGebuehr', 'slSchuhe1Monat', 'slSchuhe1Woche', 'slSchleifGebuehr', 'SpindGebuehrJahr', 'SpindGebuehrJahr', 'SpindGebuehrWoche']
+    'mietbares':['rentalObjectCategory', 'rentalObjectSize', 'rentalObjectMaker', 'rentalObjectPreviousId', 'rentalObjectCostId'],
+    'mietpreise': ['monthlyCost', 'weeklyCost', 'yearlyCost', 'description']
 }
 
 class SignupForm(forms.Form):

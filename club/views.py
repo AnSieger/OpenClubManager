@@ -237,8 +237,8 @@ ACTIVE = {'mitglieder': 'members',
           'beitragsarten': 'finance',
           'vermietung': 'rental',
           'kurse': 'courses',
-          'mietbareObjekte': 'rentable objects',
-          'mietpreise': 'rental prices'}
+          'mietbares': 'rentables',
+          'mietpreise': 'rentprices'}
 
 @club_required
 def listing(request, key):
@@ -247,6 +247,14 @@ def listing(request, key):
     if query:
         if key == 'mitglieder': qs = qs.filter(Q(first_name__icontains=query) | Q(last_name__icontains=query) | Q(number__icontains=query) | Q(email__icontains=query))
         elif key == 'beitraege': qs = qs.filter(Q(member__first_name__icontains=query) | Q(member__last_name__icontains=query))
+        elif key == 'vermietung':
+            qs = qs.filter(Q(nameRenter__icontains=query) | Q(nameParticipant__icontains=query) | Q(email__icontains=query))
+        elif key == 'kurse':
+            qs = qs.filter(courseName__icontains=query)
+        elif key == 'mietbares':
+            qs = qs.filter(Q(rentalObjectCategory__icontains=query) | Q(rentalObjectMaker__icontains=query))
+        elif key == 'mietpreise':
+            qs = qs.filter(description__icontains=query)
         else:
             field = 'name' if key in ('familien', 'gruppen', 'beitragsarten') else 'title'
             qs = qs.filter(**{field + '__icontains': query})
