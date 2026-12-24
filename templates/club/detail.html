@@ -6,4 +6,16 @@
 {% if family_members %}<section class="panel detail-panel"><h2>{% translate 'Familienmitglieder' %}</h2>{% sort_controls 'family_' %}{% for member in family_members %}<a class="birthday-row" href="{% url 'detail' 'mitglieder' member.pk %}"><span class="avatar">{{ member.initials }}</span><strong>{{ member }}</strong></a>{% endfor %}</section>{% endif %}
 {% if key == 'protokolle' %}<section class="panel detail-panel"><div class="panel-heading"><h2>{% translate 'Aufgaben aus dem Protokoll' %}</h2>{% if writable %}<a class="button secondary" href="{% url 'create' 'aufgaben' %}?minutes={{ obj.pk }}">{% translate 'Aufgabe anlegen' %}</a>{% endif %}</div>{% sort_controls 'task_' %}{% for task in minute_tasks %}<a class="birthday-row" href="{% url 'detail' 'aufgaben' task.pk %}">{{ task.title }} <span class="badge neutral">{{ task.get_status_display }}</span></a>{% empty %}<p class="muted">{% translate 'Noch keine Aufgaben mit diesem Protokoll verknüpft.' %}</p>{% endfor %}</section>{% endif %}
 {% if history %}<section class="panel detail-panel"><h2>{% translate 'Änderungsverlauf' %}</h2>{% sort_controls 'history_' %}{% for entry in history %}<div class="audit-row"><span>{{ entry.action_label }}</span><span>{{ entry.actor|label }}</span><small>{{ entry.occurred|date:'SHORT_DATETIME_FORMAT' }}</small></div>{% endfor %}</section>{% endif %}
-{% if writable %}<div class="danger-actions"><a href="{% url 'delete' key obj.pk %}" class="text-link danger-text">{% if key == 'mitglieder' %}{% translate 'Austritt erfassen' %}{% elif key == 'protokolle' and obj.status != 'draft' %}{% translate 'Archivieren' %}{% else %}{% translate 'Eintrag löschen' %}{% endif %}</a></div>{% endif %}{% endblock %}
+{% if writable %}<div class="danger-actions"><a href="{% url 'delete' key obj.pk %}" class="text-link danger-text">{% if key == 'mitglieder' %}{% translate 'Austritt erfassen' %}{% elif key == 'protokolle' and obj.status != 'draft' %}{% translate 'Archivieren' %}{% else %}{% translate 'Eintrag löschen' %}{% endif %}</a></div>{% endif %}
+{% if key == 'vermietung' and writable %}
+  <a class="button secondary" href="{% url 'rental_document' obj.pk 'all' %}">{% translate 'Dokumente (PDF)' %}</a>
+  <a class="button quiet" href="{% url 'rental_document' obj.pk 'contract' %}">{% translate 'Mietvertrag' %}</a>
+  <a class="button quiet" href="{% url 'rental_document' obj.pk 'receipt' %}">{% translate 'Buchungsbeleg' %}</a>
+  <a class="button quiet" href="{% url 'rental_document' obj.pk 'return' %}">{% translate 'Rückgabeschein' %}</a>
+  <a class="button quiet" href="{% url 'rental_document' obj.pk 'pickup' %}">{% translate 'Abholschein' %}</a>
+  {% if not obj.contractEnded %}
+    <form method="post" action="{% url 'rental_settle' obj.pk %}">{% csrf_token %}
+      <button class="button primary">{% translate 'Vertrag abschließen' %}</button>
+    </form>
+  {% endif %}
+{% endif %}{% endblock %}

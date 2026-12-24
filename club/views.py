@@ -9,6 +9,7 @@ import time
 import uuid
 import zipfile
 from datetime import timedelta
+from datetime import datetime as dt
 from decimal import Decimal
 from functools import lru_cache, wraps
 import pyotp
@@ -35,6 +36,16 @@ from .forms import ScopedForm, FORM_FIELDS, SignupForm, InviteForm, ProfileForm,
 from .permissions import RESOURCES, MANAGERS, FINANCE, scoped, can_write, audience, own_members
 from .security import cipher, audit, throttle, clear_throttle, recent_passkey, verify_totp
 from .birthdays import annual_birthdays
+from .rental_pdf import (render_contract, render_booking_receipt, render_return_slip,
+                         render_pickup_slip, render_documents, render_settlement, settle_contract)
+
+DOCS = {
+    'contract': (render_contract, 'vertrag'),
+    'receipt': (render_booking_receipt, 'buchungsbeleg'),
+    'return': (render_return_slip, 'rueckgabeschein'),
+    'pickup': (render_pickup_slip, 'abholschein'),
+}
+
 
 def club_required(view):
     @login_required
@@ -312,9 +323,14 @@ def edit(request, key, pk=None):
             saved.club = request.club
             if hasattr(saved, 'author') and not saved.author_id: saved.author = request.user
             saved.save()
+            if key == 'vermietung' and not pk:
+                messages.success(request, gettext_lazy('Mietvertrag angelegt. Die Dokumente stehen bereit.'))
+                return redirect('rental_document', pk=saved.pk, kind='all')
             form.save_m2m()
             audit(request, gettext_noop('Geändert') if pk else gettext_noop('Angelegt'), saved)
         messages.success(request, gettext_lazy('%(resource)s gespeichert.') % {'resource': RESOURCES[key][2]})
+        if key == 'vermietung' and pk is None:
+            return redirect('rental_document', pk=saved.pk, kind='all')
         return redirect('detail', key=key, pk=saved.pk)
     return render(request, 'club/form.html', {'form': form, 'title': (gettext_lazy('%(resource)s bearbeiten') if pk else gettext_lazy('%(resource)s anlegen')) % {'resource': RESOURCES[key][2]}, 'key': key, 'active': ACTIVE[key], 'obj': obj if pk else None})
 
@@ -712,3 +728,52 @@ def import_template(request):
     response = HttpResponse(buf.getvalue(), content_type='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
     response['Content-Disposition'] = 'attachment; filename="mitgliedervorlage.xlsx"'
     return response
+
+def download(content,kind,name):
+    response = HttpResponse(content,content_type=kind)
+    response['Content-Disposition'] = f'attachment; filename="{name}"'
+    return response
+
+@club_required
+def rental_document(request, pk, kind):
+    contract = get_object_or_404(scoped(request, 'vermietung'), pk=pk)
+    if kind == 'all':
+        pdf = render_documents(contract)
+        filename = f'mietdokumente-{contract.pk}.pdf'
+    elif kind in DOCS:
+        renderer, stem = DOCS[kind]
+        pdf = renderer([contract])
+        filename = f'{stem}-{contract.pk}.pdf'
+    else:
+        raise Http404
+    audit(request, gettext_noop('Mietdokument heruntergeladen'), contract)
+    return download(pdf, 'application/pdf', filename)
+
+
+@club_required
+@require_POST
+def rental_settle(request, pk):
+    contract = get_object_or_404(scoped(request, 'vermietung'), pk=pk)
+    if contract.contractEnded:
+        messages.error(request, gettext_lazy('Dieser Vertrag ist bereits abgeschlossen.'))
+        return redirect('detail', key='vermietung', pk=pk)
+    state = request.POST.get('state_at_return') or False
+    try:
+        end_date = timezone.localdate()  # or parse request.POST['end_date']
+        already_paid = Decimal(request.POST.get('already_paid') or '0')
+        settlement = settle_contract(contract, end_date=end_date, already_paid=already_paid)
+    except (ValueError, ArithmeticError) as exc:
+        messages.error(request, str(exc))
+        return redirect('detail', key='vermietung', pk=pk)
+    contract.rentalEnd = timezone.make_aware(dt.combine(end_date, dt.min.time())) \
+        if timezone.is_naive(contract.rentalBegin) else contract.rentalEnd
+    contract.rentalEnd = timezone.make_aware(dt.combine(end_date, dt.min.time()))
+    contract.contractEnded = True
+    contract.rentalEndObjectCodeId = contract.rentalEndObjectCodeId or contract.rentalBeginObjectCodeId
+    contract.rentalObjectStateAtReturn = state
+    contract.editorRentalEnd = request.user
+    contract.save(update_fields=['rentalEnd', 'contractEnded', 'rentalEndObjectCodeId',
+                                 'rentalObjectStateAtReturn', 'editorRentalEnd', 'updated_at'])
+    audit(request, gettext_noop('Mietvertrag abgeschlossen'), contract)
+    pdf = render_settlement(contract, settlement)
+    return download(pdf, 'application/pdf', f'abrechnung-{contract.pk}.pdf')

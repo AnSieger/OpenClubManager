@@ -65,7 +65,7 @@ RESOURCE_COLUMNS = {
     'vermietung': {'renter': (_('Mietername'), 'nameRenter'), 'begin': (_('Leihbeginn'), 'rentalBegin'), 'end': (_('Leihende'), 'rentalEnd'), 'member': (_('Mitglied'), ('memberId__last_name', 'memberId__first_name')), 'deposit':  (_('Kaution'), 'depositValue'), 'ended':    (_('Vertrag beendet?'), 'contractEnded')},
     'kurse': {'course': (_('Kursname'), 'courseName'), 'begin': (_('Kursbeginn'), 'courseBeginn')},
     'mietbares': {'category':(_('Mietobjektkategorie'), 'rentalObjectCategory'), 'previous-id': (_('Veraltete ID'),'rentalObjectPreviousId')},
-    'mietpreise': {'description': (_('Beschreibung'), 'description'), 'month': (_('Monatspreis'), 'monthlyCost'), 'week': (_('Wochenpreis'), 'weeklyCost'), 'year': (_('Jahrespreis'), 'yearlyCost')},
+    'mietpreise': {'description': (_('Beschreibung'), 'description'), 'month': (_('Monatspreis'), 'monthlyCost'), 'week': (_('Wochenpreis'), 'weeklyCost'), 'year': (_('Jahrespreis'), 'yearlyCost'), 'return-fee': (_('Rückgabegebühr'), 'feeAtReturn')},
 }
 
 BANK_COLUMNS = {'date': (_('Buchungstag'), 'booked_on'), 'partner': (_('Zahlungspartner / Zweck'), lambda o: (o.details.get('name', ''), o.details.get('memo', ''))), 'amount': (_('Betrag'), 'amount'), 'category': (_('Zuordnung'), lambda o: tuple(sorted(p.category.name.casefold() for p in o.allocations.all())) or ('offen',))}

@@ -1,0 +1,14 @@
+{% load i18n %}
+<h1>{% translate 'Abholschein' %}</h1>
+<p class="muted">{% translate 'Vertragsnummer' %}: {{ d.agreement_number }} · {% translate 'Datum' %}: {{ d.today }}</p>
+<hr>
+<p><strong>{% translate 'Name des Mieters' %}:</strong> {{ d.renter }}</p>
+{% if d.object_description %}
+<p><strong>{% translate 'Mietobjekt' %}:</strong> {{ d.object_description }}</p>
+{% endif %}
+<p>{% translate 'Kaution bezahlt' %}: {{ d.deposit|floatformat:2 }} €</p>
+<p>{% translate 'Der Mieter hat das Mietobjekt in einem einwandfreien Zustand übernommen' %}:</p>
+<p class="record">____________________________________________________</p>
+<hr>
+<p>{% translate 'Unterschrift Mieter' %}: ____________________</p>
+<p>{% translate 'Unterschrift Verein' %}: ____________________</p>

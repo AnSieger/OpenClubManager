@@ -49,6 +49,7 @@ class RentalCosts(Scoped):
     monthlyCost = models.DecimalField(gettext_lazy('Monatspreis'), max_digits=10, decimal_places=2, default=0)
     weeklyCost = models.DecimalField(gettext_lazy('Wochenpreis'), max_digits=10, decimal_places=2, default=0)
     yearlyCost = models.DecimalField(gettext_lazy('Jahrespreis'), max_digits=10, decimal_places=2, default=0)
+    feeAtReturn = models.DecimalField(gettext_lazy('Rückgabegebühr'), max_digits=10, decimal_places=2, default=0)
     class Meta:
         ordering = ['id']
         verbose_name = gettext_lazy('Mietpreise')
@@ -57,6 +58,7 @@ class RentalCosts(Scoped):
 class RentalObjectCodes(Scoped):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     rentalObjectCategory = models.CharField(gettext_lazy('Mietobjektkategorie'), max_length=160, default='Null')
+    rentalObjectLabel = models.CharField(gettext_lazy('Mietobjektbezeichnung'), max_length=160, default='Null')
     rentalObjectSize = models.CharField(gettext_lazy('Mietobjektgröße'), max_length=160, default='Null')
     rentalObjectMaker = models.CharField(gettext_lazy('Mietobjektfabrikat'), max_length=160, default='Null')
     rentalObjectPreviousId = models.PositiveIntegerField(gettext_lazy('Veraltete ID'), default=0)

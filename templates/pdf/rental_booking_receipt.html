@@ -1,0 +1,17 @@
+{% load i18n %}
+<h1>{% translate 'Buchungsbeleg Geschäftsstelle' %}</h1>
+<p class="muted">{% translate 'Datum' %}: {{ d.today }} · {% translate 'Vertragsnummer' %}: {{ d.agreement_number }}</p>
+<hr>
+<p><strong>{% translate 'Name' %}:</strong> {{ d.renter }}</p>
+{% if d.object_description %}
+<p><strong>{% translate 'Mietobjekt' %}:</strong> {{ d.object_description }}</p>
+{% endif %}
+<div class="summary">
+<p><strong>{% translate 'Kaution' %}:</strong> {{ d.deposit|floatformat:2 }} €</p>
+<p><strong>{% translate 'Summe' %}:</strong> {{ d.deposit|floatformat:2 }} €</p>
+<p><strong>{% translate 'Bezahlmethode' %}:</strong> {{ d.payment_method }}</p>
+</div>
+<p>{% translate 'EC-Kartennummer / Belegnummer' %}: ____________________</p>
+<p>{% translate 'Bitte Beleg auf Rückseite kleben' %}</p>
+<p>{% translate 'Handzeichen' %}: ____________________</p>
+<p>{% translate 'Gebucht.' %}</p>

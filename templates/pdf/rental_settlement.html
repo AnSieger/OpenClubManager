@@ -1,0 +1,28 @@
+{% load i18n %}
+<h1>{% translate 'Abrechnung des Mietvertrages' %}</h1>
+<p class="muted">{% translate 'Vertragsnummer' %}: {{ d.agreement_number }} · {% translate 'Datum' %}: {{ d.today }}</p>
+<hr>
+<p><strong>{% translate 'Name des Mieters' %}:</strong> {{ d.renter }}</p>
+{% if d.member_number %}
+<p><strong>{% translate 'Mitgliedsnummer' %}:</strong> {{ d.member_number }}</p>
+{% elif d.course_name %}
+<p><strong>{% translate 'Kursnummer' %}:</strong> {{ d.course_name }}</p>
+{% endif %}
+{% if d.object_description %}
+<p><strong>{% translate 'Mietobjekt' %}:</strong> {{ d.object_description }}</p>
+{% endif %}
+<p><strong>{% translate 'Leihbeginn' %}:</strong> {{ d.begin|date:'SHORT_DATE_FORMAT' }}</p>
+<p><strong>{% translate 'Leihende' %}:</strong> {{ d.end_date|date:'SHORT_DATE_FORMAT' }}</p>
+<p><strong>{% translate 'Mietdauer' %}:</strong> {{ d.months }} {% translate 'Monate' %}, {{ d.weeks }} {% translate 'Wochen' %}</p>
+<hr>
+<div class="summary">
+{% for name, amount in d.lines.items %}
+<p>{{ name }}: {{ amount|floatformat:2 }} €</p>
+{% endfor %}
+<p><strong>{% translate 'Gesamt Verleihkosten' %}:</strong> {{ d.rental_cost|floatformat:2 }} €</p>
+<p><strong>{% translate 'Noch zu zahlender Restbetrag' %}:</strong> {{ d.outstanding|floatformat:2 }} €</p>
+</div>
+<p>{% translate 'Abgerechnet / Betrag erhalten, Unterschrift Mieter' %}: ____________________</p>
+<hr>
+<p>{% translate 'Ort, Datum' %}: ____________________</p>
+<p>{% translate 'Name, Unterschrift Verein' %}: ____________________</p>

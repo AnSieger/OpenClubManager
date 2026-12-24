@@ -1,0 +1,18 @@
+{% load i18n %}
+<h1>{% translate 'Rückgabeschein' %}</h1>
+<p class="muted">{% translate 'Vertragsnummer' %}: {{ d.agreement_number }} · {% translate 'Datum' %}: {{ d.today }}</p>
+<hr>
+<p><strong>{% translate 'Name des Mieters' %}:</strong> {{ d.renter }}</p>
+{% if d.object_description %}
+<p><strong>{% translate 'Mietobjekt' %}:</strong> {{ d.object_description }}</p>
+{% endif %}
+<p>{% translate 'Folgende Mängel wurden festgestellt' %}:</p>
+<p class="record">____________________________________________________</p>
+<p class="record">____________________________________________________</p>
+<p class="record">____________________________________________________</p>
+<p class="record">____________________________________________________</p>
+<hr>
+<p>{% translate 'Unterschrift Mieter' %}: ____________________</p>
+<p>{% translate 'Unterschrift Verleih' %}: ____________________</p>
+<p>{% translate 'Unterschrift Geschäftsstelle' %}: ____________________</p>
+<p>{% translate 'Für Abrechnung erfolgt' %}: ____________________</p>

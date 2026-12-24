@@ -1,0 +1,39 @@
+{% load i18n %}
+<h1>{% translate 'Mietvertrag' %}</h1>
+<p class="muted">{% translate 'Vertragsnummer' %}: {{ d.agreement_number }} · {% translate 'Datum' %}: {{ d.today }}</p>
+<hr>
+{% if d.object_description %}
+<p><strong>{% translate 'Mietobjekt' %}:</strong> {{ d.object_description }}</p>
+{% endif %}
+{% if d.member_number %}
+<p><strong>{% translate 'Mitgliedsnummer' %}:</strong> {{ d.member_number }}</p>
+{% elif d.course_name %}
+<p><strong>{% translate 'Kursnummer' %}:</strong> {{ d.course_name }}</p>
+{% endif %}
+
+<h2>{% translate 'Mieter' %}</h2>
+<p>{% if d.title %}{{ d.title }} {% endif %}{{ d.renter }}</p>
+<p>{% translate 'Straße' %}: {{ d.street }} {{ d.housenumber }}</p>
+<p>{% translate 'PLZ' %}: {{ d.postcode }}</p>
+<p>{% translate 'Wohnort' %}: {{ d.city }}</p>
+<p>{% translate 'Geburtsdatum' %}: {{ d.birthday|date:'SHORT_DATE_FORMAT'|default:'—' }}</p>
+<p>{% translate 'Telefon' %}: {{ d.phone|default:'—' }}</p>
+<p>{% translate 'E-Mail' %}: {{ d.email|default:'—' }}</p>
+
+{% if d.participant %}
+<h2>{% translate 'Sportler' %}</h2>
+<p>{{ d.participant }}</p>
+{% endif %}
+
+<h2>{% translate 'Leihbedingungen' %}</h2>
+<p>{% translate 'Leihbeginn' %}: {{ d.begin|date:'SHORT_DATE_FORMAT' }}</p>
+<p>{% translate 'Leihende' %}: ____________________</p>
+<p>{% translate 'Kaution' %}: {{ d.deposit|floatformat:2 }} €</p>
+<p>{% translate 'Bezahlmethode' %}: {{ d.payment_method }}</p>
+
+<hr>
+<p>{% translate 'Ort, Datum' %}: ____________________</p>
+<p>{% translate 'Unterschrift Mieter' %}: ____________________</p>
+<hr>
+<p>{% translate 'Beauftragte Person des Vereins' %}: {{ d.editor_begin|default:'____________________' }}</p>
+<p>{% translate 'Ort, Datum, Unterschrift' %}: ____________________</p>
