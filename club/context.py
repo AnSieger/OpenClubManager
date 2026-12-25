@@ -9,6 +9,6 @@ def navigation(request):
              ('courses', 'kurse', gettext_lazy('Kurse'), 'box'),
              ('rentables', 'mietbares', gettext_lazy('Mietbare Objekte'), 'box'),
              ('rentprices', 'mietpreise', gettext_lazy('Mietpreise'), 'box')]
-    nav = [{'key': k, 'url': '/' + path + '/' if path else '/', 'label': label, 'icon': icon} for k, path, label, icon in items if not (path in ('mitglieder', 'familien') and request.role not in MANAGERS) and not (path == 'beitraege' and request.role not in FINANCE)]
+    nav = [{'key': k, 'url': '/' + path + '/' if path else '/', 'label': label, 'icon': icon} for k, path, label, icon in items if not (path in ('mitglieder', 'familien', 'vermietung', 'kurse', 'mietbares', 'mietpreise') and request.role not in MANAGERS) and not (path == 'beitraege' and request.role not in FINANCE)]
     if request.role in MANAGERS: nav.insert(6, {'key': 'birthdays', 'url': '/geburtstage/', 'label': gettext_lazy('Geburtstage'), 'icon': 'gift'})
     return {'current_club': request.club, 'has_club_logo': ClubLogo.objects.filter(club=request.club).exists(), 'role_label': dict(Access.ROLES).get(request.role), 'nav': nav, 'club_accesses': Access.objects.filter(user=request.user).select_related('club'), 'is_manager': request.role in MANAGERS, 'is_finance': request.role in FINANCE, 'is_admin': request.role == 'admin', 'can_manage_access': request.role in ('admin', 'board')}

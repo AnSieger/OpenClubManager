@@ -761,7 +761,7 @@ def rental_settle(request, pk):
     if contract.contractEnded:
         messages.error(request, gettext_lazy('Dieser Vertrag ist bereits abgeschlossen.'))
         return redirect('detail', key='vermietung', pk=pk)
-    state = request.POST.get('state_at_return') or False
+    state = request.POST.get('state_at_return') in ('yes', 'on', 'true', '1')
     raw_end = request.POST.get('end_date', '').strip()
     try:
         end_date = dt.fromisoformat(raw_end).date() if raw_end else timezone.localdate()
@@ -770,13 +770,12 @@ def rental_settle(request, pk):
         return redirect('detail', key='vermietung', pk=pk)
     try:
         already_paid = Decimal(request.POST.get('already_paid') or '0')
-        settlement = settle_contract(contract, end_date=end_date, already_paid=already_paid, include_fee=request.POST.get('fee_at_return') == 'yes')
+        settlement = settle_contract(contract, end_date=end_date, already_paid=already_paid, include_fee=request.POST.get('fee_at_return') in ('yes', 'on', 'true', '1'))
     except (ValueError, ArithmeticError) as exc:
         messages.error(request, str(exc))
         return redirect('detail', key='vermietung', pk=pk)
-    contract.rentalEnd = timezone.make_aware(dt.combine(end_date, dt.min.time())) \
-        if timezone.is_naive(contract.rentalBegin) else contract.rentalEnd
-    contract.rentalEnd = timezone.make_aware(dt.combine(end_date, dt.min.time()))
+    contract.rentalEnd = timezone.make_aware(
+        dt.combine(end_date, dt.max.time()), timezone.get_current_timezone())
     contract.contractEnded = True
     contract.rentalEndObjectCodeId = contract.rentalEndObjectCodeId or contract.rentalBeginObjectCodeId
     contract.rentalObjectStateAtReturn = state

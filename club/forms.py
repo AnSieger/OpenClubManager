@@ -64,7 +64,7 @@ FORM_FIELDS = {
     'dienste': ['title', 'event', 'starts', 'ends', 'assignee'],
     'protokolle': ['title', 'date', 'body', 'status'],
     'beitraege': ['member', 'fee_type', 'amount', 'year', 'due', 'paid_on', 'prenotified_on'], 'beitragsarten': ['name', 'amount'],
-    'vermietung': ['title', 'nameRenter', 'nameParticipant', 'birthday', 'housenumber', 'street', 'postcode', 'city', 'phone', 'email', 'rentalBegin', 'rentalBeginObjectCodeId', 'memberId', 'courseNumber', 'depositValue', 'paymentMethod'],
+    'vermietung': ['title', 'nameRenter', 'nameParticipant', 'birthday', 'housenumber', 'street', 'postcode', 'city', 'phone', 'email', 'rentalBegin', 'rentalBeginObjectCodeId', 'rentalEndObjectCodeId', 'memberId', 'courseNumber', 'depositValue', 'paymentMethod'],
     'kurse':['courseName', 'courseBeginn', 'courseEnde'],
     'mietbares':['rentalObjectCategory', 'rentalObjectLabel', 'rentalObjectSize', 'rentalObjectMaker', 'rentalObjectPreviousId', 'rentalObjectCostId'],
     'mietpreise': ['monthlyCost', 'weeklyCost', 'yearlyCost', 'feeAtReturn', 'description']

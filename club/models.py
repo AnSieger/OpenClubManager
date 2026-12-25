@@ -130,7 +130,7 @@ class RentalContract(Scoped):
     rentalBegin = models.DateTimeField(gettext_lazy('Leihbeginn'), null=False)
     rentalEnd = models.DateTimeField(gettext_lazy('Leihende'), null=True, blank=True)
     rentalBeginObjectCodeId = models.ForeignKey(RentalObjectCodes, on_delete=models.PROTECT, blank=True, null=True, related_name='contracts_as_begin', verbose_name=gettext_lazy('Mietobjektcode bei Leihbeginn'))
-    rentalEndObjectCodeId = models.ForeignKey(RentalObjectCodes, on_delete=models.PROTECT, null=True, related_name='contracts_as_end', verbose_name=gettext_lazy('Mietobjektcode bei Leihende'))
+    rentalEndObjectCodeId = models.ForeignKey(RentalObjectCodes, on_delete=models.PROTECT, blank=True, null=True, related_name='contracts_as_end', verbose_name=gettext_lazy('Mietobjektcode bei Leihende'))
     memberId = models.ForeignKey(Member, on_delete=models.SET_NULL, blank=True, null=True, verbose_name=gettext_lazy('Mitgliedsnummer'))
     courseNumber = models.ForeignKey(Courses, on_delete=models.SET_NULL, blank=True, null=True, verbose_name=gettext_lazy('Kursnummer'))
     depositValue = models.DecimalField(gettext_lazy('Kaution'), max_digits=10, decimal_places=2, default=0)
