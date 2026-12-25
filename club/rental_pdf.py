@@ -104,7 +104,7 @@ def render_settlement(contract, settlement):
             yield html, club_logo_bytes(contract.club), _footer()
     return render_pdf(docs(), gettext_lazy('Abrechnung'))
 
-def settle_contract(contract, end_date=None, already_paid=Decimal('0')):
+def settle_contract(contract, end_date=None, already_paid=Decimal('0'), include_fee=True):
     """Compute the final settlement for a rental contract.
 
     Matches the old app: months = days // 30.4375, weeks = round(remaining_days / 7).
@@ -133,8 +133,10 @@ def settle_contract(contract, end_date=None, already_paid=Decimal('0')):
     if cost:
         lines.append((gettext_lazy('Monatsgebühr'), Decimal(months) * cost.monthlyCost))
         lines.append((gettext_lazy('Wochengebühr'), Decimal(weeks) * cost.weeklyCost))
-        if cost.feeAtReturn > 0.0:
+        if cost.feeAtReturn > 0.0 and include_fee:
             lines.append((gettext_lazy('Rückgabegebühr'), cost.feeAtReturn))
+        else:
+            lines.append((gettext_lazy('Rückgabegebühr'), 0.0))
     total = sum((amount for _, amount in lines), Decimal('0'))
     return {
         'lines': lines,

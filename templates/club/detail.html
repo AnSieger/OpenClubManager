@@ -15,6 +15,13 @@
   <a class="button quiet" href="{% url 'rental_document' obj.pk 'pickup' %}">{% translate 'Abholschein' %}</a>
   {% if not obj.contractEnded %}
     <form method="post" action="{% url 'rental_settle' obj.pk %}">{% csrf_token %}
+      <label>{% translate 'Datum Leihende' %}
+        <input type="date" name="end_date" value="{{ today|date:'Y-m-d' }}" required>
+      </label>
+      <label class="check">
+        <input type="checkbox" name="fee_at_return" value="yes">
+        {% translate 'Rückgabegebühr anwendbar?' %}
+      </label>
       <button class="button primary">{% translate 'Vertrag abschließen' %}</button>
     </form>
   {% endif %}

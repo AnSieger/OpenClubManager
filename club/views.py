@@ -304,6 +304,7 @@ def detail(request, key, pk):
     if key == 'mitglieder': context['history'] = Audit.objects.filter(club=request.club, object_type='Member', object_id=str(obj.pk)).select_related('actor')
     if key == 'familien': context['family_members'] = obj.members.all()
     if key == 'protokolle': context['minute_tasks'] = Task.objects.filter(club=request.club, minutes=obj) if request.role in MANAGERS else Task.objects.filter(club=request.club, minutes=obj, assignee=request.user)
+    if key == 'vermietung': context['today'] = timezone.localdate()
     return render(request, 'club/detail.html', context)
 
 @club_required
@@ -321,13 +322,16 @@ def edit(request, key, pk=None):
         with transaction.atomic():
             saved = form.save(commit=False)
             saved.club = request.club
-            if hasattr(saved, 'author') and not saved.author_id: saved.author = request.user
-            saved.save()
+            if hasattr(saved, 'author') and not saved.author_id:
+                saved.author = request.user
             if key == 'vermietung' and not pk:
-                messages.success(request, gettext_lazy('Mietvertrag angelegt. Die Dokumente stehen bereit.'))
-                return redirect('rental_document', pk=saved.pk, kind='all')
+                saved.editorRentalBegin = request.user
+            saved.save()
             form.save_m2m()
             audit(request, gettext_noop('Geändert') if pk else gettext_noop('Angelegt'), saved)
+        if key == 'vermietung' and not pk:
+            messages.success(request, gettext_lazy('Mietvertrag angelegt.'))
+            return redirect('listing', key='vermietung')
         messages.success(request, gettext_lazy('%(resource)s gespeichert.') % {'resource': RESOURCES[key][2]})
         if key == 'vermietung' and pk is None:
             return redirect('rental_document', pk=saved.pk, kind='all')
@@ -758,10 +762,15 @@ def rental_settle(request, pk):
         messages.error(request, gettext_lazy('Dieser Vertrag ist bereits abgeschlossen.'))
         return redirect('detail', key='vermietung', pk=pk)
     state = request.POST.get('state_at_return') or False
+    raw_end = request.POST.get('end_date', '').strip()
     try:
-        end_date = timezone.localdate()  # or parse request.POST['end_date']
+        end_date = dt.fromisoformat(raw_end).date() if raw_end else timezone.localdate()
+    except ValueError:
+        messages.error(request, gettext_lazy('Ungültiges Datum.'))
+        return redirect('detail', key='vermietung', pk=pk)
+    try:
         already_paid = Decimal(request.POST.get('already_paid') or '0')
-        settlement = settle_contract(contract, end_date=end_date, already_paid=already_paid)
+        settlement = settle_contract(contract, end_date=end_date, already_paid=already_paid, include_fee=request.POST.get('fee_at_return') == 'yes')
     except (ValueError, ArithmeticError) as exc:
         messages.error(request, str(exc))
         return redirect('detail', key='vermietung', pk=pk)

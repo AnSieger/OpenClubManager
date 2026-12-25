@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenClubManager\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 23:48+0100\n"
+"POT-Creation-Date: 2026-12-25 01:14+0100\n"
 "PO-Revision-Date: 2026-10-09 00:00+0000\n"
 "Last-Translator: OpenClubManager contributors\n"
 "Language-Team: English\n"
@@ -56,8 +56,8 @@ msgstr "Map the amount column or both the debit and credit columns."
 msgid "Jede CSV-Spalte darf nur einem Feld zugeordnet werden."
 msgstr "Each CSV column can be mapped to only one field."
 
-#: club/bank_forms.py:59 club/bank_forms.py:73 club/models.py:160
-#: club/models.py:289 club/sorting.py:59 club/sorting.py:99 club/sorting.py:100
+#: club/bank_forms.py:59 club/bank_forms.py:73 club/models.py:162
+#: club/models.py:291 club/sorting.py:59 club/sorting.py:99 club/sorting.py:100
 #: club/sorting.py:110
 msgid "Kategorie"
 msgstr "Category"
@@ -115,7 +115,7 @@ msgstr "Separate credit column"
 msgid "Separate Soll-Spalte"
 msgstr "Separate debit column"
 
-#: club/bank_import.py:18 club/models.py:257 club/sorting.py:97
+#: club/bank_import.py:18 club/models.py:259 club/sorting.py:97
 msgid "Währung"
 msgstr "Currency"
 
@@ -135,11 +135,11 @@ msgstr "Payment reference"
 msgid "Buchungstext"
 msgstr "Transaction description"
 
-#: club/bank_import.py:19 club/models.py:234 templates/bank/transaction.html:5
+#: club/bank_import.py:19 club/models.py:236 templates/bank/transaction.html:5
 msgid "Gläubiger-ID"
 msgstr "Creditor identifier"
 
-#: club/bank_import.py:20 club/models.py:357
+#: club/bank_import.py:20 club/models.py:359
 msgid "Mandatsreferenz"
 msgstr "Mandate reference"
 
@@ -151,7 +151,7 @@ msgstr "Bank reference"
 msgid "End-to-End-Referenz"
 msgstr "End-to-end reference"
 
-#: club/bank_import.py:21 club/models.py:449 templates/bank/transaction.html:5
+#: club/bank_import.py:21 club/models.py:451 templates/bank/transaction.html:5
 msgid "Bankkategorie"
 msgstr "Bank category"
 
@@ -509,11 +509,11 @@ msgstr "Course"
 msgid "Mietbare Objekte"
 msgstr "Rentable objects"
 
-#: club/context.py:11 club/models.py:54 club/permissions.py:9
+#: club/context.py:11 club/models.py:55 club/permissions.py:9
 msgid "Mietpreise"
 msgstr "Rental prices"
 
-#: club/context.py:13 club/views.py:629 templates/club/birthdays.html:1
+#: club/context.py:13 club/views.py:648 templates/club/birthdays.html:1
 msgid "Geburtstage"
 msgstr "Birthdays"
 
@@ -671,7 +671,7 @@ msgstr "Create SEPA mandate"
 msgid "Für einen ausgewählten Beitrag existiert bereits ein Schreiben mit anderer Zahlungsart. Bitte die ursprüngliche Zahlungsart auswählen."
 msgstr "A selected contribution already has a letter with a different payment method. Select the original payment method."
 
-#: club/finance_views.py:103 club/finance_views.py:143 club/models.py:277
+#: club/finance_views.py:103 club/finance_views.py:143 club/models.py:279
 msgid "Vorschau"
 msgstr "Preview"
 
@@ -788,7 +788,7 @@ msgid "Gruppe"
 msgstr "Group"
 
 #: club/forms.py:11 club/models.py:35 club/sorting.py:79 club/sorting.py:102
-#: club/views.py:407
+#: club/views.py:426
 msgid "Rolle"
 msgstr "Role"
 
@@ -828,11 +828,11 @@ msgstr "The sending date cannot be in the future."
 msgid "Ungültiges Mitglied."
 msgstr "Invalid member."
 
-#: club/forms.py:75 club/models.py:84 templates/club/import.html:1
+#: club/forms.py:75 club/models.py:86 templates/club/import.html:1
 msgid "Vorname"
 msgstr "First name"
 
-#: club/forms.py:76 club/models.py:85 templates/club/import.html:1
+#: club/forms.py:76 club/models.py:87 templates/club/import.html:1
 msgid "Nachname"
 msgstr "Last name"
 
@@ -852,15 +852,15 @@ msgstr "Confirm password"
 msgid "Die Passwörter stimmen nicht überein."
 msgstr "The passwords do not match."
 
-#: club/forms.py:91 club/models.py:32 club/models.py:213 club/models.py:353
+#: club/forms.py:91 club/models.py:32 club/models.py:215 club/models.py:355
 #: club/permissions.py:13 club/sorting.py:55 club/sorting.py:63
 #: club/sorting.py:65 club/sorting.py:78 club/sorting.py:83 club/sorting.py:84
 #: club/sorting.py:90 club/sorting.py:91 club/sorting.py:92 club/sorting.py:94
-#: club/views.py:567 club/views.py:628 templates/finance/generate.html:14
+#: club/views.py:586 club/views.py:647 templates/finance/generate.html:14
 msgid "Mitglied"
 msgstr "Member"
 
-#: club/forms.py:101 club/models.py:445 templates/club/settings.html:3
+#: club/forms.py:101 club/models.py:447 templates/club/settings.html:3
 msgid "Vereinslogo"
 msgstr "Club logo"
 
@@ -940,7 +940,7 @@ msgstr "Creditor identifier is missing."
 msgid "OpenClubManager · Beitragsverwaltung"
 msgstr "OpenClubManager · Membership fees"
 
-#: club/invoices.py:70
+#: club/invoices.py:70 club/rental_pdf.py:11
 #, python-format
 msgid "Seite %(page)s"
 msgstr "Page %(page)s"
@@ -977,8 +977,8 @@ msgstr "Sample data created"
 msgid "Vereinsname"
 msgstr "Club name"
 
-#: club/models.py:12 club/models.py:91 club/models.py:125 club/models.py:159
-#: club/models.py:230 club/sorting.py:59 templates/club/clubs.html:1
+#: club/models.py:12 club/models.py:93 club/models.py:127 club/models.py:161
+#: club/models.py:232 club/sorting.py:59 templates/club/clubs.html:1
 msgid "Ort"
 msgstr "Town / location"
 
@@ -998,8 +998,8 @@ msgstr "Treasurer"
 msgid "Schriftführer/in"
 msgstr "Secretary"
 
-#: club/models.py:48 club/models.py:144 club/models.py:156 club/models.py:180
-#: club/sorting.py:57
+#: club/models.py:48 club/models.py:146 club/models.py:158 club/models.py:182
+#: club/sorting.py:57 club/sorting.py:68
 msgid "Beschreibung"
 msgstr "Description"
 
@@ -1007,381 +1007,404 @@ msgstr "Description"
 msgid "Monatspreis"
 msgstr "Monthly price"
 
-#: club/models.py:50
+#: club/models.py:50 club/sorting.py:68
 msgid "Wochenpreis"
 msgstr "Weekly price"
 
-#: club/models.py:51
+#: club/models.py:51 club/sorting.py:68
 msgid "Jahrespreis"
 msgstr "Yearly price"
 
-#: club/models.py:59 club/sorting.py:67
+#: club/models.py:52 club/rental_pdf.py:137 club/rental_pdf.py:139
+#: club/sorting.py:68
+msgid "Rückgabegebühr"
+msgstr "Fee at return"
+
+#: club/models.py:60 club/sorting.py:67
 msgid "Mietobjektkategorie"
 msgstr "Rental object category"
 
-#: club/models.py:60
+#: club/models.py:61
+msgid "Mietobjektbezeichnung"
+msgstr "Rental object label"
+
+#: club/models.py:62
 msgid "Mietobjektgröße"
 msgstr "Rental object size"
 
-#: club/models.py:61
+#: club/models.py:63
 msgid "Mietobjektfabrikat"
 msgstr "Rental object maker"
 
-#: club/models.py:62 club/models.py:66 club/sorting.py:67
+#: club/models.py:64 club/models.py:68 club/sorting.py:67
 msgid "Veraltete ID"
 msgstr "Previous ID"
 
-#: club/models.py:63
+#: club/models.py:65
 msgid "Mietpreise ID"
 msgstr "Rental price ID"
 
-#: club/models.py:71 club/sorting.py:66
+#: club/models.py:73 club/sorting.py:66
 msgid "Kursname"
 msgstr "Course name"
 
-#: club/models.py:72 club/sorting.py:66
+#: club/models.py:74 club/sorting.py:66
 msgid "Kursbeginn"
 msgstr "Course start"
 
-#: club/models.py:73
+#: club/models.py:75
 msgid "Kursende"
 msgstr "Course end"
 
-#: club/models.py:79
+#: club/models.py:81
 msgid "Familienname"
 msgstr "Family name"
 
-#: club/models.py:86 club/models.py:127 club/models.py:416 club/sorting.py:55
-#: club/sorting.py:102 club/views.py:407 templates/club/import.html:1
+#: club/models.py:88 club/models.py:129 club/models.py:418 club/sorting.py:55
+#: club/sorting.py:102 club/views.py:426 templates/club/import.html:1
+#: templates/pdf/rental_contract.html:21
 msgid "E-Mail"
 msgstr "Email"
 
-#: club/models.py:87 club/models.py:126
+#: club/models.py:89 club/models.py:128 templates/pdf/rental_contract.html:20
 msgid "Telefon"
 msgstr "Phone"
 
-#: club/models.py:88 club/models.py:122 club/models.py:228 club/models.py:361
+#: club/models.py:90 club/models.py:124 club/models.py:230 club/models.py:363
 msgid "Hausnummer"
 msgstr "House number"
 
-#: club/models.py:89 club/models.py:123 club/models.py:227
+#: club/models.py:91 club/models.py:125 club/models.py:229
+#: templates/pdf/rental_contract.html:16
 msgid "Straße"
 msgstr "Street"
 
-#: club/models.py:90 club/models.py:124 club/models.py:229 club/models.py:362
+#: club/models.py:92 club/models.py:126 club/models.py:231 club/models.py:364
 msgid "Postleitzahl"
 msgstr "Postal code"
 
-#: club/models.py:92
+#: club/models.py:94
 msgid "Land"
 msgstr "Country"
 
-#: club/models.py:93 club/models.py:121
+#: club/models.py:95 club/models.py:123 templates/pdf/rental_contract.html:19
 msgid "Geburtsdatum"
 msgstr "Date of birth"
 
-#: club/models.py:94
+#: club/models.py:96
 msgid "Eintrittsdatum"
 msgstr "Join date"
 
-#: club/models.py:95 club/models.py:132 club/sorting.py:55 club/views.py:567
-#: club/views.py:628 templates/club/import.html:1
+#: club/models.py:97 club/models.py:134 club/sorting.py:55 club/views.py:586
+#: club/views.py:647 templates/club/import.html:1
+#: templates/pdf/rental_contract.html:9 templates/pdf/rental_settlement.html:7
 msgid "Mitgliedsnummer"
 msgstr "Member number"
 
-#: club/models.py:96 club/models.py:183 club/models.py:202 club/sorting.py:55
+#: club/models.py:98 club/models.py:185 club/models.py:204 club/sorting.py:55
 #: club/sorting.py:60 club/sorting.py:62 club/sorting.py:63 club/sorting.py:83
 #: club/sorting.py:84 club/sorting.py:92 club/sorting.py:98
 msgid "Status"
 msgstr "Status"
 
-#: club/models.py:96 club/sorting.py:100 templates/bank/account.html:19
+#: club/models.py:98 club/sorting.py:100 templates/bank/account.html:19
 #: templates/club/account.html:2 templates/finance/mandates.html:6
 msgid "Aktiv"
 msgstr "Active"
 
-#: club/models.py:96
+#: club/models.py:98
 msgid "Passiv"
 msgstr "Passive"
 
-#: club/models.py:96
+#: club/models.py:98
 msgid "Ausgetreten"
 msgstr "Left"
 
-#: club/models.py:99
+#: club/models.py:101
 msgid "Staatsbürgerschaft"
 msgstr "Nationality"
 
-#: club/models.py:100
+#: club/models.py:102
 msgid "Geschlecht"
 msgstr "Gender"
 
-#: club/models.py:100
+#: club/models.py:102
 msgid "Männlich"
 msgstr "Male"
 
-#: club/models.py:100
+#: club/models.py:102
 msgid "Weiblich"
 msgstr "Female"
 
-#: club/models.py:100
+#: club/models.py:102
 msgid "Divers"
 msgstr "Non-binary"
 
-#: club/models.py:100 club/models.py:118 club/models.py:136
+#: club/models.py:102 club/models.py:120 club/models.py:138
 msgid "Keine Angabe"
 msgstr "Withheld"
 
-#: club/models.py:118
+#: club/models.py:120
 msgid "Anrede"
 msgstr "Title"
 
-#: club/models.py:118
+#: club/models.py:120
 msgid "Herr"
 msgstr "Mr."
 
-#: club/models.py:118
+#: club/models.py:120
 msgid "Frau"
 msgstr "Mrs./Ms."
 
-#: club/models.py:119
+#: club/models.py:121
 msgid "Name Mieter"
 msgstr "Renter name"
 
-#: club/models.py:120
+#: club/models.py:122
 msgid "Name Teilnehmer"
 msgstr "Participant name"
 
-#: club/models.py:128 club/sorting.py:65
+#: club/models.py:130 club/sorting.py:65 templates/pdf/rental_contract.html:29
+#: templates/pdf/rental_settlement.html:14
 msgid "Leihbeginn"
 msgstr "Rental start"
 
-#: club/models.py:129 club/sorting.py:65
+#: club/models.py:131 club/sorting.py:65 templates/pdf/rental_contract.html:30
+#: templates/pdf/rental_settlement.html:15
 msgid "Leihende"
 msgstr "Rental end"
 
-#: club/models.py:130
+#: club/models.py:132
 msgid "Mietobjektcode bei Leihbeginn"
 msgstr "Rental object code at start"
 
-#: club/models.py:131
+#: club/models.py:133
 msgid "Mietobjektcode bei Leihende"
 msgstr "Rental object code at end"
 
-#: club/models.py:133
+#: club/models.py:135 templates/pdf/rental_contract.html:11
+#: templates/pdf/rental_settlement.html:9
 msgid "Kursnummer"
 msgstr "Course number"
 
-#: club/models.py:134 club/sorting.py:65
+#: club/models.py:136 club/rental_pdf.py:130 club/sorting.py:65
+#: templates/pdf/rental_booking_receipt.html:10
+#: templates/pdf/rental_contract.html:31
 msgid "Kaution"
 msgstr "Deposit"
 
-#: club/models.py:135
+#: club/models.py:137
 msgid "Zustand bei Rückgabe"
 msgstr "Condition at return"
 
-#: club/models.py:136
+#: club/models.py:138 templates/pdf/rental_booking_receipt.html:12
+#: templates/pdf/rental_contract.html:32
 msgid "Bezahlmethode"
 msgstr "Payment method"
 
-#: club/models.py:136
+#: club/models.py:138
 msgid "Bar"
 msgstr "Cash"
 
-#: club/models.py:136
+#: club/models.py:138
 msgid "Kreditkarte"
 msgstr "Credit card"
 
-#: club/models.py:136
+#: club/models.py:138
 msgid "Debitkarte"
 msgstr "Debit card"
 
-#: club/models.py:137 club/sorting.py:65
+#: club/models.py:139 club/sorting.py:65
 msgid "Vertrag beendet?"
 msgstr "Contract concluded?"
 
-#: club/models.py:143
+#: club/models.py:145
 msgid "Gruppenname"
 msgstr "Group name"
 
-#: club/models.py:150
+#: club/models.py:152
 msgid "Zielgruppe"
 msgstr "Audience"
 
-#: club/models.py:150
+#: club/models.py:152
 msgid "Alle Mitglieder"
 msgstr "All members"
 
-#: club/models.py:155 club/models.py:172 club/models.py:199 club/sorting.py:58
+#: club/models.py:157 club/models.py:174 club/models.py:201 club/sorting.py:58
 msgid "Titel"
 msgstr "Title"
 
-#: club/models.py:157 club/models.py:192
+#: club/models.py:159 club/models.py:194
 msgid "Beginn"
 msgstr "Start"
 
-#: club/models.py:158 club/models.py:193
+#: club/models.py:160 club/models.py:195
 msgid "Ende"
 msgstr "End"
 
-#: club/models.py:160
+#: club/models.py:162
 msgid "Versammlung"
 msgstr "Meeting"
 
-#: club/models.py:160
+#: club/models.py:162
 msgid "Training"
 msgstr "Training"
 
-#: club/models.py:160 club/models.py:191 club/sorting.py:61
+#: club/models.py:162 club/models.py:193 club/sorting.py:61
 msgid "Veranstaltung"
 msgstr "Event"
 
-#: club/models.py:160
+#: club/models.py:162
 msgid "Sonstiges"
 msgstr "Other"
 
-#: club/models.py:167 templates/club/detail.html:4
+#: club/models.py:169 templates/club/detail.html:4
 msgid "Zusagen"
 msgstr "Accept"
 
-#: club/models.py:167 templates/club/detail.html:4
+#: club/models.py:169 templates/club/detail.html:4
 msgid "Vielleicht"
 msgstr "Maybe"
 
-#: club/models.py:167 templates/club/detail.html:4
+#: club/models.py:169 templates/club/detail.html:4
 msgid "Absagen"
 msgstr "Decline"
 
-#: club/models.py:173 club/permissions.py:17
+#: club/models.py:175 club/permissions.py:17
 msgid "Nachricht"
 msgstr "News article"
 
-#: club/models.py:179 club/permissions.py:18 club/sorting.py:60
+#: club/models.py:181 club/permissions.py:18 club/sorting.py:60
 msgid "Aufgabe"
 msgstr "Task"
 
-#: club/models.py:181 club/models.py:217 club/sorting.py:60
+#: club/models.py:183 club/models.py:219 club/sorting.py:60
 msgid "Fällig am"
 msgstr "Due date"
 
-#: club/models.py:182 club/sorting.py:60
+#: club/models.py:184 club/sorting.py:60
 msgid "Verantwortlich"
 msgstr "Assigned to"
 
-#: club/models.py:183 club/sorting.py:63 club/views.py:275
+#: club/models.py:185 club/sorting.py:63 club/views.py:287
 #: templates/bank/account.html:14 templates/club/dashboard.html:16
 #: templates/club/detail.html:5 templates/club/list.html:14
+#: templates/club/list.html:16
 msgid "Offen"
 msgstr "Open"
 
-#: club/models.py:183 templates/club/detail.html:5
+#: club/models.py:185 templates/club/detail.html:5
 msgid "In Arbeit"
 msgstr "In progress"
 
-#: club/models.py:183 templates/club/detail.html:5
+#: club/models.py:185 templates/club/detail.html:5
 msgid "Erledigt"
 msgstr "Done"
 
-#: club/models.py:184
+#: club/models.py:186
 msgid "Priorität"
 msgstr "Priority"
 
-#: club/models.py:184
+#: club/models.py:186
 msgid "Normal"
 msgstr "Normal"
 
-#: club/models.py:184
+#: club/models.py:186
 msgid "Hoch"
 msgstr "High"
 
-#: club/models.py:185
+#: club/models.py:187
 msgid "Aus Protokoll"
 msgstr "From meeting minutes"
 
-#: club/models.py:190 club/permissions.py:19 club/sorting.py:61
+#: club/models.py:192 club/permissions.py:19 club/sorting.py:61
 msgid "Dienst"
 msgstr "Duty"
 
-#: club/models.py:194 club/sorting.py:61
+#: club/models.py:196 club/sorting.py:61
 msgid "Zuständig"
 msgstr "Assigned to"
 
-#: club/models.py:200 club/sorting.py:58 club/sorting.py:62 club/sorting.py:85
+#: club/models.py:202 club/sorting.py:58 club/sorting.py:62 club/sorting.py:85
 #: club/sorting.py:95 club/sorting.py:98 club/sorting.py:103
+#: templates/pdf/rental_booking_receipt.html:3
+#: templates/pdf/rental_contract.html:3 templates/pdf/rental_pickup_slip.html:3
+#: templates/pdf/rental_return_slip.html:3
+#: templates/pdf/rental_settlement.html:3
 msgid "Datum"
 msgstr "Date"
 
-#: club/models.py:201 club/permissions.py:20 club/sorting.py:62
+#: club/models.py:203 club/permissions.py:20 club/sorting.py:62
 msgid "Protokoll"
 msgstr "Meeting minutes"
 
-#: club/models.py:202
+#: club/models.py:204
 msgid "Entwurf"
 msgstr "Draft"
 
-#: club/models.py:202
+#: club/models.py:204
 msgid "Freigegeben"
 msgstr "Approved"
 
-#: club/models.py:202 club/views.py:334
+#: club/models.py:204 club/views.py:353
 msgid "Archiviert"
 msgstr "Archived"
 
-#: club/models.py:208 club/models.py:214 club/permissions.py:22
+#: club/models.py:210 club/models.py:216 club/permissions.py:22
 #: club/sorting.py:63 club/sorting.py:64
 msgid "Beitragsart"
 msgstr "Fee type"
 
-#: club/models.py:209
+#: club/models.py:211
 msgid "Jahresbeitrag (€)"
 msgstr "Annual fee (€)"
 
-#: club/models.py:215
+#: club/models.py:217
 msgid "Betrag (€)"
 msgstr "Amount (€)"
 
-#: club/models.py:216
+#: club/models.py:218
 msgid "Beitragsjahr"
 msgstr "Contribution year"
 
-#: club/models.py:218
+#: club/models.py:220
 msgid "Bezahlt am"
 msgstr "Paid on"
 
-#: club/models.py:219
+#: club/models.py:221
 msgid "Vorabinformation versandt am"
 msgstr "Pre-notification sent on"
 
-#: club/models.py:226
+#: club/models.py:228
 msgid "Kontoinhaber / Gläubiger"
 msgstr "Account holder / creditor"
 
-#: club/models.py:231 club/models.py:364
+#: club/models.py:233 club/models.py:366
 msgid "Ländercode"
 msgstr "Country code"
 
-#: club/models.py:233 club/models.py:356
+#: club/models.py:235 club/models.py:358
 msgid "BIC (optional im EWR)"
 msgstr "BIC (optional within the EEA)"
 
-#: club/models.py:235
+#: club/models.py:237
 msgid "Nummernpräfix"
 msgstr "Number prefix"
 
-#: club/models.py:237
+#: club/models.py:239
 msgid "Betreff der Vorlage"
 msgstr "Template subject"
 
-#: club/models.py:237
+#: club/models.py:239
 #, python-brace-format
 msgid "Mitgliedsbeitrag {jahr}"
 msgstr "Membership fee for {jahr}"
 
-#: club/models.py:238
+#: club/models.py:240
 msgid "Briefvorlage"
 msgstr "Letter template"
 
-#: club/models.py:238
+#: club/models.py:240
 #, python-brace-format
 msgid ""
 "Guten Tag {mitglied},\n"
@@ -1404,11 +1427,11 @@ msgstr ""
 "\n"
 "Thank you for supporting our club."
 
-#: club/models.py:239
+#: club/models.py:241
 msgid "Gruß und Absender"
 msgstr "Closing and sender"
 
-#: club/models.py:239
+#: club/models.py:241
 msgid ""
 "Mit freundlichen Grüßen\n"
 "Der Vorstand"
@@ -1416,208 +1439,208 @@ msgstr ""
 "Kind regards,\n"
 "The board"
 
-#: club/models.py:255
+#: club/models.py:257
 msgid "Kontobezeichnung"
 msgstr "Account name"
 
-#: club/models.py:277 club/views.py:661
+#: club/models.py:279 club/views.py:680
 msgid "Importiert"
 msgstr "Imported"
 
-#: club/models.py:287
+#: club/models.py:289
 msgid "Blau"
 msgstr "Blue"
 
-#: club/models.py:287
+#: club/models.py:289
 msgid "Grün"
 msgstr "Green"
 
-#: club/models.py:287
+#: club/models.py:289
 msgid "Türkis"
 msgstr "Teal"
 
-#: club/models.py:287
+#: club/models.py:289
 msgid "Violett"
 msgstr "Purple"
 
-#: club/models.py:288
+#: club/models.py:290
 msgid "Pink"
 msgstr "Pink"
 
-#: club/models.py:288
+#: club/models.py:290
 msgid "Orange"
 msgstr "Orange"
 
-#: club/models.py:288
+#: club/models.py:290
 msgid "Rot"
 msgstr "Red"
 
-#: club/models.py:288
+#: club/models.py:290
 msgid "Grau"
 msgstr "Gray"
 
-#: club/models.py:290 club/sorting.py:99
+#: club/models.py:292 club/sorting.py:99
 msgid "Farbe"
 msgstr "Color"
 
-#: club/models.py:291 club/sorting.py:99 templates/bank/categories.html:12
+#: club/models.py:293 club/sorting.py:99 templates/bank/categories.html:12
 msgid "Eigener Kontoübertrag"
 msgstr "Transfer between own accounts"
 
-#: club/models.py:312
+#: club/models.py:314
 msgid "Abbuchung"
 msgstr "Debit"
 
-#: club/models.py:312
+#: club/models.py:314
 msgid "Gutschrift"
 msgstr "Credit"
 
-#: club/models.py:314 templates/finance/generate.html:15
+#: club/models.py:316 templates/finance/generate.html:15
 #: templates/pdf/invoice.html:10
 #, python-format
 msgid "Gläubiger-ID: %(value0)s"
 msgstr "Creditor identifier: %(value0)s"
 
-#: club/models.py:315
+#: club/models.py:317
 #, python-format
 msgid "Text: %(text)s"
 msgstr "Text: %(text)s"
 
-#: club/models.py:345 templates/bank/import.html:9
+#: club/models.py:347 templates/bank/import.html:9
 msgid "Anfangsbestand"
 msgstr "Opening balance"
 
-#: club/models.py:346
+#: club/models.py:348
 msgid "Endbestand laut Kontoauszug"
 msgstr "Closing balance on statement"
 
-#: club/models.py:352
+#: club/models.py:354
 msgid "Wiederkehrend (RCUR)"
 msgstr "Recurring (RCUR)"
 
-#: club/models.py:352
+#: club/models.py:354
 msgid "Erstlastschrift (FRST)"
 msgstr "First collection (FRST)"
 
-#: club/models.py:352
+#: club/models.py:354
 msgid "Einmalig (OOFF)"
 msgstr "One-off (OOFF)"
 
-#: club/models.py:352
+#: club/models.py:354
 msgid "Letzte Lastschrift (FNAL)"
 msgstr "Final collection (FNAL)"
 
-#: club/models.py:354 templates/pdf/invoice.html:14
+#: club/models.py:356 templates/pdf/invoice.html:14
 msgid "Kontoinhaber"
 msgstr "Account holder"
 
-#: club/models.py:358
+#: club/models.py:360
 msgid "Unterschrieben am"
 msgstr "Signed on"
 
-#: club/models.py:359 club/sorting.py:92
+#: club/models.py:361 club/sorting.py:92
 msgid "Lastschriftart"
 msgstr "Collection sequence"
 
-#: club/models.py:360
+#: club/models.py:362
 msgid "Straße des Kontoinhabers"
 msgstr "Account holder's street"
 
-#: club/models.py:363
+#: club/models.py:365
 msgid "Ort des Kontoinhabers"
 msgstr "Account holder's town"
 
-#: club/models.py:365
+#: club/models.py:367
 msgid "Vereinbarte Vorabfrist (Kalendertage)"
 msgstr "Agreed notification period (calendar days)"
 
-#: club/models.py:366
+#: club/models.py:368
 msgid "Letzte Einreichung bei der Bank"
 msgstr "Last submission to the bank"
 
-#: club/models.py:367
+#: club/models.py:369
 msgid "Mandat liegt vor und ist aktiv"
 msgstr "Mandate exists and is active"
 
-#: club/models.py:393
+#: club/models.py:395
 msgid "Vorgemerkt"
 msgstr "Queued"
 
-#: club/models.py:393
+#: club/models.py:395
 msgid "Versand läuft"
 msgstr "Sending"
 
-#: club/models.py:394
+#: club/models.py:396
 msgid "Vom Mailserver angenommen"
 msgstr "Accepted by mail server"
 
-#: club/models.py:394
+#: club/models.py:396
 msgid "Nicht versandt"
 msgstr "Not sent"
 
-#: club/models.py:395
+#: club/models.py:397
 msgid "Versandstatus unklar"
 msgstr "Delivery uncertain"
 
-#: club/models.py:435
+#: club/models.py:437
 #, python-format
 msgid "Export %(format)s"
 msgstr "Export %(format)s"
 
-#: club/models.py:445 club/sorting.py:79
+#: club/models.py:447 club/sorting.py:79
 msgid "Verein"
 msgstr "Club"
 
-#: club/models.py:446 club/models.py:448 club/sorting.py:92 club/sorting.py:97
+#: club/models.py:448 club/models.py:450 club/sorting.py:92 club/sorting.py:97
 #: club/sorting.py:98 templates/finance/generate.html:14
 msgid "Konto"
 msgstr "Account"
 
-#: club/models.py:446 templates/club/settings.html:6
+#: club/models.py:448 templates/club/settings.html:6
 msgid "Vereinszugänge"
 msgstr "Club access"
 
-#: club/models.py:447
+#: club/models.py:449
 msgid "Einladung"
 msgstr "Invitation"
 
-#: club/models.py:447
+#: club/models.py:449
 msgid "Passkey"
 msgstr "Passkey"
 
-#: club/models.py:448
+#: club/models.py:450
 msgid "Bankimport"
 msgstr "Bank import"
 
-#: club/models.py:449 templates/bank/account.html:18
+#: club/models.py:451 templates/bank/account.html:18
 msgid "Zuordnungsregeln"
 msgstr "Assignment rules"
 
-#: club/models.py:450 templates/bank/nav.html:3
+#: club/models.py:452 templates/bank/nav.html:3
 msgid "Bankumsätze"
 msgstr "Bank transactions"
 
-#: club/models.py:450
+#: club/models.py:452
 msgid "Jahresabgleich"
 msgstr "Annual reconciliation"
 
-#: club/models.py:451 templates/finance/archive.html:5
+#: club/models.py:453 templates/finance/archive.html:5
 msgid "Beitragsschreiben"
 msgstr "Contribution letters"
 
-#: club/models.py:451 club/sorting.py:94
+#: club/models.py:453 club/sorting.py:94
 msgid "E-Mail-Versand"
 msgstr "Email delivery"
 
-#: club/models.py:452 club/sorting.py:92 templates/finance/generate.html:14
+#: club/models.py:454 club/sorting.py:92 templates/finance/generate.html:14
 msgid "Mandat"
 msgstr "Mandate"
 
-#: club/models.py:452 templates/club/list.html:3
+#: club/models.py:454 templates/club/list.html:3
 msgid "SEPA-XML"
 msgstr "SEPA XML"
 
-#: club/passkey_views.py:39 club/views.py:515
+#: club/passkey_views.py:39 club/views.py:534
 msgid "Zu viele Versuche. Bitte in 15 Minuten erneut versuchen."
 msgstr "Too many attempts. Try again in 15 minutes."
 
@@ -1625,7 +1648,7 @@ msgstr "Too many attempts. Try again in 15 minutes."
 msgid "Das aktuelle Passwort ist ungültig."
 msgstr "The current password is incorrect."
 
-#: club/passkey_views.py:47 club/views.py:149
+#: club/passkey_views.py:47 club/views.py:160
 msgid "Der Authenticator-Code ist ungültig. Bitte verwende einen neuen Code."
 msgstr "The authenticator code is invalid. Please use a new code."
 
@@ -1637,7 +1660,7 @@ msgstr "Sign in again with a passkey to manage your security keys."
 msgid "Du bist bereits angemeldet."
 msgstr "You are already signed in."
 
-#: club/passkey_views.py:58 club/views.py:97 club/views.py:143
+#: club/passkey_views.py:58 club/views.py:108 club/views.py:154
 msgid "Zu viele Anmeldeversuche. Bitte versuche es in 15 Minuten erneut."
 msgstr "Too many sign-in attempts. Try again in 15 minutes."
 
@@ -1701,7 +1724,9 @@ msgstr "Rental object"
 msgid "Kurs"
 msgstr "Course"
 
-#: club/permissions.py:12
+#: club/permissions.py:12 club/rental_pdf.py:58 club/rental_pdf.py:75
+#: club/rental_pdf.py:90 templates/club/detail.html:12
+#: templates/pdf/rental_contract.html:2
 msgid "Mietvertrag"
 msgstr "Rental contract"
 
@@ -1716,6 +1741,40 @@ msgstr "Contribution"
 #: club/permissions.py:22 templates/club/list.html:4
 msgid "Beitragsarten"
 msgstr "Fee types"
+
+#: club/rental_pdf.py:11
+msgid "OpenClubManager · Vermietung"
+msgstr "OpenClubManager · Rental"
+
+#: club/rental_pdf.py:62 club/rental_pdf.py:76 templates/club/detail.html:13
+msgid "Buchungsbeleg"
+msgstr "Booking slip"
+
+#: club/rental_pdf.py:66 club/rental_pdf.py:82 templates/club/detail.html:14
+#: templates/pdf/rental_return_slip.html:2
+msgid "Rückgabeschein"
+msgstr "Return slip"
+
+#: club/rental_pdf.py:70 club/rental_pdf.py:83 templates/club/detail.html:15
+#: templates/pdf/rental_pickup_slip.html:2
+msgid "Abholschein"
+msgstr "Collection slip"
+
+#: club/rental_pdf.py:105
+msgid "Abrechnung"
+msgstr "Settlement"
+
+#: club/rental_pdf.py:132
+msgid "Bereits bezahlt"
+msgstr ": Contribution is already paid."
+
+#: club/rental_pdf.py:134
+msgid "Monatsgebühr"
+msgstr "Monthly fee"
+
+#: club/rental_pdf.py:135
+msgid "Wochengebühr"
+msgstr "Weekly fee"
 
 #: club/sepa.py:37
 msgid "Bitte eine gültige IBAN eingeben."
@@ -1883,7 +1942,7 @@ msgstr "Time slot"
 msgid "Jahr"
 msgstr "Year"
 
-#: club/sorting.py:63 club/views.py:275 templates/club/list.html:14
+#: club/sorting.py:63 club/views.py:287 templates/club/list.html:14
 msgid "Bezahlt"
 msgstr "Paid"
 
@@ -1908,15 +1967,15 @@ msgstr "Assignment"
 msgid "Aktion"
 msgstr "Action"
 
-#: club/sorting.py:85 club/sorting.py:103 club/views.py:407
+#: club/sorting.py:85 club/sorting.py:103 club/views.py:426
 msgid "Person"
 msgstr "Person"
 
-#: club/sorting.py:90 club/views.py:567 club/views.py:628
+#: club/sorting.py:90 club/views.py:586 club/views.py:647
 msgid "Geburtstag"
 msgstr "Birthday"
 
-#: club/sorting.py:90 club/views.py:567 club/views.py:628
+#: club/sorting.py:90 club/views.py:586 club/views.py:647
 msgid "Alter"
 msgstr "Age"
 
@@ -1983,319 +2042,339 @@ msgid_plural "%(counter)s Einträge"
 msgstr[0] "%(counter)s record"
 msgstr[1] "%(counter)s records"
 
-#: club/views.py:76
+#: club/views.py:87
 msgid "Anmeldung"
 msgstr "Sign-in"
 
-#: club/views.py:111
+#: club/views.py:122
 msgid "Verwende für dieses Konto die Anmeldung mit Passkey."
 msgstr "Use a passkey to sign in to this account."
 
-#: club/views.py:113
+#: club/views.py:124
 msgid "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort."
 msgstr "Sign-in failed. Check your email and password."
 
-#: club/views.py:114 club/views.py:148
+#: club/views.py:125 club/views.py:159
 msgid "Anmeldung fehlgeschlagen"
 msgstr "Sign-in failed"
 
-#: club/views.py:136
+#: club/views.py:147
 msgid "Die Anmeldung ist abgelaufen. Bitte gib E-Mail und Passwort erneut ein."
 msgstr "Your sign-in attempt has expired. Enter your email and password again."
 
-#: club/views.py:155
+#: club/views.py:166
 msgid "Abmeldung"
 msgstr "Sign-out"
 
-#: club/views.py:163
+#: club/views.py:174
 msgid "Zu viele Versuche. Bitte später erneut versuchen."
 msgstr "Too many attempts. Try again later."
 
-#: club/views.py:167
+#: club/views.py:178
 msgid "Diese Einladung ist ungültig, abgelaufen oder wurde bereits verwendet."
 msgstr "This invitation is invalid, expired or has already been used."
 
-#: club/views.py:173
+#: club/views.py:184
 msgid "Für diese E-Mail besteht bereits ein Konto. Melde dich zuerst an und öffne die Einladung erneut."
 msgstr "An account already exists for this email. Sign in first and then reopen the invitation."
 
-#: club/views.py:183
+#: club/views.py:194
 msgid "Für diese E-Mail besteht bereits ein Konto. Bitte zuerst anmelden."
 msgstr "An account already exists for this email. Sign in first."
 
-#: club/views.py:197
+#: club/views.py:208
 msgid "Einladung angenommen"
 msgstr "Invitation accepted"
 
-#: club/views.py:198
+#: club/views.py:209
 msgid "Willkommen! Dein Zugang wurde eingerichtet."
 msgstr "Welcome! Your access has been set up."
 
-#: club/views.py:315
+#: club/views.py:329
+msgid "Mietvertrag angelegt. Die Dokumente stehen bereit."
+msgstr "Rental contract created, documents ready for download"
+
+#: club/views.py:332
 msgid "Geändert"
 msgstr "Updated"
 
-#: club/views.py:315
+#: club/views.py:332
 msgid "Angelegt"
 msgstr "Created"
 
-#: club/views.py:316
+#: club/views.py:333
 #, python-format
 msgid "%(resource)s gespeichert."
 msgstr "%(resource)s saved."
 
-#: club/views.py:318
+#: club/views.py:337
 #, python-format
 msgid "%(resource)s bearbeiten"
 msgstr "Edit %(resource)s"
 
-#: club/views.py:318
+#: club/views.py:337
 #, python-format
 msgid "%(resource)s anlegen"
 msgstr "Create %(resource)s"
 
-#: club/views.py:329
+#: club/views.py:348
 msgid "Exportierte Beiträge können nicht gelöscht werden. Den Export gegebenenfalls zuerst intern verwerfen."
 msgstr "Exported contributions cannot be deleted. Discard the export in the app first if appropriate."
 
-#: club/views.py:332
+#: club/views.py:351
 msgid "Mitglied ausgetreten"
 msgstr "Member departed"
 
-#: club/views.py:335
+#: club/views.py:354
 msgid "Gelöscht"
 msgstr "Deleted"
 
-#: club/views.py:336
+#: club/views.py:355
 msgid "Änderung gespeichert."
 msgstr "Change saved."
 
-#: club/views.py:339
+#: club/views.py:358
 msgid "Dieser Eintrag wird noch von Beiträgen verwendet und kann nicht gelöscht werden."
 msgstr "This record is still used by contributions and cannot be deleted."
 
-#: club/views.py:341 templates/club/detail.html:9
+#: club/views.py:360 templates/club/detail.html:9
 msgid "Austritt erfassen"
 msgstr "Record departure"
 
-#: club/views.py:341 templates/club/detail.html:9
+#: club/views.py:360 templates/club/detail.html:9
 msgid "Archivieren"
 msgstr "Archive"
 
-#: club/views.py:341 templates/club/detail.html:9
+#: club/views.py:360 templates/club/detail.html:9
 msgid "Eintrag löschen"
 msgstr "Delete record"
 
-#: club/views.py:351
+#: club/views.py:370
 msgid "Terminrückmeldung"
 msgstr "Event response"
 
-#: club/views.py:352
+#: club/views.py:371
 msgid "Deine Rückmeldung wurde gespeichert."
 msgstr "Your response has been saved."
 
-#: club/views.py:363
+#: club/views.py:382
 msgid "Aufgabenstatus geändert"
 msgstr "Task status updated"
 
-#: club/views.py:371
+#: club/views.py:390
 msgid "Kontaktdaten geändert"
 msgstr "Contact details updated"
 
-#: club/views.py:371
+#: club/views.py:390
 msgid "Kontaktdaten gespeichert."
 msgstr "Contact details saved."
 
-#: club/views.py:373
+#: club/views.py:392
 msgid " · Kontaktdaten"
 msgstr " · Contact details"
 
-#: club/views.py:388
+#: club/views.py:407
 msgid "Verein angelegt"
 msgstr "Club created"
 
-#: club/views.py:390
+#: club/views.py:409
 msgid "Bitte einen Vereinsnamen eingeben. Maximal drei neue Vereine pro Tag."
 msgstr "Enter a club name. You can create up to three clubs per day."
 
-#: club/views.py:392 templates/club/clubs.html:1
+#: club/views.py:411 templates/club/clubs.html:1
 msgid "Deine Vereine"
 msgstr "Your clubs"
 
-#: club/views.py:408 templates/base.html:35 templates/club/settings.html:2
+#: club/views.py:427 templates/base.html:35 templates/club/settings.html:2
 msgid "Verein & Zugänge"
 msgstr "Club & access"
 
-#: club/views.py:422
+#: club/views.py:441
 msgid "Vereinslogo entfernt"
 msgstr "Club logo removed"
 
-#: club/views.py:423
+#: club/views.py:442
 msgid "Vereinslogo entfernt."
 msgstr "Club logo removed."
 
-#: club/views.py:430
+#: club/views.py:449
 msgid "Vereinslogo geändert"
 msgstr "Club logo changed"
 
-#: club/views.py:431
+#: club/views.py:450
 msgid "Vereinslogo gespeichert."
 msgstr "Club logo saved."
 
-#: club/views.py:452
+#: club/views.py:471
 msgid "Einladung erstellt"
 msgstr "Invitation created"
 
-#: club/views.py:462
+#: club/views.py:481
 msgid "Einladung widerrufen"
 msgstr "Invitation revoked"
 
-#: club/views.py:475 club/views.py:489
+#: club/views.py:494 club/views.py:508
 msgid "Der letzte Administrationszugang muss erhalten bleiben."
 msgstr "The last administrator must retain access."
 
-#: club/views.py:477
+#: club/views.py:496
 msgid "Zugangsrolle geändert"
 msgstr "Access role updated"
 
-#: club/views.py:477
+#: club/views.py:496
 msgid "Rolle gespeichert."
 msgstr "Role saved."
 
-#: club/views.py:491
+#: club/views.py:510
 msgid "Vereinszugang entzogen"
 msgstr "Club access revoked"
 
-#: club/views.py:493
+#: club/views.py:512
 msgid "Der Vereinszugang ist beendet. Das persönliche Konto und die Vereinsdaten bleiben erhalten."
 msgstr "Club access has ended. The personal account and club data have been retained."
 
-#: club/views.py:496 templates/club/revoke_access.html:1
+#: club/views.py:515 templates/club/revoke_access.html:1
 msgid "Vereinszugang beenden"
 msgstr "End club access"
 
-#: club/views.py:517
+#: club/views.py:536
 msgid "Passwort geändert"
 msgstr "Password changed"
 
-#: club/views.py:517
+#: club/views.py:536
 msgid "Passwort geändert. Andere Sitzungen sind damit ungültig."
 msgstr "Password changed. Other sessions have been invalidated."
 
-#: club/views.py:519 templates/club/account.html:2
+#: club/views.py:538 templates/club/account.html:2
 msgid "Melde dich erneut mit einem Passkey an, um eine Authenticator-App einzurichten."
 msgstr "Sign in again with a passkey to set up an authenticator app."
 
-#: club/views.py:524
+#: club/views.py:543
 msgid "Passwort ungültig oder Zwei-Faktor-Anmeldung bereits aktiv."
 msgstr "Invalid password or two-factor authentication is already enabled."
 
-#: club/views.py:537
+#: club/views.py:556
 msgid "Zwei-Faktor-Anmeldung aktiviert"
 msgstr "Two-factor authentication enabled"
 
-#: club/views.py:537
+#: club/views.py:556
 msgid "Zwei-Faktor-Anmeldung ist jetzt aktiv."
 msgstr "Two-factor authentication is now enabled."
 
-#: club/views.py:538
+#: club/views.py:557
 msgid "Der Code ist ungültig. Bitte erneut versuchen."
 msgstr "The code is invalid. Try again."
 
-#: club/views.py:541
+#: club/views.py:560
 msgid "Für deine Vereinsrolle ist Zwei-Faktor-Anmeldung erforderlich."
 msgstr "Your club role requires two-factor authentication."
 
-#: club/views.py:547
+#: club/views.py:566
 msgid "Zwei-Faktor-Anmeldung deaktiviert"
 msgstr "Two-factor authentication disabled"
 
-#: club/views.py:549
+#: club/views.py:568
 msgid "Passwort oder Code ungültig."
 msgstr "Invalid password or code."
 
-#: club/views.py:552 templates/base.html:36 templates/base.html:38
+#: club/views.py:571 templates/base.html:36 templates/base.html:38
 #: templates/base.html:42 templates/club/account.html:2
 msgid "Mein Konto"
 msgstr "My account"
 
-#: club/views.py:567
+#: club/views.py:586
 msgid "Runder Geburtstag"
 msgstr "Milestone birthday"
 
-#: club/views.py:568 scripts/ocm.py:53
+#: club/views.py:587 scripts/ocm.py:53
 msgid "Ja"
 msgstr "Yes"
 
-#: club/views.py:569
+#: club/views.py:588
 #, python-format
 msgid "Geburtstage %(year)s"
 msgstr "Birthdays %(year)s"
 
-#: club/views.py:628
+#: club/views.py:647
 msgid "Jubiläum"
 msgstr "Milestone"
 
-#: club/views.py:654
+#: club/views.py:673
 msgid "Bitte zuerst eine Datei für den aktuellen Verein prüfen."
 msgstr "First validate a file for the current club."
 
-#: club/views.py:660
+#: club/views.py:679
 msgid "Die Daten haben sich geändert. Bitte die Datei erneut prüfen."
 msgstr "The data has changed. Validate the file again."
 
-#: club/views.py:662
+#: club/views.py:681
 #, python-format
 msgid "%(count)s Mitglied importiert."
 msgid_plural "%(count)s Mitglieder importiert."
 msgstr[0] "%(count)s member imported."
 msgstr[1] "%(count)s members imported."
 
-#: club/views.py:665
+#: club/views.py:684
 msgid "Import abgebrochen. Keine Daten übernommen. Bitte Mitgliedsnummern und Daten erneut prüfen."
 msgstr "Import cancelled. No data was imported. Check member numbers and other details again."
 
-#: club/views.py:670
+#: club/views.py:689
 msgid "Bitte eine XLSX-Datei mit maximal 2 MB wählen."
 msgstr "Choose an XLSX file no larger than 2 MB."
 
-#: club/views.py:672
+#: club/views.py:691
 msgid "Die entpackte Datei ist zu groß."
 msgstr "The unpacked file is too large."
 
-#: club/views.py:677
+#: club/views.py:696
 msgid "Pro Import sind maximal 1000 Mitglieder möglich."
 msgstr "You can import up to 1,000 members at a time."
 
-#: club/views.py:681
+#: club/views.py:700
 msgid "Die Spalten Vorname, Nachname und Mitgliedsnummer sind erforderlich."
 msgstr "The First name, Last name and Member number columns are required."
 
-#: club/views.py:684
+#: club/views.py:703
 msgid "Maximal 1000 Mitglieder pro Import."
 msgstr "No more than 1,000 members per import."
 
-#: club/views.py:689
+#: club/views.py:708
 #, python-format
 msgid "Zeile %(line)s: Mitgliedsnummer doppelt."
 msgstr "Row %(line)s: Duplicate member number."
 
-#: club/views.py:692
+#: club/views.py:711
 #, python-format
 msgid "Zeile %(line)s: "
 msgstr "Row %(line)s: "
 
-#: club/views.py:695
+#: club/views.py:714
 msgid "Die Datei enthält keine Mitglieder."
 msgstr "The file contains no members."
 
-#: club/views.py:699
+#: club/views.py:718
 msgid "Die Datei konnte nicht gelesen werden. Bitte eine gültige XLSX-Datei verwenden."
 msgstr "The file could not be read. Use a valid XLSX file."
 
-#: club/views.py:701 templates/club/import.html:1
+#: club/views.py:720 templates/club/import.html:1
 msgid "Mitglieder importieren"
 msgstr "Import members"
+
+#: club/views.py:751
+msgid "Mietdokument heruntergeladen"
+msgstr "Rental document downloaded again"
+
+#: club/views.py:760
+msgid "Dieser Vertrag ist bereits abgeschlossen."
+msgstr "This contract is already settled."
+
+#: club/views.py:767
+msgid "Ungültiges Datum."
+msgstr "Invalid date."
+
+#: club/views.py:784
+msgid "Mietvertrag abgeschlossen"
+msgstr "Rental contract settled"
 
 #: scripts/ocm.py:44
 #, fuzzy
@@ -3381,7 +3460,7 @@ msgstr "Details / split"
 msgid "Keine Buchungen für diese Auswahl."
 msgstr "No transactions match this selection."
 
-#: templates/bank/account.html:17 templates/club/list.html:17
+#: templates/bank/account.html:17 templates/club/list.html:21
 #: templates/finance/settings.html:10
 msgid "Zurück"
 msgstr "Previous"
@@ -3391,7 +3470,7 @@ msgstr "Previous"
 msgid "Seite %(number)s von %(num_pages)s"
 msgstr "Page %(number)s of %(num_pages)s"
 
-#: templates/bank/account.html:17 templates/club/list.html:17
+#: templates/bank/account.html:17 templates/club/list.html:21
 msgid "Weiter"
 msgstr "Next"
 
@@ -4165,6 +4244,22 @@ msgstr "No tasks linked to these minutes yet."
 msgid "Änderungsverlauf"
 msgstr "Change history"
 
+#: templates/club/detail.html:11
+msgid "Dokumente (PDF)"
+msgstr "Document (PDF)"
+
+#: templates/club/detail.html:18
+msgid "Datum Leihende"
+msgstr "Rental end date"
+
+#: templates/club/detail.html:23
+msgid "Rückgabegebühr anwendbar?"
+msgstr "Fee at return applicable?"
+
+#: templates/club/detail.html:25
+msgid "Vertrag abschließen"
+msgstr "Settle contract"
+
 #: templates/club/import.html:1
 msgid "Zur Mitgliederübersicht"
 msgstr "Back to members"
@@ -4186,7 +4281,7 @@ msgstr "%(value0)s members validated"
 msgid "Es wurden noch keine Daten übernommen. Prüfe die Vorschau und bestätige den Import."
 msgstr "No data has been imported yet. Check the preview and confirm the import."
 
-#: templates/club/import.html:1
+#: templates/club/import.html:1 templates/pdf/rental_booking_receipt.html:5
 msgid "Name"
 msgstr "Name"
 
@@ -4236,7 +4331,7 @@ msgstr " for “%(value0)s”"
 msgid "Importieren"
 msgstr "Import"
 
-#: templates/club/list.html:3 templates/club/list.html:18
+#: templates/club/list.html:3 templates/club/list.html:22
 #, python-format
 msgid "%(value0)s anlegen"
 msgstr "Create %(value0)s"
@@ -4305,30 +4400,34 @@ msgid "SEPA exportiert"
 msgstr "SEPA exported"
 
 #: templates/club/list.html:16
+msgid "Beendet"
+msgstr "Ended"
+
+#: templates/club/list.html:20
 #, python-format
 msgid "%(value0)s öffnen"
 msgstr "Open %(value0)s"
 
-#: templates/club/list.html:17
+#: templates/club/list.html:21
 #, python-format
 msgid "Seite %(current)s von %(pages)s · %(counter)s Eintrag"
 msgid_plural "Seite %(current)s von %(pages)s · %(counter)s Einträge"
 msgstr[0] "Page %(current)s of %(pages)s · %(counter)s record"
 msgstr[1] "Page %(current)s of %(pages)s · %(counter)s records"
 
-#: templates/club/list.html:18
+#: templates/club/list.html:22
 msgid "Keine passenden Einträge"
 msgstr "No matching records"
 
-#: templates/club/list.html:18
+#: templates/club/list.html:22
 msgid "Hier geht es los"
 msgstr "Start here"
 
-#: templates/club/list.html:18
+#: templates/club/list.html:22
 msgid "Versuche eine andere Suche oder setze die Filter zurück."
 msgstr "Try a different search or reset the filters."
 
-#: templates/club/list.html:18
+#: templates/club/list.html:22
 msgid "Sobald Einträge angelegt sind, findest du sie hier."
 msgstr "Once records have been created, you will find them here."
 
@@ -4817,6 +4916,149 @@ msgstr "Membership fee notice. No VAT is itemized."
 #: templates/pdf/list.html:6
 msgid "Keine Einträge vorhanden."
 msgstr "No records available."
+
+#: templates/pdf/rental_booking_receipt.html:2
+msgid "Buchungsbeleg Geschäftsstelle"
+msgstr "Booking slip office"
+
+#: templates/pdf/rental_booking_receipt.html:3
+#: templates/pdf/rental_contract.html:3 templates/pdf/rental_pickup_slip.html:3
+#: templates/pdf/rental_return_slip.html:3
+#: templates/pdf/rental_settlement.html:3
+msgid "Vertragsnummer"
+msgstr "Contract number"
+
+#: templates/pdf/rental_booking_receipt.html:7
+#: templates/pdf/rental_contract.html:6 templates/pdf/rental_pickup_slip.html:7
+#: templates/pdf/rental_return_slip.html:7
+#: templates/pdf/rental_settlement.html:12
+msgid "Mietobjekt"
+msgstr "Rental object"
+
+#: templates/pdf/rental_booking_receipt.html:11
+msgid "Summe"
+msgstr "Sum"
+
+#: templates/pdf/rental_booking_receipt.html:14
+msgid "EC-Kartennummer / Belegnummer"
+msgstr "Debit card number / Booking slip number"
+
+#: templates/pdf/rental_booking_receipt.html:15
+msgid "Bitte Beleg auf Rückseite kleben"
+msgstr "Attach the slip on the reverse side"
+
+#: templates/pdf/rental_booking_receipt.html:16
+msgid "Handzeichen"
+msgstr "Signature"
+
+#: templates/pdf/rental_booking_receipt.html:17
+msgid "Gebucht."
+msgstr "Booked"
+
+#: templates/pdf/rental_contract.html:14
+msgid "Mieter"
+msgstr "Renter"
+
+#: templates/pdf/rental_contract.html:17
+msgid "PLZ"
+msgstr "Postcode"
+
+#: templates/pdf/rental_contract.html:18
+msgid "Wohnort"
+msgstr "Residence (Town/City)"
+
+#: templates/pdf/rental_contract.html:24
+msgid "Sportler"
+msgstr "Participant"
+
+#: templates/pdf/rental_contract.html:28
+msgid "Leihbedingungen"
+msgstr "Rental conditions"
+
+#: templates/pdf/rental_contract.html:35
+#: templates/pdf/rental_settlement.html:27
+msgid "Ort, Datum"
+msgstr "Location, Date"
+
+#: templates/pdf/rental_contract.html:36
+#: templates/pdf/rental_pickup_slip.html:13
+#: templates/pdf/rental_return_slip.html:15
+msgid "Unterschrift Mieter"
+msgstr "Signature Renter"
+
+#: templates/pdf/rental_contract.html:38
+msgid "Beauftragte Person des Vereins"
+msgstr "Authorised club representative"
+
+#: templates/pdf/rental_contract.html:39
+msgid "Ort, Datum, Unterschrift"
+msgstr "Location, Date, Signature"
+
+#: templates/pdf/rental_pickup_slip.html:5
+#: templates/pdf/rental_return_slip.html:5
+#: templates/pdf/rental_settlement.html:5
+msgid "Name des Mieters"
+msgstr "Renter name"
+
+#: templates/pdf/rental_pickup_slip.html:9
+msgid "Kaution bezahlt"
+msgstr "Deposit paid"
+
+#: templates/pdf/rental_pickup_slip.html:10
+msgid "Der Mieter hat das Mietobjekt in einem einwandfreien Zustand übernommen"
+msgstr "The renter has received the rental object in good condition"
+
+#: templates/pdf/rental_pickup_slip.html:14
+msgid "Unterschrift Verein"
+msgstr "Club signature"
+
+#: templates/pdf/rental_return_slip.html:9
+msgid "Folgende Mängel wurden festgestellt"
+msgstr "The following defects were present"
+
+#: templates/pdf/rental_return_slip.html:16
+msgid "Unterschrift Verleih"
+msgstr "Signature rental"
+
+#: templates/pdf/rental_return_slip.html:17
+msgid "Unterschrift Geschäftsstelle"
+msgstr "Signature office"
+
+#: templates/pdf/rental_return_slip.html:18
+msgid "Für Abrechnung erfolgt"
+msgstr "Settled"
+
+#: templates/pdf/rental_settlement.html:2
+msgid "Abrechnung des Mietvertrages"
+msgstr "Settlement of rental contract"
+
+#: templates/pdf/rental_settlement.html:16
+msgid "Mietdauer"
+msgstr "Rental duration"
+
+#: templates/pdf/rental_settlement.html:16
+msgid "Monate"
+msgstr "Month"
+
+#: templates/pdf/rental_settlement.html:16
+msgid "Wochen"
+msgstr "Weeks"
+
+#: templates/pdf/rental_settlement.html:22
+msgid "Gesamt Verleihkosten"
+msgstr "Total rental costs"
+
+#: templates/pdf/rental_settlement.html:23
+msgid "Noch zu zahlender Restbetrag"
+msgstr "Amount outstanding"
+
+#: templates/pdf/rental_settlement.html:25
+msgid "Abgerechnet / Betrag erhalten, Unterschrift Mieter"
+msgstr "Difference received, renter's signature"
+
+#: templates/pdf/rental_settlement.html:28
+msgid "Name, Unterschrift Verein"
+msgstr "Signed on"
 
 #~ msgid "Monatspreis Kunstlaufschuhe"
 #~ msgstr "Monthly price figure skates"
